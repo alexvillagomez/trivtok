@@ -1,56 +1,85 @@
-# TrivTok
+# TrivTrek
 
-**TikTok, but every swipe is a trivia question — and the feed learns two things at once: *what* you want to see and *how hard* to make it.**
+**An endless typed-trivia adventure starring the Trekker: a chunky everything
+vehicle that drives, dives, flies, and rocket-boosts through a generative world.**
 
-You open the app, pick a few interests, and start swiping. Swipe up for the next question, down to go back. Every answer teaches the system something, and within a handful of swipes the feed is tuned to you — surfacing topics you actually care about, at a difficulty that keeps you thinking but rarely stumped.
+Each card contains one short, self-contained question. Players have 30 seconds
+and unlimited guesses, then get a one-line fact before trekking onward. The
+scenery never stops moving: every few cards the route flows into another seeded
+biome, and the Trekker folds its wheels into fins, sprouts wings, or fires its
+space boosters. Correct answers trigger tricks and biome celebrations; misses
+stall the engine and roughen the world; a hot streak makes everything faster
+and can launch the route into space.
 
----
+TrivTrek learns two separate things:
 
-## The goal
+1. **Relevance** — semantic interests learned from likes, answers, and skips.
+2. **Difficulty** — Bayesian ability learned only from correctness.
 
-Most trivia apps pick questions from a fixed pool at a fixed difficulty. TrivTok treats the feed as a **recommendation problem with two independent axes**:
+New players begin near an 85% target chance of success, easing toward their
+chosen difficulty over the first 25 answered cards. Keeping interest and
+ability independent prevents “I like this” from being confused with “I know
+this already.”
 
-1. **Relevance** — which *topics* to show, learned from what you like, skip, and dislike.
-2. **Difficulty** — how *hard* to make each question, learned from what you get right and wrong.
+## Recommendation pipeline
 
-Keeping these two separate is the whole idea. Enjoying a topic and being good at it are different facts, so they're learned by different signals and never allowed to contaminate each other. The result is a feed that feels personal *and* stays at the edge of your ability instead of drifting easy or brutal.
-
-## How it works
-
+```text
+interests → priority vector → semantic candidates → difficulty + rating → next card
 ```
-your interests ─▶ priority ─▶ semantic search ─▶ difficulty ─▶ next question
-                    ▲                                  ▲
-              engagement signal                 correctness signal
-             (like / skip / dislike)               (right / wrong)
-```
 
-Every question is embedded as a **64-dimensional semantic vector**. Every user carries a set of **interest vectors** describing what they're into. Picking the next question is then just geometry: score your interests, sample one, retrieve the nearest questions by vector similarity, and choose one at the right difficulty.
-
-After each answer, **three separate updates** fire — your interest in that topic, your estimated ability, and the question's own difficulty rating — each from its own signal.
-
-## The ideas that make it interesting
-
-- **A semantic feed, not a category feed.** Recommendations run in embedding space (`pgvector` + approximate-nearest-neighbor search), so "things like what you enjoyed" is a real vector operation, not a hand-maintained tag tree.
-
-- **Difficulty as a Bayesian belief.** Your ability is a probability distribution over 64 dimensions, updated online (an IRT / AdPredictor-style model). It targets a **~70% chance you get the next question right** — the sweet spot where you're learning, not bored or demoralized — and stays cautious while it's still unsure about you.
-
-- **Topics that wear out and come back.** A "momentum" signal separates *long-term* taste from *right-now* fatigue: skip a topic you usually love and it's suppressed immediately, but the penalty decays while it's dormant, so it resurfaces later "at a better time" instead of vanishing forever.
-
-- **Exploration that reads the room.** How often the feed takes a chance on something new adapts to your session — it explores more when you're skipping a lot, and less when you're on a streak of likes.
-
-- **The whole recommender runs *inside* the database.** Each swipe is a single Postgres function call and one round-trip. Your interest state and every embedding stay in the DB — only the ~130-byte question text ever leaves. So serving cost is flat no matter how rich your profile gets, and nothing sensitive egresses.
-
-- **A pure-function core, mirrored and proven against the SQL.** All the recommendation math also exists as plain, synchronous TypeScript with no I/O — easy to read, test, and reason about. It's the golden reference the in-database version is checked against, and a parity test asserts the two agree to within `1e-9`.
+The production hot path is the Postgres `next_question()` function: it records
+the previous interaction, updates the model, retrieves unseen candidates with
+pgvector, samples a card, logs its impression, and returns it in one round trip.
+The same deterministic math lives as pure synchronous TypeScript in `lib/rec/`;
+`scripts/try-sql-parity.ts` checks the SQL mirror to `1e-9`.
 
 ## Stack
 
-- **Next.js** (App Router) + **TypeScript**, plain CSS — no UI or animation libraries
-- **Supabase / Postgres** with **pgvector** for embeddings and nearest-neighbor retrieval
-- **postgres.js** for raw SQL (server-side only)
-- **OpenAI** `text-embedding-3-small` for embeddings — the *only* LLM API call at runtime
+- Next.js App Router, React, TypeScript, plain CSS and inline SVG
+- Supabase/Postgres with pgvector
+- `postgres.js` for server-only SQL
+- OpenAI embeddings at import time only, with an offline local-vector option
 
-Trivia questions are authored offline by Claude (Haiku) subagents and pass through a near-duplicate filter before insertion — they're never generated live. The one runtime model call is turning text into a vector.
+There are no runtime UI or animation dependencies. Question generation never
+happens in the live app.
 
-## Status
+## Local setup
 
-This is **v0**, and deliberately so: it prioritizes readable code, obvious data flow, and clean separation between recommendation logic, UI, and storage over premature optimization. A couple of pieces are intentional placeholders — most notably the 1536→64 dimension reduction is a fixed random projection meant to be swapped for something learned (PCA/autoencoder) later, with nothing up- or downstream depending on how it's done.
+```powershell
+npm install
+npm run db:reset -- --yes
+npm run migrate
+npm run questions:import -- content/questions --local-embeddings
+npm run dev
+```
+
+Run the dev server from this repository’s real path, not through a Windows
+directory link, so Next.js resolves its files correctly.
+
+## Verification
+
+```powershell
+npx tsc --noEmit
+npm run build
+$questionFiles = Get-ChildItem content/questions/*.json | ForEach-Object FullName
+npx tsx scripts/check-questions.ts $questionFiles
+npx tsx scripts/try-sql-parity.ts
+npx tsx scripts/try-next-question.ts
+```
+
+The offline `scripts/try-*.ts` files exercise recommendation scoring, priority,
+momentum, updates, and the full loop.
+
+## World previews
+
+Use query parameters independently or together:
+
+```text
+/?biome=underwater&heat=0.9
+/?biome=space&time=night&heat=1
+/?biome=snow&season=winter&time=dawn
+```
+
+Valid biomes are `meadow`, `jungle`, `desert`, `ocean`, `underwater`, `sky`,
+`space`, `snow`, and `city`. Seasons are `spring`, `summer`, `autumn`, and
+`winter`; times are `dawn`, `day`, `dusk`, and `night`.

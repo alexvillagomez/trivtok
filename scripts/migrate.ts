@@ -23,21 +23,6 @@ async function main() {
 
   const files = (await readdir(DIR)).filter((f) => f.endsWith(".sql")).sort();
 
-  // Bootstrap: a DB created before migration tracking existed has the init
-  // schema but an empty ledger. If the `questions` table is already there,
-  // mark the init migration applied instead of trying to recreate it.
-  if (applied.size === 0) {
-    const [{ t }] = await sql<{ t: string | null }[]>`select to_regclass('public.questions') as t`;
-    if (t) {
-      const initFile = files.find((f) => /^0001/.test(f));
-      if (initFile) {
-        await sql`insert into schema_migrations (filename) values (${initFile}) on conflict do nothing`;
-        applied.add(initFile);
-        console.log(`bootstrap: ${initFile} already present, marking as applied`);
-      }
-    }
-  }
-
   let count = 0;
   for (const file of files) {
     if (applied.has(file)) {

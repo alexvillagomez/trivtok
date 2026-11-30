@@ -1,5 +1,4 @@
 import OpenAI from "openai";
-import type { Question } from "../types";
 import { compressTo64 } from "./compress";
 import { normalize } from "../vector";
 
@@ -12,7 +11,7 @@ const MODEL = "text-embedding-3-small"; // 1536-D
 const BATCH_SIZE = 256; // OpenAI accepts arrays; batch to stay well within limits
 
 // Near-duplicate detection lives in its own vector space (see migration 0014):
-// a Matryoshka truncation of the SAME "stem + correct answer" text to 256-D.
+// a Matryoshka truncation of the SAME card text (see embeddingInput) to 256-D.
 // Finer than the 64-D recommendation vector, ~6x cheaper than full 1536-D.
 export const DEDUP_DIM = 256;
 // Near-dup gate uses a DOUBLE LEVER (see lib/db/dedup.ts):
@@ -29,11 +28,16 @@ export const DEDUP_THRESHOLD_SAME_ANSWER = 0.75;
 const client = new OpenAI(); // reads OPENAI_API_KEY from the environment
 
 /**
- * The text we embed for a question: the stem plus the correct answer choice.
- * This is the semantic "what is this question about" signal used for retrieval.
+ * The ONE text we embed per card: the self-contained question with its blank
+ * filled in by the answer (or question + answer when there is no blank).
+ * This is the semantic "what is this card about" signal used for retrieval and dedup.
  */
-export function embeddingInput(q: Pick<Question, "text" | "choices" | "correctIndex">): string {
-  return `${q.text} ${q.choices[q.correctIndex]}`;
+export function embeddingInput(card: { question: string; answer: string }): string {
+  const hasBlank = /_{3,}/.test(card.question);
+  const filled = hasBlank
+    ? card.question.replace(/_{3,}/, card.answer)
+    : `${card.question} ${card.answer}`;
+  return filled;
 }
 
 /** Raw provider embeddings (full dimension), in the same order as `texts`. */

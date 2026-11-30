@@ -35,10 +35,6 @@ yarn-error.log*
 *.pem
 .env*
 
-# authoring data and one-off scripts (imported questions live in the DB)
+# legacy authoring data (imported questions live in the DB)
 /data/
-/scripts/*
-!/scripts/migrate.ts
-!/scripts/loadEnv.ts
-!/scripts/try-sql-parity.ts
 .import-state.txt

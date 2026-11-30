@@ -1,433 +1,635 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import {
-  beginFeed,
-  getSettings,
-  reportQuestion,
-  submitInteraction,
-} from "@/app/actions";
-import {
-  getAnonUserId,
-  getSessionId,
-  SETTINGS_EVENT,
-  type SettingsEventDetail,
-} from "@/lib/clientId";
-import type { PublicQuestion } from "@/lib/types";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { beginFeed, reportQuestion, submitInteraction } from "@/app/actions";
+import { checkAnswer } from "@/lib/answer";
+import { getSessionId, getUserId } from "@/lib/clientId";
+import type { FeedCard, Outcome, ReportReason } from "@/lib/types";
+import { ArrowIcon, CheckIcon, ChevronUpIcon, CloseIcon } from "./icons";
 import QuestionCard from "./QuestionCard";
 
-// TikTok-style vertical feed, one card ahead is always preloaded so a swipe
-// never has to wait on the network. Direction is the TikTok convention: swipe
-// UP → next/newer question, swipe DOWN → previous/older question (free, since
-// it's just client-side history).
-const SWIPE_THRESHOLD = 70; // px of travel that commits a swipe
-const FLICK_VELOCITY = 0.45; // px/ms — a fast flick commits below the threshold
-const DRAG_START = 6; // px before a gesture counts as a drag (taps stay taps)
-const RUBBER = 0.35; // resistance when dragging back past the first card
-const SNAP = "transform 0.34s cubic-bezier(0.22, 0.61, 0.36, 1)";
+// The vertical trivia feed.
+//
+// • Cards move under a press-drag (touch or mouse) and snap on release; swipe UP
+//   for the next card, DOWN to look back. Desktop: ↓/↑ (or PageDown/PageUp),
+//   Enter for "next" once a card is done, and the scroll wheel.
+// • The answer box lives in a FIXED dock in the top half of the screen — it never
+//   moves, so when the phone keyboard opens it simply covers the landscape below
+//   instead of shoving the page up.
+// • 30 seconds per card, unlimited guesses inside that window, a "reveal answer"
+//   escape hatch. When a card is done the fact appears and the player scrolls on
+//   themselves — nothing auto-advances.
+// • One card of lookahead is always preloaded: leaving a card records it via
+//   next_question(), whose reply becomes the new lookahead.
+
+export type ResultKind = "correct" | "correct_retry" | "wrong" | "miss" | "skip";
+
+const TIME_LIMIT_MS = 30_000;
+const SWIPE_THRESHOLD = 70;
+const FLICK_VELOCITY = 0.45; // px/ms
+const DRAG_START = 8;
+const RUBBER = 0.3;
+const WHEEL_THRESHOLD = 60;
+const WHEEL_COOLDOWN_MS = 650;
 
 type Slot = {
-  question: PublicQuestion;
-  impressionId: string | null;
-  selectedIndex: number | null;
+  card: FeedCard;
+  done: boolean;
+  outcome: Outcome | null; // null + done = skipped
+  attempts: number;
+  wrong: string[];
   liked: boolean;
   reported: boolean;
-  recorded: boolean; // whether this card's interaction has been sent to the DB
-  shownAt: number;
+  recorded: boolean;
+  firstShownAt: number | null;
 };
 
-// Tiny persistent game state: everything the top HUD shows. Kept in
-// localStorage so streak/XP/accuracy survive reloads and feel continuous.
-type Stats = {
-  xp: number;
-  streak: number; // current run of consecutive correct answers
-  best: number; // best streak ever
-  answered: number;
-  correct: number;
+type Props = {
+  paused: boolean; // profile sheet open: freeze timer + input + navigation
+  onResult: (kind: ResultKind) => void;
+  onMove: (delta: 1 | -1) => void;
 };
 
-const ZERO_STATS: Stats = { xp: 0, streak: 0, best: 0, answered: 0, correct: 0 };
-const STATS_KEY = "trivtok-stats";
-const XP_PER_CORRECT = 12;
+const REPORT_REASONS: { id: ReportReason; label: string }[] = [
+  { id: "should_count", label: "My answer should have counted" },
+  { id: "wrong_answer", label: "The answer is wrong" },
+  { id: "unclear", label: "The question is unclear" },
+  { id: "offensive", label: "It's offensive" },
+  { id: "other", label: "Something else" },
+];
 
-function loadStats(): Stats {
-  try {
-    const raw = window.localStorage.getItem(STATS_KEY);
-    if (raw) return { ...ZERO_STATS, ...JSON.parse(raw) };
-  } catch {
-    // ignore corrupt/unavailable storage
-  }
-  return ZERO_STATS;
-}
-
-// Small line-art glyphs for the HUD — drawn, not emoji.
-function FlameIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12 23a7 7 0 0 0 7-7c0-2-1-3.9-2.5-5.5.2 1.4-.6 2.6-1.7 3 .8-2.3-.3-4.9-2.3-6.5-.5 3-2.8 4.2-4 6.5-.9 1.7-.6 4 .9 5.4A6.98 6.98 0 0 0 12 23z" />
-    </svg>
-  );
-}
-
-function TargetIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-      <circle cx="12" cy="12" r="8" />
-      <circle cx="12" cy="12" r="3" />
-    </svg>
-  );
-}
-
-function BoltIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" />
-    </svg>
-  );
-}
-
-function makeSlot(card: {
-  nextQuestion: PublicQuestion;
-  impressionId: string | null;
-}): Slot {
+function makeSlot(card: FeedCard): Slot {
   return {
-    question: card.nextQuestion,
-    impressionId: card.impressionId,
-    selectedIndex: null,
+    card,
+    done: false,
+    outcome: null,
+    attempts: 0,
+    wrong: [],
     liked: false,
     reported: false,
     recorded: false,
-    shownAt: Date.now(),
+    firstShownAt: null,
   };
 }
 
-export default function Feed() {
+export default function Feed({ paused, onResult, onMove }: Props) {
   const [slots, setSlots] = useState<Slot[]>([]);
   const [index, setIndex] = useState(0);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [dragY, setDragY] = useState(0);
   const [dragging, setDragging] = useState(false);
-  const [saveError, setSaveError] = useState<string | null>(null);
-  const [stats, setStats] = useState<Stats>(ZERO_STATS);
-  const [banner, setBanner] = useState<string | null>(null);
-  const [blurAnswers, setBlurAnswers] = useState(false);
+  const [vh, setVh] = useState(800);
+  const [draft, setDraft] = useState("");
+  const [feedback, setFeedback] = useState<{ kind: "wrong" | "close"; n: number } | null>(null);
+  const [timeLeft, setTimeLeft] = useState(TIME_LIMIT_MS);
+  const [visible, setVisible] = useState(true);
+  const [isTouch, setIsTouch] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
+  const [heartPop, setHeartPop] = useState(0);
+  const [reportOpen, setReportOpen] = useState(false);
 
-  const pointerDown = useRef(false);
-  const startY = useRef(0);
-  const lastY = useRef(0);
-  const lastT = useRef(0);
-  const velocity = useRef(0);
-  const advancing = useRef(false); // locks the background refill to one at a time
-
-  const bannerTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  // Keep the latest values readable from event handlers without re-binding them.
   const slotsRef = useRef(slots);
   const indexRef = useRef(index);
-  const statsRef = useRef(stats);
   slotsRef.current = slots;
   indexRef.current = index;
-  statsRef.current = stats;
 
-  function getIdentity(): { userId: string; sessionId: string } {
-    return { userId: getAnonUserId(), sessionId: getSessionId() };
-  }
+  const inputRef = useRef<HTMLInputElement>(null);
+  const elapsedRef = useRef<number[]>([]);
+  const pointer = useRef<{ id: number; startY: number; lastY: number; lastT: number; v: number; dragging: boolean } | null>(null);
+  const lastTap = useRef(0);
+  const wheel = useRef({ acc: 0, until: 0, timer: 0 as unknown as ReturnType<typeof setTimeout> });
+  const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // Open the session on mount: the server picks (and logs) the first card, then
-  // we immediately preload a second so the buffer is always one card ahead.
-  // Every card comes from next_question() — there is NO client-side question
-  // bank to fall back to (that would egress the whole bank from the DB); if the
-  // pipeline is unreachable we show an offline state, not sample questions.
+  const current = slots[index] as Slot | undefined;
+
+  const showToast = useCallback((text: string) => {
+    setToast(text);
+    if (toastTimer.current) clearTimeout(toastTimer.current);
+    toastTimer.current = setTimeout(() => setToast(null), 2600);
+  }, []);
+
+  const patch = useCallback((i: number, change: Partial<Slot>) => {
+    setSlots((prev) => prev.map((s, k) => (k === i ? { ...s, ...change } : s)));
+    slotsRef.current = slotsRef.current.map((s, k) => (k === i ? { ...s, ...change } : s));
+  }, []);
+
+  // --- boot: first card + one lookahead ---------------------------------------
+  const boot = useCallback(async () => {
+    setStatus("loading");
+    const userId = getUserId();
+    const sessionId = getSessionId();
+    const first = await beginFeed(userId, sessionId);
+    if (!first.ok) {
+      setStatus("error");
+      return;
+    }
+    const second = await beginFeed(userId, sessionId, [first.card.question.id]);
+    const next = [makeSlot(first.card)];
+    if (second.ok) next.push(makeSlot(second.card));
+    slotsRef.current = next;
+    setSlots(next);
+    setIndex(0);
+    setStatus("ready");
+  }, []);
+
+  // Boot exactly once per mount (React dev double-invokes effects; a second boot
+  // would log extra impressions and swap in cards the timer never started on).
+  const booted = useRef(false);
   useEffect(() => {
-    let cancelled = false;
-    const identity = getIdentity();
-    (async () => {
-      const first = await beginFeed(identity.userId, identity.sessionId);
-      if (cancelled) return;
-      if (!first.ok) {
-        setSaveError("You're offline — reconnect to load your feed.");
-        return;
-      }
-      const slot0 = makeSlot(first);
-      const second = await beginFeed(identity.userId, identity.sessionId, [
-        slot0.question.id,
-      ]);
-      if (cancelled) return;
-      const slots = second.ok ? [slot0, makeSlot(second)] : [slot0];
-      setSlots(slots);
-      setIndex(0);
-    })();
+    if (booted.current) return;
+    booted.current = true;
+    boot();
+  }, [boot]);
+
+  // --- environment -------------------------------------------------------------
+  useEffect(() => {
+    const touch = window.matchMedia("(pointer: coarse)").matches;
+    setIsTouch(touch);
+    const readVh = () => setVh(window.innerHeight);
+    readVh();
+    const onVis = () => setVisible(document.visibilityState === "visible");
+    window.addEventListener("resize", readVh);
+    document.addEventListener("visibilitychange", onVis);
     return () => {
-      cancelled = true;
+      window.removeEventListener("resize", readVh);
+      document.removeEventListener("visibilitychange", onVis);
     };
+  }, []);
+
+  // --- per-card setup when the active card changes -------------------------------
+  useEffect(() => {
+    const s = slotsRef.current[index];
+    if (!s) return;
+    if (s.firstShownAt === null) patch(index, { firstShownAt: Date.now() });
+    setDraft("");
+    setFeedback(null);
+    setTimeLeft(TIME_LIMIT_MS - (elapsedRef.current[index] ?? 0));
+    if (!s.done && !isTouch && !paused) inputRef.current?.focus({ preventScroll: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [index, status, slots[index]?.card.impressionId]);
 
-  // Load the answer-blur setting once, and stay in sync when it's toggled from
-  // the profile sheet (broadcast in-tab so the live card re-blurs immediately).
+  // Desktop: keep the input focused while playing (so typing just works).
   useEffect(() => {
-    let cancelled = false;
-    getSettings(getAnonUserId()).then((res) => {
-      if (!cancelled && res.ok) setBlurAnswers(res.blurAnswers);
-    });
-    const onSettings = (e: Event) => {
-      const detail = (e as CustomEvent<SettingsEventDetail>).detail;
-      if (detail) setBlurAnswers(detail.blurAnswers);
-    };
-    window.addEventListener(SETTINGS_EVENT, onSettings);
-    return () => {
-      cancelled = true;
-      window.removeEventListener(SETTINGS_EVENT, onSettings);
-    };
-  }, []);
+    if (!paused && !isTouch && current && !current.done) inputRef.current?.focus({ preventScroll: true });
+  }, [paused, isTouch, current]);
 
-  // Load persisted game state once, then mirror every change back to storage.
+  // Replay the "nope" shake on every wrong guess without remounting the input
+  // (remounting would drop focus and close the phone keyboard).
   useEffect(() => {
-    setStats(loadStats());
-  }, []);
+    const el = inputRef.current;
+    if (!el || !feedback) return;
+    el.classList.remove("shake");
+    void el.offsetWidth;
+    el.classList.add("shake");
+  }, [feedback]);
+
+  // --- finishing a card ------------------------------------------------------------
+  const finish = useCallback(
+    (i: number, outcome: Outcome) => {
+      const s = slotsRef.current[i];
+      if (!s || s.done) return;
+      patch(i, { done: true, outcome });
+      if (outcome === "correct") onResult(s.attempts <= 1 ? "correct" : "correct_retry");
+      else onResult("miss");
+      if (window.matchMedia("(pointer: coarse)").matches) inputRef.current?.blur(); // drop the keyboard to show the fact
+    },
+    [onResult, patch],
+  );
+
+  // --- the 30s timer (pauses when hidden or the profile is open) --------------------
+  const timerOn = status === "ready" && !!current && !current.done && !paused && visible;
   useEffect(() => {
-    try {
-      window.localStorage.setItem(STATS_KEY, JSON.stringify(stats));
-    } catch {
-      // ignore unavailable storage
-    }
-  }, [stats]);
-
-  useEffect(() => {
-    return () => {
-      if (bannerTimer.current) clearTimeout(bannerTimer.current);
-    };
-  }, []);
-
-  function showBanner(text: string) {
-    setBanner(text);
-    if (bannerTimer.current) clearTimeout(bannerTimer.current);
-    bannerTimer.current = setTimeout(() => setBanner(null), 1800);
-  }
-
-  function patchSlot(i: number, patch: Partial<Slot>) {
-    setSlots((prev) =>
-      prev.map((s, idx) => (idx === i ? { ...s, ...patch } : s)),
-    );
-  }
-
-  // The core reward beat: record the answer, fire a haptic, and roll the
-  // streak / XP / accuracy forward. Only the first answer on a card counts.
-  function answer(i: number, slotIndex: number) {
-    const slot = slotsRef.current[slotIndex];
-    if (!slot || slot.selectedIndex !== null) return;
-    patchSlot(slotIndex, { selectedIndex: i });
-
-    const correct = i === slot.question.correctIndex;
-    if (typeof navigator !== "undefined" && navigator.vibrate) {
-      navigator.vibrate(correct ? 18 : [6, 28, 6]);
-    }
-
-    const prev = statsRef.current;
-    const streak = correct ? prev.streak + 1 : 0;
-    const best = Math.max(prev.best, streak);
-    setStats({
-      xp: prev.xp + (correct ? XP_PER_CORRECT : 0),
-      streak,
-      best,
-      answered: prev.answered + 1,
-      correct: prev.correct + (correct ? 1 : 0),
-    });
-
-    if (correct && streak >= 2 && streak > prev.best) {
-      showBanner(`NEW BEST · ${streak}`);
-    } else if (correct && streak > 0 && streak % 5 === 0) {
-      showBanner("TOP 8% TODAY");
-    }
-  }
-
-  // Move to the next card. Always free (the buffer is preloaded); the first
-  // time we pass a card we fire off its interaction and refill the buffer in
-  // the background. Revisiting a card never re-records and never refetches.
-  async function goForward() {
-    if (advancing.current) return; // a refill is in flight — don't outrun it
-    const cur = indexRef.current;
-    const deck = slotsRef.current;
-    if (cur + 1 >= deck.length) return; // nothing preloaded yet
-
-    setIndex(cur + 1);
-    patchSlot(cur + 1, { shownAt: Date.now() });
-    setDragY(0);
-
-    const leaving = deck[cur];
-    if (leaving.recorded) return;
-
-    patchSlot(cur, { recorded: true }); // optimistic, so we never record twice
-    advancing.current = true;
-    setSaveError(null);
-    const identity = getIdentity();
-    try {
-      const result = await submitInteraction({
-        ...identity,
-        questionId: leaving.question.id,
-        impressionId: leaving.impressionId,
-        shownAt: new Date(leaving.shownAt).toISOString(),
-        selectedIndex: leaving.selectedIndex,
-        liked: leaving.liked,
-        responseTimeMs: Date.now() - leaving.shownAt,
-        excludeIds: deck.map((s) => s.question.id),
-      });
-      if (result.ok) {
-        setSlots((prev) => [...prev, makeSlot(result)]);
-      } else {
-        setSaveError("Couldn't load the next question — check your connection.");
+    if (!timerOn) return;
+    const i = index;
+    const base = elapsedRef.current[i] ?? 0;
+    const start = performance.now();
+    const tick = () => {
+      const e = base + (performance.now() - start);
+      setTimeLeft(Math.max(0, TIME_LIMIT_MS - e));
+      if (e >= TIME_LIMIT_MS) {
+        elapsedRef.current[i] = TIME_LIMIT_MS;
+        finish(i, "timeout");
       }
-    } catch {
-      setSaveError("Couldn't load the next question — check your connection.");
-    } finally {
-      advancing.current = false;
+    };
+    tick();
+    const id = setInterval(tick, 200);
+    return () => {
+      clearInterval(id);
+      elapsedRef.current[i] = Math.min(TIME_LIMIT_MS, base + (performance.now() - start));
+    };
+  }, [timerOn, index, finish]);
+
+  // --- guessing -----------------------------------------------------------------------
+  function submitGuess() {
+    const i = indexRef.current;
+    const s = slotsRef.current[i];
+    if (!s || s.done || paused) return;
+    const guess = draft.trim();
+    if (!guess) return;
+    const verdict = checkAnswer(guess, s.card.question.answer, s.card.question.aliases);
+    const attempts = s.attempts + 1;
+    if (verdict === "correct") {
+      patch(i, { attempts });
+      slotsRef.current[i] = { ...slotsRef.current[i], attempts };
+      finish(i, "correct");
+      setFeedback(null);
+      return;
     }
+    patch(i, { attempts, wrong: [...s.wrong, guess].slice(-3) });
+    onResult("wrong");
+    setFeedback((f) => ({ kind: verdict === "close" ? "close" : "wrong", n: (f?.n ?? 0) + 1 }));
+    requestAnimationFrame(() => inputRef.current?.select());
   }
 
-  function goBack() {
-    const cur = indexRef.current;
-    if (cur > 0) setIndex(cur - 1);
-    setDragY(0);
+  function reveal() {
+    const i = indexRef.current;
+    if (slotsRef.current[i]?.done) return;
+    finish(i, "revealed");
   }
 
-  // --- Pointer / swipe handling ---
+  // --- recording + navigation ------------------------------------------------------------
+  const record = useCallback(
+    async (i: number) => {
+      const s = slotsRef.current[i];
+      if (!s || s.recorded) return;
+      patch(i, { recorded: true });
+      const excludeIds = slotsRef.current.slice(i + 1).map((x) => x.card.question.id);
+      const res = await submitInteraction({
+        userId: getUserId(),
+        sessionId: getSessionId(),
+        questionId: s.card.question.id,
+        impressionId: s.card.impressionId,
+        outcome: s.outcome,
+        attempts: s.attempts,
+        liked: s.liked,
+        responseTimeMs: Math.max(0, Date.now() - (s.firstShownAt ?? Date.now())),
+        excludeIds,
+      });
+      if (res.ok) {
+        setSlots((prev) => {
+          if (prev.some((x) => x.card.question.id === res.card.question.id)) return prev;
+          const next = [...prev, makeSlot(res.card)];
+          slotsRef.current = next;
+          return next;
+        });
+      } else {
+        patch(i, { recorded: false });
+        showToast("Couldn’t reach TrivTrek — try that swipe again.");
+      }
+    },
+    [patch, showToast],
+  );
+
+  const goNext = useCallback(() => {
+    const i = indexRef.current;
+    const s = slotsRef.current[i];
+    if (!s) return false;
+    if (i + 1 >= slotsRef.current.length) {
+      if (!s.recorded) void record(i);
+      showToast("Loading the next one…");
+      return false;
+    }
+    if (!s.done) {
+      const outcome: Outcome | null = s.attempts > 0 ? "gave_up" : null;
+      patch(i, { done: true, outcome });
+      onResult(outcome ? "miss" : "skip");
+    }
+    void record(i);
+    setIndex(i + 1);
+    onMove(1);
+    return true;
+  }, [onMove, onResult, patch, record, showToast]);
+
+  const goPrev = useCallback(() => {
+    const i = indexRef.current;
+    if (i <= 0) return false;
+    setIndex(i - 1);
+    onMove(-1);
+    return true;
+  }, [onMove]);
+
+  // --- keyboard (desktop) -------------------------------------------------------------------
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (paused || reportOpen || status !== "ready") return;
+      // The answer box already handled this key (e.g. Enter that just finished the
+      // card — React has re-rendered by now, so don't let it also count as "next").
+      if (e.defaultPrevented) return;
+      const inInput = e.target === inputRef.current;
+      const s = slotsRef.current[indexRef.current];
+      if (e.altKey && e.code === "KeyL" && s) {
+        e.preventDefault();
+        toggleLike(indexRef.current);
+      } else if (e.altKey && e.code === "KeyR" && s && !s.done) {
+        e.preventDefault();
+        reveal();
+      } else if (e.shiftKey && e.code === "Enter" && s && !s.done) {
+        e.preventDefault();
+        reveal();
+      } else if (!inInput && !e.altKey && !e.ctrlKey && !e.metaKey && e.code === "KeyL" && s?.done) {
+        e.preventDefault();
+        if (!s.liked) toggleLike(indexRef.current);
+      } else if (e.key === "ArrowDown" || e.key === "PageDown") {
+        e.preventDefault();
+        goNext();
+      } else if (e.key === "ArrowUp" || e.key === "PageUp") {
+        e.preventDefault();
+        goPrev();
+      } else if (e.key === "Enter" && !inInput && s?.done) {
+        e.preventDefault();
+        goNext();
+      } else if (!inInput && s && !s.done && e.key.length === 1 && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        inputRef.current?.focus({ preventScroll: true });
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [goNext, goPrev, paused, reportOpen, status]);
+
+  // --- wheel / trackpad (desktop) --------------------------------------------------------------
+  useEffect(() => {
+    const onWheel = (e: WheelEvent) => {
+      if (paused || reportOpen || e.ctrlKey) return;
+      const w = wheel.current;
+      clearTimeout(w.timer);
+      w.timer = setTimeout(() => (w.acc = 0), 180);
+      if (performance.now() < w.until) return;
+      w.acc += e.deltaY;
+      if (Math.abs(w.acc) < WHEEL_THRESHOLD) return;
+      const moved = w.acc > 0 ? goNext() : goPrev();
+      w.acc = 0;
+      if (moved) w.until = performance.now() + WHEEL_COOLDOWN_MS;
+    };
+    window.addEventListener("wheel", onWheel, { passive: true });
+    return () => window.removeEventListener("wheel", onWheel);
+  }, [goNext, goPrev, paused, reportOpen]);
+
+  // --- drag gestures -----------------------------------------------------------------------------
   function onPointerDown(e: React.PointerEvent) {
-    if (advancing.current) return;
-    pointerDown.current = true;
-    startY.current = e.clientY;
-    lastY.current = e.clientY;
-    lastT.current = performance.now();
-    velocity.current = 0;
+    if (paused || reportOpen || status !== "ready") return;
+    if ((e.target as HTMLElement).closest("input, button, a, textarea, [data-nodrag]")) return;
+    pointer.current = { id: e.pointerId, startY: e.clientY, lastY: e.clientY, lastT: performance.now(), v: 0, dragging: false };
   }
 
   function onPointerMove(e: React.PointerEvent) {
-    if (!pointerDown.current) return;
-    let dy = e.clientY - startY.current;
-    if (!dragging && Math.abs(dy) < DRAG_START) return;
-    if (!dragging) setDragging(true);
-
-    // Rubber-band a downward drag on the very first card — there's nothing
-    // behind it to reveal.
-    if (dy > 0 && indexRef.current === 0) dy *= RUBBER;
-
+    const p = pointer.current;
+    if (!p || p.id !== e.pointerId) return;
     const now = performance.now();
-    const dt = Math.max(1, now - lastT.current);
-    velocity.current = (e.clientY - lastY.current) / dt;
-    lastY.current = e.clientY;
-    lastT.current = now;
+    const dt = Math.max(1, now - p.lastT);
+    p.v = 0.8 * ((e.clientY - p.lastY) / dt) + 0.2 * p.v;
+    p.lastY = e.clientY;
+    p.lastT = now;
+    let dy = e.clientY - p.startY;
+    if (!p.dragging) {
+      if (Math.abs(dy) < DRAG_START) return;
+      p.dragging = true;
+      setDragging(true);
+      (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+    }
+    const atStart = indexRef.current === 0 && dy > 0;
+    const atEnd = indexRef.current >= slotsRef.current.length - 1 && dy < 0;
+    if (atStart || atEnd) dy *= RUBBER;
     setDragY(dy);
   }
 
-  function onPointerUp() {
-    if (!pointerDown.current) return;
-    pointerDown.current = false;
-    if (!dragging) return; // it was a tap — let the button's onClick handle it
+  function onPointerUp(e: React.PointerEvent) {
+    const p = pointer.current;
+    pointer.current = null;
+    if (!p || p.id !== e.pointerId || !p.dragging) return;
+    const dy = e.clientY - p.startY;
     setDragging(false);
-
-    const dy = dragY;
-    const v = velocity.current;
-    const committedUp = dy < -SWIPE_THRESHOLD || v < -FLICK_VELOCITY;
-    const committedDown = dy > SWIPE_THRESHOLD || v > FLICK_VELOCITY;
-
-    if (dy < 0 && committedUp) {
-      goForward();
-    } else if (dy > 0 && committedDown) {
-      goBack();
-    } else {
-      setDragY(0); // spring back
-    }
+    setDragY(0);
+    if (dy < -SWIPE_THRESHOLD || p.v < -FLICK_VELOCITY) goNext();
+    else if (dy > SWIPE_THRESHOLD || p.v > FLICK_VELOCITY) goPrev();
   }
 
-  async function report(i: number) {
-    const slot = slotsRef.current[i];
-    if (!slot || slot.reported) return;
-    patchSlot(i, { reported: true }); // optimistic
-    const identity = getIdentity();
-    const result = await reportQuestion({
-      questionId: slot.question.id,
-      userId: identity.userId,
-      sessionId: identity.sessionId,
-      reason: "other",
+  // --- likes / taps / reports ----------------------------------------------------------------------
+  function toggleLike(i: number) {
+    const s = slotsRef.current[i];
+    if (s) patch(i, { liked: !s.liked });
+  }
+
+  function onCardTap() {
+    const now = Date.now();
+    const i = indexRef.current;
+    const s = slotsRef.current[i];
+    if (!s) return;
+    if (now - lastTap.current < 320) {
+      lastTap.current = 0;
+      if (!s.liked) patch(i, { liked: true });
+      setHeartPop((n) => n + 1);
+      return;
+    }
+    lastTap.current = now;
+    if (!s.done) inputRef.current?.focus({ preventScroll: true });
+  }
+
+  async function sendReport(reason: ReportReason) {
+    const i = indexRef.current;
+    const s = slotsRef.current[i];
+    setReportOpen(false);
+    if (!s) return;
+    patch(i, { reported: true });
+    const res = await reportQuestion({
+      questionId: s.card.question.id,
+      userId: getUserId(),
+      sessionId: getSessionId(),
+      reason,
+      guesses: s.wrong,
     });
-    if (!result.ok) {
-      patchSlot(i, { reported: false });
-      setSaveError("Could not submit report. Please try again.");
-    }
+    showToast(res.ok ? "Thanks — we’ll take a look." : "Couldn’t send that report.");
   }
 
-  if (slots.length === 0) {
-    return (
-      <div className="app">
-        <div className="frame">
-          <div className="loading-slide">{saveError ?? "Loading your feed…"}</div>
-        </div>
-      </div>
-    );
-  }
-
-  // Render only the current card plus its immediate neighbours; each is a
-  // full-frame slide translated by its distance from the current index (in
-  // frame-heights, i.e. 100%) plus the live drag offset.
-  const visible: number[] = [];
-  for (let i = index - 1; i <= index + 1; i++) {
-    if (i >= 0 && i < slots.length) visible.push(i);
-  }
+  // --- render -------------------------------------------------------------------------------------------
+  const secondsLeft = Math.ceil(timeLeft / 1000);
+  const dockFade = 1 - Math.min(0.9, Math.abs(dragY) / 150);
 
   return (
-    <div className="app">
-      <div
-        className="frame"
-        onPointerDown={onPointerDown}
-        onPointerMove={onPointerMove}
-        onPointerUp={onPointerUp}
-        onPointerCancel={onPointerUp}
-      >
-        {visible.map((i) => {
-          const slot = slots[i];
-          const offset = i - index;
-          const isCurrent = i === index;
-          const style: React.CSSProperties = {
-            transform: `translateY(calc(${offset * 100}% + ${dragY}px))`,
-            transition: dragging ? "none" : SNAP,
-          };
-
-          return (
-            <div className="slide" key={i} style={style}>
-              <QuestionCard
-                question={slot.question}
-                selectedIndex={slot.selectedIndex}
-                onSelect={(choice) => isCurrent && answer(choice, i)}
-                liked={slot.liked}
-                reported={slot.reported}
-                onToggleLike={() =>
-                  isCurrent && patchSlot(i, { liked: !slot.liked })
-                }
-                onReport={() => isCurrent && report(i)}
-                onDoubleLike={() => isCurrent && patchSlot(i, { liked: true })}
-                blurAnswers={blurAnswers}
-              />
-            </div>
-          );
-        })}
-
-        <div className="hud">
-          <div className={`stat stat--streak${stats.streak >= 3 ? " is-hot" : ""}`}>
-            <FlameIcon />
-            {stats.streak}
+    <div
+      className={`feed ${dragging ? "dragging" : ""}`}
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={onPointerUp}
+      onPointerCancel={onPointerUp}
+    >
+      <div className="stage">
+        {status === "loading" && (
+          <div className="slide">
+            <article className="card skeleton">
+              <p className="muted center">Finding your first question…</p>
+            </article>
           </div>
-          <div className="stat stat--acc">
-            <TargetIcon />
-            {stats.answered ? Math.round((stats.correct / stats.answered) * 100) : 0}%
+        )}
+        {status === "error" && (
+          <div className="slide">
+            <article className="card skeleton">
+              <p className="center">Can’t reach TrivTrek right now.</p>
+              <button className="btn primary" onClick={boot}>
+                Try again
+              </button>
+            </article>
           </div>
-          <div className="stat stat--xp">
-            <BoltIcon />
-            {stats.xp.toLocaleString()}
-          </div>
-        </div>
-
-        {banner && <div className="banner">{banner}</div>}
+        )}
+        {status === "ready" &&
+          slots.map((s, i) => {
+            if (Math.abs(i - index) > 1) return null;
+            const offset = (i - index) * vh + dragY;
+            return (
+              <div
+                key={s.card.impressionId}
+                className="slide"
+                style={{ transform: `translate3d(0, ${offset}px, 0)` }}
+                aria-hidden={i !== index}
+              >
+                <QuestionCard
+                  q={s.card.question}
+                  done={s.done}
+                  outcome={s.outcome}
+                  liked={s.liked}
+                  timeLeftFrac={i === index && !s.done ? timeLeft / TIME_LIMIT_MS : null}
+                  secondsLeft={i === index && !s.done ? secondsLeft : null}
+                  heartPop={i === index ? heartPop : 0}
+                  onLike={() => toggleLike(i)}
+                  onMenu={() => setReportOpen(true)}
+                  onTap={onCardTap}
+                />
+              </div>
+            );
+          })}
       </div>
 
-      {saveError && <div className="toast">{saveError}</div>}
+      {status === "ready" && current && (
+        <div className="dock" style={{ opacity: dockFade }}>
+          {!current.done ? (
+            <>
+              <form
+                className={`answer ${feedback ? `fb-${feedback.kind}` : ""}`}
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  submitGuess();
+                }}
+              >
+                <input
+                  ref={inputRef}
+                  className="answer-input"
+                  value={draft}
+                  onChange={(e) => {
+                    setDraft(e.target.value);
+                    if (feedback) setFeedback(null);
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter") {
+                      e.preventDefault();
+                      if (e.shiftKey) reveal();
+                      else submitGuess();
+                    }
+                  }}
+                  placeholder="Type your answer"
+                  aria-label="Your answer"
+                  autoComplete="off"
+                  autoCorrect="off"
+                  autoCapitalize="off"
+                  spellCheck={false}
+                  enterKeyHint="go"
+                  maxLength={60}
+                  disabled={paused}
+                />
+                <button type="submit" className="go" aria-label="Guess" disabled={!draft.trim() || paused}>
+                  <ArrowIcon />
+                </button>
+              </form>
+              <div className="under">
+                {feedback ? (
+                  <span className={`fb ${feedback.kind}`} role="status">
+                    {feedback.kind === "close" ? "So close — check the spelling" : "Not quite — try again"}
+                  </span>
+                ) : (
+                  <span className="hint">{isTouch ? "Unlimited guesses for 30 seconds" : "Enter guess · Alt+R / Shift+Enter reveal · ↓ skip · Alt+L like"}</span>
+                )}
+                <button type="button" className="reveal" onClick={reveal}>
+                  Reveal answer
+                </button>
+              </div>
+              {current.wrong.length > 0 && (
+                <div className="tries" aria-label="Your guesses">
+                  {current.wrong.map((w, k) => (
+                    <s key={k}>{w}</s>
+                  ))}
+                </div>
+              )}
+            </>
+          ) : (
+            <Result slot={current} isTouch={isTouch} />
+          )}
+        </div>
+      )}
+
+      {toast && (
+        <div className="toast" role="status">
+          {toast}
+        </div>
+      )}
+
+      {reportOpen && current && (
+        <div className="sheet-backdrop" data-nodrag onClick={() => setReportOpen(false)}>
+          <section className="sheet small" role="dialog" aria-label="Report this question" onClick={(e) => e.stopPropagation()}>
+            <header className="sheet-head">
+              <h3>What’s wrong with this one?</h3>
+              <button className="icon-btn" aria-label="Close" onClick={() => setReportOpen(false)}>
+                <CloseIcon />
+              </button>
+            </header>
+            <div className="stack">
+              {REPORT_REASONS.map((r) => (
+                <button key={r.id} className="btn soft wide" onClick={() => sendReport(r.id)} disabled={current.reported}>
+                  {r.label}
+                </button>
+              ))}
+            </div>
+          </section>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Result({ slot, isTouch }: { slot: Slot; isTouch: boolean }) {
+  const q = slot.card.question;
+  const correct = slot.outcome === "correct";
+  const label =
+    slot.outcome === "timeout"
+      ? "Time’s up — it was"
+      : slot.outcome === null
+        ? "Skipped — it was"
+        : "The answer was";
+  return (
+    <div className="result-wrap">
+      <div className={`result ${correct ? "good" : "miss"}`}>
+        {correct ? (
+          <>
+            <CheckIcon className="result-icon" />
+            <span>{q.answer}</span>
+          </>
+        ) : (
+          <>
+            <span className="result-label">{label}</span>
+            <span>{q.answer}</span>
+          </>
+        )}
+      </div>
+      <div className="fact">
+        <span className="fact-label">{correct ? "Nice! Did you know?" : "Did you know?"}</span>
+        <p>{q.fact}</p>
+      </div>
+      <div className="next-hint">
+        {isTouch ? (
+          <>
+            <ChevronUpIcon className="bob" /> Swipe up for the next one
+          </>
+        ) : (
+          <>Enter next · L like · ↑ back</>
+        )}
+      </div>
     </div>
   );
 }

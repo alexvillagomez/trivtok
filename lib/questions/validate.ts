@@ -1,96 +1,124 @@
-// Question-quality checks — pure, synchronous, no I/O.
-//
-// The most common authoring defect is a stem that GIVES AWAY its own answer:
-// the correct choice's wording appears verbatim in the question text, so the
-// user can pick it without knowing anything. e.g.
-//   "What is the name of the set of complex numbers …?"  → answer "Complex Numbers"
-// These functions catch that at insert time so the bad question never lands in
-// the bank, and expose the same reason string the report flow uses.
+import { mentionsAnswer, normalizeAnswer } from "../answer";
 
-/** Lowercase, strip punctuation to spaces, collapse whitespace. */
-function normalize(s: string): string {
-  return s
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
+// Structural + quality gate for authored TrivTrek cards. Pure: the offline
+// checker and importer run exactly the same rules.
 
-/** True if `phrase` appears as a whole-word run inside `text` (both normalized). */
-function containsPhrase(text: string, phrase: string): boolean {
-  if (!phrase) return false;
-  return ` ${text} `.includes(` ${phrase} `);
-}
-
-/** Ignore a leading article when checking titled answers like "The X-Men". */
-function giveawayPhrases(choice: string): string[] {
-  const normalized = normalize(choice);
-  const withoutArticle = normalized.replace(/^(?:the|an|a) /, "");
-  return [...new Set([normalized, withoutArticle])].filter(
-    (phrase) => phrase.includes(" ") || phrase.length >= 4,
-  );
-}
-
-/**
- * A giveaway is when the correct answer's wording sits in the stem but the
- * alternatives' wording does not — the stem points straight at the answer.
- * Returns a human-readable reason, or null if the question looks fair.
- *
- * We only flag "meaningful" answer phrases (a multi-word phrase, or a single
- * word of 4+ characters) so a bare "is"/"the" match can't trip it, and we
- * require asymmetry (at least one distractor NOT in the stem) so a legitimate
- * "which of the following: a, b, c, d" listing isn't caught.
- */
-export function findAnswerGiveaway(
-  text: string,
-  choices: string[],
-  correctIndex: number,
-): string | null {
-  const stem = normalize(text);
-  const answerPhrases = giveawayPhrases(choices[correctIndex] ?? "");
-  if (!answerPhrases.some((phrase) => containsPhrase(stem, phrase))) return null;
-
-  // If EVERY choice is echoed in the stem it's a listing ("which of these: a,
-  // b, c, d?"), not a giveaway. We only flag the asymmetric case: the answer is
-  // in the stem but at least one distractor is not.
-  const allChoicesInStem = choices.every(
-    (choice) => giveawayPhrases(choice).some((phrase) => containsPhrase(stem, phrase)),
-  );
-  if (allChoicesInStem) return null;
-
-  return `The question text contains the correct answer ("${choices[correctIndex]}").`;
-}
-
-export type QuestionShape = {
-  text: string;
-  choices: string[];
-  correctIndex: number;
+export type AuthoredQuestion = {
+  topic: string;
+  subtopic?: string;
+  question: string;
+  answer: string;
+  aliases: string[];
+  fact: string;
   difficulty: number;
 };
 
-/**
- * Structural + quality validation for an authored question. Returns null when
- * the question is acceptable, or a reason string describing the first problem.
- */
-export function validateAuthoredQuestion(q: QuestionShape): string | null {
-  if (typeof q?.text !== "string" || q.text.length === 0) {
-    return "Missing question text.";
+export type Issue = { level: "error" | "warning"; message: string };
+
+const BLANK = /_{3,}/g;
+
+function words(s: string): number {
+  return s.trim().split(/\s+/).filter(Boolean).length;
+}
+
+function isSentence(s: string): boolean {
+  return /[.!?]["'’”)]?$/.test(s.trim());
+}
+
+/** Every issue with one card (empty array = clean). */
+export function validateQuestion(q: AuthoredQuestion, expectedTopic?: string): Issue[] {
+  const issues: Issue[] = [];
+  const err = (message: string) => issues.push({ level: "error", message });
+  const warn = (message: string) => issues.push({ level: "warning", message });
+
+  if (!q || typeof q !== "object") return [{ level: "error", message: "not an object" }];
+
+  if (typeof q.topic !== "string" || !q.topic) err("topic is missing");
+  else if (expectedTopic && q.topic !== expectedTopic) err(`topic "${q.topic}" should be "${expectedTopic}"`);
+
+  // The anchor and ask live together so every card stands alone.
+  if (typeof q.question !== "string" || !q.question.trim()) err("question is missing");
+  else {
+    const n = words(q.question);
+    const blanks = (q.question.match(BLANK) ?? []).length;
+    if (n < 4) err(`question too short (${n} words, min 4)`);
+    if (n > 30) err(`question too long (${n} words, max 30)`);
+    if (q.question.length > 210) err(`question too long (${q.question.length} chars, max 210)`);
+    if (blanks > 1) err("question has more than one ___ blank");
+    if (blanks === 0 && !q.question.trim().endsWith("?")) {
+      err('question must end with "?" or contain one ___ blank');
+    }
+    if (/\b(which of (these|the following)|true or false|name (one|any))\b/i.test(q.question)) {
+      err("question must ask for exactly one answer (no 'which of these', 'name one', true/false)");
+    }
+    const vagueReference =
+      /\b(this|these|those)\b/.test(q.question) ||
+      /^(he|she|it|they|his|her|their|this|these|those)\b/i.test(q.question) ||
+      /\bthat (event|match|game|year|battle|war|race|record|demo|idea|object|place|person|pump)\b/i.test(
+        q.question,
+      );
+    if (vagueReference) {
+      err("question contains a vague reference; include the subject inside the question");
+    }
   }
-  if (!Array.isArray(q.choices) || q.choices.length !== 4) {
-    return "A question needs exactly 4 choices.";
+
+  if (typeof q.answer !== "string" || !normalizeAnswer(q.answer)) err("answer is missing");
+  else {
+    const n = words(q.answer);
+    if (n > 4) err(`answer too long (${n} words, max 4)`);
+    else if (n > 2) warn(`answer is ${n} words; make sure the short forms people type are aliases`);
+    if (q.answer.length > 40) err(`answer too long (${q.answer.length} chars, max 40)`);
   }
-  if (!q.choices.every((c) => typeof c === "string" && c.length > 0)) {
-    return "Every choice must be a non-empty string.";
+  if (!Array.isArray(q.aliases)) err("aliases must be an array (use [] when there are none)");
+  else {
+    for (const a of q.aliases) {
+      if (typeof a !== "string" || !normalizeAnswer(a)) err(`alias "${String(a)}" is empty or not a string`);
+      else if (a.length > 60) err(`alias "${a}" is too long`);
+    }
   }
-  if (
-    !Number.isInteger(q.correctIndex) ||
-    q.correctIndex < 0 ||
-    q.correctIndex > 3
-  ) {
-    return "correctIndex must be an integer 0..3.";
+
+  if (typeof q.answer === "string" && Array.isArray(q.aliases) && typeof q.question === "string") {
+    const aliases = q.aliases.filter((a) => typeof a === "string");
+    if (mentionsAnswer(q.question, q.answer, aliases)) {
+      err("question gives away the answer (it contains the answer or an alias)");
+    }
   }
-  if (typeof q.difficulty !== "number" || q.difficulty < 0 || q.difficulty > 1) {
-    return "difficulty must be a number in 0..1.";
+
+  if (typeof q.fact !== "string" || !q.fact.trim()) err("fact is missing");
+  else {
+    const n = words(q.fact);
+    if (n < 6) err(`fact too short (${n} words)`);
+    if (n > 36) err(`fact too long (${n} words, max 36)`);
+    if (!isSentence(q.fact)) err("fact must be one sentence ending in . ! or ?");
   }
-  return findAnswerGiveaway(q.text, q.choices, q.correctIndex);
+
+  if (typeof q.difficulty !== "number" || !(q.difficulty >= 0 && q.difficulty <= 1)) {
+    err("difficulty must be a number in 0..1");
+  }
+
+  return issues;
+}
+
+/** Issues that only show up across a whole file (duplicate questions/answers). */
+export function validateBatch(qs: AuthoredQuestion[]): { index: number; issue: Issue }[] {
+  const out: { index: number; issue: Issue }[] = [];
+  const questions = new Map<string, number>();
+  const answers = new Map<string, number>();
+  qs.forEach((q, i) => {
+    if (!q || typeof q.question !== "string" || typeof q.answer !== "string") return;
+    const qk = normalizeAnswer(q.question);
+    const seenQuestion = questions.get(qk);
+    if (seenQuestion !== undefined) {
+      out.push({ index: i, issue: { level: "error", message: `duplicate of #${seenQuestion}` } });
+    } else questions.set(qk, i);
+    const ak = normalizeAnswer(q.answer);
+    const seenAnswer = answers.get(ak);
+    if (seenAnswer !== undefined) {
+      out.push({
+        index: i,
+        issue: { level: "warning", message: `same answer as #${seenAnswer} ("${q.answer}"); fine only when the questions differ clearly` },
+      });
+    } else answers.set(ak, i);
+  });
+  return out;
 }

@@ -1,18 +1,7 @@
-import Home from "@/components/Home";
-import Profile from "@/components/Profile";
+import App from "@/components/App";
 
-export const dynamic = "force-dynamic";
-
-// Server component. Loads NOTHING from the DB: every card comes from
-// next_question() one swipe at a time (~130 bytes out), so no question data —
-// least of all embeddings — is egressed at page load.
-// <Home/> first so <Profile/> (and the "Change interests" picker it opens)
-// paint above the feed — the picker overlay relies on later DOM order to stack.
+// Everything is client-driven: cards come one at a time from next_question()
+// through server actions, so the page itself loads no data.
 export default function Page() {
-  return (
-    <>
-      <Home />
-      <Profile />
-    </>
-  );
+  return <App />;
 }

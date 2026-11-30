@@ -1,120 +1,45 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { getTopics, saveInterests } from "@/app/actions";
-import { getAnonUserId } from "@/lib/clientId";
 import type { PublicTopic } from "@/lib/types";
+import { CheckIcon } from "./icons";
 
-// First-visit onboarding: pick a few broad interests. The choices seed
-// user_interests (server-side), so the feed opens straight into 'interest' mode
-// instead of cold-starting. Skippable — skipping just falls back to explore.
-// Re-openable later from the profile (same component, `mode="edit"`).
+// The topic chips used in onboarding and in "change interests" on the profile.
+// Purely presentational: the parent owns the selection and saving.
 
 type Props = {
-  /** Called after the user saves or skips — the gate then reveals the feed. */
-  onDone: () => void;
-  /** "onboard" (first visit, has a Skip) or "edit" (from profile, has Cancel). */
-  mode?: "onboard" | "edit";
+  topics: PublicTopic[] | null; // null = still loading
+  selected: string[];
+  onChange: (ids: string[]) => void;
 };
 
-export default function InterestPicker({ onDone, mode = "onboard" }: Props) {
-  const [topics, setTopics] = useState<PublicTopic[] | null>(null);
-  const [selected, setSelected] = useState<Set<string>>(new Set());
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    getTopics().then((t) => {
-      if (!cancelled) setTopics(t);
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  function toggle(id: string) {
-    setSelected((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
+export default function InterestPicker({ topics, selected, onChange }: Props) {
+  if (topics === null) {
+    return <p className="muted center">Loading topics…</p>;
+  }
+  if (topics.length === 0) {
+    return <p className="muted center">No topics yet — you can pick some later from your profile.</p>;
   }
 
-  async function onContinue() {
-    if (selected.size === 0) return;
-    setBusy(true);
-    setError(null);
-    const result = await saveInterests(getAnonUserId(), Array.from(selected));
-    if (result.ok) {
-      onDone();
-    } else {
-      setError(result.error);
-      setBusy(false);
-    }
-  }
+  const toggle = (id: string) =>
+    onChange(selected.includes(id) ? selected.filter((x) => x !== id) : [...selected, id]);
 
   return (
-    <div className="app">
-      <div className="frame">
-        <div className="picker">
-          <header className="picker__head">
-            <h1 className="picker__title">
-              {mode === "edit" ? "Edit your interests" : "What are you into?"}
-            </h1>
-            <p className="picker__sub">
-              Pick a few to shape your feed. You can change these anytime.
-            </p>
-          </header>
-
-          <div className="picker__grid">
-            {topics === null
-              ? Array.from({ length: 10 }).map((_, i) => (
-                  <div key={i} className="chip chip--skeleton" />
-                ))
-              : topics.map((t) => {
-                  const on = selected.has(t.id);
-                  return (
-                    <button
-                      key={t.id}
-                      type="button"
-                      className={`chip${on ? " chip--on" : ""}`}
-                      aria-pressed={on}
-                      onClick={() => toggle(t.id)}
-                    >
-                      <span className="chip__emoji">{t.emoji}</span>
-                      <span className="chip__label">{t.label}</span>
-                    </button>
-                  );
-                })}
-          </div>
-
-          <footer className="picker__foot">
-            {error && <div className="picker__error">{error}</div>}
-            <button
-              type="button"
-              className="picker__cta"
-              disabled={busy || selected.size === 0}
-              onClick={onContinue}
-            >
-              {busy
-                ? "Saving…"
-                : selected.size === 0
-                  ? "Pick at least one"
-                  : `Continue with ${selected.size}`}
-            </button>
-            <button
-              type="button"
-              className="picker__skip"
-              disabled={busy}
-              onClick={onDone}
-            >
-              {mode === "edit" ? "Cancel" : "Skip for now"}
-            </button>
-          </footer>
-        </div>
-      </div>
+    <div className="chips" role="group" aria-label="Topics">
+      {topics.map((t) => {
+        const on = selected.includes(t.id);
+        return (
+          <button
+            key={t.id}
+            type="button"
+            className={`chip ${on ? "on" : ""}`}
+            aria-pressed={on}
+            onClick={() => toggle(t.id)}
+          >
+            {on && <CheckIcon className="chip-check" />}
+            {t.label}
+          </button>
+        );
+      })}
     </div>
   );
 }

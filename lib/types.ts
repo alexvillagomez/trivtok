@@ -1,18 +1,26 @@
-// Core domain types for TrivTok.
-// These mirror the planned Supabase tables so the same shapes flow
-// from the database → recommendation engine → UI without translation.
+// Core domain types for TrivTrek — shared by the rec engine (lib/rec), the DB
+// layer (lib/db), the server actions (app/actions.ts) and the UI.
+//
+// Hard boundary: anything named Public* (and the action payload types below) is
+// what may cross to the browser. Embeddings, centroids, ability vectors and
+// like/dislike counts stay on the server.
 
-/** Length of every semantic embedding vector. */
+/** Length of every semantic embedding vector used by the recommender. */
 export const EMBEDDING_DIM = 64;
 
 /** A normalized semantic embedding in R^64 (unit length). */
 export type Embedding = number[];
 
+// --- questions ---------------------------------------------------------------
+
+/** A fill-in-the-blank card as stored server-side. */
 export type Question = {
   id: string;
-  text: string;
-  choices: string[]; // exactly 4 for the MVP
-  correctIndex: number; // index into `choices`
+  topicId: string;
+  question: string; // one self-contained ask, or a sentence with one ___ blank
+  answer: string; // canonical display answer
+  aliases: string[]; // other accepted forms (matching: lib/answer.ts)
+  fact: string; // one-sentence "cool fact" revealed after the answer
   difficulty: number; // stored 0..1; logit-scaled at scoring time (b_i)
   embedding: Embedding; // e_i in R^64, normalized
   likeCount: number; // aggregate likes, for the rating factor
@@ -20,68 +28,87 @@ export type Question = {
 };
 
 /**
- * What the browser is allowed to receive: an explicit allow-list of display
- * fields, nothing else. Embeddings, like/dislike counts, and any future
- * server-only stats stay on the server. Map with toPublicQuestion() before
- * sending anything to the client.
+ * What the browser receives for one card. The answer + aliases ship with the
+ * card so a typed guess is judged instantly on-device (v0: no anti-cheat).
  */
-export type PublicQuestion = Pick<
-  Question,
-  "id" | "text" | "choices" | "correctIndex" | "difficulty"
->;
+export type PublicQuestion = {
+  id: string;
+  topicId: string;
+  topicLabel: string;
+  question: string;
+  answer: string;
+  aliases: string[];
+  fact: string;
+};
 
-export function toPublicQuestion(q: Question): PublicQuestion {
+export function toPublicQuestion(q: Question, topicLabel: string): PublicQuestion {
   return {
     id: q.id,
-    text: q.text,
-    choices: q.choices,
-    correctIndex: q.correctIndex,
-    difficulty: q.difficulty,
+    topicId: q.topicId,
+    topicLabel,
+    question: q.question,
+    answer: q.answer,
+    aliases: q.aliases,
+    fact: q.fact,
   };
 }
 
-/**
- * A broad onboarding interest (Sports, Music, …). Its centroid lives in the same
- * 64-D space as questions and user interests, so it can seed a starting interest
- * and be projected against a user's ability. Server-only — never sent whole.
- */
-export type Topic = {
-  id: string; // slug
-  label: string; // display label
-  emoji: string | null; // optional glyph for the picker
-  centroid: Embedding; // c_topic in R^64, normalized
-  sortOrder: number;
+/** How the recommender picked a card. 'guest' = the general (non-personalized) mix. */
+export type RecommendationMode = "interest" | "explore" | "cold" | "guest";
+
+/** One served card plus the impression it was logged under. */
+export type FeedCard = {
+  question: PublicQuestion;
+  impressionId: string; // bigint as string
+  mode: RecommendationMode;
+  interestCount: number;
 };
 
-/** What the browser may see of a topic: display fields only, never the centroid. */
-export type PublicTopic = Pick<Topic, "id" | "label" | "emoji" | "sortOrder">;
+/**
+ * How a card ended. null = swiped away without engaging (a skip).
+ *  - correct:  typed an accepted answer within the time limit
+ *  - revealed: tapped "reveal answer"
+ *  - timeout:  the 30s timer ran out
+ *  - gave_up:  made at least one wrong guess, then swiped away
+ * For the ability model: answered = outcome !== null, correct = outcome === "correct".
+ */
+export type Outcome = "correct" | "revealed" | "timeout" | "gave_up";
+
+/** What the client reports when it leaves a card (and asks for the next one). */
+export type InteractionInput = {
+  userId: string;
+  sessionId: string;
+  questionId: string;
+  impressionId: string | null;
+  outcome: Outcome | null;
+  attempts: number; // typed guesses submitted (0 for a skip)
+  liked: boolean;
+  responseTimeMs: number; // time on the card
+  excludeIds?: string[]; // ids already queued in the client's preload buffer
+};
+
+// --- topics ------------------------------------------------------------------
+
+/** A broad onboarding interest. Server-only (carries the centroid). */
+export type Topic = {
+  id: string; // slug
+  label: string;
+  sortOrder: number;
+  centroid: Embedding | null; // c_topic in R^64; null until seeded
+};
+
+/** What the browser may see of a topic. */
+export type PublicTopic = { id: string; label: string; sortOrder: number };
+
+// --- users -------------------------------------------------------------------
 
 /**
  * Bayesian ability: a diagonal Gaussian over the 64-D ability vector.
- * `mean` is the point estimate (θ); `variance` is our uncertainty per
- * dimension. Both persist per user (DB: two vector(64) columns).
+ * `mean` is the point estimate (θ); `variance` is our uncertainty per dimension.
  */
 export type Ability = {
   mean: Embedding;
   variance: Embedding;
-};
-
-/**
- * Per-user settings (migration 0015). Plain scalars — safe to cross to the client
- * (this type carries no embeddings). `exploreLevel` and `targetP` feed the in-DB
- * recommender; `blurAnswers` is a pure client-render flag.
- */
-export type UserSettings = {
-  exploreLevel: number; // [0,1] — 0 = only known interests, 1 = explore constantly
-  targetP: number; // target P(correct); higher = easier questions
-  blurAnswers: boolean; // blur the choices until tapped
-};
-
-/** Defaults — must match the users-table column defaults in migration 0015. */
-export const DEFAULT_USER_SETTINGS: UserSettings = {
-  exploreLevel: 0.1,
-  targetP: 0.7,
-  blurAnswers: false,
 };
 
 /** One semantic interest cluster for a user. */
@@ -90,10 +117,43 @@ export type UserInterest = {
   userId: string;
   centroid: Embedding; // c_m in R^64, normalized
   strength: number; // long-term affinity — accumulates slowly, remembers the past
-  momentum: number; // recent-engagement trace in ~[-1,1] — time-decayed toward 0.
-  // The short-timescale counterpart to strength: goes negative when a once-loved
-  // topic is currently being skipped ("worn out"), decays back to 0 while dormant
-  // so the topic naturally re-surfaces for a re-test. See lib/rec/interest.ts.
+  momentum: number; // recent-engagement trace in ~[-1,1], time-decayed toward 0
   positiveCount: number; // number of positive interactions seen
   lastUsedAt: string; // ISO timestamp — freshness bonus AND momentum decay reference
 };
+
+/**
+ * Per-user feed knobs, read by next_question() every swipe. Plain scalars, safe
+ * for the client.
+ */
+export type UserSettings = {
+  exploreLevel: number; // [0,1] — 0 = only known interests, 1 = explore constantly
+  targetP: number; // target P(correct); higher = easier questions
+};
+
+/** Defaults — must match the users-table column defaults in the migration. */
+export const DEFAULT_USER_SETTINGS: UserSettings = {
+  exploreLevel: 0.1,
+  targetP: 0.7,
+};
+
+/** Everything the profile screen shows. Display rows only. */
+export type ProfileData = {
+  name: string | null;
+  email: string | null; // null for guests
+  isGuest: boolean; // not linked to an account → general (non-personalized) feed
+  lifetime: {
+    seen: number; // cards served
+    answered: number; // cards with an outcome
+    correct: number;
+    accuracy: number; // 0..1; 0 when nothing answered
+    liked: number;
+  };
+  bestTopics: { topicId: string; label: string; accuracy: number; answered: number }[];
+  favoriteTopics: { topicId: string; label: string; plays: number; likes: number }[];
+};
+
+/** Uniform server-action result. */
+export type Result<T> = ({ ok: true } & T) | { ok: false; error: string };
+
+export type ReportReason = "should_count" | "wrong_answer" | "unclear" | "offensive" | "other";

@@ -1,0 +1,1209 @@
+[
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "What did Charles Babbage call his punched-card, general-purpose mechanical computer design?",
+    "answer": "Analytical Engine",
+    "aliases": [
+      "analytical engine",
+      "Analytical Machine"
+    ],
+    "fact": "Its planned design used punched cards borrowed from Jacquard looms, the textile machines that wove patterns from holes in cards.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "Which engineer created the programmable Z3 computer in 1941?",
+    "answer": "Konrad Zuse",
+    "aliases": [
+      "Zuse"
+    ],
+    "fact": "Konrad Zuse built the Z3 from telephone relays, and it is widely regarded as the first working programmable digital computer.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "What small semiconductor switch, invented at Bell Labs in 1947, replaced them?",
+    "answer": "Transistor",
+    "aliases": [
+      "transistors"
+    ],
+    "fact": "The transistor was invented in December 1947 by John Bardeen, Walter Brattain, and William Shockley, who later shared a Nobel Prize.",
+    "difficulty": 0.35
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "Who wrote an early algorithm for a machine?",
+    "answer": "Ada Lovelace",
+    "aliases": [
+      "Lovelace",
+      "Augusta Ada King",
+      "Ada King"
+    ],
+    "fact": "Her notes suggested the machine might one day compose elaborate music, going well beyond the arithmetic it was built to do.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "Which technology term or inventor shared the 2000 Nobel Prize in Physics, more than four decades after building that first integrated circuit?",
+    "answer": "Jack Kilby",
+    "aliases": [
+      "Kilby"
+    ],
+    "fact": "Kilby shared the 2000 Nobel Prize in Physics, more than four decades after building that first integrated circuit.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "What was the first commercially sold single-chip microprocessor, released in 1971?",
+    "answer": "Intel 4004",
+    "aliases": [
+      "4004"
+    ],
+    "fact": "The 4004 had about 2,300 transistors, while a single modern chip can hold tens of billions of them.",
+    "difficulty": 0.55
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "What punched medium stored programs and data for early computers?",
+    "answer": "Punch cards",
+    "aliases": [
+      "punched cards",
+      "punchcards",
+      "punched card",
+      "punch card"
+    ],
+    "fact": "The 1890 census was finished in a fraction of the time the 1880 count had taken, a huge win for the inventor's machines.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "Tommy Flowers was the British engineer chiefly connected with which wartime machine?",
+    "answer": "Colossus",
+    "aliases": [
+      "Colossus computer"
+    ],
+    "fact": "Colossus stayed secret for decades after the war, so its contribution to the Allied effort was barely known publicly.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "technology",
+    "subtopic": "history of computers",
+    "question": "Which company launched the System/360 family?",
+    "answer": "IBM",
+    "aliases": [
+      "International Business Machines"
+    ],
+    "fact": "The name hinted at a full 360 degrees, suggesting the line could serve every kind of customer, from small businesses to giant agencies.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "Which early packet-switching network sent its first message in October 1969?",
+    "answer": "ARPANET",
+    "aliases": [
+      "Arpanet",
+      "ARPA net",
+      "the ARPANET"
+    ],
+    "fact": "The first message sent on it in October 1969 was meant to be LOGIN, but the system crashed after the first two letters.",
+    "difficulty": 0.36
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "What is the name of the linked-page system he created?",
+    "answer": "World Wide Web",
+    "aliases": [
+      "Web",
+      "the web",
+      "WWW"
+    ],
+    "fact": "Tim Berners-Lee chose not to patent his invention, which helped the web spread freely around the world.",
+    "difficulty": 0.15
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "Which protocol's name is abbreviated at the start of most web addresses?",
+    "answer": "HTTP",
+    "aliases": [
+      "Hypertext Transfer Protocol",
+      "hypertext transfer protocol"
+    ],
+    "fact": "The earliest version, from 1991, had only one request command, GET, and no headers at all.",
+    "difficulty": 0.55
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "What is the original 32-bit internet addressing scheme commonly called?",
+    "answer": "IPv4",
+    "aliases": [
+      "IPV4",
+      "IP version 4",
+      "IP v4"
+    ],
+    "fact": "The 32-bit pool ran out, so the world is moving to IPv6, which offers roughly 340 undecillion possible addresses.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "Which programmer is credited with sending the first networked email?",
+    "answer": "Ray Tomlinson",
+    "aliases": [
+      "Tomlinson",
+      "Raymond Tomlinson"
+    ],
+    "fact": "Tomlinson chose the @ symbol to separate a user's name from their machine's name, and that choice stuck.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "What system translates names like example.com into numeric addresses?",
+    "answer": "DNS",
+    "aliases": [
+      "Domain Name System",
+      "domain name system",
+      "domain name service"
+    ],
+    "fact": "It was designed in 1983 to replace a single shared text file that listed every host name on the network.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "What is the word for unwanted bulk email, named after a comedy sketch?",
+    "answer": "Spam",
+    "aliases": [
+      "spam email",
+      "spam mail"
+    ],
+    "fact": "The name comes from a Monty Python sketch set in a cafe where nearly every dish on the menu contained the canned meat.",
+    "difficulty": 0.2
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "What small file can a website save in a browser to remember a session?",
+    "answer": "Cookie",
+    "aliases": [
+      "Cookies",
+      "web cookie",
+      "browser cookie"
+    ],
+    "fact": "The name borrows from 'magic cookie', an old Unix term for a small bit of data passed between programs.",
+    "difficulty": 0.36
+  },
+  {
+    "topic": "technology",
+    "subtopic": "the internet",
+    "question": "Which core internet protocol did Vint Cerf and Bob Kahn design?",
+    "answer": "TCP",
+    "aliases": [
+      "TCP/IP",
+      "TCP IP",
+      "Transmission Control Protocol"
+    ],
+    "fact": "Their 1974 paper outlined the design, and the TCP/IP suite still carries most of the internet's traffic today.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "Which company did Bill Gates and Paul Allen found?",
+    "answer": "Microsoft",
+    "aliases": [
+      "MS",
+      "Microsoft Corporation"
+    ],
+    "fact": "The company's first product was a BASIC interpreter for the Altair 8800, a kit computer sold by mail order.",
+    "difficulty": 0.2
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "Which company did Steve Jobs and Steve Wozniak start?",
+    "answer": "Apple",
+    "aliases": [
+      "Apple Inc",
+      "Apple Computer"
+    ],
+    "fact": "The first computer they sold was a bare circuit board, with no case, keyboard, or monitor included.",
+    "difficulty": 0.12
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "What company did Larry Page and Sergey Brin found?",
+    "answer": "Google",
+    "aliases": [
+      "Google LLC"
+    ],
+    "fact": "The name comes from 'googol', the number one followed by 100 zeros, which the founders misspelled when they registered it.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "Which company released the Walkman in 1979?",
+    "answer": "Sony",
+    "aliases": [
+      "Sony Corporation"
+    ],
+    "fact": "The first Walkman could only play tapes, so it had no recording function and needed music recorded on other devices.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "What company, named after its two founders' surnames, began in that garage?",
+    "answer": "Hewlett Packard",
+    "aliases": [
+      "HP",
+      "Hewlett-Packard",
+      "Hewlett Packard Company"
+    ],
+    "fact": "Hewlett and Packard reportedly flipped a coin to decide whose name would come first in the company name.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "Which engineer, often called the father of video games, built the prototype 'Brown Box'?",
+    "answer": "Ralph Baer",
+    "aliases": [
+      "Baer",
+      "Ralph H. Baer"
+    ],
+    "fact": "The Brown Box was licensed to Magnavox, which released the system as the Odyssey in 1972, widely considered the first home console.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "What company did Jack Ma found in 1999?",
+    "answer": "Alibaba",
+    "aliases": [
+      "Alibaba Group"
+    ],
+    "fact": "Jack Ma has said he once applied for a job at KFC in his hometown of Hangzhou and was turned down.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "Which research center developed influential graphical-interface and networking ideas?",
+    "answer": "Xerox PARC",
+    "aliases": [
+      "PARC",
+      "Xerox Palo Alto Research Center",
+      "Xerox"
+    ],
+    "fact": "The company's Alto computer, built there in 1973, had a mouse and windows years before most people saw them.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech companies and founders",
+    "question": "Which company did Jeff Bezos start in 1994?",
+    "answer": "Amazon",
+    "aliases": [
+      "Amazon.com"
+    ],
+    "fact": "The company is named after the Amazon River, which Bezos picked to suggest a business of enormous scale.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "Which Finnish company became famous for its mobile phones in the 1990s and 2000s?",
+    "answer": "Nokia",
+    "aliases": [
+      "Nokia Corporation"
+    ],
+    "fact": "The company is named after a river in southwestern Finland, where one of its early paper mills was located.",
+    "difficulty": 0.36
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "What does the first letter, U, in USB stand for?",
+    "answer": "Universal",
+    "aliases": [
+      "universal"
+    ],
+    "fact": "USB 1.0 arrived in 1996, and its flat rectangular plug was designed so that it only fits in one orientation.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "What is the name of Google's mobile operating system?",
+    "answer": "Android",
+    "aliases": [
+      "Android OS"
+    ],
+    "fact": "The first commercial Android phone, the HTC Dream, shipped in 2008 with a slide-out keyboard and a small trackball.",
+    "difficulty": 0.15
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "What type of touchscreen sensing, named after an electrical property, is in most smartphones?",
+    "answer": "Capacitive",
+    "aliases": [
+      "capacitive touch",
+      "capacitive touchscreen",
+      "capacitive screen"
+    ],
+    "fact": "Capacitive screens respond to the electrical charge in your body, which is why thick gloves or a plain stick often do not work.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "Which battery chemistry is common in electric vehicles?",
+    "answer": "Lithium ion",
+    "aliases": [
+      "lithium-ion",
+      "li-ion",
+      "Li-ion",
+      "lithium ion battery"
+    ],
+    "fact": "The 2019 Nobel Prize in Chemistry honored three scientists who helped develop the lithium-ion battery.",
+    "difficulty": 0.35
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "Which Motorola engineer made the first handheld cellphone call?",
+    "answer": "Martin Cooper",
+    "aliases": [
+      "Cooper",
+      "Marty Cooper"
+    ],
+    "fact": "The handset weighed over two pounds and offered only about 30 minutes of talk time between charges.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "What sensor measures acceleration, letting the screen know which way is up?",
+    "answer": "Accelerometer",
+    "aliases": [
+      "accelerometers"
+    ],
+    "fact": "Many phone accelerometers are MEMS chips whose moving parts are thinner than a human hair.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "Which hand-held pointing device did Douglas Engelbart demonstrate in 1968?",
+    "answer": "Mouse",
+    "aliases": [
+      "computer mouse"
+    ],
+    "fact": "The 1968 demonstration was later nicknamed the 'mother of all demos' and included video conferencing and hypertext.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "question": "In the phrase SIM card, what does the S stand for?",
+    "answer": "Subscriber",
+    "aliases": [
+      "Subscriber Identity Module",
+      "subscriber identity module"
+    ],
+    "fact": "The first SIM cards were the size of a credit card, and modern versions are a small fraction of that size.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "Which programming language was created by Guido van Rossum in 1989?",
+    "answer": "Python",
+    "aliases": [
+      "Python 3",
+      "python"
+    ],
+    "fact": "Guido van Rossum took the name from Monty Python's Flying Circus, a show he enjoyed.",
+    "difficulty": 0.15
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "What is the name of the language browsers run to make pages interactive?",
+    "answer": "JavaScript",
+    "aliases": [
+      "JS",
+      "Javascript",
+      "java script"
+    ],
+    "fact": "Brendan Eich created it in about ten days in 1995, and its name was a marketing move tied to Java.",
+    "difficulty": 0.2
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "What is the name of the one-letter language Dennis Ritchie created there?",
+    "answer": "C",
+    "aliases": [
+      "C language",
+      "the C language"
+    ],
+    "fact": "Its name came from its predecessor, a language called B that Ken Thompson had developed.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "Which language used the slogan 'write once, run anywhere'?",
+    "answer": "Java",
+    "aliases": [
+      "Java language"
+    ],
+    "fact": "Java was first named Oak, after a tree outside its creator's office, before being renamed in 1995.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "What language is used to query and update relational databases?",
+    "answer": "SQL",
+    "aliases": [
+      "Structured Query Language",
+      "sql"
+    ],
+    "fact": "The language was first developed at IBM in the 1970s under the name SEQUEL, which was later renamed.",
+    "difficulty": 0.3
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "Rust manages memory without a background process that does what?",
+    "answer": "Garbage collection",
+    "aliases": [
+      "garbage collector",
+      "garbage collect",
+      "GC"
+    ],
+    "fact": "Graydon Hoare started Rust as a personal project in 2006, and Mozilla began sponsoring it in 2009.",
+    "difficulty": 0.67
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "Which IBM language, released in 1957, was built for scientific number crunching?",
+    "answer": "Fortran",
+    "aliases": [
+      "FORTRAN"
+    ],
+    "fact": "Its name is short for 'formula translation', and it is still used in some scientific and engineering code.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "Which language, known for its many parentheses, was created by John McCarthy?",
+    "answer": "Lisp",
+    "aliases": [
+      "LISP",
+      "Lisp language"
+    ],
+    "fact": "Lisp was among the first languages to support dynamic typing, and many ideas in modern languages trace back to it.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "programming languages",
+    "question": "Which language, created in Japan, powers the popular Rails web framework?",
+    "answer": "Ruby",
+    "aliases": [
+      "ruby language"
+    ],
+    "fact": "Its creator, Yukihiro Matsumoto, has said his main goal was programmer happiness rather than raw speed or purity.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "What broad field tries to make computers do tasks that seem to need human thinking?",
+    "answer": "Artificial intelligence",
+    "aliases": [
+      "AI"
+    ],
+    "fact": "The term was coined in 1956 for a summer workshop at Dartmouth College organized by John McCarthy.",
+    "difficulty": 0.1
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "AlphaGo famously defeated professional player Lee Sedol in which ancient board game?",
+    "answer": "Go",
+    "aliases": [
+      "the game of Go",
+      "Igo",
+      "Weiqi",
+      "Baduk"
+    ],
+    "fact": "AlphaGo's famous 'move 37' in game two stunned experts, who at first thought it was a mistake.",
+    "difficulty": 0.2
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "What conversation-based test of machine intelligence is named after that mathematician?",
+    "answer": "Turing test",
+    "aliases": [
+      "Turing Test",
+      "turing test",
+      "imitation game"
+    ],
+    "fact": "Turing predicted machines would pass his test within decades, and people still debate whether any have truly done so.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "What neural network design, introduced in that 2017 paper, underlies most modern language models?",
+    "answer": "Transformer",
+    "aliases": [
+      "transformers",
+      "transformer model",
+      "transformer architecture"
+    ],
+    "fact": "The 2017 paper, titled 'Attention Is All You Need', has been cited more than 100,000 times.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "What is the term for an AI model confidently inventing false information?",
+    "answer": "Hallucination",
+    "aliases": [
+      "hallucinations",
+      "AI hallucination",
+      "hallucinate"
+    ],
+    "fact": "The word is borrowed from psychology, where a hallucination means perceiving something that is not actually there.",
+    "difficulty": 0.3
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "What was the name of that chess-playing computer?",
+    "answer": "Deep Blue",
+    "aliases": [
+      "IBM Deep Blue",
+      "Deepblue"
+    ],
+    "fact": "The machine could evaluate up to about 200 million chess positions per second.",
+    "difficulty": 0.35
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "Which researcher coined the term 'machine learning' in 1959?",
+    "answer": "Arthur Samuel",
+    "aliases": [
+      "Samuel",
+      "Arthur Lee Samuel"
+    ],
+    "fact": "His checkers program was a landmark in learning from experience, decades before modern machine learning took off.",
+    "difficulty": 0.8
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "Who built the Mark I Perceptron, an early neural network?",
+    "answer": "Frank Rosenblatt",
+    "aliases": [
+      "Rosenblatt"
+    ],
+    "fact": "The Mark I Perceptron used a 20-by-20 grid of 400 photocells as its camera, and it was built in 1958.",
+    "difficulty": 0.85
+  },
+  {
+    "topic": "technology",
+    "subtopic": "artificial intelligence",
+    "question": "What large labeled image dataset, launched in 2009, became a standard benchmark for computer vision?",
+    "answer": "ImageNet",
+    "aliases": [
+      "Image Net",
+      "ImageNet dataset"
+    ],
+    "fact": "Its organizers relied on Amazon Mechanical Turk workers to help label millions of images.",
+    "difficulty": 0.6
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "What short-video app, owned by ByteDance, is famous for its For You feed?",
+    "answer": "TikTok",
+    "aliases": [
+      "Tik Tok",
+      "tiktok"
+    ],
+    "fact": "A Chinese version of the app, called Douyin, launched in 2016, about a year before the international version.",
+    "difficulty": 0.2
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "What social network did Mark Zuckerberg launch from his Harvard dorm in 2004?",
+    "answer": "Facebook",
+    "aliases": [
+      "FB",
+      "thefacebook"
+    ],
+    "fact": "The site first launched as 'thefacebook', and at first only students with a Harvard email address could join.",
+    "difficulty": 0.12
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "What is a topic label starting with the # symbol called?",
+    "answer": "Hashtag",
+    "aliases": [
+      "hash tag",
+      "hashtags"
+    ],
+    "fact": "Chris Messina proposed using the # symbol to group posts on Twitter in 2007, and the idea soon spread across platforms.",
+    "difficulty": 0.35
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "Which photo-sharing app did Facebook buy in 2012 for about one billion dollars?",
+    "answer": "Instagram",
+    "aliases": [
+      "Insta",
+      "IG"
+    ],
+    "fact": "The app's original logo was a retro camera, a nod to the vintage look its filters were aiming for.",
+    "difficulty": 0.3
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "What app, first called Picaboo, pioneered disappearing photo messages?",
+    "answer": "Snapchat",
+    "aliases": [
+      "Snap",
+      "Snap Chat"
+    ],
+    "fact": "Its Stories feature, which keeps posts visible for 24 hours, was copied by many rival apps.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "Which app, shut down in 2017, was famous for six-second looping videos?",
+    "answer": "Vine",
+    "aliases": [
+      "Vine app"
+    ],
+    "fact": "The app shut down in 2017, yet many of its early stars went on to build huge followings on other platforms.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "Which messaging app did Facebook buy in 2014 for about 19 billion dollars?",
+    "answer": "WhatsApp",
+    "aliases": [
+      "Whatsapp",
+      "Whats App"
+    ],
+    "fact": "When Facebook bought it, WhatsApp had only about 50 employees, yet it served hundreds of millions of users.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "Which 2005 link-voting site is famous for its 'Ask Me Anything' threads?",
+    "answer": "Reddit",
+    "aliases": [
+      "reddit.com"
+    ],
+    "fact": "Its founders reportedly seeded the early site with fake accounts so that it would look busier at launch.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "technology",
+    "subtopic": "social media",
+    "question": "What early microblogging service capped posts at 140 characters?",
+    "answer": "Twitter",
+    "aliases": [
+      "Twitter app"
+    ],
+    "fact": "The 140-character limit was partly chosen so a post could fit inside a single SMS text message, which held 160 characters.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "Which cable-stayed bridge carries a motorway above France's Tarn Valley?",
+    "answer": "Millau Viaduct",
+    "aliases": [
+      "Viaduc de Millau",
+      "Millau bridge"
+    ],
+    "fact": "The Millau Viaduct's tallest mast rises 343 meters, making the structure taller than the Eiffel Tower.",
+    "difficulty": 0.1
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "Which San Francisco bridge is painted in a color called International Orange?",
+    "answer": "Golden Gate Bridge",
+    "aliases": [
+      "Golden Gate",
+      "the Golden Gate Bridge"
+    ],
+    "fact": "International Orange was chosen partly because it stands out well in fog, a common condition on the bay.",
+    "difficulty": 0.15
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "What concrete dam on the Colorado River is named after a US president?",
+    "answer": "Hoover Dam",
+    "aliases": [
+      "Hoover"
+    ],
+    "fact": "Hoover Dam used enough concrete to pave a two-lane highway from San Francisco all the way to New York.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "What giant accelerator near Geneva found the Higgs boson in 2012?",
+    "answer": "Large Hadron Collider",
+    "aliases": [
+      "LHC",
+      "Hadron Collider"
+    ],
+    "fact": "Its superconducting magnets are cooled to about 1.9 kelvin, colder than outer space.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "What Dubai skyscraper is about 828 meters tall?",
+    "answer": "Burj Khalifa",
+    "aliases": [
+      "Burj Khalifah",
+      "Burj"
+    ],
+    "fact": "Its designers drew inspiration from the Hymenocallis desert flower, and its tiered shape helps reduce wind forces.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "Which New York suspension bridge, opened in 1883, was designed by John Roebling?",
+    "answer": "Brooklyn Bridge",
+    "aliases": [
+      "Brooklyn"
+    ],
+    "fact": "Washington Roebling directed much of the work from a window overlooking the site, after caisson disease left him largely bedridden.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "What canal across Central America links the Atlantic and Pacific Oceans?",
+    "answer": "Panama Canal",
+    "aliases": [
+      "the Panama Canal",
+      "Canal de Panama"
+    ],
+    "fact": "Electric locomotives called mules still guide large ships through the canal's locks.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "Which Roman temple has a famous concrete dome with a central opening?",
+    "answer": "Pantheon",
+    "aliases": [
+      "Pantheon in Rome",
+      "the Pantheon"
+    ],
+    "fact": "Rain falls through the open oculus onto the floor, which has slight drainage holes to carry the water away.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "technology",
+    "subtopic": "engineering marvels",
+    "question": "What is Japan's high-speed rail network, which debuted in 1964, often called?",
+    "answer": "Shinkansen",
+    "aliases": [
+      "bullet train",
+      "Japanese bullet train",
+      "Tokaido Shinkansen"
+    ],
+    "fact": "For decades the network carried passengers without a single fatality from derailment or collision, a remarkable safety record.",
+    "difficulty": 0.35
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "What device, patented by Alexander Graham Bell, lets people talk over long distances?",
+    "answer": "Telephone",
+    "aliases": [
+      "phone",
+      "the telephone"
+    ],
+    "fact": "Bell's first complete sentence over the device was a call to his assistant, Thomas Watson, saying he wanted to see him.",
+    "difficulty": 0.1
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "What electric appliance replaced the icebox for keeping food cold?",
+    "answer": "Refrigerator",
+    "aliases": [
+      "fridge"
+    ],
+    "fact": "Early electric refrigerators used toxic gases such as sulfur dioxide, and safer coolants were developed partly to fix that.",
+    "difficulty": 0.15
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "What digital disc format, co-developed by Sony and Philips, launched in 1982?",
+    "answer": "Compact disc",
+    "aliases": [
+      "CD",
+      "CDs",
+      "compact disk"
+    ],
+    "fact": "The 74-minute standard length of a CD was reportedly chosen so that Beethoven's Ninth Symphony could fit on one disc.",
+    "difficulty": 0.35
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "What is the name for the black stripe pattern scanned at a store checkout?",
+    "answer": "Barcode",
+    "aliases": [
+      "bar code",
+      "bar codes",
+      "barcodes"
+    ],
+    "fact": "The first retail scan happened in 1974 in Ohio, on a pack of Wrigley's chewing gum.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "Which radar vacuum tube was he working with when the candy melted?",
+    "answer": "Magnetron",
+    "aliases": [
+      "magnetrons"
+    ],
+    "fact": "The first commercial microwave oven, the Radarange from 1947, weighed several hundred pounds.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "A Hungarian journalist developed the modern ballpoint pen; what is his surname?",
+    "answer": "Biro",
+    "aliases": [
+      "Bíró",
+      "Laszlo Biro",
+      "László Bíró"
+    ],
+    "fact": "Biro's pens were adopted by the Royal Air Force because their ink did not leak at high altitude.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "What strong fiber, invented by Stephanie Kwolek, is used in bulletproof vests?",
+    "answer": "Kevlar",
+    "aliases": [
+      "Kevlar fiber",
+      "Kevlar fibre"
+    ],
+    "fact": "Kwolek noticed a strangely cloudy liquid that spun into unusually strong fibers, which led to Kevlar.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "What dry copying process, invented by Chester Carlson, relies on static electricity?",
+    "answer": "Xerography",
+    "aliases": [
+      "Xerox",
+      "xerographic copying"
+    ],
+    "fact": "Carlson's first test copy in 1938 read '10-22-38 ASTORIA', recording the date and place of the experiment.",
+    "difficulty": 0.85
+  },
+  {
+    "topic": "technology",
+    "subtopic": "inventions that changed daily life",
+    "question": "What everyday fastener was Whitcomb Judson's early clasp locker a forerunner of?",
+    "answer": "Zipper",
+    "aliases": [
+      "zip",
+      "zip fastener",
+      "zipper fastener"
+    ],
+    "fact": "Judson's version was for boots, and Gideon Sundback's 1913 redesign produced the modern, reliable version.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What term describes scam messages that trick victims into giving up their login details?",
+    "answer": "Phishing",
+    "aliases": [
+      "phish",
+      "phishing scam",
+      "phishing attack"
+    ],
+    "fact": "The 'ph' spelling follows old hacker slang called phreaking, which referred to hacking telephone systems.",
+    "difficulty": 0.15
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What name describes a login that requires two different kinds of proof?",
+    "answer": "Two factor authentication",
+    "aliases": [
+      "2FA",
+      "two-factor authentication",
+      "2-factor authentication",
+      "multi-factor authentication",
+      "MFA"
+    ],
+    "fact": "Microsoft has reported that multi-factor sign-in blocks the vast majority of automated account attacks.",
+    "difficulty": 0.2
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What umbrella term covers all harmful software, including viruses and ransomware?",
+    "answer": "Malware",
+    "aliases": [
+      "malicious software",
+      "malicious code",
+      "malware program"
+    ],
+    "fact": "Some ransomware gangs use double extortion, stealing files first and threatening to publish them if the victim does not pay.",
+    "difficulty": 0.3
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What term describes trying every possible combination until the right one is found?",
+    "answer": "Brute force",
+    "aliases": [
+      "brute-force",
+      "brute force attack",
+      "bruteforce"
+    ],
+    "fact": "A short password can be cracked in seconds, while each extra character multiplies the number of guesses an attacker must make.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "In the web address prefix HTTPS, what does the S stand for?",
+    "answer": "Secure",
+    "aliases": [
+      "secured"
+    ],
+    "fact": "A padlock shows the connection is encrypted, but it does not guarantee the site itself is honest or legitimate.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What nickname was given to that OpenSSL bug, named after a heartbeat feature?",
+    "answer": "Heartbleed",
+    "aliases": [
+      "Heart bleed",
+      "heartbleed bug"
+    ],
+    "fact": "The flaw came from a missing bounds check in a 'heartbeat' request and went unnoticed for about two years.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What is the name for spyware that records every keystroke you type?",
+    "answer": "Keylogger",
+    "aliases": [
+      "key logger",
+      "keystroke logger"
+    ],
+    "fact": "Some keyloggers are small hardware plugs placed between a keyboard and a computer, leaving no software trace.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What 2017 ransomware worm spread using the leaked EternalBlue exploit?",
+    "answer": "WannaCry",
+    "aliases": [
+      "WannaCrypt",
+      "Wanna Cry",
+      "WanaCry"
+    ],
+    "fact": "A security researcher accidentally slowed its spread by registering a web domain that the malware was checking for.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "technology",
+    "subtopic": "cybersecurity basics",
+    "question": "What term describes a security expert who hacks legally, with permission?",
+    "answer": "White hat",
+    "aliases": [
+      "white-hat",
+      "white hat hacker",
+      "ethical hacker",
+      "white hat hackers"
+    ],
+    "fact": "The hat-color nicknames come from old Western films, where the good guys often wore white hats.",
+    "difficulty": 0.3
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What do the three letters in texting's most common laugh abbreviation stand for?",
+    "answer": "Laughing out loud",
+    "aliases": [
+      "laugh out loud",
+      "laughing out loud",
+      "LOL"
+    ],
+    "fact": "LOL appeared in early online chat in the late 1980s, long before emoji became a common way to show laughter.",
+    "difficulty": 0.1
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What does the acronym URL stand for?",
+    "answer": "Uniform Resource Locator",
+    "aliases": [
+      "web address",
+      "uniform resource locator"
+    ],
+    "fact": "The first .com domain ever registered was symbolics.com, claimed in 1985 by a computer company.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What does the acronym RAM stand for?",
+    "answer": "Random Access Memory",
+    "aliases": [
+      "random access memory",
+      "RAM memory"
+    ],
+    "fact": "Early computer memory used tiny magnetic ferrite rings strung on wires, and some of it was hand-woven.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What does the acronym GIF stand for?",
+    "answer": "Graphics Interchange Format",
+    "aliases": [
+      "Graphical Interchange Format"
+    ],
+    "fact": "Its creator, Steve Wilhite, said it should be pronounced 'jif', though many people still say it with a hard g.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "The word 'bit' is a shortened form of what two-word phrase?",
+    "answer": "Binary digit",
+    "aliases": [
+      "binary digits",
+      "binary"
+    ],
+    "fact": "The term 'bit' was coined by statistician John Tukey in 1947, while early computers were still built from vacuum tubes.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What does the acronym SSD stand for?",
+    "answer": "Solid state drive",
+    "aliases": [
+      "solid-state drive",
+      "solid state disk"
+    ],
+    "fact": "Reaching a file on an SSD takes about a tenth of a millisecond, while a spinning hard drive typically takes many times longer.",
+    "difficulty": 0.35
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What does the acronym API stand for?",
+    "answer": "Application Programming Interface",
+    "aliases": [
+      "application program interface"
+    ],
+    "fact": "Many websites offer public APIs so outside developers can build apps that pull in their weather, maps, or sports data.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What does the acronym DDoS stand for?",
+    "answer": "Distributed denial of service",
+    "aliases": [
+      "distributed denial-of-service",
+      "distributed denial of service attack"
+    ],
+    "fact": "Many DDoS attacks are launched from botnets of hacked gadgets, such as internet-connected cameras and home routers.",
+    "difficulty": 0.72
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "Which insect found in a Harvard relay helped popularize the term computer bug?",
+    "answer": "Moth",
+    "aliases": [
+      "a moth",
+      "moths"
+    ],
+    "fact": "Grace Hopper taped the moth into the logbook with the note 'First actual case of bug being found.'",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "question": "What name describes software that anyone may use, study, change, and redistribute?",
+    "answer": "Free open source software",
+    "aliases": [
+      "FOSS",
+      "free and open source software",
+      "free and open-source software"
+    ],
+    "fact": "The Linux kernel, which runs on most of the world's servers and inside Android phones, is a famous example of this kind of software.",
+    "difficulty": 0.6
+  }
+]

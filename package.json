@@ -1,5 +1,5 @@
 {
-  "name": "trivtok",
+  "name": "trivtrek",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -7,7 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "migrate": "tsx scripts/migrate.ts"
+    "migrate": "tsx scripts/migrate.ts",
+    "db:reset": "tsx scripts/reset-db.ts",
+    "questions:import": "tsx scripts/insert-questions.ts",
+    "topics:seed": "tsx scripts/seed-topics.ts",
+    "topics:report": "tsx scripts/topic-report.ts",
+    "questions:check": "tsx scripts/check-questions.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",

@@ -9,6 +9,7 @@ import {
 } from "../lib/rec/difficulty";
 import { engagementSignal } from "../lib/rec/update";
 import { momentumDecay, momentumStep } from "../lib/rec/interest";
+import { effectiveTargetP } from "../lib/rec/coldStart";
 import {
   likeAdjustment,
   interestActivation,
@@ -18,12 +19,16 @@ import {
 import { normalize } from "../lib/vector";
 import type { Ability, Embedding } from "../lib/types";
 
-// Golden test: the in-DB rec math (0004_rec_math.sql) must match the TS oracle
+// Golden test: the in-DB rec math (0002_rec_math.sql) must match the TS oracle
 // (lib/rec) bit-for-bit-ish. If this passes, the SQL port of the ability/IRT
 // math is trustworthy and the orchestrating next_question() can build on it.
+// Safety: everything runs inside ONE transaction in a throwaway schema and is
+// ALWAYS rolled back — nothing is ever written to the real database.
 // Run: npx tsx scripts/try-sql-parity.ts
 
 const TOL = 1e-9;
+const ROLLBACK = new Error("rollback");
+let checks = 0;
 let failures = 0;
 
 function rand(n = 1) {
@@ -40,6 +45,7 @@ function randAbility(): Ability {
 }
 
 function check(label: string, ts: number, db: number) {
+  checks++;
   const diff = Math.abs(ts - db);
   if (diff > TOL || Number.isNaN(diff)) {
     failures++;
@@ -47,6 +53,7 @@ function check(label: string, ts: number, db: number) {
   }
 }
 function checkVec(label: string, ts: number[], db: number[]) {
+  checks++;
   let maxDiff = 0;
   for (let i = 0; i < ts.length; i++) maxDiff = Math.max(maxDiff, Math.abs(ts[i] - db[i]));
   if (maxDiff > TOL || Number.isNaN(maxDiff)) {
@@ -56,24 +63,34 @@ function checkVec(label: string, ts: number[], db: number[]) {
 }
 
 async function main() {
-  // (Re)create the functions so this harness can iterate without the ledger.
-  // 0004 = the ADF/IRT math; 0007 = the adaptive-priority helpers (0005/0006
-  // supply the shared helpers + guarded next_question that 0007 builds on).
-  await sql.unsafe(await readFile("supabase/migrations/0004_rec_math.sql", "utf8"));
-  await sql.unsafe(await readFile("supabase/migrations/0005_next_question.sql", "utf8"));
-  await sql.unsafe(await readFile("supabase/migrations/0006_gumbel_guard.sql", "utf8"));
-  await sql.unsafe(await readFile("supabase/migrations/0007_adaptive_priority.sql", "utf8"));
-  // 0011 = interest momentum: redefines rec_activation (+momentum arg) and adds
-  // rec_momentum / rec_momentum_decay. Must load last so its rec_activation wins.
-  await sql.unsafe(await readFile("supabase/migrations/0011_interest_momentum.sql", "utf8"));
-  // 0015 = user settings: redefines rec_explore_prob (level) and rec_difficulty_factor
-  // (target), plus rec_score/next_question. Load last so its signatures win.
-  await sql.unsafe(await readFile("supabase/migrations/0015_user_settings.sql", "utf8"));
-  // 0016 = serve-only-new switch: creates app_config and re-defines next_question
-  // with the new-only candidate filter. It touches no rec_* helper this test checks,
-  // but reload it last so running the harness doesn't drop the switch from the DB.
-  await sql.unsafe(await readFile("supabase/migrations/0016_new_questions_switch.sql", "utf8"));
+  try {
+    await sql.begin(async (tx) => {
+      await tx.unsafe("create schema rebuild_check; set local search_path = rebuild_check, public;");
+      await tx.unsafe(await readFile("supabase/migrations/0002_rec_math.sql", "utf8"));
+      const migration4 = await readFile("supabase/migrations/0004_question_format_and_cold_start.sql", "utf8");
+      const coldStartFunction = migration4.match(
+        /create or replace function rec_effective_target_p[\s\S]*?\$\$;/,
+      )?.[0];
+      if (!coldStartFunction) throw new Error("rec_effective_target_p not found in migration 0004");
+      await tx.unsafe(coldStartFunction);
+      await run(tx);
+      throw ROLLBACK; // never commit
+    });
+  } catch (e) {
+    if (e !== ROLLBACK) throw e;
+  }
+  console.log(
+    failures === 0
+      ? `
+SQL rec math matches TS oracle: ${checks} checks passed, 0 failed (tol ${TOL}).`
+      : `
+${failures} of ${checks} check(s) FAILED - SQL diverges from the TS oracle.`,
+  );
+  await sql.end();
+  process.exit(failures === 0 ? 0 : 1);
+}
 
+async function run(tx: any) {
   const CASES = 50;
   for (let k = 0; k < CASES; k++) {
     const ability = randAbility();
@@ -96,6 +113,7 @@ async function main() {
     const likeRate = Math.random();
     const exploreLevel = Math.random(); // the user's exploration setting in [0,1]
     const targetP = 0.5 + Math.random() * 0.4; // the user's difficulty target
+    const answeredCards = Math.floor(Math.random() * 45);
 
     // momentum inputs
     const mom = rand(1); // decayed trace fed into the activation readout
@@ -104,10 +122,10 @@ async function main() {
     const momEng = engagementSignal({ liked, answered, correct: null, responseTimeMs: rt });
 
     // Everything the DB should compute for this case, in ONE round-trip.
-    const [row] = await sql<
+    const [row] = await tx<
       {
         p: number; f: number; g: number; nd: number; nm: number[]; nv: number[];
-        la: number; ac: number; ep: number; md: number; mu: number;
+        la: number; ac: number; ep: number; md: number; mu: number; et: number;
       }[]
     >`
       with a as (
@@ -127,7 +145,8 @@ async function main() {
         rec_activation(${strength}::float8, ${freshRaw}::float8, ${fatigue}::float8, ${likeAdj}::float8, ${mom}::float8) as ac,
         rec_explore_prob(${skipRate}::float8, ${likeRate}::float8, ${exploreLevel}::float8) as ep,
         rec_momentum_decay(${momPrev}::float8, ${momDt}::float8)                     as md,
-        rec_momentum(${momPrev}::float8, ${momDt}::float8, ${momEng}::float8)        as mu
+        rec_momentum(${momPrev}::float8, ${momDt}::float8, ${momEng}::float8)        as mu,
+        rec_effective_target_p(${targetP}::float8, ${answeredCards}::int)             as et
       from a, u`;
 
     check(`pCorrect[${k}]`, pCorrect(ability, e, d), row.p);
@@ -143,17 +162,12 @@ async function main() {
     );
     check(`momentumDecay[${k}]`, momentumDecay(momPrev, momDt), row.md);
     check(`momentumStep[${k}]`, momentumStep(momPrev, momDt, momEng), row.mu);
+    check(`effectiveTargetP[${k}]`, effectiveTargetP(targetP, answeredCards), row.et);
     const tsA = updateAbility(ability, e, d, correct);
     checkVec(`updateAbility.mean[${k}]`, tsA.mean, row.nm);
     checkVec(`updateAbility.variance[${k}]`, tsA.variance, row.nv);
   }
 
-  console.log(
-    failures === 0
-      ? `\n✅ SQL rec math matches TS oracle across ${CASES} random cases (tol ${TOL}).`
-      : `\n❌ ${failures} mismatch(es) — SQL diverges from the TS oracle.`,
-  );
-  await sql.end();
-  process.exit(failures === 0 ? 0 : 1);
 }
+
 main().catch(async (e) => { console.error(e); await sql.end(); process.exit(1); });

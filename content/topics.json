@@ -1,0 +1,113 @@
+{
+  "note": "The broad interests shown in onboarding. Each topic's 64-D centroid is the average of its questions' embeddings (scripts/seed-topics.ts), so picking a topic points the recommender straight at that topic's cluster. `subtopics` steer the question authors toward broad coverage; they are not stored in the DB.",
+  "topics": [
+    {
+      "id": "sports",
+      "label": "Sports",
+      "sortOrder": 10,
+      "subtopics": ["soccer / world football", "basketball and the NBA", "American football and the NFL", "baseball", "tennis", "the Olympics", "golf", "Formula 1 and motorsport", "boxing and MMA", "ice hockey", "cricket and rugby", "legendary athletes and records"]
+    },
+    {
+      "id": "movies",
+      "label": "Movies",
+      "sortOrder": 20,
+      "subtopics": ["Disney and Pixar animation", "Star Wars", "Marvel and superhero films", "Harry Potter and fantasy films", "classic Hollywood", "famous directors", "the Oscars", "iconic quotes and scenes", "horror and thrillers", "film scores and composers", "behind-the-scenes and box office"]
+    },
+    {
+      "id": "tv",
+      "label": "TV Shows",
+      "sortOrder": 30,
+      "subtopics": ["sitcoms (Friends, The Office, Seinfeld, Parks and Rec)", "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)", "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)", "streaming hits (Stranger Things, Squid Game, The Crown)", "reality and competition shows", "kids' and teen TV", "classic TV", "game shows", "sci-fi TV (Doctor Who, Star Trek)"]
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "sortOrder": 40,
+      "subtopics": ["pop stars", "hip-hop and rap", "rock legends", "classical composers", "musical instruments", "famous albums and songs", "K-pop", "country and folk", "music history and genres", "music theory basics", "festivals, awards and records"]
+    },
+    {
+      "id": "history",
+      "label": "History",
+      "sortOrder": 50,
+      "subtopics": ["ancient Egypt", "ancient Greece", "ancient Rome", "medieval Europe", "the age of exploration", "American history", "World War I and II", "the Cold War", "revolutions", "inventors and inventions", "famous leaders", "Asian, African and Latin American history"]
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "sortOrder": 60,
+      "subtopics": ["the human body", "chemistry and the elements", "physics and forces", "cells and genetics", "earth science, volcanoes and weather", "famous scientists", "great discoveries", "dinosaurs and fossils", "units and measurement", "plants and botany", "medicine and health"]
+    },
+    {
+      "id": "animals",
+      "label": "Animals",
+      "sortOrder": 70,
+      "subtopics": ["mammals", "birds", "ocean life", "insects and bugs", "reptiles and amphibians", "dogs, cats and horses", "animal records", "animal behavior", "habitats and ecosystems", "baby animal and group names", "endangered and extinct species"]
+    },
+    {
+      "id": "video-games",
+      "label": "Video Games",
+      "sortOrder": 80,
+      "subtopics": ["Mario and Nintendo", "Zelda", "Pokemon games", "Minecraft", "classic arcade games", "consoles and hardware history", "shooters and battle royales (Halo, Fortnite, Call of Duty)", "RPGs (Final Fantasy, Elder Scrolls, Persona)", "Sonic and Sega", "indie hits", "game studios and creators", "esports"]
+    },
+    {
+      "id": "anime",
+      "label": "Anime",
+      "sortOrder": 90,
+      "subtopics": ["Naruto", "One Piece", "Dragon Ball", "Attack on Titan", "Studio Ghibli", "Pokemon anime", "Demon Slayer", "Jujutsu Kaisen", "My Hero Academia", "Death Note", "Sailor Moon and classic anime", "manga terms and creators"]
+    },
+    {
+      "id": "food",
+      "label": "Food & Drink",
+      "sortOrder": 100,
+      "subtopics": ["world cuisines", "origins of famous dishes", "spices and ingredients", "baking and desserts", "fruits and vegetables", "coffee and tea", "drinks", "cooking techniques", "fast food and food brands", "cheese and dairy", "food science"]
+    },
+    {
+      "id": "literature",
+      "label": "Books",
+      "sortOrder": 110,
+      "subtopics": ["classic novels", "famous authors", "Shakespeare", "children's books", "fantasy and sci-fi series", "poetry and poets", "famous characters", "first lines and famous quotes", "literary terms", "modern bestsellers", "myths and fairy tales in literature"]
+    },
+    {
+      "id": "geography",
+      "label": "Geography & Travel",
+      "sortOrder": 120,
+      "subtopics": ["capital cities", "countries", "rivers and mountains", "famous landmarks", "US states", "oceans and seas", "islands", "deserts and climates", "big cities", "languages of the world", "currencies", "flags (described in words)"]
+    },
+    {
+      "id": "technology",
+      "label": "Technology",
+      "sortOrder": 130,
+      "subtopics": ["history of computers", "the internet", "tech companies and founders", "smartphones and gadgets", "programming languages", "artificial intelligence", "social media", "engineering marvels", "inventions that changed daily life", "cybersecurity basics", "tech slang and acronyms"]
+    },
+    {
+      "id": "art",
+      "label": "Art & Design",
+      "sortOrder": 140,
+      "subtopics": ["famous paintings", "painters", "art movements", "sculpture", "architecture", "museums", "color theory", "graphic design, fonts and logos", "photography", "street art", "fashion design"]
+    },
+    {
+      "id": "comics",
+      "label": "Comics & Superheroes",
+      "sortOrder": 150,
+      "subtopics": ["Marvel heroes", "DC heroes", "villains", "secret identities", "superhero teams", "comic creators", "newspaper comic strips", "superhero powers and gadgets", "hero origins and home cities", "graphic novels"]
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "sortOrder": 160,
+      "subtopics": ["the planets", "moons", "the Sun and stars", "galaxies and the universe", "the Moon landings", "astronauts", "telescopes", "constellations", "black holes and cosmic oddities", "space missions and probes", "rockets and space agencies"]
+    },
+    {
+      "id": "mythology",
+      "label": "Mythology",
+      "sortOrder": 170,
+      "subtopics": ["Greek gods", "Greek heroes and monsters", "Roman gods", "Norse mythology", "Egyptian mythology", "Hindu mythology", "Japanese and Chinese folklore", "mythical creatures", "Arthurian legend", "Aztec and Maya myths", "Celtic and other folklore"]
+    },
+    {
+      "id": "cars",
+      "label": "Cars",
+      "sortOrder": 180,
+      "subtopics": ["car brands and logos", "famous models", "car history", "engines and parts", "Formula 1, NASCAR and Le Mans", "cars in movies and TV", "electric vehicles", "where car brands come from", "supercars", "driving terms and road rules around the world"]
+    }
+  ]
+}

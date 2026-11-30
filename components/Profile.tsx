@@ -1,496 +1,319 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
-import {
-  getProfile,
-  getSettings,
-  linkAccount,
-  saveSettings,
-  type ProfileData,
-} from "@/app/actions";
-import { getAnonUserId, SETTINGS_EVENT } from "@/lib/clientId";
-import { DEFAULT_USER_SETTINGS, type UserSettings } from "@/lib/types";
+import { useCallback, useEffect, useState } from "react";
+import { getProfile, getSettings, getTopics, saveInterests, saveName, saveSettings } from "@/app/actions";
+import { getUserId, resetUserId, setStoredName } from "@/lib/clientId";
 import { getSupabaseBrowser } from "@/lib/supabase/browser";
-import InterestPicker from "@/components/InterestPicker";
+import type { ProfileData, PublicTopic, UserSettings } from "@/lib/types";
+import AuthForm from "./AuthForm";
+import { CloseIcon, PencilIcon } from "./icons";
+import InterestPicker from "./InterestPicker";
 
-// Top-right profile button → slide-up sheet with the user's self-portrait:
-// lifetime accuracy + counts (DB truth via getProfile), favorite topics,
-// strongest areas, auth (lifted from AuthPanel), and a "Change interests"
-// shortcut back into the InterestPicker. Replaces the old <AuthPanel/> bar.
+// The profile sheet: who you are, simple stats (accuracy, best topics, favorite
+// topics), two feed knobs, change interests, and the account. Everything comes
+// from the DB via getProfile — the feed itself never shows stats.
 
-// Optional secondary flair only — the DB is the source of truth for accuracy.
-type LocalStats = { xp: number; best: number };
+type Props = {
+  name: string | null;
+  onClose: () => void;
+  onNameChange: (name: string) => void;
+  onAccountChange: () => void; // signed in / out → the feed restarts under the new id
+};
 
-function readLocalStats(): LocalStats {
-  try {
-    const raw = window.localStorage.getItem("trivtok-stats");
-    if (!raw) return { xp: 0, best: 0 };
-    const s = JSON.parse(raw);
-    return { xp: Number(s.xp) || 0, best: Number(s.best) || 0 };
-  } catch {
-    return { xp: 0, best: 0 };
-  }
+type View = "main" | "interests" | "auth";
+
+const DIFFICULTY = [
+  { label: "Relaxed", value: 0.8 },
+  { label: "Balanced", value: 0.7 },
+  { label: "Tough", value: 0.6 },
+];
+const VARIETY = [
+  { label: "Focused", value: 0.03 },
+  { label: "Balanced", value: 0.1 },
+  { label: "Adventurous", value: 0.3 },
+];
+
+function nearest(options: { value: number }[], v: number) {
+  return options.reduce((best, o) => (Math.abs(o.value - v) < Math.abs(best.value - v) ? o : best)).value;
 }
 
-export default function Profile() {
-  const supabase = getSupabaseBrowser();
-  const [open, setOpen] = useState(false);
-  const [editing, setEditing] = useState(false);
-
-  const [email, setEmail] = useState<string | null | undefined>(undefined);
+export default function Profile({ name, onClose, onNameChange, onAccountChange }: Props) {
   const [profile, setProfile] = useState<ProfileData | null>(null);
-  const [loadError, setLoadError] = useState<string | null>(null);
-  const [local, setLocal] = useState<LocalStats>({ xp: 0, best: 0 });
+  const [error, setError] = useState<string | null>(null);
+  const [settings, setSettings] = useState<UserSettings | null>(null);
+  const [view, setView] = useState<View>("main");
+  const [editingName, setEditingName] = useState(false);
+  const [nameDraft, setNameDraft] = useState(name ?? "");
+  const [topics, setTopics] = useState<PublicTopic[] | null>(null);
+  const [picked, setPicked] = useState<string[]>([]);
+  const [saving, setSaving] = useState(false);
 
-  // Auth form state (mirrors AuthPanel).
-  const [mode, setMode] = useState<"signin" | "signup">("signin");
-  const [formEmail, setFormEmail] = useState("");
-  const [password, setPassword] = useState("");
-  const [message, setMessage] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
-
-  const loadProfile = useCallback(async () => {
-    setLoadError(null);
-    const result = await getProfile(getAnonUserId());
-    if (result.ok) {
-      setProfile(result);
-    } else {
-      setProfile(null);
-      setLoadError(result.error);
-    }
+  const load = useCallback(async () => {
+    const id = getUserId();
+    const [p, s] = await Promise.all([getProfile(id), getSettings(id)]);
+    if (p.ok) setProfile(p.profile);
+    else setError(p.error);
+    if (s.ok) setSettings(s.settings);
   }, []);
 
-  // Resolve the session email once (or mark anonymous when auth isn't set up).
-  // A persisted Supabase session (same browser / installed web app) should keep
-  // you signed in AND on your account: reconcile the feed identity to the linked
-  // account here, so a restored session heals any drift in the local user id.
   useEffect(() => {
-    if (!supabase) {
-      setEmail(null);
-      return;
-    }
-    let cancelled = false;
-    supabase.auth.getSession().then(async ({ data }) => {
-      const session = data.session;
-      if (cancelled) return;
-      setEmail(session?.user.email ?? null);
-      if (!session) return;
-      const current = getAnonUserId();
-      const result = await linkAccount(current, session.access_token);
-      if (!cancelled && result.ok && result.userId !== current) {
-        window.localStorage.setItem("trivtok-user-id", result.userId);
-      }
-    });
-    return () => {
-      cancelled = true;
+    load();
+  }, [load]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
     };
-  }, [supabase]);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
 
-  // Fetch profile + local flair whenever the sheet opens.
-  useEffect(() => {
-    if (!open) return;
-    setLocal(readLocalStats());
-    loadProfile();
-  }, [open, loadProfile]);
-
-  async function linkAndReload(accessToken: string) {
-    const result = await linkAccount(getAnonUserId(), accessToken);
-    if (result.ok) {
-      window.localStorage.setItem("trivtok-user-id", result.userId);
-      window.sessionStorage.removeItem("trivtok-session-id");
-      window.location.reload();
-    } else {
-      setMessage(result.error);
-      setBusy(false);
+  async function commitName(e: React.FormEvent) {
+    e.preventDefault();
+    const clean = nameDraft.replace(/\s+/g, " ").trim();
+    if (!clean) return;
+    const res = await saveName(getUserId(), clean);
+    if (res.ok) {
+      setStoredName(res.name);
+      onNameChange(res.name);
+      setProfile((p) => (p ? { ...p, name: res.name } : p));
     }
+    setEditingName(false);
   }
 
-  async function onSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    if (!supabase) return;
-    setBusy(true);
-    setMessage(null);
+  async function updateSettings(change: Partial<UserSettings>) {
+    if (!settings) return;
+    const next = { ...settings, ...change };
+    setSettings(next);
+    const res = await saveSettings(getUserId(), next);
+    if (res.ok) setSettings(res.settings);
+  }
 
-    if (mode === "signup") {
-      const { data, error } = await supabase.auth.signUp({
-        email: formEmail,
-        password,
-      });
-      if (error) {
-        setMessage(error.message);
-        setBusy(false);
-      } else if (data.session) {
-        await linkAndReload(data.session.access_token);
-      } else {
-        setMessage("Check your email to confirm your account, then sign in.");
-        setBusy(false);
-      }
+  async function openInterests() {
+    setView("interests");
+    setPicked([]);
+    if (!topics) setTopics(await getTopics());
+  }
+
+  async function commitInterests() {
+    if (picked.length === 0) {
+      setView("main");
       return;
     }
-
-    const { data, error } = await supabase.auth.signInWithPassword({
-      email: formEmail,
-      password,
-    });
-    if (error) {
-      setMessage(error.message);
-      setBusy(false);
-    } else if (data.session) {
-      await linkAndReload(data.session.access_token);
-    }
+    setSaving(true);
+    await saveInterests(getUserId(), picked);
+    setSaving(false);
+    setView("main");
+    load();
   }
 
-  async function onSignOut() {
-    if (!supabase) return;
-    setBusy(true);
-    await supabase.auth.signOut();
-    window.localStorage.setItem("trivtok-user-id", crypto.randomUUID());
-    window.sessionStorage.removeItem("trivtok-session-id");
-    window.location.reload();
+  async function signOut() {
+    await getSupabaseBrowser()?.auth.signOut();
+    const fresh = resetUserId();
+    if (name) await saveName(fresh, name);
+    onAccountChange();
+    load();
   }
 
-  // The interest editor takes over the whole frame (it renders its own .app).
-  if (editing) {
-    return (
-      <InterestPicker
-        mode="edit"
-        onDone={() => {
-          setEditing(false);
-          loadProfile();
-        }}
-      />
-    );
-  }
-
-  const initial = email ? email[0]!.toUpperCase() : "?";
+  const displayName = profile?.name ?? name ?? "You";
+  const initial = displayName.trim().charAt(0).toUpperCase() || "?";
+  const lifetime = profile?.lifetime;
 
   return (
-    <>
-      <button
-        className="profile-trigger"
-        aria-label="Open profile"
-        onClick={() => setOpen(true)}
-      >
-        {initial}
-      </button>
+    <div className="sheet-backdrop" onClick={onClose}>
+      <section className="sheet profile" role="dialog" aria-label="Your profile" onClick={(e) => e.stopPropagation()}>
+        <header className="sheet-head">
+          {view !== "main" ? (
+            <button className="btn link small" onClick={() => setView("main")}>
+              Back
+            </button>
+          ) : (
+            <span />
+          )}
+          <button className="icon-btn" aria-label="Close profile" onClick={onClose}>
+            <CloseIcon />
+          </button>
+        </header>
 
-      {open && (
-        <div
-          className="profile-overlay"
-          onClick={() => setOpen(false)}
-          role="presentation"
-        >
-          <div
-            className="profile-sheet"
-            onClick={(e) => e.stopPropagation()}
-            role="dialog"
-            aria-label="Profile"
-          >
-            <div className="profile-sheet__head">
-              <div className="profile-avatar">{initial}</div>
-              <div className="profile-ident">
-                <div className="profile-ident__name">
-                  {email ?? "Anonymous"}
-                </div>
-                <div className="profile-ident__sub">
-                  {email ? "Signed in" : "Browsing anonymously"}
-                </div>
+        {view === "interests" && (
+          <div className="stack center">
+            <h2>Add interests</h2>
+            <p className="muted">Pick anything you want to see more of.</p>
+            <InterestPicker topics={topics} selected={picked} onChange={setPicked} />
+            <button className="btn primary wide" onClick={commitInterests} disabled={saving}>
+              {picked.length > 0 ? "Save" : "Done"}
+            </button>
+          </div>
+        )}
+
+        {view === "auth" && (
+          <div className="stack center">
+            <h2>Save your progress</h2>
+            <p className="muted">Your feed will learn what you like and pick trivia just for you.</p>
+            <AuthForm
+              initialMode="signup"
+              onSignedIn={({ name: n }) => {
+                if (n) onNameChange(n);
+                onAccountChange();
+                setView("main");
+                load();
+              }}
+            />
+          </div>
+        )}
+
+        {view === "main" && (
+          <div className="profile-body">
+            <div className="who">
+              <div className="avatar big" aria-hidden="true">
+                {initial}
               </div>
-              <button
-                className="profile-close"
-                aria-label="Close profile"
-                onClick={() => setOpen(false)}
-              >
-                ×
-              </button>
+              {editingName ? (
+                <form onSubmit={commitName} className="name-edit">
+                  <input
+                    className="field"
+                    autoFocus
+                    maxLength={24}
+                    value={nameDraft}
+                    onChange={(e) => setNameDraft(e.target.value)}
+                    onBlur={commitName}
+                  />
+                </form>
+              ) : (
+                <button className="name-btn" onClick={() => setEditingName(true)}>
+                  <h2>{displayName}</h2>
+                  <PencilIcon className="pencil" />
+                </button>
+              )}
+              <p className="muted small">{profile ? (profile.isGuest ? "Playing as a guest" : profile.email) : " "}</p>
             </div>
 
-            <div className="profile-body">
-              {loadError ? (
-                <div className="profile-error">
-                  {loadError}
-                  <button className="profile-retry" onClick={loadProfile}>
-                    Retry
-                  </button>
-                </div>
-              ) : profile === null ? (
-                <div className="profile-loading">Loading your profile…</div>
+            {error && <p className="auth-msg error">{error}</p>}
+
+            <div className="stats">
+              <div>
+                <b>{lifetime && lifetime.answered > 0 ? `${Math.round(lifetime.accuracy * 100)}%` : "—"}</b>
+                <span>accuracy</span>
+              </div>
+              <div>
+                <b>{lifetime?.answered ?? "—"}</b>
+                <span>answered</span>
+              </div>
+              <div>
+                <b>{lifetime?.correct ?? "—"}</b>
+                <span>correct</span>
+              </div>
+            </div>
+
+            <section className="block">
+              <h3>Best topics</h3>
+              {profile && profile.bestTopics.length > 0 ? (
+                <ul className="bars">
+                  {profile.bestTopics.map((t) => (
+                    <li key={t.topicId}>
+                      <span className="bar-label">{t.label}</span>
+                      <span className="bar">
+                        <i style={{ width: `${Math.round(t.accuracy * 100)}%` }} />
+                      </span>
+                      <span className="bar-value">{Math.round(t.accuracy * 100)}%</span>
+                    </li>
+                  ))}
+                </ul>
               ) : (
-                <ProfileContent profile={profile} local={local} />
+                <p className="muted small">Answer a few more and we’ll show where you shine.</p>
               )}
+            </section>
 
-              {/* Auth section */}
-              {supabase && email !== undefined && (
-                <section className="profile-section">
-                  <h3 className="profile-section__title">Account</h3>
-                  {email ? (
-                    <div className="profile-account">
-                      <span className="profile-account__email">{email}</span>
-                      <button
-                        className="profile-btn"
-                        onClick={onSignOut}
-                        disabled={busy}
-                      >
-                        Sign out
-                      </button>
-                    </div>
-                  ) : (
-                    <form className="profile-auth" onSubmit={onSubmit}>
-                      <input
-                        type="email"
-                        placeholder="email"
-                        value={formEmail}
-                        onChange={(e) => setFormEmail(e.target.value)}
-                        required
-                        autoComplete="email"
-                      />
-                      <input
-                        type="password"
-                        placeholder="password"
-                        value={password}
-                        onChange={(e) => setPassword(e.target.value)}
-                        required
-                        minLength={6}
-                        autoComplete={
-                          mode === "signup" ? "new-password" : "current-password"
-                        }
-                      />
-                      <button
-                        className="profile-btn profile-btn--primary"
-                        type="submit"
-                        disabled={busy}
-                      >
-                        {mode === "signup" ? "Sign up" : "Sign in"}
-                      </button>
-                      <button
-                        className="profile-authlink"
-                        type="button"
-                        onClick={() => {
-                          setMode((m) => (m === "signup" ? "signin" : "signup"));
-                          setMessage(null);
-                        }}
-                      >
-                        {mode === "signup"
-                          ? "have an account?"
-                          : "create account"}
-                      </button>
-                      {message && (
-                        <span className="profile-authmsg">{message}</span>
-                      )}
-                    </form>
-                  )}
-                </section>
+            <section className="block">
+              <h3>Favorite topics</h3>
+              {profile && profile.favoriteTopics.length > 0 ? (
+                <div className="chips static">
+                  {profile.favoriteTopics.map((t) => (
+                    <span key={t.topicId} className="chip on">
+                      {t.label}
+                    </span>
+                  ))}
+                </div>
+              ) : (
+                <p className="muted small">Your favorites will show up as you play.</p>
               )}
-
-              <SettingsSection />
-
-              <button
-                className="profile-btn profile-btn--wide"
-                onClick={() => setEditing(true)}
-              >
+              <button className="btn soft wide" onClick={openInterests}>
                 Change interests
               </button>
-            </div>
-          </div>
-        </div>
-      )}
-    </>
-  );
-}
+            </section>
 
-function ProfileContent({
-  profile,
-  local,
-}: {
-  profile: ProfileData;
-  local: LocalStats;
-}) {
-  const { lifetime, favoriteTopics, strongestAreas } = profile;
-  const accuracyPct = Math.round(lifetime.accuracy * 100);
-
-  return (
-    <>
-      {/* Lifetime accuracy hero + supporting counts */}
-      <section className="profile-hero">
-        <div className="profile-hero__pct">{accuracyPct}%</div>
-        <div className="profile-hero__label">lifetime accuracy</div>
-      </section>
-
-      <div className="profile-stats">
-        <Stat value={lifetime.seen} label="seen" />
-        <Stat value={lifetime.answered} label="answered" />
-        <Stat value={lifetime.correct} label="correct" />
-        <Stat value={lifetime.liked} label="liked" />
-      </div>
-
-      {(local.best > 0 || local.xp > 0) && (
-        <div className="profile-flair">
-          <span className="profile-flair__item profile-flair__item--xp">
-            {local.xp.toLocaleString()} XP
-          </span>
-          <span className="profile-flair__item profile-flair__item--best">
-            best streak {local.best}
-          </span>
-        </div>
-      )}
-
-      {/* Favorite topics */}
-      <section className="profile-section">
-        <h3 className="profile-section__title">Favorite topics</h3>
-        {favoriteTopics.length === 0 ? (
-          <p className="profile-empty">
-            Like a few questions to build your favorites.
-          </p>
-        ) : (
-          <div className="profile-chips">
-            {favoriteTopics.map((t) => (
-              <span key={t.label} className="profile-chip">
-                {t.label}
-              </span>
-            ))}
-          </div>
-        )}
-      </section>
-
-      {/* Strongest areas */}
-      <section className="profile-section">
-        <h3 className="profile-section__title">Strongest areas</h3>
-        {strongestAreas.length === 0 ? (
-          <p className="profile-empty">
-            Answer more questions to reveal your strongest areas.
-          </p>
-        ) : (
-          <ul className="profile-bars">
-            {strongestAreas.map((a) => (
-              <li key={a.label} className="profile-bar">
-                <span className="profile-bar__label">{a.label}</span>
-                <span className="profile-bar__track">
-                  <span
-                    className="profile-bar__fill"
-                    style={{
-                      width: `${Math.round(Math.max(0, Math.min(1, a.score)) * 100)}%`,
-                    }}
+            {settings && (
+              <section className="block">
+                <h3>Your feed</h3>
+                <Segmented
+                  label="Difficulty"
+                  options={DIFFICULTY}
+                  value={nearest(DIFFICULTY, settings.targetP)}
+                  onChange={(v) => updateSettings({ targetP: v })}
+                />
+                {profile && !profile.isGuest && (
+                  <Segmented
+                    label="Variety"
+                    options={VARIETY}
+                    value={nearest(VARIETY, settings.exploreLevel)}
+                    onChange={(v) => updateSettings({ exploreLevel: v })}
                   />
-                </span>
-              </li>
-            ))}
-          </ul>
+                )}
+              </section>
+            )}
+
+            <section className="block account">
+              {profile?.isGuest ? (
+                <>
+                  <h3>Trivia picked for you</h3>
+                  <p className="muted small">
+                    Guests get a general mix. Create a free account and your feed learns what you love — and your stats
+                    follow you to any device.
+                  </p>
+                  <button className="btn primary wide" onClick={() => setView("auth")}>
+                    Create account or sign in
+                  </button>
+                </>
+              ) : profile ? (
+                <button className="btn link" onClick={signOut}>
+                  Sign out
+                </button>
+              ) : null}
+            </section>
+          </div>
         )}
       </section>
-    </>
-  );
-}
-
-function Stat({ value, label }: { value: number; label: string }) {
-  return (
-    <div className="profile-stat">
-      <div className="profile-stat__value">{value.toLocaleString()}</div>
-      <div className="profile-stat__label">{label}</div>
     </div>
   );
 }
 
-// Exploration + difficulty feed the in-DB recommender; blur is a client render
-// flag. All three persist on the user's row (getSettings/saveSettings). Slider
-// moves update local state instantly and persist on a short debounce, so a drag
-// is one write, not dozens; the blur toggle also broadcasts to the live feed.
-const SAVE_DEBOUNCE_MS = 350;
-
-function SettingsSection() {
-  const [settings, setSettings] = useState<UserSettings>(DEFAULT_USER_SETTINGS);
-  const [loaded, setLoaded] = useState(false);
-  const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  // Mirror the latest settings so update() can build the next value without
-  // reading a stale closure — and without side-effecting inside a setState updater.
-  const settingsRef = useRef(settings);
-  settingsRef.current = settings;
-
-  useEffect(() => {
-    let cancelled = false;
-    getSettings(getAnonUserId()).then((res) => {
-      if (!cancelled && res.ok) {
-        setSettings({
-          exploreLevel: res.exploreLevel,
-          targetP: res.targetP,
-          blurAnswers: res.blurAnswers,
-        });
-      }
-      if (!cancelled) setLoaded(true);
-    });
-    return () => {
-      cancelled = true;
-      if (saveTimer.current) clearTimeout(saveTimer.current);
-    };
-  }, []);
-
-  function persist(next: UserSettings, immediate = false) {
-    if (saveTimer.current) clearTimeout(saveTimer.current);
-    const run = () => saveSettings(getAnonUserId(), next);
-    if (immediate) run();
-    else saveTimer.current = setTimeout(run, SAVE_DEBOUNCE_MS);
-  }
-
-  function update(patch: Partial<UserSettings>, immediate = false) {
-    const next = { ...settingsRef.current, ...patch };
-    setSettings(next);
-    persist(next, immediate);
-  }
-
+function Segmented({
+  label,
+  options,
+  value,
+  onChange,
+}: {
+  label: string;
+  options: { label: string; value: number }[];
+  value: number;
+  onChange: (v: number) => void;
+}) {
   return (
-    <section className="profile-section settings">
-      <h3 className="profile-section__title">Settings</h3>
-
-      <label className="settings-row">
-        <span className="settings-row__label">Exploration</span>
-        <input
-          type="range"
-          min={0}
-          max={1}
-          step={0.05}
-          value={settings.exploreLevel}
-          disabled={!loaded}
-          onChange={(e) => update({ exploreLevel: Number(e.target.value) })}
-        />
-        <span className="settings-row__ends">
-          <span>Only what I like</span>
-          <span>Explore constantly</span>
-        </span>
-      </label>
-
-      <label className="settings-row">
-        <span className="settings-row__label">Difficulty</span>
-        <input
-          type="range"
-          min={0.5}
-          max={0.9}
-          step={0.05}
-          // The slider reads left→right as easy→hard, but a LOW target P(correct)
-          // means HARDER questions, so we flip: position = max+min − targetP.
-          value={0.5 + 0.9 - settings.targetP}
-          disabled={!loaded}
-          onChange={(e) => update({ targetP: 0.5 + 0.9 - Number(e.target.value) })}
-        />
-        <span className="settings-row__ends">
-          <span>Easier</span>
-          <span>Harder</span>
-        </span>
-      </label>
-
-      <label className="settings-toggle">
-        <span className="settings-row__label">Blur answers until tapped</span>
-        <input
-          type="checkbox"
-          checked={settings.blurAnswers}
-          disabled={!loaded}
-          onChange={(e) => {
-            const blurAnswers = e.target.checked;
-            update({ blurAnswers }, true);
-            window.dispatchEvent(
-              new CustomEvent(SETTINGS_EVENT, { detail: { blurAnswers } }),
-            );
-          }}
-        />
-      </label>
-    </section>
+    <div className="seg-row">
+      <span className="seg-label">{label}</span>
+      <div className="seg" role="radiogroup" aria-label={label}>
+        {options.map((o) => (
+          <button
+            key={o.label}
+            role="radio"
+            aria-checked={o.value === value}
+            className={o.value === value ? "on" : ""}
+            onClick={() => onChange(o.value)}
+          >
+            {o.label}
+          </button>
+        ))}
+      </div>
+    </div>
   );
 }

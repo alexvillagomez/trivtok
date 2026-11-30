@@ -1,159 +1,94 @@
 "use server";
 
-import {
-  recordInteractionAndSelectNext,
-  startFeed,
-  type FeedInteractionInput,
-  type FeedInteractionResult,
-  type NextCard,
-} from "@/lib/db/feed";
-import { linkAnonymousToAccount } from "@/lib/db/accounts";
-import {
-  insertQuestionReport,
-  isReportReason,
-  type ReportReason,
-} from "@/lib/db/reports";
-import {
-  getFavoriteTopics,
-  getLifetimeStats,
-  getStrongestAreas,
-  listTopics,
-  setStartingInterests,
-} from "@/lib/db/topics";
-import { getUserSettings, setUserSettings } from "@/lib/db/settings";
-import type { PublicTopic, UserSettings } from "@/lib/types";
+import { recordAndNext, startFeed } from "@/lib/db/feed";
+import { insertQuestionReport } from "@/lib/db/reports";
+import { listTopics, setStartingInterests } from "@/lib/db/topics";
+import { getProfile as loadProfile } from "@/lib/db/profile";
+import { getUserSettings, linkAnonymousToAccount, setName, setUserSettings } from "@/lib/db/users";
 import { verifyAccessToken } from "@/lib/supabase/server";
+import type {
+  FeedCard,
+  InteractionInput,
+  Outcome,
+  ProfileData,
+  PublicTopic,
+  ReportReason,
+  Result,
+  UserSettings,
+} from "@/lib/types";
 
-type SubmitInteractionResult =
-  | ({ ok: true } & FeedInteractionResult)
-  | { ok: false; error: string };
+// Server actions: the only door from the browser to the DB. Every input is
+// validated here; errors are logged and returned as friendly { ok: false } results.
 
-type StartFeedResult =
-  | ({ ok: true } & NextCard)
-  | { ok: false; error: string };
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const TOPIC_ID = /^[a-z0-9-]{1,40}$/;
+const OUTCOMES: readonly string[] = ["correct", "revealed", "timeout", "gave_up"] satisfies Outcome[];
+const REASONS: readonly string[] = [
+  "should_count",
+  "wrong_answer",
+  "unclear",
+  "offensive",
+  "other",
+] satisfies ReportReason[];
+const MAX_DETAIL = 500;
+const MAX_GUESSES = 10;
+const MAX_GUESS_LEN = 60;
+const MAX_EXCLUDE = 50;
 
-const UUID =
-  /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+const isUuid = (x: unknown): x is string => typeof x === "string" && UUID.test(x);
 
-function isValid(input: FeedInteractionInput): boolean {
-  return (
-    UUID.test(input.userId) &&
-    UUID.test(input.sessionId) &&
-    UUID.test(input.questionId) &&
-    (input.impressionId === null || /^\d+$/.test(input.impressionId)) &&
-    !Number.isNaN(Date.parse(input.shownAt)) &&
-    (input.selectedIndex === null ||
-      (Number.isInteger(input.selectedIndex) &&
-        input.selectedIndex >= 0 &&
-        input.selectedIndex <= 3)) &&
-    typeof input.liked === "boolean" &&
-    Number.isFinite(input.responseTimeMs) &&
-    input.responseTimeMs >= 0
-  );
-}
+// --- feed -----------------------------------------------------------------
 
 /** Open a feed session and get (and log) the first card. */
 export async function beginFeed(
   userId: string,
   sessionId: string,
   excludeIds: string[] = [],
-): Promise<StartFeedResult> {
-  if (!UUID.test(userId) || !UUID.test(sessionId)) {
-    return { ok: false, error: "Invalid session" };
-  }
-  const validExcludeIds = excludeIds.filter((id) => UUID.test(id));
+): Promise<Result<{ card: FeedCard }>> {
+  if (!isUuid(userId) || !isUuid(sessionId)) return { ok: false, error: "Invalid session" };
+  const exclude = Array.isArray(excludeIds) ? excludeIds.filter(isUuid).slice(0, MAX_EXCLUDE) : [];
   try {
-    const card = await startFeed(userId, sessionId, validExcludeIds);
-    return { ok: true, ...card };
+    return { ok: true, card: await startFeed(userId, sessionId, exclude) };
   } catch (error) {
     console.error("beginFeed failed", error);
     return { ok: false, error: "Could not start the feed" };
   }
 }
 
-type LinkAccountResult =
-  | { ok: true; userId: string }
-  | { ok: false; error: string };
+/** Record how the finished card ended and get the next card. */
+export async function submitInteraction(
+  input: InteractionInput,
+): Promise<Result<{ card: FeedCard }>> {
+  const valid =
+    !!input &&
+    isUuid(input.userId) &&
+    isUuid(input.sessionId) &&
+    isUuid(input.questionId) &&
+    (input.impressionId === null || (typeof input.impressionId === "string" && /^\d{1,18}$/.test(input.impressionId))) &&
+    (input.outcome === null || OUTCOMES.includes(input.outcome)) &&
+    Number.isInteger(input.attempts) &&
+    input.attempts >= 0 &&
+    input.attempts <= 50 &&
+    typeof input.liked === "boolean" &&
+    typeof input.responseTimeMs === "number" &&
+    Number.isFinite(input.responseTimeMs) &&
+    input.responseTimeMs >= 0;
+  if (!valid) return { ok: false, error: "Invalid interaction" };
 
-/**
- * Link the current anonymous id to a signed-in Supabase account and return the
- * canonical user id the client should use going forward. Verifies the access
- * token server-side before touching any data.
- */
-export async function linkAccount(
-  anonId: string,
-  accessToken: string,
-): Promise<LinkAccountResult> {
-  if (!UUID.test(anonId)) return { ok: false, error: "Invalid id" };
-  if (typeof accessToken !== "string" || accessToken.length < 10) {
-    return { ok: false, error: "Missing access token" };
-  }
+  const excludeIds = Array.isArray(input.excludeIds)
+    ? input.excludeIds.filter(isUuid).slice(0, MAX_EXCLUDE)
+    : [];
   try {
-    const authed = await verifyAccessToken(accessToken);
-    if (!authed) return { ok: false, error: "Not authenticated" };
-    const userId = await linkAnonymousToAccount(anonId, authed.id, authed.email);
-    return { ok: true, userId };
+    return { ok: true, card: await recordAndNext({ ...input, excludeIds }) };
   } catch (error) {
-    console.error("linkAccount failed", error);
-    return { ok: false, error: "Could not link account" };
+    console.error("submitInteraction failed", error);
+    return { ok: false, error: "Could not save your answer" };
   }
 }
 
-type ReportQuestionInput = {
-  questionId: string;
-  userId: string | null;
-  sessionId: string | null;
-  reason: string;
-  detail?: string | null;
-};
+// --- topics, name, interests, profile -----------------------------------------
 
-type ReportQuestionResult = { ok: true } | { ok: false; error: string };
-
-const MAX_DETAIL = 500;
-
-/**
- * Flag a question the viewer thinks is broken (gives away its answer, wrong
- * key, offensive, …). The report is a triage signal for a human — it does not
- * remove the question from the feed on its own.
- */
-export async function reportQuestion(
-  input: ReportQuestionInput,
-): Promise<ReportQuestionResult> {
-  if (!UUID.test(input.questionId)) {
-    return { ok: false, error: "Invalid question" };
-  }
-  const reason: ReportReason = isReportReason(input.reason)
-    ? input.reason
-    : "other";
-  const userId =
-    input.userId && UUID.test(input.userId) ? input.userId : null;
-  const sessionId =
-    input.sessionId && UUID.test(input.sessionId) ? input.sessionId : null;
-  const detail =
-    typeof input.detail === "string" && input.detail.trim().length > 0
-      ? input.detail.trim().slice(0, MAX_DETAIL)
-      : null;
-
-  try {
-    await insertQuestionReport({
-      questionId: input.questionId,
-      userId,
-      sessionId,
-      reason,
-      detail,
-    });
-    return { ok: true };
-  } catch (error) {
-    console.error("reportQuestion failed", error);
-    return { ok: false, error: "Could not submit report" };
-  }
-}
-
-// --- Interests onboarding + profile ----------------------------------------
-
-const TOPIC_ID = /^[a-z0-9-]{1,40}$/;
-
-/** The preset broad interests for the onboarding picker (display fields only). */
+/** The broad interests for the onboarding picker (display fields only). [] on error. */
 export async function getTopics(): Promise<PublicTopic[]> {
   try {
     return await listTopics();
@@ -163,123 +98,158 @@ export async function getTopics(): Promise<PublicTopic[]> {
   }
 }
 
-type SaveInterestsResult =
-  | { ok: true; inserted: number }
-  | { ok: false; error: string };
+/** Save the display name: trimmed, spaces collapsed, control chars stripped, 1–24 chars. */
+export async function saveName(userId: string, name: string): Promise<Result<{ name: string }>> {
+  if (!isUuid(userId)) return { ok: false, error: "Invalid id" };
+  if (typeof name !== "string") return { ok: false, error: "Invalid name" };
+  const clean = name
+    .replace(/[\u0000-\u001f\u007f-\u009f]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (clean.length < 1 || clean.length > 24) {
+    return { ok: false, error: "Names are 1 to 24 characters" };
+  }
+  try {
+    return { ok: true, name: await setName(userId, clean) };
+  } catch (error) {
+    console.error("saveName failed", error);
+    return { ok: false, error: "Could not save your name" };
+  }
+}
 
 /** Seed the user's starting interests from the topics they picked. */
 export async function saveInterests(
   userId: string,
   topicIds: string[],
-): Promise<SaveInterestsResult> {
-  if (!UUID.test(userId)) return { ok: false, error: "Invalid id" };
+): Promise<Result<{ inserted: number }>> {
+  if (!isUuid(userId)) return { ok: false, error: "Invalid id" };
   if (!Array.isArray(topicIds)) return { ok: false, error: "Invalid selection" };
-  const ids = Array.from(new Set(topicIds.filter((id) => TOPIC_ID.test(id))));
+  const ids = Array.from(new Set(topicIds.filter((id) => typeof id === "string" && TOPIC_ID.test(id))));
   if (ids.length === 0) return { ok: false, error: "Pick at least one interest" };
   try {
-    const inserted = await setStartingInterests(userId, ids);
-    return { ok: true, inserted };
+    return { ok: true, inserted: await setStartingInterests(userId, ids) };
   } catch (error) {
     console.error("saveInterests failed", error);
     return { ok: false, error: "Could not save your interests" };
   }
 }
 
-export type ProfileData = {
-  favoriteTopics: { label: string; strength: number }[];
-  strongestAreas: { label: string; score: number }[];
-  lifetime: {
-    seen: number;
-    answered: number;
-    correct: number;
-    accuracy: number;
-    liked: number;
-  };
-};
-
-type GetProfileResult =
-  | ({ ok: true } & ProfileData)
-  | { ok: false; error: string };
-
-/**
- * Everything the profile page shows about the user: favorite topics (from
- * interest strength), strongest areas (from Bayesian ability), and lifetime
- * stats. Returns only plain display rows — no centroids/embeddings/ability.
- */
-export async function getProfile(userId: string): Promise<GetProfileResult> {
-  if (!UUID.test(userId)) return { ok: false, error: "Invalid id" };
+/** Everything the profile screen shows (display rows only). */
+export async function getProfile(userId: string): Promise<Result<{ profile: ProfileData }>> {
+  if (!isUuid(userId)) return { ok: false, error: "Invalid id" };
   try {
-    const [favoriteTopics, strongestAreas, lifetime] = await Promise.all([
-      getFavoriteTopics(userId),
-      getStrongestAreas(userId),
-      getLifetimeStats(userId),
-    ]);
-    return { ok: true, favoriteTopics, strongestAreas, lifetime };
+    return { ok: true, profile: await loadProfile(userId) };
   } catch (error) {
     console.error("getProfile failed", error);
     return { ok: false, error: "Could not load your profile" };
   }
 }
 
-// --- User settings (exploration / difficulty / blur) -----------------------
+// --- settings ---------------------------------------------------------------------
 
-type GetSettingsResult =
-  | ({ ok: true } & UserSettings)
-  | { ok: false; error: string };
-
-/** Read the user's settings (exploration level, difficulty target, answer blur). */
-export async function getSettings(userId: string): Promise<GetSettingsResult> {
-  if (!UUID.test(userId)) return { ok: false, error: "Invalid id" };
+/** Read the user's feed settings (exploration level, difficulty target). */
+export async function getSettings(userId: string): Promise<Result<{ settings: UserSettings }>> {
+  if (!isUuid(userId)) return { ok: false, error: "Invalid id" };
   try {
-    const settings = await getUserSettings(userId);
-    return { ok: true, ...settings };
+    return { ok: true, settings: await getUserSettings(userId) };
   } catch (error) {
     console.error("getSettings failed", error);
     return { ok: false, error: "Could not load your settings" };
   }
 }
 
-type SaveSettingsResult =
-  | ({ ok: true } & UserSettings)
-  | { ok: false; error: string };
-
-/**
- * Persist the user's settings. Numbers are validated here and re-clamped in the
- * DB layer, so a malformed slider value can never reach the recommender.
- */
+/** Persist settings. Validated here, re-clamped in the DB layer. */
 export async function saveSettings(
   userId: string,
-  settings: Partial<UserSettings>,
-): Promise<SaveSettingsResult> {
-  if (!UUID.test(userId)) return { ok: false, error: "Invalid id" };
-  const exploreLevel = Number(settings.exploreLevel);
-  const targetP = Number(settings.targetP);
+  settings: UserSettings,
+): Promise<Result<{ settings: UserSettings }>> {
+  if (!isUuid(userId)) return { ok: false, error: "Invalid id" };
+  const exploreLevel = Number(settings?.exploreLevel);
+  const targetP = Number(settings?.targetP);
   if (!Number.isFinite(exploreLevel) || !Number.isFinite(targetP)) {
     return { ok: false, error: "Invalid settings" };
   }
   try {
-    const saved = await setUserSettings(userId, {
-      exploreLevel,
-      targetP,
-      blurAnswers: Boolean(settings.blurAnswers),
-    });
-    return { ok: true, ...saved };
+    return { ok: true, settings: await setUserSettings(userId, { exploreLevel, targetP }) };
   } catch (error) {
     console.error("saveSettings failed", error);
     return { ok: false, error: "Could not save your settings" };
   }
 }
 
-export async function submitInteraction(
-  input: FeedInteractionInput,
-): Promise<SubmitInteractionResult> {
-  if (!isValid(input)) return { ok: false, error: "Invalid interaction" };
+// --- accounts ---------------------------------------------------------------------
+
+/**
+ * Link the current anonymous id to a signed-in Supabase account and return the
+ * canonical user id (and name) the client should use going forward. The access
+ * token is verified server-side before any data is touched.
+ */
+export async function linkAccount(
+  anonId: string,
+  accessToken: string,
+): Promise<Result<{ userId: string; name: string | null }>> {
+  if (!isUuid(anonId)) return { ok: false, error: "Invalid id" };
+  if (typeof accessToken !== "string" || accessToken.length < 10) {
+    return { ok: false, error: "Missing access token" };
+  }
+  try {
+    const authed = await verifyAccessToken(accessToken);
+    if (!authed) return { ok: false, error: "Not authenticated" };
+    const linked = await linkAnonymousToAccount(anonId, authed.id, authed.email);
+    return { ok: true, userId: linked.userId, name: linked.name };
+  } catch (error) {
+    console.error("linkAccount failed", error);
+    return { ok: false, error: "Could not link your account" };
+  }
+}
+
+// --- reports ----------------------------------------------------------------------
+
+/**
+ * Flag a card the player thinks is broken (a fair answer was rejected, a wrong
+ * key, unclear, offensive). A triage signal for a human; it does not remove the
+ * card from the feed.
+ */
+export async function reportQuestion(input: {
+  questionId: string;
+  userId: string | null;
+  sessionId: string | null;
+  reason: ReportReason;
+  detail?: string | null;
+  guesses?: string[];
+}): Promise<Result<{}>> {
+  if (!input || !isUuid(input.questionId)) return { ok: false, error: "Invalid question" };
+  if (!REASONS.includes(input.reason)) return { ok: false, error: "Invalid reason" };
+  const userId = isUuid(input.userId) ? input.userId : null;
+  const sessionId = isUuid(input.sessionId) ? input.sessionId : null;
+
+  let detail: string | null = null;
+  if (typeof input.detail === "string" && input.detail.trim()) {
+    if (input.detail.length > MAX_DETAIL) return { ok: false, error: "That note is too long" };
+    detail = input.detail.trim();
+  }
+
+  const rawGuesses = input.guesses ?? [];
+  if (
+    !Array.isArray(rawGuesses) ||
+    rawGuesses.length > MAX_GUESSES ||
+    rawGuesses.some((g) => typeof g !== "string" || g.length > MAX_GUESS_LEN)
+  ) {
+    return { ok: false, error: "Invalid guesses" };
+  }
 
   try {
-    const result = await recordInteractionAndSelectNext(input);
-    return { ok: true, ...result };
+    await insertQuestionReport({
+      questionId: input.questionId,
+      userId,
+      sessionId,
+      reason: input.reason,
+      detail,
+      guesses: rawGuesses,
+    });
+    return { ok: true };
   } catch (error) {
-    console.error("submitInteraction failed", error);
-    return { ok: false, error: "Could not save interaction" };
+    console.error("reportQuestion failed", error);
+    return { ok: false, error: "Could not submit your report" };
   }
 }
