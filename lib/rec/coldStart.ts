@@ -1,6 +1,6 @@
 import { TARGET_P } from "./difficulty";
 
-/** Keep the constants and formulas mirrored in rec_starter_band() in migration 0007. */
+/** Keep the constants and formulas mirrored in rec_starter_band() in migration 0008. */
 export const COLD_START_TARGET_P = 0.85;
 export const COLD_START_ANSWERED_CARDS = 25;
 export const STARTER_RECENT_ANSWERS = 4;
@@ -24,11 +24,16 @@ export function starterDifficultyBand(answeredCards: number, recentCorrect: numb
   const netWins = Math.min(3, Math.max(0, correct - (windowSize - correct)));
   const pace = Math.max(0.5, Math.min(1.4, (1 - targetP) / (1 - TARGET_P)));
   const boost = netWins * pace;
-  const progress = Math.min(COLD_START_ANSWERED_CARDS, answered + 5 * boost);
+  const progress = Math.min(COLD_START_ANSWERED_CARDS, answered + 3 * boost);
+  // After a full window of answers, recent misses briefly narrow the pool,
+  // even for a returning player. Three wins reopen the ordinary range.
+  const recoveryCeiling = windowSize === STARTER_RECENT_ANSWERS && correct < 3
+    ? Math.min(1, 1 - 0.16 * (3 - correct) + TARGET_P - targetP)
+    : 1;
   const fade = Math.min(1, (COLD_START_ANSWERED_CARDS - answered) / 12);
   return {
-    minimum: Math.min(0.72, 0.2 * boost) * fade,
-    maximum: 0.25 + 0.75 * progress / COLD_START_ANSWERED_CARDS,
+    minimum: Math.min(0.48, 0.12 * boost) * fade,
+    maximum: Math.min(recoveryCeiling, 0.25 + 0.75 * progress / COLD_START_ANSWERED_CARDS),
     targetP: effectiveTargetP(targetP, progress),
   };
 }

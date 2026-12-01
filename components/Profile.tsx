@@ -14,6 +14,7 @@ import InterestPicker from "./InterestPicker";
 // from the DB via getProfile — the feed itself never shows stats.
 
 type Props = {
+  entry: "main" | "signin";
   name: string | null;
   onClose: () => void;
   onNameChange: (name: string) => void;
@@ -37,11 +38,11 @@ function nearest(options: { value: number }[], v: number) {
   return options.reduce((best, o) => (Math.abs(o.value - v) < Math.abs(best.value - v) ? o : best)).value;
 }
 
-export default function Profile({ name, onClose, onNameChange, onAccountChange }: Props) {
+export default function Profile({ entry, name, onClose, onNameChange, onAccountChange }: Props) {
   const [profile, setProfile] = useState<ProfileData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [settings, setSettings] = useState<UserSettings | null>(null);
-  const [view, setView] = useState<View>("main");
+  const [view, setView] = useState<View>(entry === "signin" ? "auth" : "main");
   const [editingName, setEditingName] = useState(false);
   const [nameDraft, setNameDraft] = useState(name ?? "");
   const [topics, setTopics] = useState<PublicTopic[] | null>(null);
@@ -149,9 +150,9 @@ export default function Profile({ name, onClose, onNameChange, onAccountChange }
         {view === "auth" && (
           <div className="stack center">
             <h2>Save your progress</h2>
-            <p className="muted">Your feed will learn what you like and pick trivia just for you.</p>
+            <p className="muted">Sign in to keep your topics, difficulty, and progress with you on any device.</p>
             <AuthForm
-              initialMode="signup"
+              initialMode={entry === "signin" ? "signin" : "signup"}
               onSignedIn={({ name: n }) => {
                 if (n) onNameChange(n);
                 onAccountChange();
@@ -267,8 +268,7 @@ export default function Profile({ name, onClose, onNameChange, onAccountChange }
                 <>
                   <h3>Trivia picked for you</h3>
                   <p className="muted small">
-                    Guests get a general mix. Create a free account and your feed learns what you love — and your stats
-                    follow you to any device.
+                    Guests get a general topic mix. Sign in to personalize your feed and keep your topics and difficulty across devices.
                   </p>
                   <button className="btn primary wide" onClick={() => setView("auth")}>
                     Create account or sign in

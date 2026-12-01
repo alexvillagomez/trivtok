@@ -1392,5 +1392,182 @@
     "aliases": [],
     "fact": "Good drivers often clip the inside curb at the apex to carry more speed out of a corner, though they must balance the risk.",
     "difficulty": 0.69
+  },
+  {
+    "sourceKey": "55f4e7b5c7604f71b6b67ae8b11b349f",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "On the grille of a German car, four interlocking rings sit in a row.",
+    "question": "Which automaker uses that four-ring emblem?",
+    "answer": "Audi",
+    "aliases": [
+      "Audi AG"
+    ],
+    "fact": "The rings represent the four companies that joined forces to form Auto Union.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "9e5af588c4bd4c14b48730a8056c46d7",
+    "topic": "cars",
+    "subtopic": "cars in movies and TV",
+    "context": "On the streets of Gotham City",
+    "question": "What is the usual name for Batman's custom crime-fighting car?",
+    "answer": "Batmobile",
+    "aliases": [
+      "The Batmobile"
+    ],
+    "fact": "The car built for the 1960s Batman television series started life as the Lincoln Futura concept car.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "66925fc409d84cb4b12acc4a74e9302e",
+    "topic": "cars",
+    "subtopic": "famous models",
+    "context": "On a sunny day, a driver folds the car's roof away.",
+    "question": "What do you call a car designed to switch between an enclosed cabin and an open top?",
+    "answer": "Convertible",
+    "aliases": [
+      "Cabriolet",
+      "Drop-top",
+      "Drop top"
+    ],
+    "fact": "Some convertibles use folding metal panels, while others stretch fabric over a folding frame.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "e8ed38e79ee04bb9865403d0bdec5b6d",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "When rain starts falling, a driver turns on a pair of moving arms below the front window.",
+    "question": "What sweeps raindrops off the glass?",
+    "answer": "Windshield wipers",
+    "aliases": [
+      "Windscreen wipers",
+      "Wipers",
+      "Wiper blades",
+      "Windshield wiper"
+    ],
+    "fact": "Early automotive wipers could be operated by hand from inside the vehicle.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "6569b4835e9444459b54290803754c0b",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules",
+    "context": "When buying a used car, a shopper checks how far it has traveled.",
+    "question": "What dashboard instrument shows the total distance the car has covered?",
+    "answer": "Odometer",
+    "aliases": [
+      "Milometer",
+      "Mileometer"
+    ],
+    "fact": "A trip meter can be reset for a single journey while the main distance reading continues to accumulate.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "cecaf837530e4084a32be253cda34799",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules",
+    "context": "At a railroad crossing, a car is waiting with its engine running and no gear engaged.",
+    "question": "On an automatic selector marked P, R, N, and D, what does N stand for?",
+    "answer": "Neutral",
+    "aliases": [
+      "Neutral gear"
+    ],
+    "fact": "A car in neutral can still roll because the transmission does not lock the wheels.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "3e2263f8b6334e25b3d5af6b3db92381",
+    "topic": "cars",
+    "subtopic": "famous models",
+    "context": "A family vehicle has several rows of seats and sliding rear side doors.",
+    "question": "What common vehicle type includes the Toyota Sienna and Honda Odyssey?",
+    "answer": "Minivan",
+    "aliases": [
+      "Mini van",
+      "People carrier",
+      "MPV",
+      "Multi purpose vehicle"
+    ],
+    "fact": "Sliding doors can open wide in a parking space that leaves little room for a swinging door.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "4c4dd259cb2f4c9fbc892e796dc73bd3",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A car hits a bump, and the springs start to bounce.",
+    "question": "Which suspension parts damp the bouncing so the car settles down again?",
+    "answer": "Shock absorbers",
+    "aliases": [
+      "Shocks",
+      "Shock absorber",
+      "Dampers",
+      "Damper"
+    ],
+    "fact": "Many dampers turn motion into heat by pushing fluid through small valves.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "9a9c23ef812f4b34869545d1c00ba558",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules",
+    "context": "Before a car changes lanes, an amber light blinks on one side.",
+    "question": "What control does a driver use to tell other road users which way the car will turn?",
+    "answer": "Turn signal",
+    "aliases": [
+      "Indicator",
+      "Blinker",
+      "Direction indicator",
+      "Turn signals"
+    ],
+    "fact": "Many cars cancel the signal automatically as the steering wheel returns toward the center.",
+    "difficulty": 0.14
+  },
+  {
+    "sourceKey": "a22e7a233a7e46118c69a4fd2782418c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "During hard cornering, a racing engine still needs a steady oil supply.",
+    "question": "What lubrication system scavenges oil from the engine into a separate reservoir?",
+    "answer": "Dry sump",
+    "aliases": [
+      "Dry-sump lubrication",
+      "Dry sump system"
+    ],
+    "fact": "Porsche's 718 Cayman GT4 RS uses several suction stages to send oil back to its tank.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "eb5b7d0d49bf4514b431e812b13b7c17",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "The Mercedes-Benz W 196 R racing engine used cams to close its valves as well as to open them.",
+    "question": "What is the technical term for that positively driven valve action?",
+    "answer": "Desmodromic",
+    "aliases": [
+      "Desmodromic valve actuation",
+      "Desmodromic valve timing",
+      "Desmodromic valves"
+    ],
+    "fact": "The straight-eight powered Juan Manuel Fangio to victory on the car's 1954 Grand Prix debut in France.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "f303795bdfe8422ab0ffd79b79565890",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "During a slow, tight turn, the front tire on the inside follows a smaller circle than the outside tire.",
+    "question": "Which named steering geometry gives the inside front wheel a sharper turning angle to reduce tire scrub?",
+    "answer": "Ackermann geometry",
+    "aliases": [
+      "Ackermann",
+      "Ackerman",
+      "Ackermann steering",
+      "Ackermann steering geometry"
+    ],
+    "fact": "The ideal low-speed layout lets the wheel paths share a turning center on the rear axle's extended line.",
+    "difficulty": 0.88
   }
 ]

@@ -1,4 +1,4 @@
-/* TrivTrek — an endless biome-hopping adventure. The world and Trekker sit
+/* Rusty Trivia — an endless biome-hopping adventure. The world and Rusty sit
    behind everything; UI floats on soft "paper" cards so text is always legible
    whatever the sky is doing. Accent color follows the real season. */
 
@@ -740,7 +740,7 @@ button {
   display: inline-flex;
   align-items: center;
 }
-.trekker-logo {
+.rusty-logo {
   display: block;
   flex: 0 0 auto;
   object-fit: contain;
@@ -748,7 +748,7 @@ button {
 .topbar-brand {
   gap: 8px;
 }
-.topbar-brand .trekker-logo {
+.topbar-brand .rusty-logo {
   width: 34px;
   height: 34px;
   border-radius: 9px;
@@ -1597,7 +1597,7 @@ button {
   gap: 12px;
   margin: 0 0 2px;
 }
-.welcome-brand .trekker-logo {
+.welcome-brand .rusty-logo {
   width: 68px;
   height: 68px;
   border-radius: 17px;
@@ -1881,4 +1881,32 @@ button {
     top: var(--card-top);
     max-height: calc(100cqh - var(--card-top));
   }
+}
+
+/* A small enamel plaque keeps the account invitation with the dashboard. */
+.topbar-account { display: flex; align-items: center; gap: 9px; }
+.guest-signin {
+  display: grid;
+  justify-items: start;
+  align-content: center;
+  min-height: 40px;
+  padding: 3px 12px;
+  color: #70422f;
+  background: #fff5df;
+  border: 1px solid #bb896b;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px #51331b21;
+  line-height: 1.15;
+  cursor: pointer;
+}
+.guest-signin strong { font-size: 13px; }
+.guest-signin span { font-size: 11px; }
+.guest-signin:hover { background: #ffecd0; }
+.welcome-brand .wordmark { color: #9c492f; font-size: clamp(32px, 7vw, 48px); }
+@media (max-width: 420px) {
+  .topbar { padding-inline: 9px; }
+  .topbar-account, .topbar-brand { gap: 6px; }
+  .topbar-brand .wordmark { font-size: 19px; }
+  .topbar-brand .rusty-logo { width: 30px; height: 30px; }
+  .guest-signin { padding-inline: 8px; }
 }

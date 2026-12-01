@@ -73,8 +73,8 @@ async function main() {
       )?.[0];
       if (!coldStartFunction) throw new Error("rec_effective_target_p not found in migration 0004");
       await tx.unsafe(coldStartFunction);
-      const migration7 = await readFile("supabase/migrations/0007_responsive_starter_difficulty.sql", "utf8");
-      const band = migration7.match(/create or replace function rec_starter_band[\s\S]*?\$\$;/)?.[0];
+      const migration8 = await readFile("supabase/migrations/0008_gentler_difficulty.sql", "utf8");
+      const band = migration8.match(/create or replace function rec_starter_band[\s\S]*?\$\$;/)?.[0];
       if (!band) throw new Error("rec_starter_band missing");
       await tx.unsafe(band);
       await run(tx);
@@ -174,7 +174,8 @@ async function run(tx: any) {
     check(`starter target[${k}]`, band.targetP, row.effective_target);
     if (answeredCards >= 25) {
       check("full bank lower bound", 0, row.minimum);
-      check("full bank upper bound", 1, row.maximum);
+      if (recentCorrect >= 3) check("full bank after recovery", 1, row.maximum);
+      else check("difficulty eases after misses", Math.min(1, 1 - 0.16 * (3 - recentCorrect) + 0.7 - targetP), row.maximum);
       check("full bank chosen target", targetP, row.effective_target);
     }
     check(`effectiveTargetP[${k}]`, effectiveTargetP(targetP, answeredCards), row.et);

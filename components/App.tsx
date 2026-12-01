@@ -4,7 +4,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { getStoredHeat, getStoredName, isOnboarded, setOnboarded, setStoredHeat } from "@/lib/clientId";
 import { HEAT_START, SEASON_PALETTES, mix, nextHeat } from "@/lib/world";
 import Feed, { type ResultKind } from "./Feed";
-import { TrekkerLogo } from "./Brand";
+import { getSupabaseBrowser } from "@/lib/supabase/browser";
+import { RustyLogo } from "./Brand";
 import Onboarding from "./Onboarding";
 import Profile from "./Profile";
 import { useWorldClock } from "./useWorldClock";
@@ -24,7 +25,8 @@ export default function App() {
   const [streak, setStreak] = useState(0);
   const [progress, setProgress] = useState(0);
   const [pulse, setPulse] = useState<WorldPulse | null>(null);
-  const [profileOpen, setProfileOpen] = useState(false);
+  const [profileEntry, setProfileEntry] = useState<"main" | "signin" | null>(null);
+  const [signedIn, setSignedIn] = useState<boolean | null>(null);
   const [feedKey, setFeedKey] = useState(0);
   const pulseId = useRef(0);
 
@@ -36,6 +38,16 @@ export default function App() {
     if (params.has("heat") && Number.isFinite(heatParam)) setHeat(Math.min(1, Math.max(0, heatParam)));
     else if (stored !== null) setHeat(stored);
     setStage(isOnboarded() ? "feed" : "onboarding");
+  }, []);
+
+  useEffect(() => {
+    const auth = getSupabaseBrowser()?.auth;
+    if (!auth) {
+      setSignedIn(false);
+      return;
+    }
+    const { data } = auth.onAuthStateChange((_event, session) => setSignedIn(Boolean(session)));
+    return () => data.subscription.unsubscribe();
   }, []);
 
   const onResult = useCallback((kind: ResultKind) => {
@@ -60,7 +72,7 @@ export default function App() {
   }, []);
 
   const onMove = useCallback((d: 1 | -1) => setProgress((p) => p + d), []);
-  const closeProfile = useCallback(() => setProfileOpen(false), []);
+  const closeProfile = useCallback(() => setProfileEntry(null), []);
 
   const palette = SEASON_PALETTES[clock?.season ?? "autumn"];
   const style = {
@@ -94,16 +106,25 @@ export default function App() {
         <>
           <header className="topbar">
             <div className="brand topbar-brand">
-              <TrekkerLogo />
-              <span className="wordmark">TrivTrek</span>
+              <RustyLogo />
+              <span className="wordmark">Rusty Trivia</span>
             </div>
-            <button className="avatar" onClick={() => setProfileOpen(true)} aria-label="Open your profile">
-              {initial || <span className="avatar-dot" />}
-            </button>
+            <div className="topbar-account">
+              {signedIn === false && (
+                <button className="guest-signin" onClick={() => setProfileEntry("signin")} aria-label="Sign in to save your topics and difficulty across devices">
+                  <strong>Sign in to save</strong>
+                  <span>topics &amp; difficulty</span>
+                </button>
+              )}
+              <button className="avatar" onClick={() => setProfileEntry("main")} aria-label="Open your profile">
+                {initial || <span className="avatar-dot" />}
+              </button>
+            </div>
           </header>
-          <Feed key={feedKey} paused={profileOpen} onResult={onResult} onMove={onMove} />
-          {profileOpen && (
+          <Feed key={feedKey} paused={profileEntry !== null} onResult={onResult} onMove={onMove} />
+          {profileEntry !== null && (
             <Profile
+              entry={profileEntry}
               name={name}
               onClose={closeProfile}
               onNameChange={setName}

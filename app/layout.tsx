@@ -6,22 +6,21 @@ import "./globals.css";
 // looking heavy or "digital".
 const nunito = Nunito({ subsets: ["latin"], display: "swap", variable: "--font-sans" });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : process.env.VERCEL_URL
-      ? `https://${process.env.VERCEL_URL}`
-      : "http://localhost:3000");
+const productionUrl = "https://rustytrivia.vercel.app";
+const siteUrl = process.env.VERCEL_ENV === "production"
+  ? productionUrl
+  : process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "TrivTrek",
-  description: "An endless trivia adventure with the transforming Trekker.",
+  alternates: { canonical: productionUrl },
+  openGraph: { url: productionUrl },
+  title: "Rusty Trivia",
+  description: "A trivia road trip with Rusty, the little car with rust freckles and a taste for adventure.",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    title: "TrivTrek",
+    title: "Rusty Trivia",
     statusBarStyle: "default",
   },
 };

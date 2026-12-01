@@ -1303,5 +1303,174 @@
     "aliases": [],
     "fact": "Traditional brioche is so rich in butter and eggs that many bakers treat it more like a cake than a loaf.",
     "difficulty": 0.48
+  },
+  {
+    "sourceKey": "8709d1f062a8444cbcbdcad56addf871",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a bowl of hummus",
+    "question": "What beans do cooks blend with tahini, lemon juice, and garlic?",
+    "answer": "Chickpeas",
+    "aliases": [
+      "Chickpea",
+      "Garbanzo beans",
+      "Garbanzos",
+      "Garbanzo"
+    ],
+    "fact": "The liquid from cooked chickpeas can be whipped into a foam for egg-free meringues.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "d39ba44766004714b0b53f261dd69605",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In Genoa, cooks make a bright green pesto with garlic, pine nuts, and olive oil.",
+    "question": "What leafy herb gives traditional Genoese pesto its color?",
+    "answer": "Basil",
+    "aliases": [
+      "Sweet basil",
+      "Fresh basil"
+    ],
+    "fact": "The sauce's name comes from an Italian verb meaning to pound, a reference to working the ingredients with a pestle.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "87bf2065ae2e4c3185d51248473bb28c",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At a sugar shack in Quebec, workers boil sap into a sweet syrup.",
+    "question": "What kind of tree provides the sap?",
+    "answer": "Maple",
+    "aliases": [
+      "Sugar maple",
+      "Maple tree"
+    ],
+    "fact": "The collected sap is mostly water, so it takes many buckets to make a single bucket of syrup.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "badfd680670646e494050526812f8bdc",
+    "topic": "food",
+    "subtopic": "fruits and vegetables",
+    "context": "In a box of dried fruit",
+    "question": "What do grapes typically become when they're dried for snacking?",
+    "answer": "Raisins",
+    "aliases": [
+      "Raisin",
+      "Sultanas"
+    ],
+    "fact": "Golden raisins and many dark raisins can come from the same green grape variety.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "8c272c67856049a8a67466d279527059",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In Mexican cooking, the filling for a taco rides in a flat round wrapper.",
+    "question": "What is the soft wrapper made from corn or wheat flour called?",
+    "answer": "Tortilla",
+    "aliases": [
+      "Corn tortilla",
+      "Flour tortilla"
+    ],
+    "fact": "A tortilla puffs on a hot griddle when steam builds up between its layers.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "bfa0bf913ea1495098f2a04ad5b506ed",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "In a dairy, cream goes into a churn.",
+    "question": "What spread forms when the cream is churned until its fat clumps together?",
+    "answer": "Butter",
+    "aliases": [
+      "Dairy butter"
+    ],
+    "fact": "Traditional buttermilk is the liquid left behind after the butter separates.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "cca40ad863414cfcbb1cbeecafb89387",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "At a movie theater concession stand",
+    "question": "What snack expands into white fluffy pieces when moisture trapped inside its kernels turns to steam?",
+    "answer": "Popcorn",
+    "aliases": [
+      "Popped corn"
+    ],
+    "fact": "Each kernel needs an intact outer hull to build enough pressure for a good pop.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "e619984a8bb7444c89e810a91ae5dd0c",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At a campfire, chocolate and graham crackers go into a classic s'more.",
+    "question": "Which pillowy sweet is usually toasted for the filling?",
+    "answer": "Marshmallow",
+    "aliases": [
+      "Marshmallows",
+      "Toasted marshmallow"
+    ],
+    "fact": "The name s'more is a contraction of the request for some more.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "40531e7086054624a36787e0b9a3cfbe",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "A baker slides round flatbreads into a very hot oven, where they puff into hollow rounds.",
+    "question": "What pocket bread is commonly filled with falafel?",
+    "answer": "Pita",
+    "aliases": [
+      "Pitta",
+      "Pita bread",
+      "Pitta bread"
+    ],
+    "fact": "The pocket forms when steam pushes the top and bottom layers apart during baking.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "0088efc92c474adeb6ae43648c113d11",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "For some milk breads, a baker cooks a little flour and liquid together before mixing the main dough.",
+    "question": "What Chinese-named technique uses that cooked slurry to make the crumb stay soft?",
+    "answer": "Tangzhong",
+    "aliases": [
+      "Tang zhong",
+      "Water roux"
+    ],
+    "fact": "Cooking the starch helps it hold extra moisture after the loaf has baked.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "ff44957be828418f8ae817faf0986a46",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "During traditional French bread mixing, a baker briefly rests only flour and water before adding salt and yeast.",
+    "question": "What is the technical name for the initial rest?",
+    "answer": "Autolyse",
+    "aliases": [
+      "Autolysis",
+      "Autolyze"
+    ],
+    "fact": "The rest allows gluten to begin developing before the baker does any kneading.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "fb077c99080245dab1a75d3c5c9f56c9",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "In a Parmigiano Reggiano dairy, milk sets into a curd inside a bell-shaped copper vat.",
+    "question": "What calf-derived enzyme mixture traditionally makes the milk coagulate?",
+    "answer": "Rennet",
+    "aliases": [
+      "Calf rennet",
+      "Animal rennet"
+    ],
+    "fact": "A cheesemaker can divide the cooked curd from one vat to form two wheels.",
+    "difficulty": 0.74
   }
 ]

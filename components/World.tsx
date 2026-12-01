@@ -142,7 +142,7 @@ const WorldDefs = memo(function WorldDefs() {
   );
 });
 
-function Trekker() {
+function Rusty() {
   return (
     <g transform="translate(-123.5 -124)">
       <ellipse className="axle-shadow" cx="119" cy="124" rx="85" ry="4.5" fill="#374442" opacity=".27" />
@@ -187,38 +187,7 @@ function Trekker() {
         </g>
         <circle r="4" fill="#64787a" />
       </g>
-      <g className="car-shell">
-        <path
-          d="M40 66Q48 47 77 44L99 22Q106 15 121 16L155 20Q167 23 178 48L185 55Q209 60 214 77L214 92Q209 105 195 105H56Q35 104 32 90L33 75Z"
-          fill="#e97e52"
-          stroke="#784e46"
-          strokeWidth="3"
-        />
-        <path fill="#ffb379" d="M44 64Q54 50 77 48L88 47Q74 55 73 62Z" />
-        <path fill="#bd6046" d="M35 88Q77 92 106 89L211 85 210 95Q203 103 191 103H54Q39 103 35 92Z" />
-        <path fill="#f8d59c" d="M38 76q13 3 27 1h99l-4 5H64q-14 0 -28 -2Z" />
-        <path fill="#a6d7d5" stroke="#566e71" strokeWidth="2.7" d="m82 46 21 -21q6 -6 17 -5l32 4q8 1 16 21Z" />
-        <path fill="#d7f0dc" d="m91 43 20 -21 13 1 -14 20Zm44 0 12 -18 5 1 -11 17Z" />
-        <path d="M127 21v24" stroke="#58767a" strokeWidth="3" />
-        <path
-          d="m92 51 -5 28q0 7 8 7h33m-1 -35h9"
-          stroke="#a9614b"
-          strokeWidth="2"
-          fill="none"
-          strokeLinecap="round"
-        />
-        <path fill="#f5dcad" d="m112 57 9 10 -9 10 -9 -10Z" />
-        <path fill="#497c77" d="m105 68 6 -8 2 4 2 -1 4 5Z" />
-        <path fill="#5a666a" d="M86 14h79v5H86z" />
-        <path stroke="#566367" strokeWidth="3" d="M98 15v7m52 -7v7" />
-        <rect x="96" y="2" width="38" height="12" rx="3" fill="#a87550" stroke="#79624c" strokeWidth="2" />
-        <path d="M104 3v10m21 -10v10" stroke="#e3c18b" strokeWidth="3" />
-        <rect x="135" y="5" width="22" height="9" rx="3" fill="#6d978c" stroke="#516e65" strokeWidth="2" />
-        <ellipse cx="200" cy="68" rx="6" ry="7.5" fill="#ffedaa" />
-        <path d="M210 88h7" stroke="#677879" strokeWidth="5" strokeLinecap="round" />
-        <circle cx="157" cy="35" r="2.7" fill="#324f56" />
-        <path d="M176 79q7 6 14 0" fill="none" stroke="#834e42" strokeWidth="2.4" strokeLinecap="round" />
-      </g>
+      <image className="car-shell" href="/rusty-body.svg" x="26" y="0" width="196" height="108" />
       <g className="tires">
         {[73, 174].map((x) => (
           <g key={x} transform={`translate(${x} 102)`}>
@@ -390,7 +359,7 @@ export default function World({ season, phase, now, heat, progress, streak, puls
         </g>
         <g data-rig="">
           <g key={pulse?.id ?? 0} className={`rig-reaction ${pulse?.kind ?? ""}`}>
-            <Trekker />
+            <Rusty />
             {pulse?.kind === "correct" && (
               <g className="trail-sparks">
                 {Array.from({ length: 12 }, (_, i) => (

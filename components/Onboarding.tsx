@@ -5,7 +5,7 @@ import { getProfile, getTopics, saveInterests, saveName } from "@/app/actions";
 import { getStoredName, getUserId, setStoredName } from "@/lib/clientId";
 import type { PublicTopic } from "@/lib/types";
 import AuthForm from "./AuthForm";
-import { TrekkerLogo } from "./Brand";
+import { RustyLogo } from "./Brand";
 import InterestPicker from "./InterestPicker";
 import { HeartIcon } from "./icons";
 
@@ -90,11 +90,11 @@ export default function Onboarding({ onStep, onDone }: Props) {
         {step === "welcome" && (
           <>
             <h1 className="brand welcome-brand">
-              <TrekkerLogo />
-              <span className="wordmark big">TrivTrek</span>
+              <RustyLogo />
+              <span className="wordmark big">Rusty Trivia</span>
             </h1>
-            <p className="lede">Every question takes you farther.</p>
-            <p className="muted">Type an answer, learn something cool, and watch the Trekker transform for the road ahead.</p>
+            <p className="lede">Meet your ride, Rusty.</p>
+            <p className="muted">Those freckles are rust. Hop in and answer trivia as Rusty drives, dives, and flies from one world to the next.</p>
             <div className="stack">
               <button className="btn primary wide" onClick={() => go("name")}>
                 Get started
@@ -165,7 +165,7 @@ export default function Onboarding({ onStep, onDone }: Props) {
           <>
             <h2>Save your progress?</h2>
             <p className="muted">
-              With an account, TrivTrek learns what you like and picks trivia just for you — on any device.
+              Sign in to save your favorite topics and difficulty across devices. Rusty will pick up where you left off.
             </p>
             {authMode ? (
               <AuthForm initialMode={authMode} onSignedIn={signedIn} />

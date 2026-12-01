@@ -1319,5 +1319,161 @@
     ],
     "fact": "The Walking Dead comic was created by Robert Kirkman and Tony Moore in 2003, and it later became a huge TV hit.",
     "difficulty": 0.32
+  },
+  {
+    "sourceKey": "b0820f516c5ddb71be5b588e55e8464f",
+    "topic": "comics",
+    "subtopic": "newspaper comic strips",
+    "context": "In Charles Schulz's Peanuts",
+    "question": "What is the name of Charlie Brown's pet beagle?",
+    "answer": "Snoopy",
+    "aliases": [
+      "Snoopy the dog"
+    ],
+    "fact": "The beagle often imagines his doghouse as an airplane from the First World War.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "8a82495e4c221807f56f43ec7baedd47",
+    "topic": "comics",
+    "subtopic": "newspaper comic strips",
+    "context": "In Peanuts",
+    "question": "What is the name of the little yellow bird who keeps Snoopy company?",
+    "answer": "Woodstock",
+    "aliases": [],
+    "fact": "The bird talks in little marks that Snoopy can understand.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "807c86c18b3a32fe879d74363be31b7e",
+    "topic": "comics",
+    "subtopic": "newspaper comic strips",
+    "context": "In Jim Davis's Garfield strips",
+    "question": "Which layered Italian pasta dish is Garfield's favorite meal?",
+    "answer": "Lasagna",
+    "aliases": [
+      "Lasagne"
+    ],
+    "fact": "Jon Arbuckle shares his home with Garfield and a dog named Odie.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "645f4ee605c88bd0b234c7dfcc520262",
+    "topic": "comics",
+    "subtopic": "superhero powers and gadgets",
+    "context": "In the Batman comics",
+    "question": "What is the name of Batman's custom-built car?",
+    "answer": "Batmobile",
+    "aliases": [
+      "The Batmobile"
+    ],
+    "fact": "The car can be parked out of sight in the cave beneath Wayne Manor.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "eb19c322c01e1573bf4389ca8dff73c5",
+    "topic": "comics",
+    "subtopic": "DC heroes",
+    "context": "In DC's original Dynamic Duo",
+    "question": "Under what superhero name does young Dick Grayson fight crime alongside Batman?",
+    "answer": "Robin",
+    "aliases": [
+      "Robin the Boy Wonder",
+      "The Boy Wonder"
+    ],
+    "fact": "Dick grew up performing on the trapeze in his family's circus act.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "9e3edaa7c3b1b03abdb4079be791130b",
+    "topic": "comics",
+    "subtopic": "DC heroes",
+    "context": "At the Daily Planet in Metropolis",
+    "question": "Which star reporter is Clark Kent's colleague and longtime love interest?",
+    "answer": "Lois Lane",
+    "aliases": [
+      "Lois"
+    ],
+    "fact": "She appeared alongside Superman in the very first issue of Action Comics.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "e162521d840a8f7f90fe517974ac4795",
+    "topic": "comics",
+    "subtopic": "villains",
+    "context": "In DC's Gotham City",
+    "question": "Which feline-themed jewel thief goes by the civilian name Selina Kyle?",
+    "answer": "Catwoman",
+    "aliases": [
+      "Cat Woman"
+    ],
+    "fact": "In her earliest appearance, the thief boards a yacht in disguise to steal a necklace.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "b4685a7f00377b827459b2e11feaf2dd",
+    "topic": "comics",
+    "subtopic": "villains",
+    "context": "In Marvel's stories set in Asgard",
+    "question": "Which trickster is Thor's adopted brother?",
+    "answer": "Loki",
+    "aliases": [
+      "Loki Laufeyson",
+      "Loki of Asgard"
+    ],
+    "fact": "One of Loki's schemes accidentally brings together the heroes who become the Avengers.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "c6f1557c3fa39a946d43e3f11f5f6408",
+    "topic": "comics",
+    "subtopic": "superhero powers and gadgets",
+    "context": "On Superman's classic red-and-blue costume",
+    "question": "Which letter does his chest emblem resemble?",
+    "answer": "S",
+    "aliases": [
+      "Letter S",
+      "An S"
+    ],
+    "fact": "The emblem was already on his chest when he appeared on the first Action Comics cover.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "8eabd3308ee69bf5f0aa10382925e30c",
+    "topic": "comics",
+    "subtopic": "graphic novels",
+    "context": "Tintin's white fox terrier is called Snowy in the English editions.",
+    "question": "What is the dog's name in Hergé's original French?",
+    "answer": "Milou",
+    "aliases": [],
+    "fact": "The little dog accompanies Tintin from his very first adventure.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "fd4b878da4ff7e146e049ceba5b82e5f",
+    "topic": "comics",
+    "subtopic": "graphic novels",
+    "context": "Osamu Tezuka set Princess Knight in Silverland, where only a prince may inherit the throne.",
+    "question": "What is the jewel-inspired name of the princess raised as a prince?",
+    "answer": "Sapphire",
+    "aliases": [
+      "Princess Sapphire",
+      "Saphir"
+    ],
+    "fact": "An angel named Tink follows the princess after causing a mix-up before her birth.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "96e67c46e1183d9b580b3c8843beecdb",
+    "topic": "comics",
+    "subtopic": "newspaper comic strips",
+    "context": "Little Nemo's newspaper adventures often end with the boy tumbling out of bed.",
+    "question": "Which cartoonist drew Little Nemo in Slumberland?",
+    "answer": "Winsor McCay",
+    "aliases": [
+      "McCay"
+    ],
+    "fact": "The Sunday strip first appeared in the New York Herald in 1905.",
+    "difficulty": 0.86
   }
 ]

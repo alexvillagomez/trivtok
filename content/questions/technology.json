@@ -1405,5 +1405,178 @@
     ],
     "fact": "The Linux kernel, which runs on most of the world's servers and inside Android phones, is a famous example of this kind of software.",
     "difficulty": 0.71
+  },
+  {
+    "sourceKey": "discovery-technology-screen-capture",
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "context": "A friend wants to see an error message exactly as it appears on your phone.",
+    "question": "What still image can you capture directly from the screen?",
+    "answer": "Screenshot",
+    "aliases": [
+      "Screen shot",
+      "Screen capture",
+      "Screen grab",
+      "Screengrab"
+    ],
+    "fact": "A screen recording captures a sequence of frames, while a single capture can preserve one fleeting message.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "discovery-technology-browser-app",
+    "topic": "technology",
+    "subtopic": "the internet",
+    "context": "You can open the same website in Firefox, Safari or Chrome.",
+    "question": "What type of application are all three?",
+    "answer": "Web browser",
+    "aliases": [
+      "Browser",
+      "Internet browser"
+    ],
+    "fact": "A browser interprets a page's code so that the same document can be displayed on different screen sizes.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "discovery-technology-wireless-earbuds",
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "context": "Wireless earbuds can pair directly with a phone a few feet away.",
+    "question": "What short-range radio technology do ordinary wireless earbuds use for that connection?",
+    "answer": "Bluetooth",
+    "aliases": [
+      "Bluetooth audio"
+    ],
+    "fact": "The technology's name honors a medieval Scandinavian king, and its logo combines runes for his initials.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "discovery-technology-paper-peripheral",
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "context": "An office worker needs a paper copy of a digital boarding pass.",
+    "question": "What device puts the text and image onto a sheet of paper?",
+    "answer": "Printer",
+    "aliases": [
+      "Computer printer",
+      "Inkjet printer",
+      "Laser printer"
+    ],
+    "fact": "Inkjet models deposit droplets of ink, while laser models use toner that is fused to the page.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "discovery-technology-silent-microphone",
+    "topic": "technology",
+    "subtopic": "social media",
+    "context": "On a group video call, you want to listen while keeping your background noise out of the conversation.",
+    "question": "Which microphone control should you switch on?",
+    "answer": "Mute",
+    "aliases": [
+      "Mute button",
+      "Microphone mute",
+      "Muting"
+    ],
+    "fact": "A crossed-out microphone icon commonly shows that the call is no longer transmitting your audio.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "discovery-technology-satellite-location",
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "context": "Your phone can use timing signals from US-operated satellites to estimate its position.",
+    "question": "What three-letter navigation system sends those signals?",
+    "answer": "GPS",
+    "aliases": [
+      "Global Positioning System"
+    ],
+    "fact": "A receiver normally uses measurements from at least four satellites to solve for its three-dimensional position and its clock error.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "discovery-technology-square-code",
+    "topic": "technology",
+    "subtopic": "tech slang and acronyms",
+    "context": "A restaurant menu opens when your camera scans a square pattern with large markers in three corners.",
+    "question": "What two-letter abbreviation comes before code in the name of that pattern?",
+    "answer": "QR",
+    "aliases": [
+      "QR code",
+      "Quick response"
+    ],
+    "fact": "The pattern can still be read after some damage because it includes information for correcting errors.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "discovery-technology-private-listening",
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "context": "At a listening station, two padded earcups are joined by a band.",
+    "question": "What wearable audio device lets you hear a recording without filling the room with sound?",
+    "answer": "Headphones",
+    "aliases": [
+      "Over-ear headphones",
+      "Headset",
+      "Earphones"
+    ],
+    "fact": "Stereo recordings can send a slightly different signal to each ear to suggest a position in space.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "discovery-technology-flight-setting",
+    "topic": "technology",
+    "subtopic": "smartphones and gadgets",
+    "context": "Before takeoff, a passenger opens the phone settings and taps a small plane icon.",
+    "question": "Which mode switches off the phone's cellular radio?",
+    "answer": "Airplane mode",
+    "aliases": [
+      "Flight mode",
+      "Aeroplane mode",
+      "Airplane"
+    ],
+    "fact": "Many phones allow Wi-Fi or Bluetooth to be turned back on separately while the flight setting stays active.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "discovery-technology-replicated-log",
+    "topic": "technology",
+    "subtopic": "distributed systems",
+    "context": "Diego Ongaro and John Ousterhout wanted a consensus algorithm that students could understand more readily than Paxos.",
+    "question": "Which algorithm organizes a replicated log around an elected leader and numbered terms?",
+    "answer": "Raft",
+    "aliases": [
+      "Raft consensus",
+      "Raft consensus algorithm"
+    ],
+    "fact": "Randomized election timeouts help the servers avoid repeatedly starting competing elections at the same moment.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "discovery-technology-compression-tree",
+    "topic": "technology",
+    "subtopic": "algorithms and data structures",
+    "context": "In lossless compression, a binary code tree can give common symbols short codewords and rare ones longer ones.",
+    "question": "Which coding method builds that tree by repeatedly merging the two least frequent nodes?",
+    "answer": "Huffman coding",
+    "aliases": [
+      "Huffman",
+      "Huffman code",
+      "Huffman encoding"
+    ],
+    "fact": "No codeword in the finished tree is a prefix of another, so the decoder can identify successive symbols without separators.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "discovery-technology-probable-membership",
+    "topic": "technology",
+    "subtopic": "algorithms and data structures",
+    "context": "A database can cheaply rule out absent keys before doing a more expensive lookup.",
+    "question": "Which probabilistic data structure uses several hashes into a bit array and can report false positives?",
+    "answer": "Bloom filter",
+    "aliases": [
+      "Bloom",
+      "Bloom filters"
+    ],
+    "fact": "With ordinary insertions and no deletions, a negative result is definitive even though a positive result can be wrong.",
+    "difficulty": 0.88
   }
 ]

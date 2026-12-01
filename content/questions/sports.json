@@ -2741,5 +2741,165 @@
     ],
     "fact": "After falling midway through the 1972 Olympic 10,000 meters, he recovered to win in world-record time.",
     "difficulty": 0.9
+  },
+  {
+    "sourceKey": "a6880d3a743b42ebba4d13bb8423c46f",
+    "topic": "sports",
+    "subtopic": "soccer / world football",
+    "context": "A soccer ball has crossed the touchline, and a player stands on the sideline holding it above their head.",
+    "question": "What two-handed restart puts the ball back into play?",
+    "answer": "Throw-in",
+    "aliases": [
+      "Throw in",
+      "Throwin"
+    ],
+    "fact": "A player cannot score a goal directly from a throw-in.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "68af5ad27e6546afbb639cd085ddc6a2",
+    "topic": "sports",
+    "subtopic": "basketball and the NBA",
+    "context": "A basketball shot hits the rim and misses.",
+    "question": "What statistic does a player earn by recovering the missed shot?",
+    "answer": "Rebound",
+    "aliases": [
+      "A rebound",
+      "Board"
+    ],
+    "fact": "Recovering a teammate's missed shot counts as an offensive rebound and gives the team another chance to score.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "183879ed7d28498db066269aae72ab12",
+    "topic": "sports",
+    "subtopic": "tennis",
+    "context": "The score reaches 40–40 in a traditional game of tennis.",
+    "question": "What one-word score does the umpire announce?",
+    "answer": "Deuce",
+    "aliases": [],
+    "fact": "After deuce, a player must win two points in a row to win a traditional advantage game.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "746dc8750a9942459fe98c2fa4f23e1f",
+    "topic": "sports",
+    "subtopic": "baseball",
+    "context": "At a baseball game, the batter steps up to home plate.",
+    "question": "Which defensive player crouches behind the batter wearing a mask and a large mitt?",
+    "answer": "Catcher",
+    "aliases": [
+      "The catcher"
+    ],
+    "fact": "A catcher's mitt has extra padding and a pocket shaped to receive fast pitches.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "19cf6295ae0a4163ba8c6c36a45ea7a8",
+    "topic": "sports",
+    "subtopic": "baseball",
+    "context": "Between turns at bat, baseball players watch their teammates from a sheltered bench area.",
+    "question": "What is the usual name for that team area beside the field?",
+    "answer": "Dugout",
+    "aliases": [
+      "Dug-out",
+      "Team dugout"
+    ],
+    "fact": "Many dugouts sit below field level so spectators seated behind them can see over the roof.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "dfbe685ee76346488c1a42603c00bbde",
+    "topic": "sports",
+    "subtopic": "the Olympics",
+    "context": "In a track relay, a runner reaches back while a teammate catches up.",
+    "question": "What small object must the runners pass inside the exchange zone?",
+    "answer": "Baton",
+    "aliases": [
+      "Relay baton"
+    ],
+    "fact": "A relay team can be disqualified for completing a handoff outside the marked zone.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "bb2c99d0ee8941cd98f717b68ad75b5f",
+    "topic": "sports",
+    "subtopic": "the Olympics",
+    "context": "At the Summer Games, athletes perform routines on the balance beam, uneven bars, and vault.",
+    "question": "What sport includes all three events?",
+    "answer": "Gymnastics",
+    "aliases": [
+      "Artistic gymnastics",
+      "Women's artistic gymnastics"
+    ],
+    "fact": "The balance beam is only ten centimeters wide, about the width of a hand.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "0a7185aa801346b39aac2d547aa0bcf7",
+    "topic": "sports",
+    "subtopic": "the Olympics",
+    "context": "In a swimming race, competitors start in the water facing the wall and looking up at the sky after the push-off.",
+    "question": "Which stroke do they swim while facing upward?",
+    "answer": "Backstroke",
+    "aliases": [
+      "Back crawl"
+    ],
+    "fact": "Flags suspended above the pool help swimmers judge when the wall is approaching behind their heads.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "8837015c4fcc4c0d9e9ebfe2f70ebe13",
+    "topic": "sports",
+    "subtopic": "golf",
+    "context": "On a golf course, a helper walks alongside a player carrying the bag.",
+    "question": "What is the traditional name for the person who carries clubs and advises on shots?",
+    "answer": "Caddie",
+    "aliases": [
+      "Caddy",
+      "Golf caddie"
+    ],
+    "fact": "A caddie may help read a putt by studying the slope of the green.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "aa0a7ef9fb5c4cf696d0998387085f08",
+    "topic": "sports",
+    "subtopic": "baseball",
+    "context": "A pitcher retires three batters in order, and no pitch is wasted.",
+    "question": "What is the baseball term for striking out the side on exactly nine pitches?",
+    "answer": "Immaculate inning",
+    "aliases": [
+      "Immaculate"
+    ],
+    "fact": "A batter can foul off an early pitch and the inning can still qualify if every strikeout takes exactly three pitches.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "748a1bf839c74b4099e1d5065056d7d6",
+    "topic": "sports",
+    "subtopic": "ice hockey",
+    "context": "Hockey fans use a Detroit legend's name for an unofficial twist on the three-goal hat trick.",
+    "question": "Which player lends his name to getting a goal, an assist, and a fight in one game?",
+    "answer": "Gordie Howe",
+    "aliases": [
+      "Howe",
+      "Gordon Howe"
+    ],
+    "fact": "Howe himself recorded the combination only twice during his NHL career.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "53181c960f284a9db652937a5c93b7cc",
+    "topic": "sports",
+    "subtopic": "the Olympics",
+    "context": "In curling, one team gets to deliver the final stone of an end.",
+    "question": "What tool-themed nickname do curlers give that last-stone advantage?",
+    "answer": "Hammer",
+    "aliases": [
+      "The hammer"
+    ],
+    "fact": "In traditional four-player curling, teams sometimes leave the house empty so they can keep the advantage for the next end.",
+    "difficulty": 0.78
   }
 ]

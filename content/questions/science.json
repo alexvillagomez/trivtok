@@ -2619,5 +2619,162 @@
     ],
     "fact": "Rabies, plague, and several influenzas are zoonoses, linking human health closely with animal health.",
     "difficulty": 0.84
+  },
+  {
+    "sourceKey": "discovery-science-disappearing-puddle",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "After a rain shower, a puddle slowly shrinks even though the water never boils.",
+    "question": "What process turns liquid water at the surface into water vapor?",
+    "answer": "Evaporation",
+    "aliases": [
+      "Evaporating"
+    ],
+    "fact": "Sweat cools your skin because water needs energy to make the same change into vapor.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "discovery-science-canyon-sound",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "You shout across a canyon and hear your voice come back a moment later.",
+    "question": "What is the name for that reflected sound?",
+    "answer": "Echo",
+    "aliases": [
+      "An echo"
+    ],
+    "fact": "The delay grows as the reflecting wall gets farther away because sound has to travel there and back.",
+    "difficulty": 0.14
+  },
+  {
+    "sourceKey": "discovery-science-hardest-mineral",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "On the Mohs hardness scale, talc sits at the soft end and one gemstone sits at the other.",
+    "question": "Which mineral has the highest rating on the scale?",
+    "answer": "Diamond",
+    "aliases": [
+      "Natural diamond"
+    ],
+    "fact": "Graphite in a pencil and diamond in a ring are both carbon, but their atoms are arranged differently.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "discovery-science-breathing-organs",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "Take a slow breath and your chest expands.",
+    "question": "Which pair of organs brings oxygen from the air into your blood?",
+    "answer": "Lungs",
+    "aliases": [
+      "Lung"
+    ],
+    "fact": "The left lung has two lobes while the right has three, leaving room beside the left lung for the heart.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "discovery-science-flagpole-wheel",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "At a flagpole, pulling a rope down sends a flag up.",
+    "question": "What simple machine at the top changes the direction of the pull?",
+    "answer": "Pulley",
+    "aliases": [
+      "Fixed pulley"
+    ],
+    "fact": "A single fixed wheel redirects the pull, while combinations of moving and fixed wheels can reduce the force needed.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "discovery-science-backbone-group",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "A snail, a jellyfish and a butterfly belong to different branches of the animal family tree.",
+    "question": "What general term groups animals that have no backbone?",
+    "answer": "Invertebrates",
+    "aliases": [
+      "Invertebrate"
+    ],
+    "fact": "Most animal species are invertebrates, and insects alone account for a large share of them.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "discovery-science-body-framework",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "In a museum, a dinosaur can stand tall long after its muscles are gone.",
+    "question": "What is the name for the framework of bones that supports a body?",
+    "answer": "Skeleton",
+    "aliases": [
+      "Skeletal system"
+    ],
+    "fact": "A human skull includes multiple bones joined together, even though it can look like one piece.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "discovery-science-flower-reward",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "A hummingbird dips its bill deep into a trumpet-shaped flower.",
+    "question": "What sweet liquid does it drink there?",
+    "answer": "Nectar",
+    "aliases": [
+      "Flower nectar"
+    ],
+    "fact": "As a hummingbird feeds, pollen can stick to its head and travel to the next flower.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "discovery-science-balloon-charge",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "Rub a balloon on a sweater and it can stick to a wall.",
+    "question": "What kind of electricity causes that attraction?",
+    "answer": "Static electricity",
+    "aliases": [
+      "Static",
+      "electrostatic charge",
+      "static charge"
+    ],
+    "fact": "A charged balloon can shift the balance of charge near the surface of an otherwise neutral wall.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "discovery-science-rain-trails",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "From a desert ridge you can see rain streamers hanging beneath a cloud, with clear air below them.",
+    "question": "What do meteorologists call precipitation that vanishes before reaching the ground?",
+    "answer": "Virga",
+    "aliases": [],
+    "fact": "Evaporation cools the air beneath the cloud, and the cooling can help drive a downdraft.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "discovery-science-ash-thickness",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "After an eruption, a geologist measures the ash layer at dozens of sites.",
+    "question": "What map line joins sites where a layer of rock or ash has the same thickness?",
+    "answer": "Isopach",
+    "aliases": [
+      "Isopach line"
+    ],
+    "fact": "A series of these contours lets researchers estimate how much material an eruption deposited across a region.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "discovery-science-magnetic-transition",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "Heat iron enough and thermal motion overcomes the alignment that makes it ferromagnetic.",
+    "question": "What named temperature marks the transition from ferromagnetism to paramagnetism?",
+    "answer": "Curie temperature",
+    "aliases": [
+      "Curie point",
+      "Curie"
+    ],
+    "fact": "Iron undergoes the transition while it is still solid, well below its melting point.",
+    "difficulty": 0.84
   }
 ]

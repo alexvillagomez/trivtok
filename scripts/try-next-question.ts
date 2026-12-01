@@ -45,7 +45,7 @@ function rng(seed: number) {
 
 async function run(tx: any) {
   await tx.unsafe("create schema rebuild_check; set local search_path = rebuild_check, public;");
-  for (const f of ["0001_schema", "0002_rec_math", "0003_next_question", "0004_question_format_and_cold_start", "0006_context_and_starter_pool", "0007_responsive_starter_difficulty"]) {
+  for (const f of ["0001_schema", "0002_rec_math", "0003_next_question", "0004_question_format_and_cold_start", "0006_context_and_starter_pool", "0007_responsive_starter_difficulty", "0008_gentler_difficulty"]) {
     await tx.unsafe(await readFile(`supabase/migrations/${f}.sql`, "utf8"));
   }
 
@@ -200,14 +200,14 @@ async function run(tx: any) {
     checkRange(first, 0, 0.25, "opening card");
     checkRange(second, 0, 0.25, "preloaded card");
     const third = await finish(first, "correct");
-    checkRange(third, 0.20, 0.43, "one opening win");
+    checkRange(third, 0.12, 0.37, "one opening win");
     const fourth = await finish(second, "correct");
-    checkRange(fourth, 0.40, 0.61, "two opening wins");
+    checkRange(fourth, 0.24, 0.49, "two opening wins");
     const fifth = await finish(third, "correct");
-    checkRange(fifth, 0.60, 0.79, "three opening wins");
-    checkRange(await finish(fourth, null), 0.60, 0.79, "skipping retains the current band");
-    checkRange(await finish(fifth, "revealed"), 0.40, 0.67, "a missed answer eases the next selection");
-    checkRange(await next(player, uuid()), 0.40, 0.67, "opening progress carries across sessions");
+    checkRange(fifth, 0.36, 0.61, "three opening wins");
+    checkRange(await finish(fourth, null), 0.36, 0.61, "skipping retains the current band");
+    checkRange(await finish(fifth, "revealed"), 0.24, 0.55, "a missed answer eases the next selection");
+    checkRange(await next(player, uuid()), 0.24, 0.55, "opening progress carries across sessions");
   }
 
   // ---- (e) like counters ---------------------------------------------------------------------------

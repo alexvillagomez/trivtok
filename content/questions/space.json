@@ -1370,5 +1370,177 @@
     ],
     "fact": "India's Mars Orbiter Mission reached Mars in 2014 on its very first attempt, a feat few other missions have matched.",
     "difficulty": 0.37
+  },
+  {
+    "sourceKey": "discovery-space-innermost-planet",
+    "topic": "space",
+    "subtopic": "the planets",
+    "context": "Start at Venus and travel inward toward the Sun.",
+    "question": "Which planet would you pass on the way?",
+    "answer": "Mercury",
+    "aliases": [
+      "Planet Mercury"
+    ],
+    "fact": "A year on Mercury lasts only about 88 Earth days because its orbit is small and it moves so quickly.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "discovery-space-shadow-on-earth",
+    "topic": "space",
+    "subtopic": "the Sun and stars",
+    "context": "During the day, the Moon can pass directly between Earth and the Sun.",
+    "question": "What event occurs when the Moon blocks some or all of the Sun's disk?",
+    "answer": "Solar eclipse",
+    "aliases": [
+      "Eclipse of the Sun",
+      "Eclipse"
+    ],
+    "fact": "The path from which a total eclipse is visible covers only a narrow strip of Earth's surface.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "discovery-space-impact-basins",
+    "topic": "space",
+    "subtopic": "moons",
+    "context": "Even a small telescope reveals round depressions all across the Moon.",
+    "question": "What are the bowl-shaped marks left by ancient impacts called?",
+    "answer": "Craters",
+    "aliases": [
+      "Impact craters",
+      "Crater",
+      "Impact crater"
+    ],
+    "fact": "Because the Moon has little weather or flowing water, ancient impact scars can remain visible for billions of years.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "discovery-space-satellite-path",
+    "topic": "space",
+    "subtopic": "rockets and space agencies",
+    "context": "A satellite moves sideways so fast that it continually falls around Earth.",
+    "question": "What is its repeating path around Earth called?",
+    "answer": "Orbit",
+    "aliases": [
+      "An orbit",
+      "Orbital path"
+    ],
+    "fact": "Changing a satellite's speed can change the size and shape of its path.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "discovery-space-shooting-star",
+    "topic": "space",
+    "subtopic": "black holes and cosmic oddities",
+    "context": "At night, a speck of space debris sometimes makes a bright streak as it enters Earth's atmosphere.",
+    "question": "What is the astronomical term for that shooting star?",
+    "answer": "Meteor",
+    "aliases": [
+      "A meteor"
+    ],
+    "fact": "If some of the incoming object survives the journey to the ground, the surviving piece is called a meteorite.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "discovery-space-rocky-band",
+    "topic": "space",
+    "subtopic": "the planets",
+    "context": "Between Mars and Jupiter, many small rocky bodies follow separate paths around the Sun.",
+    "question": "What is the usual two-word name for that region?",
+    "answer": "Asteroid belt",
+    "aliases": [
+      "Main asteroid belt",
+      "Main belt"
+    ],
+    "fact": "Even inside the belt, the objects are generally so far apart that spacecraft can pass through without dodging a crowd of rocks.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "discovery-space-icy-visitor",
+    "topic": "space",
+    "subtopic": "black holes and cosmic oddities",
+    "context": "Halley's returns to the inner solar system roughly once in a human lifetime.",
+    "question": "What kind of icy object grows a glowing tail as it approaches the Sun?",
+    "answer": "Comet",
+    "aliases": [
+      "A comet"
+    ],
+    "fact": "Sunlight and the solar wind push material away from the Sun, so a tail need not trail behind the object's direction of travel.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "discovery-space-light-distance",
+    "topic": "space",
+    "subtopic": "galaxies and the universe",
+    "context": "For distances to stars, kilometers quickly become unwieldy.",
+    "question": "What unit is the distance light travels in one year?",
+    "answer": "Light-year",
+    "aliases": [
+      "Light year",
+      "Lightyear",
+      "One light year"
+    ],
+    "fact": "Looking at an object ten of these units away means seeing light that left it roughly a decade ago.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "discovery-space-planet-turning",
+    "topic": "space",
+    "subtopic": "the planets",
+    "context": "As sunrise reaches one side of Earth, darkness falls on the other.",
+    "question": "What motion of Earth causes the ordinary cycle of day and night?",
+    "answer": "Rotation",
+    "aliases": [
+      "Earth's rotation",
+      "Spinning",
+      "Spin",
+      "Rotating",
+      "Rotation on its axis"
+    ],
+    "fact": "Seen from above the North Pole, Earth turns counterclockwise.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "discovery-space-white-dwarf-ceiling",
+    "topic": "space",
+    "subtopic": "the Sun and stars",
+    "context": "In a white dwarf, crowded electrons help support the star against gravity.",
+    "question": "What named upper mass limit for a cold, nonrotating white dwarf is roughly 1.4 solar masses?",
+    "answer": "Chandrasekhar limit",
+    "aliases": [
+      "Chandrasekhar",
+      "Chandrasekhar mass"
+    ],
+    "fact": "The limit bears the name of a physicist who began calculating the fate of dense stars as a young man traveling to England.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "discovery-space-gaps-in-belt",
+    "topic": "space",
+    "subtopic": "the planets",
+    "context": "An asteroid that loops around the Sun three times during one Jupiter orbit repeatedly feels Jupiter's pull in a similar configuration.",
+    "question": "What name is given to the depleted zones associated with such resonances in the main asteroid belt?",
+    "answer": "Kirkwood gaps",
+    "aliases": [
+      "Kirkwood gap",
+      "Kirkwood"
+    ],
+    "fact": "The gaps become clear in a plot of orbital sizes, even though they look nothing like empty lanes in a photograph.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "discovery-space-pulsating-candle",
+    "topic": "space",
+    "subtopic": "the Sun and stars",
+    "context": "Henrietta Leavitt noticed that the brighter pulsating stars in one group took longer to complete each cycle.",
+    "question": "What class of variable stars lets astronomers infer luminosity from pulsation period?",
+    "answer": "Cepheids",
+    "aliases": [
+      "Cepheid",
+      "Cepheid variables",
+      "Cepheid variable",
+      "Classical Cepheids"
+    ],
+    "fact": "Leavitt studied stars in the Small Magellanic Cloud, where their similar distances made it easier to compare their true brightnesses.",
+    "difficulty": 0.79
   }
 ]

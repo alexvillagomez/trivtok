@@ -340,7 +340,7 @@ export default function Feed({ paused, onResult, onMove }: Props) {
         });
       } else {
         patch(i, { recorded: false });
-        showToast("Couldn’t reach TrivTrek — try that swipe again.");
+        showToast("Couldn’t reach Rusty Trivia — try that swipe again.");
       }
     },
     [patch, showToast],
@@ -532,7 +532,7 @@ export default function Feed({ paused, onResult, onMove }: Props) {
         {status === "error" && (
           <div className="slide">
             <article className="card skeleton">
-              <p className="center">Can’t reach TrivTrek right now.</p>
+              <p className="center">Can’t reach Rusty Trivia right now.</p>
               <button className="btn primary" onClick={boot}>
                 Try again
               </button>

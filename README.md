@@ -1,26 +1,28 @@
-# TrivTrek
+# Rusty Trivia
 
-**An endless typed-trivia adventure starring the Trekker: a chunky everything
-vehicle that drives, dives, flies, and rocket-boosts through a generative world.**
+Play at [rustytrivia.vercel.app](https://rustytrivia.vercel.app).
+
+**An endless trivia road trip with Rusty, a freckled copper car who drives, dives, flies, and occasionally needs rocket boosters.**
 
 Each card introduces its subject in one line, then asks a direct question. Players have 30 seconds
 and unlimited guesses, then get a one-line fact before trekking onward. The
 scenery never stops moving: every few cards the route flows into another seeded
-biome, and the Trekker folds its wheels into fins, sprouts wings, or fires its
+biome, and Rusty folds his wheels into fins, sprouts wings, or fires his
 space boosters. Correct answers trigger tricks and biome celebrations; misses
 stall the engine and roughen the world; a hot streak makes everything faster
 and can launch the route into space.
 
-TrivTrek learns two separate things:
+Rusty Trivia learns two separate things:
 
 1. **Relevance** — semantic interests learned from likes, answers, and skips.
 2. **Difficulty** — Bayesian ability learned only from correctness.
 
 The opening feed starts with familiar questions. At Balanced difficulty, getting
-the first three answers right moves the next selection into the 0.60–0.79 range.
+the first three answers right moves the next selection into the 0.36–0.61 range.
 One card is preloaded, so this selection normally appears as the fifth card.
 Misses ease the pace and skips do not count. After 25 answered cards the
-ordinary ability model and the player's difficulty setting govern selection.
+ordinary ability model and the player's setting govern selection. Two or more
+misses among the last four answered cards temporarily lower the top difficulty.
 
 ## Recommendation pipeline
 

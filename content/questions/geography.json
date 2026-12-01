@@ -1288,5 +1288,172 @@
     ],
     "fact": "The four red stars on New Zealand's flag represent the Southern Cross, a constellation visible mainly from the southern hemisphere.",
     "difficulty": 0.61
+  },
+  {
+    "sourceKey": "discovery-geography-zero-latitude",
+    "topic": "geography",
+    "subtopic": "countries",
+    "context": "On a globe, the Northern and Southern hemispheres meet at zero degrees latitude.",
+    "question": "What is the name of that imaginary line?",
+    "answer": "Equator",
+    "aliases": [
+      "The equator"
+    ],
+    "fact": "A point on the equator travels farther per day as Earth rotates than a point at either pole.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "discovery-geography-iberian-capitals",
+    "topic": "geography",
+    "subtopic": "countries",
+    "context": "The Iberian Peninsula includes Portugal and its much larger eastern neighbor.",
+    "question": "Which country on the peninsula has Madrid as its capital?",
+    "answer": "Spain",
+    "aliases": [
+      "España",
+      "Espana"
+    ],
+    "fact": "Madrid lies inland on a high plateau, while several of Spain's other major cities face the sea.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "discovery-geography-south-american-backbone",
+    "topic": "geography",
+    "subtopic": "rivers and mountains",
+    "context": "Travel down western South America from Colombia through Peru toward Chile.",
+    "question": "What long mountain range follows that side of the continent?",
+    "answer": "Andes",
+    "aliases": [
+      "Andes Mountains",
+      "Andean Mountains"
+    ],
+    "fact": "Lake Titicaca sits high in the central part of the range on the border between Peru and Bolivia.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "discovery-geography-london-river",
+    "topic": "geography",
+    "subtopic": "rivers and mountains",
+    "context": "In London, boats pass the Houses of Parliament on their way to Tower Bridge.",
+    "question": "What river are they traveling on?",
+    "answer": "Thames",
+    "aliases": [
+      "River Thames",
+      "Thames River"
+    ],
+    "fact": "The tide reaches far upstream of central London, so the water level rises and falls beside Parliament.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "discovery-geography-five-lakes",
+    "topic": "geography",
+    "subtopic": "oceans and seas",
+    "context": "Superior, Michigan, Huron, Erie and Ontario hold much of North America's fresh surface water.",
+    "question": "What collective name is used for the five lakes?",
+    "answer": "Great Lakes",
+    "aliases": [
+      "The Great Lakes",
+      "Laurentian Great Lakes"
+    ],
+    "fact": "Michigan is the only member of the group whose shoreline is entirely inside the United States.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "discovery-geography-giza-country",
+    "topic": "geography",
+    "subtopic": "famous landmarks",
+    "context": "Across the Nile from Cairo, three ancient pyramids stand on the Giza plateau.",
+    "question": "In which country would you visit them?",
+    "answer": "Egypt",
+    "aliases": [
+      "Arab Republic of Egypt"
+    ],
+    "fact": "The Great Pyramid was part of a much larger complex that included temples and smaller pyramids.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "discovery-geography-dover-crossing",
+    "topic": "geography",
+    "subtopic": "oceans and seas",
+    "context": "A ferry leaves Dover's white cliffs for the French port of Calais.",
+    "question": "What body of water does this ferry cross at its narrowest point?",
+    "answer": "English Channel",
+    "aliases": [
+      "Channel",
+      "La Manche",
+      "Strait of Dover",
+      "Dover Strait"
+    ],
+    "fact": "The undersea rail tunnel linking Britain and France runs beneath the seabed near this crossing.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "discovery-geography-ninety-south",
+    "topic": "geography",
+    "subtopic": "deserts and climates",
+    "context": "A research station in Antarctica stands near the point marked 90 degrees south.",
+    "question": "Which of Earth's two geographic poles is that?",
+    "answer": "South Pole",
+    "aliases": [
+      "Geographic South Pole",
+      "South Geographic Pole"
+    ],
+    "fact": "From the geographic pole, every horizontal direction along Earth's surface initially leads north.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "discovery-geography-florida-landform",
+    "topic": "geography",
+    "subtopic": "US states",
+    "context": "Florida sticks out between the Atlantic Ocean and the Gulf, with land connecting it to the rest of the United States.",
+    "question": "What is land surrounded by water on three sides commonly called?",
+    "answer": "Peninsula",
+    "aliases": [
+      "A peninsula"
+    ],
+    "fact": "The same landform can be much larger than Florida, as the Arabian example shows.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "discovery-geography-closed-watershed",
+    "topic": "geography",
+    "subtopic": "rivers and mountains",
+    "context": "Rivers reach Utah's Great Salt Lake, but none carries its water on to the sea.",
+    "question": "What technical adjective describes a drainage basin with no surface outlet to the ocean?",
+    "answer": "Endorheic",
+    "aliases": [
+      "Endorheic basin",
+      "Endoreic",
+      "Endorheic drainage"
+    ],
+    "fact": "Evaporation removes the water while leaving dissolved minerals behind, helping explain why terminal lakes can become salty.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "discovery-geography-shoreline-bridge",
+    "topic": "geography",
+    "subtopic": "islands",
+    "context": "Waves carry sediment into sheltered water behind a nearshore island, sometimes building a bridge to the coast.",
+    "question": "What coastal landform is a ridge of sediment joining an island to the mainland?",
+    "answer": "Tombolo",
+    "aliases": [
+      "A tombolo"
+    ],
+    "fact": "Some of these natural connections emerge only at low tide, briefly allowing people to walk to an island.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "discovery-geography-constant-bearing",
+    "topic": "geography",
+    "subtopic": "oceans and seas",
+    "context": "On a Mercator chart, a sailor's straight pencil line crosses each meridian at the same angle.",
+    "question": "What is the mathematical name for a route with a constant compass bearing?",
+    "answer": "Loxodrome",
+    "aliases": [
+      "Rhumb line",
+      "loxodromic curve"
+    ],
+    "fact": "Except on the equator and meridians, such a route differs from the great-circle path between the same points.",
+    "difficulty": 0.89
   }
 ]

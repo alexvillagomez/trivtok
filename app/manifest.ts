@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "TrivTrek",
-    short_name: "TrivTrek",
-    description: "An endless trivia adventure with the transforming Trekker.",
+    name: "Rusty Trivia",
+    short_name: "Rusty Trivia",
+    description: "A trivia road trip with Rusty, the little car with rust freckles and a taste for adventure.",
     start_url: "/",
     display: "standalone",
     background_color: "#9fd3f3",
