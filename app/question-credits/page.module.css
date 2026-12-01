@@ -1,0 +1,33 @@
+.page {
+  height: 100dvh;
+  overflow-y: auto;
+  padding: max(2rem, env(safe-area-inset-top)) 1.5rem max(3rem, env(safe-area-inset-bottom));
+  background: var(--paper, #fffaf3);
+  color: var(--ink, #302b38);
+}
+
+.article {
+  max-width: 42rem;
+  margin: 0 auto;
+  line-height: 1.65;
+}
+
+.article h1 {
+  margin: 1.4rem 0 .5rem;
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.15;
+}
+
+.article h2 {
+  margin: 2rem 0 .25rem;
+  font-size: 1.35rem;
+}
+
+.article p {
+  margin: .65rem 0;
+}
+
+.article a {
+  color: #904324;
+  text-underline-offset: .15em;
+}

@@ -1,0 +1,4500 @@
+[
+  {
+    "sourceKey": "f11013437d0ba381ce3e3d7bc46f7843",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "Which piece moves in an L shape and can jump over other pieces?",
+    "answer": "Knight",
+    "aliases": [
+      "Horse"
+    ],
+    "fact": "A knight on a central square can reach as many as eight destinations.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "9ce9c43fef9ed6baa92fbf39ae4892ce",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "Which piece can travel any distance along an unobstructed diagonal but never leaves its original square color?",
+    "answer": "Bishop",
+    "aliases": [],
+    "fact": "Bishops starting on opposite colors can never capture one another.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "abd11ecfca8bdfcf6ab2244e696f9a29",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "Which piece moves straight along a rank or file and starts in a corner?",
+    "answer": "Rook",
+    "aliases": [
+      "Castle"
+    ],
+    "fact": "Connecting your two rooks lets each protect the other along an open line.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "b14715592fc1bdaa37b09a9f08ed7dc3",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What is the name for a threat against the king that must be answered immediately?",
+    "answer": "Check",
+    "aliases": [],
+    "fact": "Moving the king is only one response, since some checks can be blocked.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "fd2beefd1afd24260fd461dffde06254",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What ends a chess game when the king is threatened and no legal move can save it?",
+    "answer": "Checkmate",
+    "aliases": [
+      "Mate"
+    ],
+    "fact": "The winning player never actually removes the enemy king from the board.",
+    "difficulty": 0.14
+  },
+  {
+    "sourceKey": "3d35ea481ec63e0b1f3662c8015b996b",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What is the special move in which the king and a rook change position on the same turn?",
+    "answer": "Castling",
+    "aliases": [
+      "Castle"
+    ],
+    "fact": "The king may never pass through an attacked square during this move.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "3bfb1c402f86324084995e87a23112b3",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "Which French term names the special capture of a pawn immediately after its two-square advance?",
+    "answer": "En passant",
+    "aliases": [],
+    "fact": "The capturing pawn ends on a square that was empty before the capture.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "80cfaa8638492d302c9b98cd95956060",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What happens to the game when a player has no legal move but the king is safe?",
+    "answer": "Stalemate",
+    "aliases": [
+      "Draw by stalemate"
+    ],
+    "fact": "A player with a large material advantage can accidentally allow this result.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "740648d77e9771b757607b0f817e80a2",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What is the term for exchanging a pawn for a new piece upon reaching the farthest rank?",
+    "answer": "Promotion",
+    "aliases": [
+      "Pawn promotion"
+    ],
+    "fact": "You may choose a knight even if both original knights are still on the board.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "898b9e028af264eeb2cd8b5208548e8f",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What is the name of a chess attack against two targets at once by a single piece?",
+    "answer": "Fork",
+    "aliases": [
+      "Double attack"
+    ],
+    "fact": "A knight can threaten the king and queen without standing on a line between them.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "3a2fe7c3fa2ce8e28d5da88b38b45c06",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What is the term for holding a defending piece in place because moving it would expose the king?",
+    "answer": "Pin",
+    "aliases": [
+      "Absolute pin"
+    ],
+    "fact": "A pinned piece can still sometimes capture the attacker along the same line.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "9916c781f184090a62576291e7fe0d7c",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What German term describes a position where having to move makes your situation worse?",
+    "answer": "Zugzwang",
+    "aliases": [],
+    "fact": "The idea is especially important in endings with only kings and pawns.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "26c58017aa7a69067556097e493f6108",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What do chess players call the temporary sacrifice offered in the early moves to gain an advantage?",
+    "answer": "Gambit",
+    "aliases": [],
+    "fact": "A player can decline the offer and continue developing pieces.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "3fedac6059bee973cde5597ab8531cbd",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "In algebraic notation, which English letter represents a knight?",
+    "answer": "N",
+    "aliases": [],
+    "fact": "The letter K is reserved for the king.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "b2d559cb4008f6c4edf37829309b252e",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What term describes a vertical line with no pawns of either color?",
+    "answer": "Open file",
+    "aliases": [],
+    "fact": "Rooks often compete for control of such a line.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "170a663214f7a1d2e9cc39f7972c2e8e",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In a game of chess",
+    "question": "What Italian term describes developing a bishop onto a long diagonal behind an advanced flank pawn?",
+    "answer": "Fianchetto",
+    "aliases": [],
+    "fact": "The bishop often helps defend a king castled on the same side.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "315558cd0a86c6fae9b199ee1bff87c3",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "On a traditional Go board",
+    "question": "What are the black and white playing pieces usually called?",
+    "answer": "Stones",
+    "aliases": [],
+    "fact": "Players place them on line intersections and leave them there until captured.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "e8495fb63b1a0d1c93f860f5001e9bdd",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "On a traditional Go board",
+    "question": "How many lines run in each direction on a full-size board?",
+    "answer": "19",
+    "aliases": [
+      "Nineteen"
+    ],
+    "fact": "Beginners often use smaller nine-line boards so that games finish sooner.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "7140d10e84d4fc5b3fa51b2d65cb81c8",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "On a traditional Go board",
+    "question": "What are the empty adjacent intersections that keep a connected group alive called?",
+    "answer": "Liberties",
+    "aliases": [
+      "Liberty"
+    ],
+    "fact": "Diagonal neighbors do not count toward this total.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "ca2ef19122803fab97fcd2bed36b1417",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "On a traditional Go board",
+    "question": "What Japanese word describes a group that has only one liberty left?",
+    "answer": "Atari",
+    "aliases": [],
+    "fact": "A group in this state can still escape by connecting to friendly stones.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "741f308c187e6f9c5c30c819bd990f14",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "On a traditional Go board",
+    "question": "What rule prevents the immediate recapture of a single stone that would recreate the previous position?",
+    "answer": "Ko",
+    "aliases": [
+      "Ko rule"
+    ],
+    "fact": "A player may look elsewhere for a threat before returning to the contested spot.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "ba4a5af5ee663c0b676651e94cc4d056",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "On a traditional Go board",
+    "question": "What is the Japanese term for the points awarded to White to offset playing second?",
+    "answer": "Komi",
+    "aliases": [],
+    "fact": "A half-point in this allowance makes a tied score impossible.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "c4da215f375428edf0cef9c13e1c818f",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "On a traditional Go board",
+    "question": "How many separate real eyes normally make a connected group impossible to capture?",
+    "answer": "Two",
+    "aliases": [
+      "2"
+    ],
+    "fact": "Groups can sometimes survive together without that structure through mutual dependence.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "82e2e2efacce8f11d081af5665cdb357",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In standard backgammon",
+    "question": "How many checkers does each player start with?",
+    "answer": "Fifteen",
+    "aliases": [
+      "15"
+    ],
+    "fact": "The pieces begin scattered across four points before they move toward home.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "f62351612a3731070d53f6be05d40080",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In standard backgammon",
+    "question": "What is a lone checker on a point called?",
+    "answer": "Blot",
+    "aliases": [],
+    "fact": "Landing on it sends the checker back to the bar.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "f4a7799cf5ae64890a608b0d3c21abd5",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In standard backgammon",
+    "question": "Where does a checker wait after an opponent hits it?",
+    "answer": "Bar",
+    "aliases": [
+      "The bar"
+    ],
+    "fact": "It must return through the opponent's home board before other checkers can move.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "d402ce0f670bbf406ce06acd4d5ef9df",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In standard backgammon",
+    "question": "What is removing your checkers from the board at the end of a race called?",
+    "answer": "Bearing off",
+    "aliases": [
+      "Bear off"
+    ],
+    "fact": "All your remaining checkers must be in your home board before you can begin.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "5f0e495ee398521659c8d4642e965b51",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In standard backgammon",
+    "question": "Which cube lets a player offer to raise the stakes before rolling the dice?",
+    "answer": "Doubling cube",
+    "aliases": [
+      "Double cube"
+    ],
+    "fact": "A player who refuses the offer concedes at the old stake.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "927d9dc8b5d6606f1888f63adf2eabfa",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In standard backgammon",
+    "question": "What is the two-point win called when the losing player has borne off no checkers and avoids a triple loss?",
+    "answer": "Gammon",
+    "aliases": [],
+    "fact": "The game can be worth still more when a doubled stake is in effect.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "04c9a99ff69f0c117bc6f6c247c955b6",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In standard backgammon",
+    "question": "What is a blockade of six consecutive occupied points called?",
+    "answer": "Prime",
+    "aliases": [
+      "Six-prime"
+    ],
+    "fact": "A checker behind the blockade cannot jump it with a single die.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "e0dc8a19367634172f10a23efc327e18",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In American checkers",
+    "question": "What is a checker called after it reaches the opponent's back row?",
+    "answer": "King",
+    "aliases": [
+      "Kinged piece"
+    ],
+    "fact": "Players often stack a second checker on top to make its status visible.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "520f66a98ea305e4772f4e06c74f7053",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In American checkers",
+    "question": "How many checkers does each side start with?",
+    "answer": "Twelve",
+    "aliases": [
+      "12"
+    ],
+    "fact": "Only the dark squares on an eight-by-eight board are used.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "7c582539e476239f09dece7312ab0a9f",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In American checkers",
+    "question": "What movement removes an opposing checker from the board?",
+    "answer": "Jump",
+    "aliases": [
+      "Jumping",
+      "Leap"
+    ],
+    "fact": "A piece may have to continue capturing if another jump is available.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "14b212ad9d7d321a7d81d32c26e4603b",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Othello, the disk-flipping game",
+    "question": "What do you do to opposing disks trapped in a straight line between your disks?",
+    "answer": "Flip them",
+    "aliases": [
+      "Flip",
+      "Turn them over"
+    ],
+    "fact": "A single placement can change disks in several different directions.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "eb4cdce6f694d73053d911e55b24c6e8",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Othello, the disk-flipping game",
+    "question": "Which four board spaces can never be outflanked after a disk is placed there?",
+    "answer": "Corners",
+    "aliases": [
+      "Corner squares"
+    ],
+    "fact": "Adjacent squares can become dangerous if playing there gives the opponent access.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "3d1cfdba907904e8e7febc3ac1034e63",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Othello, the disk-flipping game",
+    "question": "What must a player do when no legal placement is available?",
+    "answer": "Pass",
+    "aliases": [
+      "Skip the turn"
+    ],
+    "fact": "The game ends once neither side has a move, even if some squares are empty.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "488da5cda535c64e991b20379dd51134",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Chinese chess, also called xiangqi",
+    "question": "What feature across the center of the board limits an elephant's movement?",
+    "answer": "River",
+    "aliases": [
+      "The river"
+    ],
+    "fact": "A soldier gains the ability to move sideways after crossing it.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "a79d073d715436e55ac9368b5360b8fd",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Chinese chess, also called xiangqi",
+    "question": "Which piece must leap over exactly one other piece to make a capture?",
+    "answer": "Cannon",
+    "aliases": [],
+    "fact": "The intervening piece can belong to either player.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "547aa75ee3daca05bf7562b3d9d96792",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Chinese chess, also called xiangqi",
+    "question": "What is the nine-point area that restricts each general called?",
+    "answer": "Palace",
+    "aliases": [
+      "Fortress"
+    ],
+    "fact": "Its diagonal lines also mark the limited movement of the advisors.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "a85a3b0facc3c2bb853227bcfc6fdbd7",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Japanese chess, or shogi",
+    "question": "What is placing a previously captured piece back on the board as your own called?",
+    "answer": "Drop",
+    "aliases": [
+      "Dropping"
+    ],
+    "fact": "Captured pieces lose any promoted status before they enter your hand.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "8c84ad688591082db811e2c35db918ed",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Japanese chess, or shogi",
+    "question": "How many files does a standard shogi board have?",
+    "answer": "Nine",
+    "aliases": [
+      "9"
+    ],
+    "fact": "The pieces point toward the opponent to show ownership.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "3443f3e837089fdd2ba0433e86b8a5b0",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Japanese chess, or shogi",
+    "question": "Which piece can move forward any distance along its file until something blocks it?",
+    "answer": "Lance",
+    "aliases": [],
+    "fact": "A lance that reaches the final rank must promote.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "a4b03da4265507e0540e2227c25fb4bc",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In the abstract strategy game Hive",
+    "question": "Which opposing insect must be completely surrounded to win?",
+    "answer": "Queen bee",
+    "aliases": [
+      "Queen"
+    ],
+    "fact": "An opponent can win even if some of the surrounding insects belong to the trapped player.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "ea37629536a2fe44dc6c293461461153",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In the abstract strategy game Hive",
+    "question": "What creature can climb onto other pieces and control the top of a stack?",
+    "answer": "Beetle",
+    "aliases": [],
+    "fact": "A piece underneath it cannot move until the climber leaves.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "c3b6b7473428103c95885bd6cc4b978f",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In the abstract strategy game Hive",
+    "question": "Which insect jumps in a straight line across an unbroken row of pieces?",
+    "answer": "Grasshopper",
+    "aliases": [],
+    "fact": "It lands in the first empty space beyond that row.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "70b5c1d1848efbf207dbcddb12d67766",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In the abstract strategy game Hive",
+    "question": "Which piece has to move exactly three spaces around the edge during a turn?",
+    "answer": "Spider",
+    "aliases": [],
+    "fact": "The path cannot double back onto a space the piece already crossed.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "427078e9bb988a015955edcaff31b75c",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In the connection game Hex",
+    "question": "What shape are the board's individual cells?",
+    "answer": "Hexagons",
+    "aliases": [
+      "Hexagon",
+      "Six-sided"
+    ],
+    "fact": "The overall play area is usually shaped like a rhombus.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "c60b66a31757cd9d3611ae36b357ccda",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In the connection game Hex",
+    "question": "What must a player connect with an unbroken chain of their stones?",
+    "answer": "Opposite sides",
+    "aliases": [
+      "Opposite edges",
+      "Two opposite sides"
+    ],
+    "fact": "Each player has a different pair of edges as a goal.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "819e81f997073fc7dd04944aed36767c",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Quoridor",
+    "question": "Besides moving your pawn, what can you place to lengthen an opponent's route?",
+    "answer": "Wall",
+    "aliases": [
+      "Fence",
+      "Barrier"
+    ],
+    "fact": "Every player must retain at least one possible path to the far side.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "2e9965690376eb83d4e0afeb7e6b6333",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Quoridor",
+    "question": "Where must your pawn arrive to win?",
+    "answer": "Opposite edge",
+    "aliases": [
+      "Opposite side",
+      "Opposite baseline",
+      "Far side"
+    ],
+    "fact": "You do not need to finish in a particular file.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "f68af2e1c1a72abbcf6d0f3e08f2a447",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Nine Men's Morris",
+    "question": "What is a row of three friendly pieces called?",
+    "answer": "Mill",
+    "aliases": [],
+    "fact": "In most rules, an opponent's piece already in a completed row is protected unless no other target is available.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "b8c2aef9aa803090ab1818935af61449",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Nine Men's Morris",
+    "question": "What shape is repeated three times in the outline of the standard board?",
+    "answer": "Square",
+    "aliases": [
+      "Squares"
+    ],
+    "fact": "Lines join the midpoints so the pieces can move between the nested outlines.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "9e351fd290a5f6b4835ebb1a34f24c86",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Blokus",
+    "question": "How must a new piece touch at least one older piece of the same color?",
+    "answer": "Corner to corner",
+    "aliases": [
+      "At the corners",
+      "Diagonally",
+      "Corner"
+    ],
+    "fact": "Full edges of pieces from the same color may never touch.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "d8a0811027ec8f390419f6e769daf8bb",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Blokus",
+    "question": "Where must the first piece of a color be placed on the classic board?",
+    "answer": "Corner",
+    "aliases": [
+      "Starting corner"
+    ],
+    "fact": "A player can choose the orientation that leaves the most room to expand toward the middle.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "3478c99a1411b47cb16d4965b9d0106f",
+    "topic": "tabletop",
+    "subtopic": "chess and abstract strategy games",
+    "context": "In Blokus",
+    "question": "What are the five-square shapes in a player's collection mathematically called?",
+    "answer": "Pentominoes",
+    "aliases": [
+      "Pentominos",
+      "Pentomino"
+    ],
+    "fact": "The set also contains pieces made from fewer than five squares.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "6d726d7b8705babc2eda28f968e8348e",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original U.S. edition of Monopoly",
+    "question": "How much money do you collect for passing GO normally?",
+    "answer": "200 dollars",
+    "aliases": [
+      "$200",
+      "200",
+      "Two hundred dollars"
+    ],
+    "fact": "A standard trip directly to Jail skips this payday.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "413c8789efced8a89a248a8dc7521be5",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original U.S. edition of Monopoly",
+    "question": "What is the most expensive property on the classic Atlantic City board?",
+    "answer": "Boardwalk",
+    "aliases": [],
+    "fact": "It shares its dark-blue color group with Park Place.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "73d3016e7fc9182e1c7be801594d4789",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original U.S. edition of Monopoly",
+    "question": "What do you put on a street after trading in four houses and paying the next building cost?",
+    "answer": "Hotel",
+    "aliases": [
+      "A hotel"
+    ],
+    "fact": "The houses return to the bank for other players to buy.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "b0777b52920607443e7a98b602c44218",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original U.S. edition of Monopoly",
+    "question": "If a player declines to buy the unowned property they landed on, what happens next?",
+    "answer": "Auction",
+    "aliases": [
+      "It is auctioned",
+      "Bank auction"
+    ],
+    "fact": "The player who declined the printed price may still bid.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "d35017327f053464d68d519ec29ca550",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original U.S. edition of Monopoly",
+    "question": "What is the other utility besides the Electric Company?",
+    "answer": "Water Works",
+    "aliases": [
+      "Waterworks"
+    ],
+    "fact": "Utility rent depends on a dice roll rather than a fixed rent printed for each building level.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "5f6823f51ad5ceec1f22ef28558107d1",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original U.S. edition of Monopoly",
+    "question": "How many consecutive doubles send a player straight to Jail?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "The third roll does not move the token to its usual destination.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "159b9b70989bacc5f70bacfdb5a833e3",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original U.S. edition of Monopoly",
+    "question": "Which railroad occupies the space between Chance and the green properties on the last side?",
+    "answer": "Short Line",
+    "aliases": [
+      "Short Line Railroad"
+    ],
+    "fact": "The four railroad spaces are equally spaced around the board.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "5d481a38a794a5ef9098b97e3a1b31a0",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the word game Scrabble",
+    "question": "What does a blank tile stand for when played?",
+    "answer": "Any letter",
+    "aliases": [
+      "Any single letter",
+      "A letter of your choice"
+    ],
+    "fact": "The assigned letter stays the same for the rest of the game.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "6551b91b2a6f13c7dd3b00e63bd379ed",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the word game Scrabble",
+    "question": "How many tiles are on a full rack in the classic English-language game?",
+    "answer": "Seven",
+    "aliases": [
+      "7"
+    ],
+    "fact": "Playing a whole rack earns a bonus on top of the word score.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "388df5bbe615a0cac1d6fcc83bb0e5a4",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the word game Scrabble",
+    "question": "What color are the triple-word squares on a classic English-language board?",
+    "answer": "Red",
+    "aliases": [],
+    "fact": "One of these premium squares appears in every corner.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "1e90cb6926b362511b0c8da3e7a2f276",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the word game Scrabble",
+    "question": "How many points is the letter Q worth by itself in the standard English set?",
+    "answer": "Ten",
+    "aliases": [
+      "10"
+    ],
+    "fact": "The letter Z has the same printed value.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "299d69834a30145bfcd5dad6c1e476da",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the word game Scrabble",
+    "question": "What is the term often used for the bonus play that uses all seven rack tiles?",
+    "answer": "Bingo",
+    "aliases": [],
+    "fact": "The standard bonus is fifty points even when one of the tiles is a blank.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "e9f05d16be0a67a31ef3c67e6499f65e",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the word game Scrabble",
+    "question": "Which symbol marks the square that the first word must cover?",
+    "answer": "Star",
+    "aliases": [
+      "A star"
+    ],
+    "fact": "The square also doubles the score of the opening word.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "55572f647ff9b6f6e13111f490a94e8c",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Clue, sold as Cluedo in Britain",
+    "question": "What confidential container holds the cards that identify the solution?",
+    "answer": "Envelope",
+    "aliases": [
+      "Case file envelope",
+      "Case file"
+    ],
+    "fact": "The remaining cards are dealt to the players as evidence.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "db016cbff6d3482c9e948c5566033718",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Clue, sold as Cluedo in Britain",
+    "question": "Which room sits in the opposite corner from the kitchen and connects to it by secret passage?",
+    "answer": "Study",
+    "aliases": [
+      "The study"
+    ],
+    "fact": "Using the passage can move a player between distant rooms without a dice roll.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "e8168e6b564fc411d546eaf28f6f42ef",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Clue, sold as Cluedo in Britain",
+    "question": "What must another player privately show if they can disprove your suggestion?",
+    "answer": "One card",
+    "aliases": [
+      "A matching card",
+      "Card"
+    ],
+    "fact": "The first player in turn order who can respond stops the search around the table.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "8affa31317c5932c6de7fa1a0e8761da",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the color-path game Candy Land",
+    "question": "What do players draw to decide how far to move?",
+    "answer": "Cards",
+    "aliases": [
+      "Color cards",
+      "A card"
+    ],
+    "fact": "The game's color matching allows children to play before they can read.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "5a6bad794be50ce51a7d993deac88bed",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the color-path game Candy Land",
+    "question": "Which sweet gives the candy-cane-shaped character Mr. Mint his red-and-white stripes?",
+    "answer": "Peppermint",
+    "aliases": [
+      "Peppermint candy"
+    ],
+    "fact": "Different editions redraw the characters and landmarks along the trail.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "c96a5c1455c4942a9fdfc88ebbedd3a1",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "On the classic U.S. counting board where ladders move pawns up",
+    "question": "Which pieces of playground equipment send a pawn down to a lower square?",
+    "answer": "Slides",
+    "aliases": [
+      "Chutes"
+    ],
+    "fact": "In the related Snakes and Ladders, snakes perform the same task.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "43be5cadfc2d4408c0d6d0a359ce40cd",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic U.S. Chutes and Ladders",
+    "question": "What numbered square is the goal on the standard ten-by-ten board?",
+    "answer": "100",
+    "aliases": [
+      "One hundred"
+    ],
+    "fact": "The numbering reverses direction from one row to the next.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "7f3cb6ae2c5b59f3b62c6174fbee9bea",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Trouble",
+    "question": "What does the player press to roll the die without picking it up?",
+    "answer": "Pop-O-Matic",
+    "aliases": [
+      "Popomatic",
+      "Bubble",
+      "Dome"
+    ],
+    "fact": "The clear cover keeps the die attached to the board.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "07a102ebb37c54a7377fcf1b295553b6",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the tower game Jenga",
+    "question": "Where do players put a wooden block after removing it successfully?",
+    "answer": "On top",
+    "aliases": [
+      "Top",
+      "Top of the tower"
+    ],
+    "fact": "Each complete new layer runs at right angles to the layer below.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "d9cfd0b0547b04d16c6aeddf1782afde",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the tower game Jenga",
+    "question": "How many blocks make up one complete layer?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "The classic tower begins with eighteen such layers.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "38349fd6e4f3e1b312658f448d72b449",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the tower game Jenga",
+    "question": "How many hands may a player use at a time while moving a block?",
+    "answer": "One",
+    "aliases": [
+      "1"
+    ],
+    "fact": "You may test blocks to find one that slides easily.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "cd4b36c870dc10ffacf7ea540d80de2c",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the classic vertical-grid game with red and yellow disks",
+    "question": "Counting the finishing disk, how long must a winning line be?",
+    "answer": "Four",
+    "aliases": [
+      "4"
+    ],
+    "fact": "A diagonal line wins just as surely as a vertical one.",
+    "difficulty": 0.1
+  },
+  {
+    "sourceKey": "81aff2c62993ae95814c438c2eb3437d",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In base-game CATAN",
+    "question": "Which terrain produces lumber when its number is rolled?",
+    "answer": "Forest",
+    "aliases": [
+      "Woods"
+    ],
+    "fact": "A lumber card and a brick card together pay for a road.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "47fc2665509071caea7ff22d8c6da232",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In base-game CATAN",
+    "question": "Which building replaces a settlement and doubles its usual resource production?",
+    "answer": "City",
+    "aliases": [
+      "A city"
+    ],
+    "fact": "The upgraded building is worth two victory points on its own.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "3a8f6d9664000273386fc2eb8e053f05",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In base-game CATAN",
+    "question": "Which number on the dice normally activates the robber instead of producing resources?",
+    "answer": "Seven",
+    "aliases": [
+      "7"
+    ],
+    "fact": "A player holding more than seven resource cards must discard half, rounded down.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "df0746396e0023c4ff831bbcc79bf4c1",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In base-game CATAN",
+    "question": "How many victory points win the standard base game on your turn?",
+    "answer": "Ten",
+    "aliases": [
+      "10"
+    ],
+    "fact": "Development cards can keep some of those points hidden until the winning turn.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "4ae422424b030408e7cfb5b458499bbd",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In base-game CATAN",
+    "question": "Which development card lets its owner name a resource and take every card of that type from other players?",
+    "answer": "Monopoly",
+    "aliases": [],
+    "fact": "It can collect cards from several opponents even if one opponent has none.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "297d0a07b4dcb443394b8fcd0f41b16d",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In base-game CATAN",
+    "question": "What is the minimum length needed for the initial Longest Road award?",
+    "answer": "Five",
+    "aliases": [
+      "5",
+      "Five roads"
+    ],
+    "fact": "Two disconnected branches cannot simply be added together for the award.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "8dd9c05be1f03c3f11c0544ed4ddc037",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In base-game CATAN",
+    "question": "Which hex produces no resource even before the robber moves onto it?",
+    "answer": "Desert",
+    "aliases": [
+      "The desert"
+    ],
+    "fact": "It starts without a numbered production token.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "5949090b3d2f8cac22aea7a94d48c912",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original Ticket to Ride game",
+    "question": "What pieces do players place on the map to claim routes between cities?",
+    "answer": "Trains",
+    "aliases": [
+      "Train cars",
+      "Railcars",
+      "Carriages"
+    ],
+    "fact": "A route can score immediate points even when it does not complete a ticket.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "68b51adabf7bb59baaae262ea7c2de04",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original Ticket to Ride game",
+    "question": "Which special multicolored train card can substitute for any one route color?",
+    "answer": "Locomotive",
+    "aliases": [
+      "Locomotive card"
+    ],
+    "fact": "Taking a face-up one normally uses the whole card-drawing turn.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "192ab594a04a6e42269a717b2901f0fe",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original Ticket to Ride game",
+    "question": "What does an unfinished destination ticket do to your final score?",
+    "answer": "Subtracts points",
+    "aliases": [
+      "Costs points",
+      "Deducts points",
+      "Penalty"
+    ],
+    "fact": "Tickets kept at the start cannot simply be discarded later.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "6766c14e3bc644758baaa60b428c51d7",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original Ticket to Ride game",
+    "question": "What color relationship must the ordinary train cards have when you pay for a gray route?",
+    "answer": "One color",
+    "aliases": [
+      "Same color",
+      "Matching",
+      "All one color"
+    ],
+    "fact": "Gray lets the player choose the color to spend when claiming that route.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "ff4da19c13b25dd1daec0dde58d19f72",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Ticket to Ride: Europe",
+    "question": "Which small building lets you borrow an opponent's route for the purpose of finishing destination tickets?",
+    "answer": "Station",
+    "aliases": [
+      "Train station",
+      "Railway station"
+    ],
+    "fact": "Unbuilt stations earn their owner points at the end.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "802c968c0e33760aa1c233ceb052f890",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Ticket to Ride: Europe",
+    "question": "Which type of route can cost extra cards after three cards are revealed from the deck?",
+    "answer": "Tunnel",
+    "aliases": [],
+    "fact": "A failed attempt gives the originally offered cards back to the player.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "63b23d305f4266085f08ba798647bb0a",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Ticket to Ride: Europe",
+    "question": "Which transport links printed with locomotive symbols require wild cards in their payment?",
+    "answer": "Ferries",
+    "aliases": [
+      "Ferry routes",
+      "Ferry"
+    ],
+    "fact": "The extra requirement represents a crossing over water.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "8e3dd883e154c656da1b9df7a64b1138",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Carcassonne's base game",
+    "question": "Which little wooden figures claim features on the landscape as it grows?",
+    "answer": "Meeples",
+    "aliases": [
+      "Followers",
+      "Meeple"
+    ],
+    "fact": "A follower is placed on the tile that was just added.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "a38c97d65ff78c46535a4ce44204d5b5",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Carcassonne's base game",
+    "question": "What feature scores when its tile has been surrounded by eight neighboring tiles?",
+    "answer": "Monastery",
+    "aliases": [
+      "Cloister"
+    ],
+    "fact": "Only the surrounding spaces matter, so the neighboring terrain can be quite varied.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "eb45f3769945df9763db38db4fd43bef",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Carcassonne's base game",
+    "question": "Which followers lie in fields and ordinarily remain there until final scoring?",
+    "answer": "Farmers",
+    "aliases": [
+      "Farmer"
+    ],
+    "fact": "An unbroken field can wind around roads and cities across many tiles.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "0f4a1298263d06e7ddc8240ec7b56b97",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Carcassonne's base game",
+    "question": "What type of feature is claimed by a follower called a knight?",
+    "answer": "City",
+    "aliases": [
+      "A city"
+    ],
+    "fact": "Separate sections can later join and bring rival followers into the same feature.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "d55c18418c6e14f373c5e6a5a45564b6",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Azul, the original tile-drafting game",
+    "question": "Which country's royal palace inspired the decorating theme?",
+    "answer": "Portugal",
+    "aliases": [],
+    "fact": "The patterned ceramic tiles are known in Portuguese as azulejos.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "5c7c76848becb15529abfb4d0bb13d83",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Azul, the original tile-drafting game",
+    "question": "Where do unwanted tiles go when they cannot fit into the chosen pattern line?",
+    "answer": "Floor line",
+    "aliases": [
+      "Floor",
+      "Penalty line"
+    ],
+    "fact": "The spaces farther along this line can cost more points.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "efbfef3bbff83d68eab793cb65e7abc4",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Azul, the original tile-drafting game",
+    "question": "What must a player complete on their wall to trigger the end of the game?",
+    "answer": "Horizontal row",
+    "aliases": [
+      "Horizontal line",
+      "Full row"
+    ],
+    "fact": "Extra scoring after the final round also rewards completed columns and color sets.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "c79f84ee24b9458bec6c878941eebdbb",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Azul, the original tile-drafting game",
+    "question": "How many tiles are dealt to each round factory display when setting up a round?",
+    "answer": "Four",
+    "aliases": [
+      "4"
+    ],
+    "fact": "After a player chooses one color from a factory, its leftovers move to the center.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "88aa38041a3272b35f845c562cd5821a",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Sagrada, the stained-glass game",
+    "question": "What colorful objects fill the spaces of each player's window?",
+    "answer": "Dice",
+    "aliases": [
+      "Colored dice"
+    ],
+    "fact": "The number showing represents the shade of the glass.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "de5eef78c5eebc96291d358ce98380ae",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Sagrada, the stained-glass game",
+    "question": "Which tokens are spent to use the abilities on tool cards?",
+    "answer": "Favor tokens",
+    "aliases": [
+      "Favor",
+      "Favours",
+      "Favors"
+    ],
+    "fact": "The starting supply reflects the difficulty printed on the chosen window pattern.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "2f191e463efdaa0e7a3b47d5f282263a",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Sagrada, the stained-glass game",
+    "question": "What may never match between two horizontally adjacent dice, besides their color?",
+    "answer": "Number",
+    "aliases": [
+      "Value",
+      "Shade",
+      "Pip value"
+    ],
+    "fact": "Equal values may still touch diagonally.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "754eb45f28ba6348f489a347851c1d51",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Pandemic, the original cooperative board game",
+    "question": "What do the colored cubes placed on cities represent?",
+    "answer": "Disease",
+    "aliases": [
+      "Diseases",
+      "Infections"
+    ],
+    "fact": "One city can contain cubes of several colors at once.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "313c740e5753ae1fd8c8061d8f32150b",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Pandemic, the original cooperative board game",
+    "question": "What happens when a fourth cube of the same color would be added to a city?",
+    "answer": "Outbreak",
+    "aliases": [
+      "An outbreak"
+    ],
+    "fact": "The effect can spread cubes to several neighboring cities.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "79718099120127fa81f1ac4245879918",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Pandemic, the original cooperative board game",
+    "question": "Which specialist can normally treat all cubes of one color in a city with a single action?",
+    "answer": "Medic",
+    "aliases": [
+      "The Medic"
+    ],
+    "fact": "After a cure is discovered, this specialist can clear that color just by entering the city.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "c5f1f227efec7ff91513c61e101d2c35",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Pandemic, the original cooperative board game",
+    "question": "At what kind of building can players normally discard matching city cards to discover a cure?",
+    "answer": "Research station",
+    "aliases": [
+      "Research center"
+    ],
+    "fact": "These buildings also allow players to travel between distant cities by shuttle flight.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "467489b2f0383a11d97fd2fe370b1746",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Pandemic, the original cooperative board game",
+    "question": "Which city is the starting location in the original modern-world board game?",
+    "answer": "Atlanta",
+    "aliases": [],
+    "fact": "Its real-world connection to the U.S. Centers for Disease Control suits the setting.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "15404740aba8f14f28058bf7e2c74e20",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Wingspan's original base game",
+    "question": "What animals are players attracting to their wildlife preserves?",
+    "answer": "Birds",
+    "aliases": [],
+    "fact": "Every card depicts a particular species with its own illustration.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "122cd45cc01ed82eb811805b7881b45d",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Wingspan's original base game",
+    "question": "Which habitat's basic action lets you draw more bird cards?",
+    "answer": "Wetlands",
+    "aliases": [
+      "Wetland"
+    ],
+    "fact": "A row with more birds makes its basic action more productive.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "c732d64c194a19d8e60b58352be8ae0a",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Wingspan's original base game",
+    "question": "Which habitat's basic action allows a player to lay eggs?",
+    "answer": "Grassland",
+    "aliases": [
+      "Grasslands"
+    ],
+    "fact": "Eggs also help pay the placement cost for later birds.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "dd62598451ad2e1e066b8d2d8a2b42fe",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Wingspan's original base game",
+    "question": "What wooden structure is used as a dice tower when gaining food?",
+    "answer": "Birdfeeder",
+    "aliases": [
+      "Bird feeder",
+      "Feeder"
+    ],
+    "fact": "Players normally choose from the food symbols left in its tray.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "c9506d90b8abd0edd8f5d3daa4b5a7cb",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Wingspan's original base game",
+    "question": "What is placing a card face down under a bird with a suitable power called?",
+    "answer": "Tucking",
+    "aliases": [
+      "Tucking a card",
+      "Tuck"
+    ],
+    "fact": "Each card stored this way is worth a point at the end.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "947c3bb111aa6b4e035a2687a47bf2df",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Codenames",
+    "question": "What role gives a one-word clue followed by a number?",
+    "answer": "Spymaster",
+    "aliases": [
+      "Spy master"
+    ],
+    "fact": "Only the clue-givers see the key showing each word's hidden identity.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "19c1bb8b6ce5afc8c49ef6d988442ffb",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Codenames",
+    "question": "Which hidden identity immediately loses the game for the team that guesses it?",
+    "answer": "Assassin",
+    "aliases": [
+      "The assassin"
+    ],
+    "fact": "Identifying an innocent bystander only ends the turn.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "bf2d6d4eae6be144ce2021fe992f7612",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Codenames",
+    "question": "If the clue number is two, what is the usual maximum number of guesses the team may make?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "The extra guess sometimes lets a team revisit a clue from an earlier turn.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "4cf76749a4c27599593968ddced50216",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Codenames",
+    "question": "What do the lights at the edges of the key card identify?",
+    "answer": "Starting team",
+    "aliases": [
+      "First team",
+      "Team that goes first"
+    ],
+    "fact": "The starting side must locate one additional agent.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "9b67d316e7d6b5b3870dd9a5df033b99",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Dixit",
+    "question": "What kind of artwork do players submit to match the storyteller's clue?",
+    "answer": "Illustrated cards",
+    "aliases": [
+      "Picture cards",
+      "Cards"
+    ],
+    "fact": "The storyteller's card gets mixed in with the other submissions before voting.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "333a336bf537308d936ca314ef02ea8f",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Dixit",
+    "question": "What happens to the storyteller's score for the round if everybody identifies the correct picture?",
+    "answer": "Zero points",
+    "aliases": [
+      "No points",
+      "Zero",
+      "0"
+    ],
+    "fact": "A clue that nobody recognizes produces the same result for its giver.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "f42505e30c76cb5ab7b55811c997c1a1",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Dixit",
+    "question": "Which animals serve as score markers in the original Dixit?",
+    "answer": "Rabbits",
+    "aliases": [
+      "Bunnies",
+      "Rabbit"
+    ],
+    "fact": "Their movement on the track records points earned across different storytellers.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "84873d9b36d3fc810554dc13f7fa2abd",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original American Bananagrams game",
+    "question": "What word does a player call to make everyone draw another letter after using their last loose tile?",
+    "answer": "Peel",
+    "aliases": [],
+    "fact": "Each player builds a separate grid and may rearrange it at any time.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "55a2852893f33cf5794ee76897d5e174",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original American Bananagrams game",
+    "question": "Which call lets you return a troublesome letter in exchange for three new ones?",
+    "answer": "Dump",
+    "aliases": [],
+    "fact": "Only the player making the call takes the replacement tiles.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "d76a22052c3b7b56a40a9432dd583953",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original American Bananagrams game",
+    "question": "What shape is the game's familiar yellow zippered pouch?",
+    "answer": "Banana",
+    "aliases": [
+      "A banana"
+    ],
+    "fact": "The game can be played without a board or a score pad.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "df3f540da52961ec4696e46c40fe1cd9",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original English-language Boggle",
+    "question": "What geometric pattern are the sixteen letter cubes arranged in?",
+    "answer": "Four by four",
+    "aliases": [
+      "4x4",
+      "4 by 4",
+      "Square grid"
+    ],
+    "fact": "Larger variants use extra cubes and a bigger tray.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "069741d7f02df5ec1f81bbd1520af782",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original English-language Boggle",
+    "question": "How many times may a given cube be used within the same word?",
+    "answer": "Once",
+    "aliases": [
+      "One",
+      "1"
+    ],
+    "fact": "The same cube can still be used in a different word on the very next line of your list.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "5029c97894ce2eefbae1a7979d2a64c8",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original English-language Boggle",
+    "question": "What happens to a word on two players' lists during standard scoring?",
+    "answer": "Crossed out",
+    "aliases": [
+      "Neither scores",
+      "No points",
+      "Cancelled"
+    ],
+    "fact": "An unusual shorter word can therefore outscore a common longer one.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "73f9cdb07b4a84ff82023f5d10b48618",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base version of Splendor",
+    "question": "What do the golden tokens represent, allowing them to substitute for any gem?",
+    "answer": "Jokers",
+    "aliases": [
+      "Wilds",
+      "Wildcards",
+      "Wild tokens"
+    ],
+    "fact": "A player can gain one when reserving a development card, if the supply allows.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "c4dc45fc6f0a6c9f8deb47834d6bc79b",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base version of Splendor",
+    "question": "What gives a permanent gem discount after you purchase it?",
+    "answer": "Development card",
+    "aliases": [
+      "Development",
+      "Purchased card"
+    ],
+    "fact": "The printed bonus keeps working on later turns without being spent.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "e620638848f9118307b662742a0f005f",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base version of Splendor",
+    "question": "Which visiting figures award prestige when your permanent bonuses meet their requirements?",
+    "answer": "Nobles",
+    "aliases": [
+      "Noble tiles",
+      "Noble"
+    ],
+    "fact": "Earning a visit does not require paying the pictured gems back to the supply.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "2d441487a5ca49c0e4b90dcfbe0738f5",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base game of 7 Wonders",
+    "question": "What is passing your remaining hand around the table after choosing one card called?",
+    "answer": "Drafting",
+    "aliases": [
+      "Card drafting",
+      "Draft"
+    ],
+    "fact": "Neighbors can end up competing for a card before ever playing it.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "9436effcf395395fe09eb69dff43832c",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base game of 7 Wonders",
+    "question": "Which green-card category collects symbols such as gears, tablets, and compasses?",
+    "answer": "Science",
+    "aliases": [
+      "Scientific structures"
+    ],
+    "fact": "Both sets of different symbols and repeats of one symbol can contribute points.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "c0513c27f0caddcd1a38dd44fdf31313",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base game of 7 Wonders",
+    "question": "How many Ages does one complete game span?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "A player's own Wonder can be developed across more than one Age.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "150f4bc723c4a78904d97be01683bcea",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base game of 7 Wonders Duel",
+    "question": "What kind of victory comes from collecting six different green scientific symbols?",
+    "answer": "Scientific victory",
+    "aliases": [
+      "Science victory",
+      "Science"
+    ],
+    "fact": "Matching pairs can instead give access to progress tokens.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "ee3b5759b5a013224a81e95b0f15e047",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the base game of 7 Wonders Duel",
+    "question": "What kind of victory occurs if the conflict pawn reaches your opponent's capital?",
+    "answer": "Military victory",
+    "aliases": [
+      "Military supremacy",
+      "Military"
+    ],
+    "fact": "This can end the game before the final civilian score is calculated.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "91a4030e8506cb54f73eb9ebc414bcf0",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the board game Patchwork",
+    "question": "Which sewing accessories serve as currency and contribute to your final score?",
+    "answer": "Buttons",
+    "aliases": [
+      "Button"
+    ],
+    "fact": "Some patches provide income when a marker passes certain spaces on the time track.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "046db282ea9faa0c76d67d9314f04442",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the board game Patchwork",
+    "question": "What shape is the personal quilt board in the original game?",
+    "answer": "Square",
+    "aliases": [
+      "Nine by nine",
+      "9x9"
+    ],
+    "fact": "Empty spaces on the board cost points at the end.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "5fef641a790fd19ebd941a51b7512dca",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the board game Patchwork",
+    "question": "Which player takes the next turn when the time tokens occupy different spaces?",
+    "answer": "Player farther back",
+    "aliases": [
+      "Player behind",
+      "Last player on the track",
+      "Trailing player"
+    ],
+    "fact": "One player may consequently take several turns before the other moves.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "c7d6bafe80298938b1becc4324faa453",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the classic two-player deduction game Mastermind",
+    "question": "What does a black feedback peg mean in the original color-peg rules?",
+    "answer": "Right color and position",
+    "aliases": [
+      "Correct color and position",
+      "Exact match",
+      "Correct placement"
+    ],
+    "fact": "A white feedback peg gives less precise information about the guess.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "b1fb9e7cfd14c05af9a59fe42ad3565e",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the classic two-player deduction game Mastermind",
+    "question": "What is the hidden row of colored pegs the guesser tries to identify called?",
+    "answer": "Code",
+    "aliases": [
+      "Secret code"
+    ],
+    "fact": "Feedback pegs do not identify which particular position earned each clue.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "b4c82b56f6577defe0fe66d134faebe0",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Stratego's classic two-player rules",
+    "question": "Which immobile objective must you capture to win immediately?",
+    "answer": "Flag",
+    "aliases": [
+      "The flag"
+    ],
+    "fact": "Its location stays secret behind the opponent's screen during setup.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "6b22ede07da7374171b2ee4f0334a09b",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Stratego's classic two-player rules",
+    "question": "Which specialist is allowed to remove a bomb by attacking it?",
+    "answer": "Miner",
+    "aliases": [],
+    "fact": "Other attacking movable pieces lose when they encounter a bomb.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "8ea5d16556655367e3654d6cd26d3cd2",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Stratego's classic two-player rules",
+    "question": "Which piece can move any distance along a clear straight line?",
+    "answer": "Scout",
+    "aliases": [],
+    "fact": "A long move can give away its identity even without a confrontation.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "0e1f1de78a63d4e58e8f28c1d82ef621",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Stratego's classic two-player rules",
+    "question": "Which piece can defeat the Marshal specifically by attacking it first?",
+    "answer": "Spy",
+    "aliases": [],
+    "fact": "Defending against the Marshal does not confer the same special power.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "16949bcde2a354e22221ea757704e777",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Battleship, the paper-and-pencil or pegboard guessing game",
+    "question": "What two kinds of labels identify a targeted square on the usual grid?",
+    "answer": "Letter and number",
+    "aliases": [
+      "Number and letter",
+      "Coordinates"
+    ],
+    "fact": "The same coordinate system appears on the tracking grid and the fleet grid.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "ccf7bd6867d1f27febd0422e0cab24cf",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Battleship, the paper-and-pencil or pegboard guessing game",
+    "question": "What does a player announce once all the squares of one ship have been hit?",
+    "answer": "Sunk",
+    "aliases": [
+      "You sank my ship",
+      "Ship sunk"
+    ],
+    "fact": "A hit on a ship does not reveal the direction in which its remaining sections lie.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "79574c5f5316b3d091b78a118274a2d5",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Risk",
+    "question": "What do the connected lines between territories tell players about movement and attacks?",
+    "answer": "Adjacency",
+    "aliases": [
+      "Which territories are neighbors",
+      "Connections",
+      "Neighbors"
+    ],
+    "fact": "Some ocean crossings connect territories on opposite sides of the printed map.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "2614b370c95b3cc8839495c76b34bd23",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Risk",
+    "question": "Which territory in the Australia continent connects directly to Siam?",
+    "answer": "Indonesia",
+    "aliases": [],
+    "fact": "That connection is the continent's only gateway to the rest of the map.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "a50a984d8d68c90ecba842fe3973cacf",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In classic Risk",
+    "question": "What type of board region awards a bonus when every territory in it is controlled?",
+    "answer": "Continent",
+    "aliases": [
+      "A continent"
+    ],
+    "fact": "Its bonus is added to the regular reinforcements at the start of a turn.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "626e2c4c9b1e769f19c48a560c4f2569",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Clank!, the original dungeon-deck-building game",
+    "question": "What creature is attracted by the noise adventurers make?",
+    "answer": "Dragon",
+    "aliases": [
+      "A dragon"
+    ],
+    "fact": "Colored cubes drawn from its bag can deal damage to the matching adventurer.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "59c5f20f9e92aa95b92b2f0155a6c9e9",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In Clank!, the original dungeon-deck-building game",
+    "question": "What treasure must an adventurer collect before leaving the dungeon with a score?",
+    "answer": "Artifact",
+    "aliases": [
+      "An artifact"
+    ],
+    "fact": "More valuable treasures generally tempt players farther from the entrance.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "ead47685c969b425881d0c0fe942f4c9",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In King of Tokyo",
+    "question": "Which symbol heals a monster that is outside Tokyo?",
+    "answer": "Heart",
+    "aliases": [
+      "Heart symbol"
+    ],
+    "fact": "A monster in the city cannot use that die result for healing.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "bd48a13aaf73881936b796d1b5a4420b",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In King of Tokyo",
+    "question": "What currency shown by the lightning symbol buys power cards?",
+    "answer": "Energy",
+    "aliases": [
+      "Energy cubes"
+    ],
+    "fact": "Saved cubes can be spent on later turns.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "dc414f2d3f3d77088cceb9e905ed5bbd",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original cooperative game Forbidden Island",
+    "question": "What are the players trying to collect before the island disappears?",
+    "answer": "Treasures",
+    "aliases": [
+      "Four treasures"
+    ],
+    "fact": "The four objects each represent a different element.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "35994409322925247def7b7807079eed",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original cooperative game Forbidden Island",
+    "question": "What is the name of the tile where the team gathers for its final escape?",
+    "answer": "Fools' Landing",
+    "aliases": [
+      "Fools Landing"
+    ],
+    "fact": "Losing that tile to the water ends the game, even if all the treasures are safe.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "aca1b122defcfe7f92c629e07a798b02",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "In the original cooperative game Forbidden Island",
+    "question": "Which specialist can shore up two tiles with a single action?",
+    "answer": "Engineer",
+    "aliases": [
+      "The engineer"
+    ],
+    "fact": "Shoring up flips a flooded tile back to its dry side.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "998c043ebe7670a3d2b8d42969e272b5",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In a standard French-suited deck without jokers",
+    "question": "Which red suit has a symbol shaped like a four-sided gem?",
+    "answer": "Diamonds",
+    "aliases": [
+      "Diamond"
+    ],
+    "fact": "The other red suit is hearts.",
+    "difficulty": 0.1
+  },
+  {
+    "sourceKey": "25805e608b64489f14aea7b2cc787e46",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In a standard French-suited deck without jokers",
+    "question": "How many different suits divide the deck?",
+    "answer": "Four",
+    "aliases": [
+      "4"
+    ],
+    "fact": "Each suit has the same number of ranks.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "9bec054b7f982e680002a71157874d25",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In a standard French-suited deck without jokers",
+    "question": "Which card comes between the jack and king in the usual rank sequence?",
+    "answer": "Queen",
+    "aliases": [],
+    "fact": "A jack, queen, or king is often called a face card.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "9cf6c73a79d0f5aae94c208a3398ddfa",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In a standard French-suited deck without jokers",
+    "question": "How many cards of each suit are there in a fifty-two-card deck?",
+    "answer": "Thirteen",
+    "aliases": [
+      "13"
+    ],
+    "fact": "Four of those thirteen share the same suit symbol but carry letters instead of numerals.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "13ac544c6f2185d60478c3f704aa5a19",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a card table",
+    "question": "What is mixing the cards before dealing called?",
+    "answer": "Shuffling",
+    "aliases": [
+      "Shuffle"
+    ],
+    "fact": "A riffle and an overhand shuffle move groups of cards in different ways.",
+    "difficulty": 0.11
+  },
+  {
+    "sourceKey": "c3059529c494f281776ea39689d924af",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a card table",
+    "question": "What do players call a suit that outranks the others for winning tricks?",
+    "answer": "Trump",
+    "aliases": [
+      "Trump suit"
+    ],
+    "fact": "Some games choose a new one for each hand.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "438c7ffdcf0bd30b0835f44e332cd263",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a card table",
+    "question": "What is the name for one round in which each player contributes a card and one player takes the group?",
+    "answer": "Trick",
+    "aliases": [
+      "A trick"
+    ],
+    "fact": "The winner commonly leads the first card of the next round.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "85dba301d80f8cc612dfc94b37e5f22e",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a card table",
+    "question": "What is the usual term for a face-down pile of cards available to draw?",
+    "answer": "Stock",
+    "aliases": [
+      "Draw pile",
+      "Stockpile"
+    ],
+    "fact": "A separate discard pile often leaves only its top card available.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "a467fa874e4422dcc88ad6ef4173f128",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a card table",
+    "question": "What do players call dividing a shuffled deck into two piles and reassembling it in the opposite order?",
+    "answer": "Cut",
+    "aliases": [
+      "Cutting the deck"
+    ],
+    "fact": "Many games give this option to the person beside the dealer.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "982f197bf277bbbde260e61af7894593",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Texas hold'em poker",
+    "question": "How many private cards does each player receive?",
+    "answer": "Two",
+    "aliases": [
+      "2"
+    ],
+    "fact": "A player can use either, both, or neither of them in the final five-card hand.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "ce2b4fe9794bc620fe839ada63eb54e3",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Texas hold'em poker",
+    "question": "What is the name of the first three community cards dealt together?",
+    "answer": "Flop",
+    "aliases": [
+      "The flop"
+    ],
+    "fact": "This is the first stage when players can see more than one shared card.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "bc1e32d4bee078004ba426b0944a4ff4",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Texas hold'em poker",
+    "question": "What is the fifth and last community card called?",
+    "answer": "River",
+    "aliases": [
+      "The river"
+    ],
+    "fact": "The preceding community card is known as the turn.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "3042b49acf4be16ac35d3df0d29a9f90",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Texas hold'em poker",
+    "question": "What term describes a final hand made of three cards of one rank and two of another?",
+    "answer": "Full house",
+    "aliases": [
+      "Boat"
+    ],
+    "fact": "Even the lowest hand of this type beats a flush in standard high poker.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "f2b7d0d169ed7c385ba29001e289d263",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Texas hold'em poker",
+    "question": "What five-card hand consists of one suit in consecutive ranks?",
+    "answer": "Straight flush",
+    "aliases": [],
+    "fact": "An ace can be high or low in a sequence, but it cannot wrap around a king and a two.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "e5c1ef8830e9e33186bc1d6f7cc34930",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Texas hold'em poker",
+    "question": "What is the usual term for the compulsory blind bet immediately to the left of the dealer button in a game with three or more players?",
+    "answer": "Small blind",
+    "aliases": [],
+    "fact": "The next player posts the larger forced bet.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "3a7194d6fc3024f6fbb48fde90e0f1ad",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Texas hold'em poker",
+    "question": "What happens to your claim on the pot when you fold?",
+    "answer": "You surrender it",
+    "aliases": [
+      "Forfeit it",
+      "Give it up",
+      "Forfeit"
+    ],
+    "fact": "The chips you already contributed stay in the pot.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "58c87aa9612ae634c1db73643054b2ba",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Omaha high poker",
+    "question": "How many of your private cards must you use in the final five-card hand?",
+    "answer": "Two",
+    "aliases": [
+      "2"
+    ],
+    "fact": "Exactly three of the shared cards must complete the hand.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "e548bf92ca639434fc0dd49bad451d9d",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a blackjack table",
+    "question": "What target total gives the game its familiar alternative name?",
+    "answer": "21",
+    "aliases": [
+      "Twenty-one",
+      "Twenty one"
+    ],
+    "fact": "A natural consists of two cards on the initial deal.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "4b76340d0068fb8bd22d7a64315fa5f3",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a blackjack table",
+    "question": "What is the common instruction for taking one more card?",
+    "answer": "Hit",
+    "aliases": [
+      "Hit me"
+    ],
+    "fact": "A player can usually make this request more than once in a hand.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "bb98fc5484e9228d0fae24cfd3914026",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a blackjack table",
+    "question": "What is choosing to keep your current total without taking another card called?",
+    "answer": "Stand",
+    "aliases": [
+      "Standing",
+      "Stay"
+    ],
+    "fact": "The dealer completes their own hand after the players have finished.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "c461e20cb706bad928f30b1ef5a9d751",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a blackjack table",
+    "question": "What word describes a hand whose ace can currently count as eleven without going over?",
+    "answer": "Soft",
+    "aliases": [
+      "Soft hand"
+    ],
+    "fact": "Drawing another card can change the value of that ace to one.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "5c70913f46306b9fd02261f8e2269cf4",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "At a blackjack table",
+    "question": "What term means that the player's and dealer's hands tie and the original stake is returned?",
+    "answer": "Push",
+    "aliases": [
+      "Standoff"
+    ],
+    "fact": "A natural blackjack can outrank a twenty-one made with three or more cards.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "1e02b669821faf3c0f18b37692d7d8d3",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player contract bridge",
+    "question": "Which player lays their cards face up after the opening lead and lets their partner direct them?",
+    "answer": "Dummy",
+    "aliases": [],
+    "fact": "Those exposed cards still play one at a time to the tricks.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "f36575744c0c80056ddae0f19b6d5a1c",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player contract bridge",
+    "question": "What is the partner who directs both their own hand and the exposed hand called?",
+    "answer": "Declarer",
+    "aliases": [],
+    "fact": "This role belongs to the member of the winning side who first named the contract's denomination.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "7a614b6310e31171d4b61d3df95d1589",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player contract bridge",
+    "question": "How many total tricks must declarer take to fulfill a bid of four hearts?",
+    "answer": "Ten",
+    "aliases": [
+      "10"
+    ],
+    "fact": "The auction counts only the tricks beyond the first six.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "045a3a326d0b1934b022c5f0f4f2eeb7",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player contract bridge",
+    "question": "Which denomination ranks above spades in the bidding order?",
+    "answer": "No trump",
+    "aliases": [
+      "Notrump",
+      "NT"
+    ],
+    "fact": "Without a trump suit, only the suit led can win a trick.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "0c5a7749e3320b6e046bccbfcb4b74d7",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player contract bridge",
+    "question": "What is winning all thirteen tricks at the seven level called?",
+    "answer": "Grand slam",
+    "aliases": [],
+    "fact": "A small slam requires one trick fewer.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "bfd820313ec3eaef7d95fed2bfc90598",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player contract bridge",
+    "question": "What term describes deliberately playing a lower card in the hope of winning because of an opponent's card position?",
+    "answer": "Finesse",
+    "aliases": [],
+    "fact": "Even a losing finesse can reveal information about how the missing honors are divided.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "9f042db3b42b4946456c5812b474c4d8",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player contract bridge",
+    "question": "Which convention asks about a partner's four-card major suits after an appropriate opening no-trump bid?",
+    "answer": "Stayman",
+    "aliases": [],
+    "fact": "Its conventional two-club call need not show strong clubs.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "9e11526c9b0af2f0d4f5b491af0cc3e6",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the standard four-player game of Hearts",
+    "question": "Which single card normally carries thirteen penalty points?",
+    "answer": "Queen of spades",
+    "aliases": [
+      "Spade queen",
+      "QS"
+    ],
+    "fact": "Each heart counts as one penalty point.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "92aa2f6bf1c569bbd4b54926124c7654",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the standard four-player game of Hearts",
+    "question": "What is collecting all the penalty cards in one hand called?",
+    "answer": "Shooting the moon",
+    "aliases": [
+      "Shoot the moon"
+    ],
+    "fact": "The usual scoring adjustment gives each opponent twenty-six points.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "9197187d592d8c94929af8fb2951493a",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the standard four-player game of Hearts",
+    "question": "Which club must open the first trick in the common American rules?",
+    "answer": "Two of clubs",
+    "aliases": [
+      "2 of clubs",
+      "2C"
+    ],
+    "fact": "Its holder makes the opening lead even after cards have been passed.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "b6e2b3d4ab3bb4210614b98065ba60ef",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard partnership Spades",
+    "question": "What is a bid promising to take no tricks called?",
+    "answer": "Nil",
+    "aliases": [
+      "Nil bid"
+    ],
+    "fact": "A partner may try to cover a risky card to protect the bid.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "71fec77fb3f3a1e9d1ffcf77e3f6eb0e",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard partnership Spades",
+    "question": "What nickname is commonly used for extra tricks taken beyond a partnership's bid?",
+    "answer": "Bags",
+    "aliases": [
+      "Sandbags"
+    ],
+    "fact": "Many scoring rules eventually penalize a pair for accumulating too many.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "4573f9b289bfe238fb4390db53fce522",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard partnership Spades",
+    "question": "Where does a player's partner sit in a four-person game?",
+    "answer": "Opposite",
+    "aliases": [
+      "Across the table",
+      "Across"
+    ],
+    "fact": "The other two players take alternating turns against the partnership.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "7c27a5cc5d4ed4997ebec00b7cf9d55e",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player euchre",
+    "question": "What is the jack of the trump suit called?",
+    "answer": "Right bower",
+    "aliases": [
+      "Right"
+    ],
+    "fact": "It outranks every other card during that hand.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "36b290835503a832baa357053ebdae29",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player euchre",
+    "question": "Which card becomes the left bower when hearts are trump?",
+    "answer": "Jack of diamonds",
+    "aliases": [
+      "Diamond jack",
+      "JD"
+    ],
+    "fact": "For following suit, the card temporarily belongs to hearts.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "95b9cadea1756ff5285ddee9033be00b",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player euchre",
+    "question": "How many tricks does the team that chose trump need to avoid being euchred?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "There are only five tricks available in the hand.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "6d4079c04a1bfd13319002e83690f25d",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In four-player euchre",
+    "question": "What happens to a caller's partner for a hand played alone?",
+    "answer": "Sits out",
+    "aliases": [
+      "Sits out the hand",
+      "Does not play"
+    ],
+    "fact": "Taking all the tricks alone earns more than taking them together.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "1c5ffa5f797bce737cd84b5a3bddc162",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard two-player cribbage",
+    "question": "What total ends a pegging sequence even if cards remain in both hands?",
+    "answer": "31",
+    "aliases": [
+      "Thirty-one"
+    ],
+    "fact": "A player who reaches that total exactly earns two points.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "7eea236d0bda8eb3ab68abb495559e09",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard two-player cribbage",
+    "question": "What is the extra hand formed by each player's discarded cards called?",
+    "answer": "Crib",
+    "aliases": [
+      "The crib"
+    ],
+    "fact": "Only the dealer scores this hand, so the value of a discard depends on whose deal it is.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "800e5022158f7c44985d472bdf44d8c5",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "When counting points in a cribbage hand",
+    "question": "How many points does a pair score in an ordinary hand count?",
+    "answer": "Two",
+    "aliases": [
+      "2"
+    ],
+    "fact": "Three cards of one rank count as three different pairs.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "84892d4460acfc47defa1b012c9a4baa",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard two-player cribbage",
+    "question": "What is the maximum score for one cribbage hand?",
+    "answer": "29",
+    "aliases": [
+      "Twenty-nine"
+    ],
+    "fact": "It requires three fives and the right jack in hand, plus the fourth five as starter.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "2d760cf9d7262ef2c1e41f061fd9d525",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard two-player cribbage",
+    "question": "What is the traditional name for holding a jack that matches the starter's suit?",
+    "answer": "Nobs",
+    "aliases": [
+      "His nobs",
+      "One for his nob"
+    ],
+    "fact": "A different bonus goes to the dealer when the starter itself is a jack.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "cbc206cae31adc551a7fbdbb7c21b05b",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In gin rummy",
+    "question": "What are unmatched cards left outside a run or set called?",
+    "answer": "Deadwood",
+    "aliases": [],
+    "fact": "Their total value determines whether a player is eligible to knock.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "81305e3debdfdb72cf54e5901ccc5569",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the two-player rummy game where players can knock",
+    "question": "What is ending a hand with all ten cards in melds called?",
+    "answer": "Gin",
+    "aliases": [
+      "Going gin"
+    ],
+    "fact": "The opponent generally loses the option to lay unmatched cards onto those melds.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "e3c04da164ed07e95bab3ae881a08507",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In gin rummy",
+    "question": "What kind of meld consists of three or more consecutive cards of one suit?",
+    "answer": "Run",
+    "aliases": [
+      "Sequence"
+    ],
+    "fact": "A group of equal ranks is the other basic type of meld.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "9dd455116be5044e7d3c57499fbbc2c4",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the two-player card game War",
+    "question": "What usually triggers the special face-down and face-up tiebreak procedure?",
+    "answer": "Tie",
+    "aliases": [
+      "Equal rank",
+      "Matching ranks"
+    ],
+    "fact": "Aces normally outrank kings in the standard game.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "c8d0bb3d258a4744561cbd8367b090f3",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Go Fish",
+    "question": "What should you tell the asker to do if you have none of the requested rank?",
+    "answer": "Draw a card",
+    "aliases": [
+      "Tell them to draw",
+      "Direct them to the stock"
+    ],
+    "fact": "The asker ordinarily needs to hold at least one card of the rank they request.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "93b391b2c1bdc94b2342e3cf4a3e3213",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Go Fish",
+    "question": "What is a completed collection of four cards of one rank commonly called?",
+    "answer": "Book",
+    "aliases": [
+      "Set of four",
+      "Set"
+    ],
+    "fact": "Once complete, the group goes face up on the table.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "ffbefe59687cafad4dfa46b9da7c2617",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Klondike solitaire",
+    "question": "How many tableau columns are dealt at the start?",
+    "answer": "Seven",
+    "aliases": [
+      "7"
+    ],
+    "fact": "Only the top card of each starting column faces up.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "c4e9c14913319702e17b3607b4c0b5ef",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Klondike solitaire",
+    "question": "Which rank begins each foundation pile?",
+    "answer": "Ace",
+    "aliases": [
+      "Aces"
+    ],
+    "fact": "Each foundation is built upward in a single suit.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "7f9679bc9ef351a92ce33449cd9170db",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Klondike solitaire",
+    "question": "Which rank may normally start a new pile in an empty tableau column?",
+    "answer": "King",
+    "aliases": [
+      "Kings"
+    ],
+    "fact": "A sequence headed by that rank can also move into the empty column.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "87dcdace8919c5da44b907520392491b",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Klondike solitaire",
+    "question": "How do the colors of consecutive cards relate when building a tableau column downward?",
+    "answer": "They alternate",
+    "aliases": [
+      "Alternate",
+      "Alternating colors"
+    ],
+    "fact": "The foundations follow a different rule from the tableau.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "6fb2691ace2a45b07763721a2a3dd749",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the solitaire game where the entire tableau starts face up",
+    "question": "What are the four temporary single-card storage spaces called?",
+    "answer": "Free cells",
+    "aliases": [
+      "Freecells",
+      "Cells"
+    ],
+    "fact": "Having more of them empty increases the practical size of a sequence you can move.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "572e62e8c343bf5595aff72a7c8c5180",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Spider solitaire",
+    "question": "What rank starts the thirteen-card descending sequence that can be removed once complete?",
+    "answer": "King",
+    "aliases": [],
+    "fact": "A complete removable sequence must stay in the same suit.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "9eee1aea2d2ef1c991bc199eb33e9e42",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Spider solitaire",
+    "question": "How many standard decks supply the 104 cards used in a full game?",
+    "answer": "Two",
+    "aliases": [
+      "2"
+    ],
+    "fact": "Simplified versions may represent them with fewer suits while retaining the same card count.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "05ba7755ae88de3bfefd8a2e4d3a44c4",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Mattel's color-matching card game",
+    "question": "What word should you call when you play your next-to-last card?",
+    "answer": "Uno",
+    "aliases": [],
+    "fact": "A player caught before the next turn begins may have to draw a penalty.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "f4b055a98be8ce29a73f97e2bde858ad",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Mattel's classic UNO",
+    "question": "Which action card changes the order of play from clockwise to counterclockwise or back?",
+    "answer": "Reverse",
+    "aliases": [
+      "Reverse card"
+    ],
+    "fact": "With only two players, the change effectively gives the same player another turn.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "6291cda8fd7d8c6889845b0c3c82ce15",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Mattel's classic UNO",
+    "question": "Which card normally lets the player pick a new color without making anyone draw cards?",
+    "answer": "Wild",
+    "aliases": [
+      "Wild card"
+    ],
+    "fact": "Players can use the basic color-changing card even if they hold the current color.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "6b941b32f4e19d30ee61e4547da82f4e",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In Mattel's classic UNO",
+    "question": "Under the printed classic rules, may a Wild Draw Four be played if you hold a card matching what part of the discard?",
+    "answer": "Color",
+    "aliases": [
+      "Current color",
+      "Color in play"
+    ],
+    "fact": "A challenge concerns the color match in hand, even if another card matches only the number.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "1206f7bb2154b8e6035b99189f628be6",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the original Dominion base game",
+    "question": "Which basic Treasure card is worth three coins when played?",
+    "answer": "Gold",
+    "aliases": [],
+    "fact": "It costs six coins to buy a copy.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "67d21d8e47e3134f36b18148b3a087b0",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the original Dominion base game",
+    "question": "Which green basic Victory card is worth six points at the end?",
+    "answer": "Province",
+    "aliases": [],
+    "fact": "Emptying its pile immediately triggers the end of the game after the current turn.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "d6507044199cfe3840859d81acc67384",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the original Dominion base game",
+    "question": "Which Action card lets a player draw three cards without granting another action?",
+    "answer": "Smithy",
+    "aliases": [],
+    "fact": "Combining it with an action-granting card makes it easier to keep playing.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "8f20f38f6c3fcb4210c31049ea042346",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the original Dominion base game",
+    "question": "Which defensive card can be revealed from hand to ignore another player's Attack?",
+    "answer": "Moat",
+    "aliases": [],
+    "fact": "On its owner's turn it also serves as an ordinary card-drawing Action.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "94d67fd0a31eb4b07acebaf092b0613a",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the original Dominion base game",
+    "question": "What does a player do to a card by moving it permanently to the common removal pile?",
+    "answer": "Trash it",
+    "aliases": [
+      "Trash",
+      "Trashing"
+    ],
+    "fact": "A discarded card, by contrast, can reappear after a shuffle.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "375e9a9b2068696d880fca3649dd2402",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the original Dominion base game",
+    "question": "Which kingdom Victory card scores according to the total number of cards you own?",
+    "answer": "Gardens",
+    "aliases": [],
+    "fact": "Its value rises in steps for each complete group of ten cards.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "c302d5d89a8851f571645254cdaf08ea",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Magic: The Gathering",
+    "question": "What magical resource do players spend to cast most spells?",
+    "answer": "Mana",
+    "aliases": [],
+    "fact": "A spell's cost can require a particular color as well as a total amount.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "2c13dc85ce548bad55ad8370253acba9",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Magic: The Gathering",
+    "question": "What is turning a permanent sideways to show it has been used called?",
+    "answer": "Tapping",
+    "aliases": [
+      "Tap"
+    ],
+    "fact": "Most permanents straighten during their controller's untap step.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "30c6ba3313c9f76cebc81eca0693441f",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Magic: The Gathering",
+    "question": "Which card type can normally be played once per turn without casting a spell?",
+    "answer": "Land",
+    "aliases": [
+      "Land card"
+    ],
+    "fact": "Playing one ordinarily does not give other players a chance to respond first.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "4e2ce475221b65c325db66bdf5813d23",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Magic: The Gathering",
+    "question": "What zone holds spells and most activated or triggered abilities while they wait to resolve?",
+    "answer": "Stack",
+    "aliases": [
+      "The stack"
+    ],
+    "fact": "The most recently added item normally resolves first.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "a8fa869ed3cfdc9cca38be3c9b0f510f",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Magic: The Gathering",
+    "question": "Which evergreen ability lets excess combat damage reach the defending player after blockers are assigned enough damage?",
+    "answer": "Trample",
+    "aliases": [],
+    "fact": "A creature can have this ability even when it does not have high power.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "77c1cf9a624c52710380348dcbf7bc26",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Magic: The Gathering",
+    "question": "What is the name for taking a new opening hand before play begins?",
+    "answer": "Mulligan",
+    "aliases": [],
+    "fact": "The London version has players return cards to the bottom of their library after deciding to keep.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "e54d341cace4786c3011733336d2c642",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In standard Magic: The Gathering",
+    "question": "Which format usually centers a singleton deck on one legendary creature outside the library?",
+    "answer": "Commander",
+    "aliases": [
+      "EDH",
+      "Elder Dragon Highlander"
+    ],
+    "fact": "The commander's color identity restricts which cards can go in the deck.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "97ffddd29a60c5af5ea242e023df0d4e",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the Pokémon Trading Card Game",
+    "question": "What type of card is normally attached to a Pokémon to pay for its attacks?",
+    "answer": "Energy",
+    "aliases": [
+      "Energy card"
+    ],
+    "fact": "Each attack shows its own cost, so different moves can need different combinations.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "cf0985d24ecdafc2fa115f0251d0d53a",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the Pokémon Trading Card Game",
+    "question": "What special cards does a player set aside face down and take after scoring Knock Outs?",
+    "answer": "Prize cards",
+    "aliases": [
+      "Prizes",
+      "Prize"
+    ],
+    "fact": "Taking your last one is one way to win the game.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "17db62c4de2ddb12dbca4e0296f86bf6",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the Pokémon Trading Card Game",
+    "question": "What is the name of the area where your available backup Pokémon wait?",
+    "answer": "Bench",
+    "aliases": [
+      "The bench"
+    ],
+    "fact": "An ordinary play area has room for several more creatures here than in the Active Spot.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "0f592a7f64a193ddf7d85053503fd630",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In the Pokémon Trading Card Game",
+    "question": "Which Pokémon stage can normally go straight from your hand into play without evolving from another card?",
+    "answer": "Basic",
+    "aliases": [
+      "Basic Pokémon"
+    ],
+    "fact": "An opening hand must contain an eligible starting Pokémon.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "54d4724a208af9e6a2a31fff7ac298f4",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In a standard set of dominoes",
+    "question": "What are the spots that indicate the numerical value of each half called?",
+    "answer": "Pips",
+    "aliases": [],
+    "fact": "A blank half represents zero in most playing sets.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "3eaf9be605b57d7e634466ca5e19d9fb",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In a standard set of dominoes",
+    "question": "What is a tile showing the same number on both halves called?",
+    "answer": "Double",
+    "aliases": [
+      "A double"
+    ],
+    "fact": "In many layout games players turn it crosswise when they play it.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "be39f28f549ac74ee0a7627db27780f1",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In a standard set of dominoes",
+    "question": "How many tiles are in a complete double-six set?",
+    "answer": "28",
+    "aliases": [
+      "Twenty-eight"
+    ],
+    "fact": "Each unordered pair of values from zero through six occurs exactly once.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "3a616bc674adc58550bdd545ff908139",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In classic Rummikub",
+    "question": "How many or more same-colored consecutive number tiles form a legal run?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "A group instead consists of the same number in different colors.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "95328a26f11a297be149245d8763a9b4",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In classic Rummikub",
+    "question": "How many points are normally required in a player's initial meld?",
+    "answer": "Thirty",
+    "aliases": [
+      "30"
+    ],
+    "fact": "The opening meld must use tiles from that player's own rack.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "f97008d3b4aa47c7a9f28428111a3511",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In classic Rummikub",
+    "question": "What game piece can stand in for a missing numbered tile?",
+    "answer": "Joker",
+    "aliases": [
+      "A joker"
+    ],
+    "fact": "A replacement tile can sometimes free the flexible piece for a new combination.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "9908c4890a436b423a7de7a8f529be28",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In mahjong terminology",
+    "question": "What is a set of three identical tiles called in common English-language rules?",
+    "answer": "Pung",
+    "aliases": [
+      "Pong",
+      "Pon"
+    ],
+    "fact": "A four-of-a-kind has a different name and involves a replacement draw.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "c5d35a22179bea33d12936f15a694acd",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In mahjong terminology",
+    "question": "What is the common English term for three consecutive numbers in one suited family?",
+    "answer": "Chow",
+    "aliases": [
+      "Chi",
+      "Chii"
+    ],
+    "fact": "Honor tiles cannot be combined into one of these sequences.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "fe721618b3164638bf35e2d9546b57e2",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In mahjong terminology",
+    "question": "Which of the four wind tiles traditionally denotes the dealer's seat?",
+    "answer": "East",
+    "aliases": [
+      "East wind"
+    ],
+    "fact": "Seat winds affect how some hands are scored.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "4f2e2fdc9f6515d51ded9239cb561962",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "In mahjong terminology",
+    "question": "Which Japanese term means winning on a tile that you draw yourself?",
+    "answer": "Tsumo",
+    "aliases": [],
+    "fact": "A win declared on another player's discard is called ron.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "fd3daf92e89728c1218ced756e812e93",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "On a standard Sudoku grid",
+    "question": "How many smaller three-by-three boxes make up the grid?",
+    "answer": "Nine",
+    "aliases": [
+      "9"
+    ],
+    "fact": "A digit placed in a corner cell affects its row, column, and box at once.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "9f65e40050f7609c53ecb752404bcc9a",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a standard nine-by-nine Sudoku",
+    "question": "What is a cell with just one remaining candidate commonly called?",
+    "answer": "Naked single",
+    "aliases": [
+      "Single"
+    ],
+    "fact": "It can be filled without guessing, even if its digit still appears as a candidate elsewhere in the row.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "773913476c51f77d51895c130af0dc09",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a standard nine-by-nine Sudoku",
+    "question": "What are the numbers printed before the solver begins commonly called?",
+    "answer": "Givens",
+    "aliases": [
+      "Clues"
+    ],
+    "fact": "A well-formed published puzzle normally has a unique solution.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "b7189f13d9e0f6475ac7f618bbed6bff",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Sudoku variants",
+    "question": "Which variety puts target sums in outlined cages of cells?",
+    "answer": "Killer Sudoku",
+    "aliases": [
+      "Killer"
+    ],
+    "fact": "Digits normally cannot repeat inside one cage, even when it crosses a box boundary.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "b5f29fe09ec4c2023de1976ddfa0f098",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Sudoku variants",
+    "question": "Which familiar temperature instrument gives its shape to drawn paths along which digits must increase?",
+    "answer": "Thermometer",
+    "aliases": [
+      "Thermometer shape"
+    ],
+    "fact": "The smallest number on a path is placed at its bulb end.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "f5ea03e6823cd177460ba27a6b0e06ab",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Sudoku variants",
+    "question": "Which variant replaces the familiar square boxes with irregular regions containing nine cells each?",
+    "answer": "Jigsaw Sudoku",
+    "aliases": [
+      "Jigsaw",
+      "Irregular Sudoku"
+    ],
+    "fact": "The row and column rules still apply across the whole grid.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "e43697522cd0d6171895a6ffc9ff7685",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a Kakuro puzzle",
+    "question": "What operation links each run of white cells to its clue number?",
+    "answer": "Addition",
+    "aliases": [
+      "Adding",
+      "Sum"
+    ],
+    "fact": "Digits cannot repeat within any one run.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "a56764e8e5b6e3b2606316f480d6c16e",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a Kakuro puzzle",
+    "question": "What is the only pair of positive digits that can make a two-cell sum of three?",
+    "answer": "One and two",
+    "aliases": [
+      "1 and 2",
+      "1,2"
+    ],
+    "fact": "The clue alone does not tell you which digit comes first.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "279276f26b3ff31a5226f201f64fab76",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a Kakuro puzzle",
+    "question": "What is the largest possible sum of two different digits from one through nine?",
+    "answer": "Seventeen",
+    "aliases": [
+      "17"
+    ],
+    "fact": "It forces a pair consisting of eight and nine.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "f3543859a0ac33e65cecc5b3cc5406bd",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a KenKen grid",
+    "question": "What name do solvers give an outlined region with a shared arithmetic target?",
+    "answer": "Cage",
+    "aliases": [
+      "A cage"
+    ],
+    "fact": "A cage may contain matching values if the other constraints permit them.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "6a22e34983511440233b952bed8c1b2e",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a KenKen grid",
+    "question": "Which arithmetic operation does an × next to the target number indicate?",
+    "answer": "Multiplication",
+    "aliases": [
+      "Multiply",
+      "Product"
+    ],
+    "fact": "A single-cell group simply gives its value outright.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "adac201fceeba0cd8ed383abe6bbdede",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a nonogram, also known as a picross puzzle",
+    "question": "What do the numbers beside each row tell you about its groups of filled cells?",
+    "answer": "Lengths",
+    "aliases": [
+      "Run lengths",
+      "Block sizes",
+      "Sizes"
+    ],
+    "fact": "The groups must occur in the same order as their clues.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "531158c9862fefb316a98854fa3570e9",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a nonogram, also known as a picross puzzle",
+    "question": "What must separate two neighboring groups of filled cells in a black-and-white line?",
+    "answer": "Empty cell",
+    "aliases": [
+      "Blank square",
+      "At least one space",
+      "Gap"
+    ],
+    "fact": "A line with one group has no required gap inside that group.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "3b252356e302b7c50dffacb5242566d8",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a nonogram, also known as a picross puzzle",
+    "question": "What does completing a typical puzzle reveal?",
+    "answer": "Picture",
+    "aliases": [
+      "Image",
+      "Pixel art"
+    ],
+    "fact": "A design can be recognizable before every cell has been decided.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "944305a43ef3ffbf4d8f867221b18629",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Nikoli's Slitherlink",
+    "question": "What shape must all the drawn segments form together?",
+    "answer": "One loop",
+    "aliases": [
+      "Single loop",
+      "Closed loop",
+      "Loop"
+    ],
+    "fact": "The path cannot branch or cross itself at an intersection.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "cc77c05381c3260509eb5b8316c5a3b3",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Nikoli's Slitherlink",
+    "question": "What does a 3 inside a square tell you about its four borders?",
+    "answer": "Three are used",
+    "aliases": [
+      "Three segments",
+      "3 sides",
+      "Three sides"
+    ],
+    "fact": "A clue of zero rules out every edge around its square.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "5c227c81635d5fbbdb0214a54b1c9378",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Nikoli's Nurikabe",
+    "question": "What does a numbered cell specify about its island?",
+    "answer": "Size",
+    "aliases": [
+      "Area",
+      "Number of cells"
+    ],
+    "fact": "Every completed island contains exactly one numbered cell.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "6dd070d86e556495c5ada8715d8b6be6",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Nikoli's Nurikabe",
+    "question": "What two-by-two arrangement is forbidden in the shaded sea?",
+    "answer": "Solid block",
+    "aliases": [
+      "Four shaded squares",
+      "Square of four",
+      "2x2 block"
+    ],
+    "fact": "All of the sea squares must also connect edge to edge.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "760f44244979077df22ac81ae472669d",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Nikoli's Hashiwokakero, often called Bridges",
+    "question": "How many bridges at most may directly connect the same pair of islands?",
+    "answer": "Two",
+    "aliases": [
+      "2"
+    ],
+    "fact": "Bridges cannot cross or run through another island.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "92f6bf4502c820a966646d66a357bf74",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the island-linking puzzle Hashiwokakero",
+    "question": "What do you count to check that an island's number has been satisfied?",
+    "answer": "Bridges",
+    "aliases": [
+      "Bridges touching the island",
+      "Connections",
+      "Connected bridges"
+    ],
+    "fact": "The whole island network must end up connected.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "60aacd4570797a192f912d7a02634de7",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Nikoli's Akari, also called Light Up",
+    "question": "What must a solver place in empty white cells to illuminate the grid?",
+    "answer": "Bulbs",
+    "aliases": [
+      "Lights",
+      "Light bulbs"
+    ],
+    "fact": "A black square stops a beam from traveling farther down its row or column.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "6b667cffdd2f36b1b06fa9a6d2467fcc",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In Nikoli's Akari, also called Light Up",
+    "question": "Which other objects are forbidden in an unobstructed line of sight from a bulb?",
+    "answer": "Other bulbs",
+    "aliases": [
+      "Another bulb",
+      "Bulbs"
+    ],
+    "fact": "Numbered black cells also constrain how many neighboring lamps can be placed.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "742e8afe7484289c31037478fd380b2c",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a standard crossword",
+    "question": "Which direction do answers labeled Across normally run in an English-language puzzle?",
+    "answer": "Left to right",
+    "aliases": [
+      "Rightwards",
+      "Right"
+    ],
+    "fact": "One square can supply a letter to an Across and a Down answer at the same time.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "96c54616a729284b523559a5a058eb19",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a standard crossword",
+    "question": "What is the term for a special square that takes several letters or a small picture?",
+    "answer": "Rebus",
+    "aliases": [
+      "Rebus square"
+    ],
+    "fact": "The surrounding crossings still have to make sense in both directions.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "e8f03e6f615e583551bd4ca19880bc9e",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a standard crossword",
+    "question": "What word describes the shared subject or pattern connecting several of a puzzle's entries?",
+    "answer": "Theme",
+    "aliases": [],
+    "fact": "Puzzle constructors can hide the connection until a final answer explains it.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "9ff5f12e734e7c018fd3582dc172c0fe",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a standard crossword",
+    "question": "Which job title is commonly used for a person who designs a crossword?",
+    "answer": "Constructor",
+    "aliases": [
+      "Setter",
+      "Compiler",
+      "Crossword constructor"
+    ],
+    "fact": "Editors often revise clues after the filled grid has been constructed.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "8f17f6acbd5091ad574c37b049b56361",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a British-style cryptic crossword",
+    "question": "What wordplay method rearranges a group of letters to form the answer?",
+    "answer": "Anagram",
+    "aliases": [],
+    "fact": "A clue's definition still has to match the rearranged result.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "2be525b7d3a172d1cd5e9c484ca45fea",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a British-style cryptic crossword",
+    "question": "Which kind of clue hints at a word by the sound of a different word?",
+    "answer": "Homophone",
+    "aliases": [
+      "Soundalike"
+    ],
+    "fact": "An expression associated with listening or reporting can indicate the sound substitution.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "65d37a40407e8ee420be84c923f7e334",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a British-style cryptic crossword",
+    "question": "What type of wordplay builds an answer by joining shorter pieces in sequence?",
+    "answer": "Charade",
+    "aliases": [
+      "Charades"
+    ],
+    "fact": "A direction, an abbreviation, and a short synonym might each supply one part.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "53e4c63ecbd349f377059175fd7da5bc",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a British-style cryptic crossword",
+    "question": "What is the term for a read-through that initially disguises the clue's actual instructions?",
+    "answer": "Surface reading",
+    "aliases": [
+      "Surface"
+    ],
+    "fact": "A good one can tell a little story before the wordplay becomes visible.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "d85fdf7e891994169809cfe420a1f4d5",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In word ladders",
+    "question": "How many letters normally change between consecutive words?",
+    "answer": "One",
+    "aliases": [
+      "1"
+    ],
+    "fact": "Each intermediate step must itself be an allowable word.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "27385d48f8164980e3322dbc2885de53",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In word ladders",
+    "question": "If CAT changes to COT in one step, which letter was replaced?",
+    "answer": "A",
+    "aliases": [
+      "The A"
+    ],
+    "fact": "Moving onward to DOT would change the first position instead.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "45b11bf89fca48a77bea6a26788df6e3",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a conventional word-search grid",
+    "question": "What direction is a word running from top left to bottom right?",
+    "answer": "Diagonal",
+    "aliases": [
+      "Diagonally"
+    ],
+    "fact": "Some puzzle instructions also allow words to read backwards.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "e4056b266f80c6a0dd8e68305515db3d",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the daily word game Wordle",
+    "question": "Which color normally marks a letter that is correct and in the correct position?",
+    "answer": "Green",
+    "aliases": [],
+    "fact": "The same letter can receive a different color elsewhere in the same guess.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "26c8e2a69afcb9a8ac88603542fc3f14",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the daily word game Wordle",
+    "question": "Which color normally means a guessed letter occurs in the answer but in a different position?",
+    "answer": "Yellow",
+    "aliases": [],
+    "fact": "A repeated letter may get different feedback in different positions within the same guess.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "7f39447af4acd442da367e188e4b1990",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the daily word game Wordle",
+    "question": "How many guesses are normally available for the day's five-letter word?",
+    "answer": "Six",
+    "aliases": [
+      "6"
+    ],
+    "fact": "A complete unsuccessful game still reveals the answer at the end.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "11f7bca4e2f7a3f3af51b5f21c39066a",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the New York Times game Connections",
+    "question": "How many words belong in each completed group?",
+    "answer": "Four",
+    "aliases": [
+      "4"
+    ],
+    "fact": "The starting board contains sixteen items.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "6f329c26acd95c00fda6567ffee18399",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the New York Times game Connections",
+    "question": "Which color normally marks the category rated trickiest by the puzzle's editors?",
+    "answer": "Purple",
+    "aliases": [],
+    "fact": "The most straightforward category is usually colored yellow.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "1dcb356349f27aa9ec48ec16b7ca9e02",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a standard game of hangman",
+    "question": "What does each short blank normally stand for before any guesses are made?",
+    "answer": "Letter",
+    "aliases": [
+      "A letter"
+    ],
+    "fact": "A correct guess reveals every occurrence of the selected character.",
+    "difficulty": 0.14
+  },
+  {
+    "sourceKey": "03ffe9f3166750647c32e8cd81d825aa",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a jigsaw puzzle",
+    "question": "Which pieces have two straight sides and are usually sorted out first?",
+    "answer": "Corners",
+    "aliases": [
+      "Corner pieces"
+    ],
+    "fact": "Edge pieces with just one straight side can help build the rest of the frame.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "beacbc9f8eacd909cd39ce73af0cd10f",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "When interlocking picture puzzles were being made from wood",
+    "question": "What cutting tool gave the familiar puzzle its name?",
+    "answer": "Saw",
+    "aliases": [
+      "Jig saw",
+      "Jigsaw"
+    ],
+    "fact": "Early dissected maps were cut into pieces as teaching tools.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "4cb30f4e4cc305f14555046d55e62e2b",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a classic tower-of-Hanoi puzzle",
+    "question": "What type of objects must be moved from peg to peg?",
+    "answer": "Disks",
+    "aliases": [
+      "Discs",
+      "Rings"
+    ],
+    "fact": "The goal is to rebuild the entire stack on a different peg.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "2469f3fa99c87bf68a1fcf111b64d942",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a classic tower-of-Hanoi puzzle",
+    "question": "What cannot be put on top of a smaller disk?",
+    "answer": "Larger disk",
+    "aliases": [
+      "Bigger disk"
+    ],
+    "fact": "Only the top disk from any peg may be moved.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "f258eba7b0dfbdc77cac85c164ad5162",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a classic tower-of-Hanoi puzzle",
+    "question": "How many moves are needed at minimum for a stack of three disks on three pegs?",
+    "answer": "Seven",
+    "aliases": [
+      "7"
+    ],
+    "fact": "A four-disk stack requires fifteen moves under the same rules.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "82a35b7a513355a8a746be9e88a112d2",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a classic three-by-three magic square using one through nine",
+    "question": "What is the common sum of each row, column, and main diagonal?",
+    "answer": "Fifteen",
+    "aliases": [
+      "15"
+    ],
+    "fact": "The sum of all nine entries is forty-five.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "8d92666d09a14040bdc4f58fa0a5ff83",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a classic three-by-three magic square using one through nine",
+    "question": "Which number occupies the center of the classic three-by-three arrangement?",
+    "answer": "Five",
+    "aliases": [
+      "5"
+    ],
+    "fact": "Opposite cells across the center have values that add to ten.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "635854a9bd81c9d5a337f17a089dbd54",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a tangram puzzle made from the traditional seven pieces",
+    "question": "What is the name of the four-sided piece that is neither a square nor a triangle?",
+    "answer": "Parallelogram",
+    "aliases": [
+      "Rhomboid"
+    ],
+    "fact": "It is the one piece that may need to be flipped over to fit a silhouette.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "0541f04b3a45c911ceb695dca6c81f20",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In a tangram puzzle made from the traditional seven pieces",
+    "question": "How many of the traditional pieces are triangles?",
+    "answer": "Five",
+    "aliases": [
+      "5"
+    ],
+    "fact": "They come in three sizes, including two small and two large examples.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "127f416f1bdeecf04ca73fcd27f57a96",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the classic fifteen puzzle",
+    "question": "What single unoccupied space makes it possible to rearrange the numbered tiles?",
+    "answer": "Blank",
+    "aliases": [
+      "Gap",
+      "Empty space"
+    ],
+    "fact": "Tiles slide into the gap without lifting off the board.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "6a5b558915b71eb708eb2f5979d5dec0",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the classic fifteen puzzle",
+    "question": "How many rows are in its square tray?",
+    "answer": "Four",
+    "aliases": [
+      "4"
+    ],
+    "fact": "A configuration made by swapping only two tiles from the solved state cannot be solved by legal slides.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "8a135f6dfc303be6893f056ae03a8df9",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In standard three-by-three Rubik's Cube notation",
+    "question": "What face does the letter U tell a solver to turn?",
+    "answer": "Up",
+    "aliases": [
+      "Upper face",
+      "Top",
+      "Top face"
+    ],
+    "fact": "The letter stays relative to how the solver currently holds the cube.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "65efa3c91a2a983ebe81de2b862b1005",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In standard three-by-three Rubik's Cube notation",
+    "question": "What does a prime mark after a face letter tell you about the turn?",
+    "answer": "Counterclockwise",
+    "aliases": [
+      "Anticlockwise",
+      "Inverse turn"
+    ],
+    "fact": "The direction is read while looking directly at the indicated face.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "14cc4d585f17d120106e05aa31fff7ae",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In standard three-by-three Rubik's Cube notation",
+    "question": "How many small cubies have three visible stickers on a traditional cube?",
+    "answer": "Eight",
+    "aliases": [
+      "8"
+    ],
+    "fact": "These pieces occupy the corners and can change orientation.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "2d0f05eebb72056de1f5b7dfc1c678f7",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In standard three-by-three Rubik's Cube notation",
+    "question": "Which four-stage speedcubing method takes its name from Cross, F2L, OLL, and PLL?",
+    "answer": "CFOP",
+    "aliases": [
+      "Fridrich method"
+    ],
+    "fact": "Its second stage solves pairs of corner and edge pieces together.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "f17dee4235427f5e9893e265ccf2b9b0",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "In the game Twenty Questions",
+    "question": "What two short responses are most questions meant to allow?",
+    "answer": "Yes or no",
+    "aliases": [
+      "Yes/no",
+      "Binary"
+    ],
+    "fact": "Broad early questions can rule out many possibilities at once.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "7c25a111eaa49b46f36dd40c60d94aaa",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "At a tabletop role-playing session",
+    "question": "What two-letter abbreviation means a character controlled by someone other than a player, usually the referee?",
+    "answer": "NPC",
+    "aliases": [
+      "Nonplayer character",
+      "Non-player character"
+    ],
+    "fact": "A shopkeeper and a recurring ally can both fill this role.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "3f3cc4c3a56d9ca16ce4165eddc95c45",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "At a tabletop role-playing session",
+    "question": "What term describes a series of linked adventures played over multiple sessions?",
+    "answer": "Campaign",
+    "aliases": [
+      "A campaign"
+    ],
+    "fact": "A campaign can last for many sessions, with characters changing between adventures.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "1d012148514fb9b5455a88065ede2087",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "At a tabletop role-playing session",
+    "question": "What term describes a self-contained adventure intended to finish in a single session?",
+    "answer": "One-shot",
+    "aliases": [
+      "One shot"
+    ],
+    "fact": "A group can use one to try an unfamiliar game with very little preparation.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "5c9320699ae403c7adcf2a5388021794",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "At a tabletop role-playing session",
+    "question": "What document records an adventurer's abilities, equipment, and other game statistics?",
+    "answer": "Character sheet",
+    "aliases": [
+      "Character record"
+    ],
+    "fact": "Some groups keep these records on paper and others use digital versions.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "76047218b512ad98dde6beb98cf513d4",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "At a tabletop role-playing session",
+    "question": "What word describes rules or material a group creates for its own version of a published game?",
+    "answer": "Homebrew",
+    "aliases": [
+      "House rules",
+      "Home brew"
+    ],
+    "fact": "A setting, character option, or single table rule can all be created this way.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "69893eb0baf53f9be070d871d4845c88",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "At a tabletop role-playing session",
+    "question": "In RPG dice notation, how many six-sided dice does 3d6 tell you to roll?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "Unless stated otherwise, their upward-facing results are added together.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "8c3572363aaedf5881fa1518ff187f11",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "At a tabletop role-playing session",
+    "question": "If a game calls for percentile dice, what highest ordinary result can the combined pair represent?",
+    "answer": "100",
+    "aliases": [
+      "One hundred"
+    ],
+    "fact": "The two dice typically supply the tens digit and the ones digit separately.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "f635278916d9b25999a7c34089125cd7",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What title does the person who portrays the world and adjudicates the rules usually use?",
+    "answer": "Dungeon Master",
+    "aliases": [
+      "DM"
+    ],
+    "fact": "One person can voice several townspeople while the other players each portray a single adventurer.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "94afd1545e96ccab4bbd05cb901df03a",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What is the standard dice abbreviation for the die used on most ability checks?",
+    "answer": "D20",
+    "aliases": [
+      "Twenty sided die",
+      "Icosahedron"
+    ],
+    "fact": "A modifier changes the total after the roll.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "f223f2efc5c2291bff29d7cbd5019922",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "Which ability measures bodily endurance and influences hit points?",
+    "answer": "Constitution",
+    "aliases": [
+      "Con"
+    ],
+    "fact": "Its modifier also matters when a spellcaster tries to maintain concentration after taking damage.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "f328bfd333b7765ebc5bea2aa08f692b",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "Which ability covers personal force and underlies skills such as Persuasion?",
+    "answer": "Charisma",
+    "aliases": [
+      "Cha"
+    ],
+    "fact": "Performance also normally uses this score.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "ba64e7d749695276ae0cdfa6df34206d",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What rule lets you roll two d20s and use the higher result?",
+    "answer": "Advantage",
+    "aliases": [],
+    "fact": "Several sources granting this benefit do not add more dice.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "af8603b275992be28eacecb7548deab7",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What does a character roll to resist an effect such as a magical charm?",
+    "answer": "Saving throw",
+    "aliases": [
+      "Save"
+    ],
+    "fact": "The effect tells the group which of the six abilities to use.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "140b28a3c1bec3510bfaefcc9612b207",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What is the check that determines turn order at the start of an encounter?",
+    "answer": "Initiative",
+    "aliases": [
+      "Initiative check"
+    ],
+    "fact": "The roll normally uses the character’s Dexterity modifier.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "68880b61aaf89f23ff5fb507a0be4163",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What is the name of the target number a check must meet or exceed?",
+    "answer": "Difficulty Class",
+    "aliases": [
+      "DC"
+    ],
+    "fact": "The same numerical target can be used for characters with different ability modifiers.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "acda7e2a7a91ee0d3be2dca5e17051e9",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What magical resource does a spellcaster normally spend to cast a leveled spell?",
+    "answer": "Spell slot",
+    "aliases": [
+      "Slot"
+    ],
+    "fact": "Cantrips are spells that do not normally consume this resource.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "bd328eba3a9b310b3532adb5ecb8b7c1",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "Which spell requirement limits a caster to maintaining only one such magical effect at a time?",
+    "answer": "Concentration",
+    "aliases": [
+      "Concentrating"
+    ],
+    "fact": "Casting a different spell with the same requirement ends the earlier one.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "17de582e00150bdc58a07bbacaa03988",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "Which class is associated with studying a spellbook to prepare spells?",
+    "answer": "Wizard",
+    "aliases": [],
+    "fact": "A spellbook can grow when its owner finds additional spells to copy.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "15e604a7abd556dfba190cc8c06e4062",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "Which class draws its defining magic and invocations from an otherworldly patron?",
+    "answer": "Warlock",
+    "aliases": [],
+    "fact": "Its Pact Magic follows a different pattern from most ordinary spellcasting.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "5b93fce8a8bf7987cbce817fec3f7235",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "Which class commonly transforms into animals using Wild Shape?",
+    "answer": "Druid",
+    "aliases": [],
+    "fact": "Animal forms give the character new ways to travel and explore.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "01ee7a045a28dc6c147354299bc5f34c",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In fifth-edition Dungeons & Dragons",
+    "question": "What is a rolled twenty before modifiers informally called?",
+    "answer": "Natural twenty",
+    "aliases": [
+      "Natural 20",
+      "Nat 20"
+    ],
+    "fact": "Whether a maximum roll automatically succeeds depends on the kind of roll being made.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "f88dc9b6eb825a1ec809e33f581c74de",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Fate Core",
+    "question": "What are short descriptive phrases that establish meaningful truths about characters and situations called?",
+    "answer": "Aspects",
+    "aliases": [
+      "Aspect"
+    ],
+    "fact": "One can sometimes help a character and at other times complicate their life.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "7eac0c76c926880f818e2af85a372e2c",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Fate Core",
+    "question": "What is the term for accepting a story complication from an aspect, usually in exchange for a point?",
+    "answer": "Compel",
+    "aliases": [
+      "A compel"
+    ],
+    "fact": "A player can generally refuse by paying a point instead.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "fc5ff3c14587b68d1f0a269f6a81d16e",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Fate Core",
+    "question": "How many special plus, minus, and blank dice are normally rolled for a check?",
+    "answer": "Four",
+    "aliases": [
+      "4"
+    ],
+    "fact": "Their total ranges from negative four to positive four before the skill is added.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "ffe2f94cd59a0a3dae9275484f185b8a",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Blades in the Dark",
+    "question": "What segmented diagram tracks progress on a long task or the approach of danger?",
+    "answer": "Clock",
+    "aliases": [
+      "Progress clock"
+    ],
+    "fact": "A larger circle division count can represent a more involved obstacle.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "05478f9158d47e016d4300db95790b3d",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Blades in the Dark",
+    "question": "What resource do characters mark to push themselves or resist a consequence?",
+    "answer": "Stress",
+    "aliases": [],
+    "fact": "Filling the final box can leave a character with a lasting trauma.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "6cec7e46572ad412f4eb6211e8eb0c18",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Blades in the Dark",
+    "question": "During an action roll using several dice, which single die result usually determines the outcome?",
+    "answer": "Highest",
+    "aliases": [
+      "Highest die",
+      "Highest result"
+    ],
+    "fact": "Rolling multiple sixes can produce a critical result.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "fce8956b9f399fd73a068d873a3a9f5f",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Blades in the Dark",
+    "question": "Which term describes cutting back to earlier preparations without playing them out before the job?",
+    "answer": "Flashback",
+    "aliases": [
+      "A flashback"
+    ],
+    "fact": "The referee can assign a stress cost based on how elaborate the preparation was.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "aaf626cfc1ac1e4c4a08123eac4f64a6",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In the seventh edition of Call of Cthulhu",
+    "question": "What title does the person running an investigation use?",
+    "answer": "Keeper",
+    "aliases": [
+      "Keeper of Arcane Lore"
+    ],
+    "fact": "The other participants usually play investigators.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "49ba3b026556e29405c64d66d59572b3",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In the seventh edition of Call of Cthulhu",
+    "question": "What percentage-based score is tested when an investigator confronts a disturbing revelation?",
+    "answer": "Sanity",
+    "aliases": [
+      "SAN",
+      "Sanity points"
+    ],
+    "fact": "A successful check and a failed one can have different listed losses.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "71c422cc549c4938d65ec7852b08d34d",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In the seventh edition of Call of Cthulhu",
+    "question": "What kind of success normally requires rolling one-fifth of the relevant skill value or lower?",
+    "answer": "Extreme success",
+    "aliases": [
+      "Extreme"
+    ],
+    "fact": "A hard success uses the less demanding threshold of half the skill value.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "3b0ddd810b4612297d66ac46bcb1b2da",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Pathfinder Second Edition",
+    "question": "How many ordinary actions does a character normally receive on a turn?",
+    "answer": "Three",
+    "aliases": [
+      "3"
+    ],
+    "fact": "A reaction is tracked separately from this allowance.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "d439a247e89ac67deea2e03f2da13639",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Pathfinder Second Edition",
+    "question": "What is the degree of success for a result at least ten above its difficulty class, before natural-roll adjustments?",
+    "answer": "Critical success",
+    "aliases": [
+      "Crit success"
+    ],
+    "fact": "A natural twenty can further improve a result by one degree.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "97515936854ce948c5dbe9cfaeae07ba",
+    "topic": "tabletop",
+    "subtopic": "tabletop role-playing",
+    "context": "In Pathfinder Second Edition",
+    "question": "Which resource can a player spend to reroll a check and use the new result?",
+    "answer": "Hero Point",
+    "aliases": [
+      "Hero Points"
+    ],
+    "fact": "These points belong to the player character rather than to the whole party.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "4983dcec71ba350522fd1a8336a4f48b",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "A plastic mat has rows of red, yellow, blue, and green circles.",
+    "question": "Which party game puts hands and feet wherever a spinner directs?",
+    "answer": "Twister",
+    "aliases": [],
+    "fact": "A knee or elbow touching the mat puts that player out of the game.",
+    "difficulty": 0.14
+  },
+  {
+    "sourceKey": "f4e5620cece76eb53e9c1deff2b08368",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "A nervous-looking cartoon patient lies on the board with little plastic objects in shaped cavities.",
+    "question": "Which game sounds a buzzer if its metal tweezers touch the edge of an opening?",
+    "answer": "Operation",
+    "aliases": [],
+    "fact": "The patient's nose also lights up when a player's hand slips.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "2de4369d9edbaeb34e612f410c90b061",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "Two players each choose a mystery face from a set of portraits.",
+    "question": "Which game has them flip down faces after asking yes-or-no questions?",
+    "answer": "Guess Who?",
+    "aliases": [
+      "Guess Who"
+    ],
+    "fact": "A question about one visible feature can eliminate several suspects at once.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "607d0a1e1e74557a54d51e344cb25e0f",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "Teammates race a timer while one player sketches.",
+    "question": "Which classic party game gives the artist words to communicate without speaking?",
+    "answer": "Pictionary",
+    "aliases": [],
+    "fact": "Simply writing the answer on the drawing pad defeats one of its central rules.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "059ca82af55df34aa58a8dfeca00a62c",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "Some players try to be deliberately vague while villagers look for a hidden faction.",
+    "question": "Which nighttime party game puts fur-covered predators among the villagers?",
+    "answer": "Werewolf",
+    "aliases": [
+      "Werewolves",
+      "Ultimate Werewolf",
+      "The Werewolves of Millers Hollow"
+    ],
+    "fact": "A moderator can conduct the nighttime actions while the rest of the table has its eyes closed.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "165b631b87ef78ede3c1a47b703a969c",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "One partner describes a location on a sliding scale between two opposite ideas.",
+    "question": "Which party game hides a target behind the screen of a large dial?",
+    "answer": "Wavelength",
+    "aliases": [],
+    "fact": "The opposing team can score by correctly judging which side of the guess holds the target.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "ed2fb726f61e0e6e7dbcd6d2fecc7911",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "Players investigate a haunted mansion one room tile at a time.",
+    "question": "Which game reveals a haunt that can turn one explorer against the group?",
+    "answer": "Betrayal at House on the Hill",
+    "aliases": [
+      "Betrayal"
+    ],
+    "fact": "The heroes and the traitor may read different instructions after the story changes.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "9856c077c79ca76a70e7146c4218bb08",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "Each player builds a small amusement park for dinosaurs.",
+    "question": "Which drafting game uses wooden dinosaurs and an enclosure-placement die?",
+    "answer": "Draftosaurus",
+    "aliases": [],
+    "fact": "After each choice, players pass the remaining dinosaurs in their hands to a neighbor.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "2a96cc079206ffb9daaba13888c5b253",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "Players pass small hands around the table, choosing one dish before each pass.",
+    "question": "Which food-themed card game gives points for sets of sashimi and pairs of tempura?",
+    "answer": "Sushi Go!",
+    "aliases": [
+      "Sushi Go"
+    ],
+    "fact": "Pudding stays on the table for scoring after the last round.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "43dbf93218c1bad8bb1557620172557f",
+    "topic": "tabletop",
+    "subtopic": "card games",
+    "context": "A colorful deck contains number cards that remain facing away from the player holding them.",
+    "question": "Which cooperative game asks everyone to arrange a fireworks display?",
+    "answer": "Hanabi",
+    "aliases": [],
+    "fact": "A teammate's hint can refer to a color or a number, but cannot name both at once.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "990dcb4f85465d90f0f22829e1444787",
+    "topic": "tabletop",
+    "subtopic": "board games",
+    "context": "A mat holds circular wells with smooth pieces that players gather and sow around the board.",
+    "question": "What broad family of seed-sowing games includes Kalah and Oware?",
+    "answer": "Mancala",
+    "aliases": [
+      "Mankala"
+    ],
+    "fact": "Games in the family differ over captures, feeding an opponent, and the use of scoring stores.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "e0075106f6844e7bae6c1d9a685b0c5e",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "A grid of letters hides words from a themed list.",
+    "question": "What type of puzzle asks you to locate each listed word in the grid?",
+    "answer": "Word search",
+    "aliases": [
+      "Word find",
+      "Wordsearch"
+    ],
+    "fact": "A constructor may overlap several hidden words on a shared letter.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "78b934a2f09cf353f461c643507d6729",
+    "topic": "tabletop",
+    "subtopic": "word and number puzzles",
+    "context": "A printed puzzle replaces letters with other letters or symbols according to a fixed key.",
+    "question": "What is the usual name for this type of encoded quotation puzzle?",
+    "answer": "Cryptogram",
+    "aliases": [
+      "Cryptoquote"
+    ],
+    "fact": "Repeated short words and common letter patterns can help solvers recover the quotation.",
+    "difficulty": 0.47
+  }
+]

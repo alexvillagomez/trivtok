@@ -1,0 +1,2003 @@
+[
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-a2ff8b22802613-authored",
+    "subtopic": "dance and choreography",
+    "context": "At the ballet barre, a dancer bends the knees while keeping them aligned over the toes.",
+    "question": "What French term describes that bending action?",
+    "answer": "Plié",
+    "aliases": [
+      "plie"
+    ],
+    "fact": "The shallow version is called demi and the deeper version grand.",
+    "difficulty": 0.48
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-7903122628fca0-authored",
+    "subtopic": "dance and choreography",
+    "context": "In a ballet studio, dancers often begin class with one hand resting on a horizontal rail.",
+    "question": "What is the traditional name of that rail?",
+    "answer": "Barre",
+    "aliases": [
+      "bar"
+    ],
+    "fact": "After this part of class, dancers move to the center of the room.",
+    "difficulty": 0.37
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-5306d0b18f3226-authored",
+    "subtopic": "dance and choreography",
+    "context": "A ballet dancer appears to balance on the ends of her toes.",
+    "question": "What specially built footwear gives her a flat platform there?",
+    "answer": "Pointe shoes",
+    "aliases": [
+      "point shoes"
+    ],
+    "fact": "The stiff box at the front supports the toes as a group.",
+    "difficulty": 0.32
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-8ba345456686ff-authored",
+    "subtopic": "dance and choreography",
+    "context": "In classical ballet, a short stiff skirt can flare horizontally from the dancer's waist.",
+    "question": "What is that skirt called?",
+    "answer": "Tutu",
+    "aliases": [],
+    "fact": "A longer soft version is associated with Romantic ballets.",
+    "difficulty": 0.3
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-201642742cf383-authored",
+    "subtopic": "dance and choreography",
+    "context": "A ballet dancer turns on one supporting leg while drawing the other foot up near the knee.",
+    "question": "What French name is commonly given to this turn?",
+    "answer": "Pirouette",
+    "aliases": [],
+    "fact": "Dancers often spot a fixed point to help control a sequence of turns.",
+    "difficulty": 0.46
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-db667b6f07cf95-authored",
+    "subtopic": "dance and choreography",
+    "context": "A ballet dancer balances on one leg and extends the other straight behind.",
+    "question": "What is the name of this position?",
+    "answer": "Arabesque",
+    "aliases": [],
+    "fact": "The arms can take several arrangements without changing the basic leg position.",
+    "difficulty": 0.59
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-eb22661f4261e8-authored",
+    "subtopic": "dance and choreography",
+    "context": "A ballet dancer extends one leg into the air with its knee bent, often behind the body.",
+    "question": "Which ballet position shares its spelling with a word for a frame of mind?",
+    "answer": "Attitude",
+    "aliases": [],
+    "fact": "The pose is often associated with depictions of the god Mercury.",
+    "difficulty": 0.76
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-0a093b88aa2f6b-authored",
+    "subtopic": "dance and choreography",
+    "context": "A ballet duet is traditionally given a French name that literally means step of two.",
+    "question": "What three-word expression names it?",
+    "answer": "Pas de deux",
+    "aliases": [],
+    "fact": "In a grand version, individual variations typically follow the partnered section.",
+    "difficulty": 0.65
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-78d2ba827235b0-authored",
+    "subtopic": "dance and choreography",
+    "context": "A ballet dancer takes off from one foot and appears to open into a split in midair.",
+    "question": "What French term names this large traveling leap?",
+    "answer": "Grand jeté",
+    "aliases": [
+      "grand jete"
+    ],
+    "fact": "The dancer lands on the foot opposite the takeoff foot.",
+    "difficulty": 0.75
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-2429bf23833eca-authored",
+    "subtopic": "dance and choreography",
+    "context": "A new dance needs someone to plan how gestures, steps and formations fit together.",
+    "question": "What is the job title for the person creating the movement?",
+    "answer": "Choreographer",
+    "aliases": [
+      "choreography director"
+    ],
+    "fact": "The same music can support many different versions of a dance.",
+    "difficulty": 0.28
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-9622d1096ea0c4-authored",
+    "subtopic": "dance and choreography",
+    "context": "A company's ensemble performs coordinated group passages around its soloists.",
+    "question": "What French phrase names this ballet ensemble?",
+    "answer": "Corps de ballet",
+    "aliases": [
+      "corps"
+    ],
+    "fact": "Swan Lake gives this group some of the best-known formations in classical ballet.",
+    "difficulty": 0.71
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-89010b821b76ce-authored",
+    "subtopic": "dance and choreography",
+    "context": "A prince meets Odette, a woman changed into a bird by a sorcerer's spell.",
+    "question": "Which Tchaikovsky ballet follows their story?",
+    "answer": "Swan Lake",
+    "aliases": [],
+    "fact": "Many productions cast the same ballerina as both Odette and Odile.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-74aaded346fcd8-authored",
+    "subtopic": "dance and choreography",
+    "context": "In Swan Lake, a sorcerer's daughter deceives Prince Siegfried at the ball by resembling Odette.",
+    "question": "What is the daughter's name?",
+    "answer": "Odile",
+    "aliases": [],
+    "fact": "The role is commonly associated with a black costume in modern productions.",
+    "difficulty": 0.77
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-89e8a45f800cad-authored",
+    "subtopic": "dance and choreography",
+    "context": "A toy comes to life on Christmas Eve and a girl journeys to a kingdom of sweets.",
+    "question": "Which Tchaikovsky ballet tells this story?",
+    "answer": "The Nutcracker",
+    "aliases": [
+      "Nutcracker"
+    ],
+    "fact": "The Sugar Plum Fairy's famous solo features the bell-like sound of a celesta.",
+    "difficulty": 0.27
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-4989909555ad2b-authored",
+    "subtopic": "dance and choreography",
+    "context": "In The Nutcracker, a ruler welcomes the visiting child to the Land of Sweets.",
+    "question": "What fairy dances the well-known solo accompanied by celesta?",
+    "answer": "Sugar Plum Fairy",
+    "aliases": [
+      "the Sugarplum Fairy"
+    ],
+    "fact": "In many productions she shares a grand pas de deux with a cavalier.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-7ba93989270002-authored",
+    "subtopic": "dance and choreography",
+    "context": "In a Romantic ballet, a village girl who dies after a betrayal later protects Albrecht from the Wilis.",
+    "question": "What is the girl's name and the ballet's title?",
+    "answer": "Giselle",
+    "aliases": [],
+    "fact": "The second act replaces the village scene with a moonlit supernatural setting.",
+    "difficulty": 0.76
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-89c5e5480c0f38-authored",
+    "subtopic": "dance and choreography",
+    "context": "In a comic ballet, Franz mistakes a lifelike mechanical doll for a young woman.",
+    "question": "What name does the doll give to the ballet?",
+    "answer": "Coppélia",
+    "aliases": [
+      "Coppelia"
+    ],
+    "fact": "Swanilda later pretends to be the doll inside the inventor's workshop.",
+    "difficulty": 0.82
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-ef11896c48dd9b-authored",
+    "subtopic": "dance and choreography",
+    "context": "In a Tchaikovsky ballet, Princess Aurora pricks her finger and the court falls under a spell.",
+    "question": "Which ballet retells this fairy tale?",
+    "answer": "The Sleeping Beauty",
+    "aliases": [
+      "Sleeping Beauty"
+    ],
+    "fact": "The Rose Adagio has Aurora balance as four suitors take turns partnering her.",
+    "difficulty": 0.44
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-78bfa2a5dce7ed-authored",
+    "subtopic": "dance and choreography",
+    "context": "A Russian composer wrote the orchestral scores for Swan Lake, The Sleeping Beauty and The Nutcracker.",
+    "question": "What was his surname?",
+    "answer": "Tchaikovsky",
+    "aliases": [
+      "Pyotr Ilyich Tchaikovsky",
+      "Peter Ilyich Tchaikovsky"
+    ],
+    "fact": "He drew several Nutcracker numbers together into a concert suite.",
+    "difficulty": 0.53
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-439cc91ee87517-authored",
+    "subtopic": "dance and choreography",
+    "context": "A 1913 Paris ballet ended with a chosen dancer caught in a relentless ritual.",
+    "question": "Which Stravinsky score accompanied Nijinsky's controversial choreography?",
+    "answer": "The Rite of Spring",
+    "aliases": [
+      "Rite of Spring",
+      "Le Sacre du printemps"
+    ],
+    "fact": "A high bassoon solo opens the score before the pounding dance rhythms begin.",
+    "difficulty": 0.74
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-a7aeb1e4a3defc-authored",
+    "subtopic": "dance and choreography",
+    "context": "A modern dancer built an influential American technique around contraction and release.",
+    "question": "Which choreographer created Appalachian Spring with Aaron Copland's music?",
+    "answer": "Martha Graham",
+    "aliases": [
+      "Graham"
+    ],
+    "fact": "Isamu Noguchi designed the original production's sparse set.",
+    "difficulty": 0.77
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d488010bf0cab8-authored",
+    "subtopic": "dance and choreography",
+    "context": "An American choreographer drew on spirituals and memories of Texas for his dance work Revelations.",
+    "question": "Who founded the company that first performed it in 1960?",
+    "answer": "Alvin Ailey",
+    "aliases": [
+      "Ailey"
+    ],
+    "fact": "The final section evokes a church service with bright costumes and handheld fans.",
+    "difficulty": 0.74
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-69ef3aa26de0c1-authored",
+    "subtopic": "dance and choreography",
+    "context": "A dancer's shoes turn footwork into crisp percussive sounds on a wooden floor.",
+    "question": "What style uses metal plates at the toes and heels?",
+    "answer": "Tap",
+    "aliases": [
+      "tap dance",
+      "tap dancing"
+    ],
+    "fact": "A performer can create rhythms even without instrumental accompaniment.",
+    "difficulty": 0.23
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b0edb2ed4e4b27-authored",
+    "subtopic": "dance and choreography",
+    "context": "A Spanish performance tradition combines intensely rhythmic footwork with guitar, singing and handclaps.",
+    "question": "Which tradition is especially associated with Andalusia?",
+    "answer": "Flamenco",
+    "aliases": [],
+    "fact": "Its different song and dance forms are called palos.",
+    "difficulty": 0.48
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-e82c024745b819-authored",
+    "subtopic": "dance and choreography",
+    "context": "A dancer can click pairs of small concave shells together in each hand.",
+    "question": "What are these Spanish-associated percussion instruments called?",
+    "answer": "Castanets",
+    "aliases": [
+      "castanet"
+    ],
+    "fact": "Players often use the fingers of one hand for rapid rolls.",
+    "difficulty": 0.55
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-9b4c8122b0588b-authored",
+    "subtopic": "dance and choreography",
+    "context": "A partnered dance developed around the Río de la Plata in Argentina and Uruguay.",
+    "question": "Which dance is closely associated with the bandoneon?",
+    "answer": "Tango",
+    "aliases": [],
+    "fact": "UNESCO inscribed the shared tradition on its intangible cultural heritage list in 2009.",
+    "difficulty": 0.4
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-1d834aa68f1b96-authored",
+    "subtopic": "dance and choreography",
+    "context": "A couple turns around the ballroom to music counted in groups of three beats.",
+    "question": "Which ballroom dance is associated with Vienna?",
+    "answer": "Waltz",
+    "aliases": [],
+    "fact": "The rotating couples travel along a general line of dance around the floor.",
+    "difficulty": 0.32
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-8991834d69a073-authored",
+    "subtopic": "dance and choreography",
+    "context": "A lively partnered dance spread from Bohemia across Europe in the nineteenth century.",
+    "question": "Which dance in two-beat time shares its name with a dotted pattern?",
+    "answer": "Polka",
+    "aliases": [],
+    "fact": "Its popularity helped attach the dance's name to clothing and other products.",
+    "difficulty": 0.57
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-f98a7ac27aa8ca-authored",
+    "subtopic": "dance and choreography",
+    "context": "At Harlem's Savoy Ballroom, dancers developed a swing dance with a characteristic swing-out.",
+    "question": "What two-word name does this partnered dance carry?",
+    "answer": "Lindy Hop",
+    "aliases": [
+      "Lindy"
+    ],
+    "fact": "A swing-out lets partners move between closed and open positions.",
+    "difficulty": 0.75
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-53adb9329aba84-authored",
+    "subtopic": "dance and choreography",
+    "context": "Hip-hop dancers in the Bronx developed a style that includes floorwork and freezes.",
+    "question": "What dance style made its Olympic medal debut at Paris 2024?",
+    "answer": "Breaking",
+    "aliases": [
+      "breakdancing",
+      "breakdance",
+      "b-boying",
+      "b-girling"
+    ],
+    "fact": "Dancers traditionally compete in battles, taking turns responding to the music.",
+    "difficulty": 0.52
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-e9462e10d1315f-authored",
+    "subtopic": "dance and choreography",
+    "context": "In Hawaiʻi, dancers use gesture and movement to convey meaning alongside chant or song.",
+    "question": "What is this Hawaiian dance tradition called?",
+    "answer": "Hula",
+    "aliases": [],
+    "fact": "A school where students train in the tradition is called a hālau.",
+    "difficulty": 0.37
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-00208088e3660c-authored",
+    "subtopic": "dance and choreography",
+    "context": "A classical dance form associated with Tamil Nadu combines rhythmic footwork and expressive hand gestures.",
+    "question": "Which South Indian dance form begins with the name Bharata?",
+    "answer": "Bharatanatyam",
+    "aliases": [
+      "Bharata Natyam"
+    ],
+    "fact": "Dancers use facial expression as well as gesture to portray characters and emotions.",
+    "difficulty": 0.81
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-3b645194ad5734-authored",
+    "subtopic": "dance and choreography",
+    "context": "A North Indian classical dance tradition is associated with storytellers, intricate footwork and rapid turns.",
+    "question": "Which form takes its name from a word for a story?",
+    "answer": "Kathak",
+    "aliases": [],
+    "fact": "Ankle bells make the pattern of a dancer's steps audible.",
+    "difficulty": 0.85
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-3a23d660a90e0a-authored",
+    "subtopic": "theater traditions",
+    "context": "A Japanese theatrical tradition uses striking poses, stylized makeup and a walkway through the audience.",
+    "question": "Which form is associated with the dramatic mie pose?",
+    "answer": "Kabuki",
+    "aliases": [],
+    "fact": "The walkway is called the hanamichi and can host important entrances.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-6e796e9ea21b6d-authored",
+    "subtopic": "theater traditions",
+    "context": "In a Japanese theater tradition, a masked lead actor moves deliberately to chorus and instruments.",
+    "question": "Which classical form is commonly paired with comic kyogen plays?",
+    "answer": "Noh",
+    "aliases": [
+      "Nō",
+      "Nogaku",
+      "Nōgaku"
+    ],
+    "fact": "Its stage traditionally has a pine tree painted on the back wall.",
+    "difficulty": 0.78
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-fb39ec6d609086-authored",
+    "subtopic": "theater traditions",
+    "context": "One Japanese theater tradition generally uses three visible operators for a principal puppet.",
+    "question": "What familiar name does this form of puppet theater use?",
+    "answer": "Bunraku",
+    "aliases": [
+      "Ningyo joruri"
+    ],
+    "fact": "A narrator voices the drama to accompaniment from a shamisen.",
+    "difficulty": 0.83
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-6a7a91197db35f-authored",
+    "subtopic": "theater traditions",
+    "context": "In Indonesian theater, a puppeteer puts flat carved leather figures between a light and a screen.",
+    "question": "What two-word term names this shadow-puppet tradition?",
+    "answer": "Wayang kulit",
+    "aliases": [
+      "wayang purwa"
+    ],
+    "fact": "The principal puppeteer is called the dalang.",
+    "difficulty": 0.86
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-e2fdf8b9f45f7b-authored",
+    "subtopic": "theater traditions",
+    "context": "A performer holds cutout figures between a lamp and a translucent sheet.",
+    "question": "What general form of puppet theater does the audience see?",
+    "answer": "Shadow puppetry",
+    "aliases": [
+      "shadow theater",
+      "shadow theatre",
+      "shadow puppets"
+    ],
+    "fact": "A figure's apparent size changes with its distance from the light.",
+    "difficulty": 0.37
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-03c9f0e2119c9d-authored",
+    "subtopic": "theater traditions",
+    "context": "A puppeteer stands above the stage and manipulates a figure through attached strings.",
+    "question": "What is the traditional name for this kind of puppet?",
+    "answer": "Marionette",
+    "aliases": [
+      "string puppet"
+    ],
+    "fact": "A handheld control can coordinate movements of the head and limbs.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-9d8609618938c7-authored",
+    "subtopic": "theater traditions",
+    "context": "A performer makes a puppet appear to speak while keeping their own lips nearly still.",
+    "question": "What is this kind of performer called?",
+    "answer": "Ventriloquist",
+    "aliases": [
+      "ventriloquists"
+    ],
+    "fact": "Timing and the puppet's gaze help draw the audience's attention to the figure.",
+    "difficulty": 0.47
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-ca36e6288e38c9-authored",
+    "subtopic": "theater traditions",
+    "context": "An actor suggests an invisible wall by fixing their hands at points in empty space.",
+    "question": "What performance art tells a story through silent gesture?",
+    "answer": "Mime",
+    "aliases": [],
+    "fact": "Marcel Marceau created a stage character named Bip.",
+    "difficulty": 0.31
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-bdf72a160a6002-authored",
+    "subtopic": "theater traditions",
+    "context": "British families at Christmas often attend a comic fairy-tale show with audience call-and-response.",
+    "question": "What is the British name for this kind of show?",
+    "answer": "Pantomime",
+    "aliases": [
+      "panto"
+    ],
+    "fact": "Actors may invite the audience to shout when a villain appears behind someone.",
+    "difficulty": 0.67
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d82bf79546dfb1-authored",
+    "subtopic": "theater traditions",
+    "context": "Italian actors once improvised comic scenes around stock characters including Harlequin and Pantalone.",
+    "question": "What Italian theatrical tradition featured those figures?",
+    "answer": "Commedia dell'arte",
+    "aliases": [
+      "commedia dell arte",
+      "commedia"
+    ],
+    "fact": "Companies used short scenario outlines and developed repeated comic routines.",
+    "difficulty": 0.78
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-5506add43f93f7-authored",
+    "subtopic": "theater traditions",
+    "context": "In Italian comic theater, a nimble servant became associated with a costume of multicolored patches.",
+    "question": "Which character bears the English name of a diamond pattern?",
+    "answer": "Harlequin",
+    "aliases": [
+      "Arlecchino"
+    ],
+    "fact": "In Italian his name is Arlecchino.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-61f67c42d6ad34-authored",
+    "subtopic": "theater traditions",
+    "context": "In ancient Greek drama, a group sang and moved together to comment on the action.",
+    "question": "What is the traditional name of this group?",
+    "answer": "Chorus",
+    "aliases": [
+      "Greek chorus"
+    ],
+    "fact": "A leader could step forward to exchange lines with individual characters.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-5b9347a927de1f-authored",
+    "subtopic": "the stage and its crew",
+    "context": "Roman audiences watched arena spectacles in an oval enclosure ringed with seating.",
+    "question": "What term names that building type?",
+    "answer": "Amphitheater",
+    "aliases": [
+      "amphitheatre"
+    ],
+    "fact": "Its name combines a root for theater with one meaning on both sides.",
+    "difficulty": 0.59
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-1ef12cf937b180-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A theater opening frames the playing area like a picture and separates it visually from the house.",
+    "question": "What is the name of this arch?",
+    "answer": "Proscenium",
+    "aliases": [
+      "proscenium arch"
+    ],
+    "fact": "A front curtain often hangs just behind the opening.",
+    "difficulty": 0.72
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d2b4a422f15ad3-authored",
+    "subtopic": "the stage and its crew",
+    "context": "An acting area projects into the audience, leaving spectators seated on three sides.",
+    "question": "What type of stage is this?",
+    "answer": "Thrust stage",
+    "aliases": [
+      "thrust"
+    ],
+    "fact": "Entrances through the seating can bring performers close to spectators.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-ea249ebd7ff3c6-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A director seats spectators on every side of the playing area.",
+    "question": "What phrase beginning with in describes this arrangement?",
+    "answer": "In the round",
+    "aliases": [
+      "theater in the round",
+      "arena staging",
+      "theatre in the round"
+    ],
+    "fact": "Tall pieces of scenery can block the view from the opposite side.",
+    "difficulty": 0.53
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-2b06b7f8057d0b-authored",
+    "subtopic": "the stage and its crew",
+    "context": "On an old sloping stage, an actor moved downhill to approach the audience.",
+    "question": "What direction still means toward the audience?",
+    "answer": "Downstage",
+    "aliases": [],
+    "fact": "The opposite direction keeps the history of the stage's upward slope in its name.",
+    "difficulty": 0.49
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-09b5d5e5deca0c-authored",
+    "subtopic": "the stage and its crew",
+    "context": "An actor faces the audience and moves toward the side on the actor's own left.",
+    "question": "What two-word stage direction would the script give?",
+    "answer": "Stage left",
+    "aliases": [],
+    "fact": "People seated directly opposite see the actor travel toward their right.",
+    "difficulty": 0.41
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-98018fa57616b1-authored",
+    "subtopic": "the stage and its crew",
+    "context": "Performers wait just off the playing area on either side, hidden from spectators.",
+    "question": "What stage term describes those side spaces?",
+    "answer": "Wings",
+    "aliases": [
+      "the wings"
+    ],
+    "fact": "Crew members can stage props there for quick handoffs.",
+    "difficulty": 0.5
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-1ffc616739cf24-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A stage crew marks the exact floor position where a chair must land after a scene change.",
+    "question": "What tape, sharing a word with a sharp point, makes that mark?",
+    "answer": "Spike tape",
+    "aliases": [
+      "spike",
+      "spiking tape"
+    ],
+    "fact": "Different colors can identify the positions used in different scenes.",
+    "difficulty": 0.78
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-46ccbebb283542-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A woven stage cloth can look solid when lit from the front and reveal an actor when lit from behind.",
+    "question": "What is the common American theater name for it?",
+    "answer": "Scrim",
+    "aliases": [
+      "gauze",
+      "theatrical gauze"
+    ],
+    "fact": "Keeping the space behind it dark strengthens the opaque effect.",
+    "difficulty": 0.77
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-be02c6d907f0fe-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A performer times footsteps or door sounds to the action, creating effects live for the audience.",
+    "question": "What surname-based term is used for this art in film and staged radio plays?",
+    "answer": "Foley",
+    "aliases": [
+      "Foley art"
+    ],
+    "fact": "Artists often choose a material for how it sounds rather than what it represents.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-24b28f8060545d-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A full-length stage show pauses between acts so the audience can leave its seats.",
+    "question": "What is the usual American word for that break?",
+    "answer": "Intermission",
+    "aliases": [
+      "interval"
+    ],
+    "fact": "British programs often call the same break an interval.",
+    "difficulty": 0.25
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-bb91c1fd5fd855-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A theater schedules two performances on Saturday, one in the afternoon and one at night.",
+    "question": "What is the usual name for the afternoon performance?",
+    "answer": "Matinee",
+    "aliases": [
+      "matinée"
+    ],
+    "fact": "The French word behind it originally referred to the morning.",
+    "difficulty": 0.38
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-787ae85065bb5c-authored",
+    "subtopic": "the stage and its crew",
+    "context": "After the last scene, actors return to the stage to acknowledge the applause.",
+    "question": "What two-word term names this appearance?",
+    "answer": "Curtain call",
+    "aliases": [
+      "bows",
+      "final bow"
+    ],
+    "fact": "Companies sometimes acknowledge the musicians as part of the bows.",
+    "difficulty": 0.41
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-fc85de2e532a34-authored",
+    "subtopic": "the stage and its crew",
+    "context": "In a realistic play, characters behave as if the audience cannot see into the room.",
+    "question": "What imaginary boundary does an actor break by addressing spectators directly?",
+    "answer": "Fourth wall",
+    "aliases": [
+      "the fourth wall"
+    ],
+    "fact": "The metaphor completes a room already suggested by three sides of scenery.",
+    "difficulty": 0.52
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-a40d0e3d030984-authored",
+    "subtopic": "the stage and its crew",
+    "context": "During rehearsal, the director decides where performers stand and where they cross the stage.",
+    "question": "What is the theater term for planning these movements?",
+    "answer": "Blocking",
+    "aliases": [
+      "stage blocking"
+    ],
+    "fact": "Stage managers record the movements so that a production can repeat them consistently.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-e976e858fdaf46-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A stage manager keeps the master script containing cues, notes and movements for a show.",
+    "question": "What book is used to call the performance?",
+    "answer": "Prompt book",
+    "aliases": [
+      "prompt copy",
+      "calling script"
+    ],
+    "fact": "An organized copy helps a replacement stage manager take over the show.",
+    "difficulty": 0.78
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-98f9bcb7688d48-authored",
+    "subtopic": "the stage and its crew",
+    "context": "Before opening night, a company runs the show with performance costumes, lighting and cues.",
+    "question": "What is this kind of full rehearsal called?",
+    "answer": "Dress rehearsal",
+    "aliases": [
+      "final dress rehearsal"
+    ],
+    "fact": "Some theaters invite a small audience to the final run.",
+    "difficulty": 0.3
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-def77a459d41ed-authored",
+    "subtopic": "the stage and its crew",
+    "context": "A guest waits in a backstage lounge before walking onstage for an interview.",
+    "question": "What color-named room is this?",
+    "answer": "Green room",
+    "aliases": [
+      "greenroom"
+    ],
+    "fact": "The name is used even when the walls are painted another color.",
+    "difficulty": 0.49
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b0fa083a8972a7-authored",
+    "subtopic": "the stage and its crew",
+    "context": "Alone onstage, a character speaks inner thoughts aloud for the audience to hear.",
+    "question": "What dramatic term names that kind of speech?",
+    "answer": "Soliloquy",
+    "aliases": [],
+    "fact": "Hamlet's reflections supply several famous examples in English drama.",
+    "difficulty": 0.61
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-cf5277549ea4cc-authored",
+    "subtopic": "musical theater",
+    "context": "A musical opens by tracing a future treasury secretary's journey from the Caribbean to New York.",
+    "question": "Which musical has Aaron Burr narrate much of that story?",
+    "answer": "Hamilton",
+    "aliases": [],
+    "fact": "The actor playing Lafayette in the original production also played Thomas Jefferson.",
+    "difficulty": 0.21
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d4f2d4a9e2c6ef-authored",
+    "subtopic": "musical theater",
+    "context": "Before playing the title role in Hamilton, a songwriter played a bodega owner in In the Heights.",
+    "question": "Which songwriter created the music and lyrics for both shows?",
+    "answer": "Lin-Manuel Miranda",
+    "aliases": [
+      "Miranda",
+      "Lin Manuel Miranda"
+    ],
+    "fact": "He first performed a song from his Hamilton project at the White House in 2009.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-90f8578cbbd7e8-authored",
+    "subtopic": "musical theater",
+    "context": "In the stage musical Wicked, Glinda befriends a green-skinned student at Shiz University.",
+    "question": "What is the student's name?",
+    "answer": "Elphaba",
+    "aliases": [],
+    "fact": "The name was inspired by the initials of Oz author L. Frank Baum.",
+    "difficulty": 0.42
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d98df9dead8d4c-authored",
+    "subtopic": "musical theater",
+    "context": "At the end of Wicked's first act, Elphaba rises above the stage on her broom.",
+    "question": "Which song accompanies her decision to break away from the Wizard?",
+    "answer": "Defying Gravity",
+    "aliases": [],
+    "fact": "Glinda and Elphaba sing parts of the number together.",
+    "difficulty": 0.48
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-6486b9b61db348-authored",
+    "subtopic": "musical theater",
+    "context": "Wicked shows the Emerald City before Dorothy arrives from Kansas.",
+    "question": "What fantasy land contains the city?",
+    "answer": "Oz",
+    "aliases": [
+      "Land of Oz"
+    ],
+    "fact": "A road made from yellow bricks connects several parts of the land.",
+    "difficulty": 0.18
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-06803c02b72c2d-authored",
+    "subtopic": "musical theater",
+    "context": "In a dance-heavy musical, the Jellicles gather for a ball and await Old Deuteronomy's choice.",
+    "question": "Which Andrew Lloyd Webber musical tells their story?",
+    "answer": "Cats",
+    "aliases": [],
+    "fact": "Many of the character songs adapt poems by T. S. Eliot.",
+    "difficulty": 0.26
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-459c45b58ff69c-authored",
+    "subtopic": "musical theater",
+    "context": "In Cats, a once-glamorous outcast sings Memory as she tries to rejoin the group.",
+    "question": "What is her name?",
+    "answer": "Grizabella",
+    "aliases": [],
+    "fact": "She is ultimately selected to travel to the Heaviside Layer.",
+    "difficulty": 0.76
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-3ee3cb9d0b6580-authored",
+    "subtopic": "musical theater",
+    "context": "Andrew Lloyd Webber adapted Old Possum's Book of Practical Cats into a musical.",
+    "question": "Which poet wrote the book?",
+    "answer": "T. S. Eliot",
+    "aliases": [
+      "TS Eliot",
+      "Eliot"
+    ],
+    "fact": "He used Old Possum as a nickname in letters.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-342b31f011e549-authored",
+    "subtopic": "musical theater",
+    "context": "A stage musical opens as performers with animal puppets approach Pride Rock.",
+    "question": "Which Disney musical begins with Circle of Life?",
+    "answer": "The Lion King",
+    "aliases": [
+      "Lion King"
+    ],
+    "fact": "Director Julie Taymor helped design the masks and puppets.",
+    "difficulty": 0.19
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-69a34d4ede617a-authored",
+    "subtopic": "musical theater",
+    "context": "The Lion King on Broadway lets audiences see the performers operating its animal puppets.",
+    "question": "Which director co-designed the puppets with Michael Curry?",
+    "answer": "Julie Taymor",
+    "aliases": [
+      "Taymor"
+    ],
+    "fact": "She became the first woman to win a Tony for directing a musical.",
+    "difficulty": 0.8
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-ccb34815a6b9fa-authored",
+    "subtopic": "musical theater",
+    "context": "A mysterious musician tutors Christine Daaé beneath a Paris opera house.",
+    "question": "Which Andrew Lloyd Webber musical puts a falling chandelier onstage?",
+    "answer": "The Phantom of the Opera",
+    "aliases": [
+      "Phantom of the Opera",
+      "Phantom"
+    ],
+    "fact": "The stage show opened in London's West End in 1986.",
+    "difficulty": 0.34
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-8436969304ac4a-authored",
+    "subtopic": "musical theater",
+    "context": "In The Phantom of the Opera, a huge lighting fixture over the auditorium becomes part of the drama.",
+    "question": "What object famously crashes during the show?",
+    "answer": "Chandelier",
+    "aliases": [
+      "the chandelier"
+    ],
+    "fact": "The effect brings the fictional opera house into the audience's own space.",
+    "difficulty": 0.26
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-c6f83d31be84aa-authored",
+    "subtopic": "musical theater",
+    "context": "Les Misérables follows a former prisoner numbered 24601 who starts a new life.",
+    "question": "What is the prisoner's name?",
+    "answer": "Jean Valjean",
+    "aliases": [
+      "Valjean"
+    ],
+    "fact": "He later takes responsibility for the young Cosette.",
+    "difficulty": 0.54
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d7aa9570bb3c87-authored",
+    "subtopic": "musical theater",
+    "context": "At the start of Les Misérables, Jean Valjean says he stole food to help feed his sister's child.",
+    "question": "What did he steal?",
+    "answer": "Bread",
+    "aliases": [
+      "a loaf of bread",
+      "loaf of bread"
+    ],
+    "fact": "An initial five-year sentence grew much longer after attempts to escape.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-3f386acb8ac7b2-authored",
+    "subtopic": "musical theater",
+    "context": "The barricade scenes in Les Misérables take place in Paris long after the fall of the Bastille.",
+    "question": "Which uprising of 1832 forms the backdrop?",
+    "answer": "June Rebellion",
+    "aliases": [
+      "June uprising",
+      "Paris uprising of 1832",
+      "June Rebellion of 1832"
+    ],
+    "fact": "The funeral of General Lamarque provided a focal point for the unrest.",
+    "difficulty": 0.87
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-28bf7ed37f90ff-authored",
+    "subtopic": "musical theater",
+    "context": "Two rival street gangs collide in a musical that reimagines Romeo and Juliet in New York.",
+    "question": "Which musical includes the songs Maria and America?",
+    "answer": "West Side Story",
+    "aliases": [],
+    "fact": "Jerome Robbins conceived the project and choreographed the original Broadway production.",
+    "difficulty": 0.29
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-13dc1f0a4b5072-authored",
+    "subtopic": "musical theater",
+    "context": "In West Side Story, the Sharks face a rival gang once co-founded by Tony.",
+    "question": "What is the rival gang called?",
+    "answer": "Jets",
+    "aliases": [
+      "the Jets"
+    ],
+    "fact": "Riff leads the group when the action begins.",
+    "difficulty": 0.55
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-38ff903fdd6a5c-authored",
+    "subtopic": "musical theater",
+    "context": "The composer of Sweeney Todd wrote the lyrics to Leonard Bernstein's music for West Side Story.",
+    "question": "Who was this songwriter?",
+    "answer": "Stephen Sondheim",
+    "aliases": [
+      "Sondheim"
+    ],
+    "fact": "He also wrote the lyrics for Gypsy with composer Jule Styne.",
+    "difficulty": 0.64
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-db2bfedf8419ea-authored",
+    "subtopic": "musical theater",
+    "context": "A baker and his wife meet Cinderella, Jack and Little Red Riding Hood while trying to lift a curse.",
+    "question": "Which Stephen Sondheim musical brings them together?",
+    "answer": "Into the Woods",
+    "aliases": [],
+    "fact": "The first act resolves their wishes before the second follows the consequences.",
+    "difficulty": 0.48
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-2c48a4f29a568c-authored",
+    "subtopic": "musical theater",
+    "context": "A London barber forms a terrible partnership with Mrs. Lovett in a dark Stephen Sondheim musical.",
+    "question": "What name does the barber use?",
+    "answer": "Sweeney Todd",
+    "aliases": [
+      "Sweeney Todd the Demon Barber of Fleet Street"
+    ],
+    "fact": "His customers sit in a specially built chair above the pie shop.",
+    "difficulty": 0.43
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-c7abeeec3bd654-authored",
+    "subtopic": "musical theater",
+    "context": "Roxie Hart and Velma Kelly seek celebrity while awaiting trial in a vaudeville-style stage musical.",
+    "question": "Which musical shares its name with the city where it happens?",
+    "answer": "Chicago",
+    "aliases": [],
+    "fact": "Its score includes Cell Block Tango and Razzle Dazzle.",
+    "difficulty": 0.43
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-fc848269b196b4-authored",
+    "subtopic": "musical theater",
+    "context": "A musical set in Weimar-era Berlin cuts between life in the city and numbers staged at the Kit Kat Klub.",
+    "question": "Which musical features Sally Bowles?",
+    "answer": "Cabaret",
+    "aliases": [],
+    "fact": "The club's Emcee comments on changes outside through the performances.",
+    "difficulty": 0.48
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-04f195f3fdffae-authored",
+    "subtopic": "musical theater",
+    "context": "A milkman named Tevye weighs tradition against his daughters' choices of husbands.",
+    "question": "Which musical takes place in the village of Anatevka?",
+    "answer": "Fiddler on the Roof",
+    "aliases": [
+      "Fiddler"
+    ],
+    "fact": "Its opening number introduces the expectations placed on each part of the community.",
+    "difficulty": 0.45
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d322a0bf3fc770-authored",
+    "subtopic": "musical theater",
+    "context": "In Fiddler on the Roof, Golde's husband wishes he could spend more time studying if he were rich.",
+    "question": "What is the milkman's name?",
+    "answer": "Tevye",
+    "aliases": [
+      "Tevya"
+    ],
+    "fact": "The character came from stories written in Yiddish by Sholem Aleichem.",
+    "difficulty": 0.69
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-76df82a6d62b04-authored",
+    "subtopic": "musical theater",
+    "context": "A red-haired orphan spends Christmas with businessman Oliver Warbucks in a Broadway musical.",
+    "question": "Which musical features the song Tomorrow?",
+    "answer": "Annie",
+    "aliases": [],
+    "fact": "The show grew out of a newspaper comic strip.",
+    "difficulty": 0.26
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-9ce14c30fc8b9f-authored",
+    "subtopic": "musical theater",
+    "context": "In the musical Annie, the young heroine befriends a stray dog.",
+    "question": "What name does she give the dog?",
+    "answer": "Sandy",
+    "aliases": [],
+    "fact": "A rescued dog named for the character appeared in the original Broadway production.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-bde7cd198e4e1e-authored",
+    "subtopic": "musical theater",
+    "context": "In a Rodgers and Hammerstein musical, a novice leaves an abbey to look after a captain's children.",
+    "question": "Which musical follows the von Trapp family?",
+    "answer": "The Sound of Music",
+    "aliases": [
+      "Sound of Music"
+    ],
+    "fact": "Maria teaches the children to sing using the notes of a scale.",
+    "difficulty": 0.31
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-375e43a9f7539a-authored",
+    "subtopic": "musical theater",
+    "context": "Curly and Laurey plan for a box social in Rodgers and Hammerstein's first Broadway collaboration.",
+    "question": "Which musical is named after its territorial setting?",
+    "answer": "Oklahoma!",
+    "aliases": [
+      "Oklahoma"
+    ],
+    "fact": "An extended dream ballet dramatizes Laurey's fears about her choices.",
+    "difficulty": 0.57
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-51d2a491800602-authored",
+    "subtopic": "musical theater",
+    "context": "A carnival barker named Billy Bigelow falls for millworker Julie Jordan in a Rodgers and Hammerstein musical.",
+    "question": "Which musical includes You'll Never Walk Alone?",
+    "answer": "Carousel",
+    "aliases": [],
+    "fact": "The opening waltz establishes the world of the fairground before the dialogue starts.",
+    "difficulty": 0.75
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-0c5824016a1b2a-authored",
+    "subtopic": "musical theater",
+    "context": "A Welsh teacher named Anna goes to Siam to tutor a king's children in a Rodgers and Hammerstein musical.",
+    "question": "What is the musical's title?",
+    "answer": "The King and I",
+    "aliases": [
+      "King and I"
+    ],
+    "fact": "The dance in Shall We Dance marks a shift in Anna's relationship with the king.",
+    "difficulty": 0.53
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-aa455bd9887305-authored",
+    "subtopic": "musical theater",
+    "context": "During World War II, nurse Nellie Forbush falls in love with French planter Emile de Becque.",
+    "question": "Which Rodgers and Hammerstein musical features the song Some Enchanted Evening?",
+    "answer": "South Pacific",
+    "aliases": [],
+    "fact": "It drew on stories by James A. Michener.",
+    "difficulty": 0.71
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-eb69524e3799cd-authored",
+    "subtopic": "musical theater",
+    "context": "A phonetics professor bets he can pass flower seller Eliza Doolittle off as a society lady.",
+    "question": "Which musical adapts George Bernard Shaw's Pygmalion?",
+    "answer": "My Fair Lady",
+    "aliases": [],
+    "fact": "The Ascot sequence turns the racecourse crowd into a carefully arranged chorus.",
+    "difficulty": 0.51
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-464888d2c97cac-authored",
+    "subtopic": "musical theater",
+    "context": "In My Fair Lady, Henry Higgins teaches a London flower seller how to change her accent.",
+    "question": "What is her full name?",
+    "answer": "Eliza Doolittle",
+    "aliases": [
+      "Eliza",
+      "Doolittle"
+    ],
+    "fact": "Julie Andrews played the role in the original Broadway production.",
+    "difficulty": 0.6
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-06ae393ed18f0a-authored",
+    "subtopic": "musical theater",
+    "context": "Traveling salesman Harold Hill claims he can organize a boys' band in River City, Iowa.",
+    "question": "Which musical includes Seventy-Six Trombones?",
+    "answer": "The Music Man",
+    "aliases": [
+      "Music Man"
+    ],
+    "fact": "The opening number uses the rhythm of a train to propel the salesmen's conversation.",
+    "difficulty": 0.67
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d4f94c973ae5b6-authored",
+    "subtopic": "musical theater",
+    "context": "A matchmaker named Dolly Levi takes a personal interest in finding a wife for Horace Vandergelder.",
+    "question": "Which Jerry Herman musical follows her scheme?",
+    "answer": "Hello, Dolly!",
+    "aliases": [
+      "Hello Dolly"
+    ],
+    "fact": "Carol Channing originated the title role on Broadway.",
+    "difficulty": 0.67
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-4f5998ff68b5fc-authored",
+    "subtopic": "musical theater",
+    "context": "Nathan Detroit looks for a place to run his floating dice game while Sky Masterson makes a romantic bet.",
+    "question": "Which musical takes its characters from Damon Runyon stories?",
+    "answer": "Guys and Dolls",
+    "aliases": [],
+    "fact": "Its song Luck Be a Lady accompanies a crucial roll of the dice.",
+    "difficulty": 0.66
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-62d5727961a61b-authored",
+    "subtopic": "musical theater",
+    "context": "A Broadway director asks dancers to talk about their lives at an audition for ensemble jobs.",
+    "question": "Which musical places those dancers along a marked strip of floor?",
+    "answer": "A Chorus Line",
+    "aliases": [
+      "Chorus Line"
+    ],
+    "fact": "The score includes the audition song I Hope I Get It.",
+    "difficulty": 0.58
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-f96d9a14e579cd-authored",
+    "subtopic": "musical theater",
+    "context": "Jonathan Larson transposed the struggles of artists in La Bohème to New York's East Village.",
+    "question": "Which rock musical resulted?",
+    "answer": "Rent",
+    "aliases": [
+      "RENT"
+    ],
+    "fact": "The characters measure a year in minutes in Seasons of Love.",
+    "difficulty": 0.46
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-5ddf6988f51d82-authored",
+    "subtopic": "musical theater",
+    "context": "A singer named Orpheus descends into an industrial underworld to recover Eurydice.",
+    "question": "Which musical by Anaïs Mitchell retells the myth?",
+    "answer": "Hadestown",
+    "aliases": [],
+    "fact": "Hermes acts as a narrator and guide through the story.",
+    "difficulty": 0.57
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-092d32c0a1864c-authored",
+    "subtopic": "musical theater",
+    "context": "Tracy Turnblad dreams of dancing on a local television show in 1960s Baltimore.",
+    "question": "Which stage musical follows her campaign for integration?",
+    "answer": "Hairspray",
+    "aliases": [],
+    "fact": "The stage version adapts a film written and directed by John Waters.",
+    "difficulty": 0.42
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-cb5787345a4bf2-authored",
+    "subtopic": "musical theater",
+    "context": "During a British miners' strike, a boy secretly attends ballet lessons.",
+    "question": "Which stage musical tells his story?",
+    "answer": "Billy Elliot",
+    "aliases": [
+      "Billy Elliot the Musical"
+    ],
+    "fact": "Elton John composed the music for the stage adaptation.",
+    "difficulty": 0.58
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-97e763e16a98d7-authored",
+    "subtopic": "musical theater",
+    "context": "A book-loving girl with unusual powers faces the terrifying headmistress Miss Trunchbull.",
+    "question": "Which Roald Dahl story became a musical with songs by Tim Minchin?",
+    "answer": "Matilda",
+    "aliases": [
+      "Matilda the Musical"
+    ],
+    "fact": "A chorus of children imagines adult freedom in When I Grow Up.",
+    "difficulty": 0.32
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-92f6322e8c46bf-authored",
+    "subtopic": "musical theater",
+    "context": "A musical inspired by a real New York strike follows Jack Kelly and other young newspaper sellers.",
+    "question": "What is the musical called?",
+    "answer": "Newsies",
+    "aliases": [],
+    "fact": "The stage adaptation gave reporter Katherine Plumber a central role.",
+    "difficulty": 0.58
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d71d2f33b79bef-authored",
+    "subtopic": "musical theater",
+    "context": "In Little Shop of Horrors, Seymour names a growing plant after a co-worker.",
+    "question": "What is the plant called?",
+    "answer": "Audrey II",
+    "aliases": [
+      "Audrey Two"
+    ],
+    "fact": "Different-sized puppets let the plant grow before the audience's eyes.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-8618ffc2c4e8ef-authored",
+    "subtopic": "musical theater",
+    "context": "In musical theater, one writer may provide the spoken scenes and the dramatic structure.",
+    "question": "What four-letter term describes that part of a musical?",
+    "answer": "Book",
+    "aliases": [
+      "libretto"
+    ],
+    "fact": "A show can retain its score while a revival substantially revises this material.",
+    "difficulty": 0.74
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-e13fff0265f59f-authored",
+    "subtopic": "musical theater",
+    "context": "A musical returns to an earlier song with new meaning after a character's circumstances change.",
+    "question": "What term describes that return?",
+    "answer": "Reprise",
+    "aliases": [],
+    "fact": "A songwriter can alter a few lyrics to reveal how the character has changed.",
+    "difficulty": 0.6
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b01c019fea0619-authored",
+    "subtopic": "musical theater",
+    "context": "Before a musical's curtain rises, the orchestra may introduce melodies the audience will hear later.",
+    "question": "What is this opening instrumental piece called?",
+    "answer": "Overture",
+    "aliases": [],
+    "fact": "Some overtures weave several songs into one continuous sequence.",
+    "difficulty": 0.46
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-3f17f2ba995826-authored",
+    "subtopic": "musical theater",
+    "context": "After a musical's intermission, the orchestra may play a short introduction to the second act.",
+    "question": "What French-derived term names this instrumental passage?",
+    "answer": "Entr'acte",
+    "aliases": [
+      "entracte"
+    ],
+    "fact": "The French words literally place the music between acts.",
+    "difficulty": 0.81
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-dfe6cd20931f66-authored",
+    "subtopic": "musical theater",
+    "context": "A performer rehearses one of a play's major parts and can take over when the usual actor is absent.",
+    "question": "What is the standard term for that backup performer?",
+    "answer": "Understudy",
+    "aliases": [],
+    "fact": "A cast member can cover a lead while regularly performing in the ensemble.",
+    "difficulty": 0.32
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b32feb25aead8d-authored",
+    "subtopic": "musical theater",
+    "context": "A musical employs a performer who learns multiple ensemble tracks and covers whichever one is needed.",
+    "question": "What short term does the company use for that performer?",
+    "answer": "Swing",
+    "aliases": [],
+    "fact": "A track can include particular costume changes and backstage movements as well as choreography.",
+    "difficulty": 0.77
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-4414a1e4874294-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Shakespeare's Hamlet, a sentry outside Elsinore Castle sees the dead king's ghost.",
+    "question": "Of which country is Hamlet the prince?",
+    "answer": "Denmark",
+    "aliases": [],
+    "fact": "Elsinore is the English form of the Danish city name Helsingør.",
+    "difficulty": 0.44
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-6a3e803f8d8487-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Hamlet, a gravedigger hands the prince a skull belonging to a man who entertained him as a child.",
+    "question": "What was the court jester's name?",
+    "answer": "Yorick",
+    "aliases": [],
+    "fact": "The moment interrupts a scene full of the gravediggers' dark jokes.",
+    "difficulty": 0.72
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-7248d5ac806877-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Hamlet, Polonius's daughter distributes flowers and sings after her father's death.",
+    "question": "What is her name?",
+    "answer": "Ophelia",
+    "aliases": [],
+    "fact": "Her brother Laertes travels home from France during the play.",
+    "difficulty": 0.61
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b22dc7103191b6-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Hamlet, two former schoolfriends visit the prince at the royal court.",
+    "question": "Which pair later became the title characters of a Tom Stoppard play?",
+    "answer": "Rosencrantz and Guildenstern",
+    "aliases": [
+      "Guildenstern and Rosencrantz"
+    ],
+    "fact": "Stoppard follows the visitors through gaps in Shakespeare's action.",
+    "difficulty": 0.83
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-59e5fdb257ef15-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Shakespeare's Hamlet the sentries, royal court and visiting actors gather at a Danish castle.",
+    "question": "What English place name does the play give this setting?",
+    "answer": "Elsinore",
+    "aliases": [
+      "Elsinore Castle"
+    ],
+    "fact": "Kronborg Castle in Helsingør is associated with the fictional court.",
+    "difficulty": 0.76
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-bced171b206c4a-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In A Midsummer Night's Dream, a mischievous servant mixes up two Athenian men while applying a love charm.",
+    "question": "What short name does this servant of Oberon use?",
+    "answer": "Puck",
+    "aliases": [
+      "Robin Goodfellow"
+    ],
+    "fact": "The character ends the play by addressing the spectators directly.",
+    "difficulty": 0.61
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-fd853cf8799709-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A weaver rehearsing a play in A Midsummer Night's Dream finds that his head has changed.",
+    "question": "What is the weaver's surname?",
+    "answer": "Bottom",
+    "aliases": [
+      "Nick Bottom"
+    ],
+    "fact": "He is cast as the tragic lover Pyramus in his troupe's performance.",
+    "difficulty": 0.73
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-55af5832313396-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In A Midsummer Night's Dream, Puck transforms part of the weaver's body during a rehearsal.",
+    "question": "Which animal's head does the weaver acquire?",
+    "answer": "Donkey",
+    "aliases": [
+      "ass",
+      "donkey's head",
+      "ass's head"
+    ],
+    "fact": "Titania encounters him while under a spell that makes her fall in love.",
+    "difficulty": 0.54
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-0e6cf2f7a4cabb-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Twelfth Night, a shipwrecked twin dresses as a young man and takes the name Cesario.",
+    "question": "What is the twin's own name?",
+    "answer": "Viola",
+    "aliases": [],
+    "fact": "Her disguise complicates the messages she carries between Orsino and Olivia.",
+    "difficulty": 0.71
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-2b42a3ccd38b61-authored",
+    "subtopic": "plays and playwrights",
+    "context": "Viola spends part of Twelfth Night believing her twin brother has drowned.",
+    "question": "What is the brother's name?",
+    "answer": "Sebastian",
+    "aliases": [],
+    "fact": "His arrival in Illyria leads strangers to mistake him for Cesario.",
+    "difficulty": 0.76
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-98120a4099fd9a-authored",
+    "subtopic": "plays and playwrights",
+    "context": "Shakespeare's Twelfth Night begins after a shipwreck brings Viola to an unfamiliar coast.",
+    "question": "What region is the setting for the play?",
+    "answer": "Illyria",
+    "aliases": [],
+    "fact": "Its name also belonged to an ancient region along the eastern Adriatic.",
+    "difficulty": 0.83
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-838a48fed93f97-authored",
+    "subtopic": "plays and playwrights",
+    "context": "An exiled duke uses magic to raise a storm and bring his enemies to his island in The Tempest.",
+    "question": "What is the duke's name?",
+    "answer": "Prospero",
+    "aliases": [],
+    "fact": "His daughter Miranda has grown up on the island.",
+    "difficulty": 0.64
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-1484d670e1f9f0-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Shakespeare's The Tempest, a spirit serves Prospero and performs much of the island's magic.",
+    "question": "What is the spirit's name?",
+    "answer": "Ariel",
+    "aliases": [],
+    "fact": "Prospero promises freedom when the spirit's service is complete.",
+    "difficulty": 0.67
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-daedf4181a03f8-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A prophecy in Macbeth says the king need not fear until a forest comes to Dunsinane.",
+    "question": "What is the forest called?",
+    "answer": "Birnam Wood",
+    "aliases": [
+      "Birnam Forest",
+      "Birnam"
+    ],
+    "fact": "An advancing army gives the prophecy an unexpected interpretation by carrying branches.",
+    "difficulty": 0.82
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-997dafe0498765-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Macbeth, a Scottish nobleman reveals that he was delivered by an operation before he kills the king.",
+    "question": "Which nobleman defeats Macbeth?",
+    "answer": "Macduff",
+    "aliases": [],
+    "fact": "His family had earlier been murdered on Macbeth's orders.",
+    "difficulty": 0.73
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-645bd08f67ec2b-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In The Merchant of Venice, a young woman disguises herself as a legal scholar at Antonio's trial.",
+    "question": "Which heiress adopts the disguise?",
+    "answer": "Portia",
+    "aliases": [],
+    "fact": "In another strand of the plot, her suitors must choose among three caskets.",
+    "difficulty": 0.73
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-4f16c693ecc335-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In The Merchant of Venice, a moneylender demands a pound of flesh under a bond.",
+    "question": "What is the moneylender's name?",
+    "answer": "Shylock",
+    "aliases": [],
+    "fact": "The court scene turns on the difference between flesh and blood.",
+    "difficulty": 0.65
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-2845bfd6bd6eda-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Much Ado About Nothing, a sharp-tongued cousin of Hero constantly trades insults with Benedick.",
+    "question": "What is the cousin's name?",
+    "answer": "Beatrice",
+    "aliases": [],
+    "fact": "Friends stage conversations for the two sparring characters to overhear.",
+    "difficulty": 0.73
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-fd9a53430bb3ea-authored",
+    "subtopic": "plays and playwrights",
+    "context": "At the start of King Lear, the youngest daughter refuses to make an extravagant public declaration of love.",
+    "question": "What is her name?",
+    "answer": "Cordelia",
+    "aliases": [],
+    "fact": "Her older sisters are Goneril and Regan.",
+    "difficulty": 0.75
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-c0b6741599b830-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Othello, a small embroidered gift becomes false evidence against Desdemona.",
+    "question": "What kind of cloth object does Iago exploit?",
+    "answer": "Handkerchief",
+    "aliases": [
+      "a handkerchief"
+    ],
+    "fact": "The play describes it as spotted with strawberries.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-d6e6ae3c0b39d9-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A prologue places the feuding Montagues and Capulets in an Italian city in Romeo and Juliet.",
+    "question": "Which city is the play's main setting?",
+    "answer": "Verona",
+    "aliases": [],
+    "fact": "Romeo later takes refuge in nearby Mantua.",
+    "difficulty": 0.54
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-a5cd8f73772c3e-authored",
+    "subtopic": "plays and playwrights",
+    "context": "At Shakespeare's open-air playhouses, some spectators paid to stand in the yard in front of the stage.",
+    "question": "What traditional nickname is used for these standing spectators?",
+    "answer": "Groundlings",
+    "aliases": [
+      "groundling"
+    ],
+    "fact": "The price of entry to the yard could be as little as a penny.",
+    "difficulty": 0.79
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-3899c907a63ffb-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In 1623, John Heminges and Henry Condell helped publish a large collection of Shakespeare's plays.",
+    "question": "What two-word name do readers use for this edition?",
+    "answer": "First Folio",
+    "aliases": [
+      "the First Folio"
+    ],
+    "fact": "Several plays, including Macbeth, had never previously appeared in print.",
+    "difficulty": 0.74
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-9795d3c6faf2b9-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Waiting for Godot, two companions spend much of their time by a tree.",
+    "question": "What are the companions' names?",
+    "answer": "Vladimir and Estragon",
+    "aliases": [
+      "Estragon and Vladimir",
+      "Didi and Gogo"
+    ],
+    "fact": "They sometimes address each other by the shorter names Didi and Gogo.",
+    "difficulty": 0.87
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-302108b528be2e-authored",
+    "subtopic": "plays and playwrights",
+    "context": "Waiting for Godot was written first in French and later translated into English by its author.",
+    "question": "Which Irish playwright wrote it?",
+    "answer": "Samuel Beckett",
+    "aliases": [
+      "Beckett"
+    ],
+    "fact": "The first public staging took place in Paris in 1953.",
+    "difficulty": 0.7
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-4ca85875d5e4a0-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Henrik Ibsen's A Doll's House, Torvald's wife reconsiders her marriage and leaves at the end.",
+    "question": "What is her first name?",
+    "answer": "Nora",
+    "aliases": [
+      "Nora Helmer"
+    ],
+    "fact": "A secret loan she took out drives much of the action.",
+    "difficulty": 0.77
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-1e3d8f44bb9346-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A Norwegian playwright explored family secrets in A Doll's House and Ghosts.",
+    "question": "Who wrote both plays?",
+    "answer": "Henrik Ibsen",
+    "aliases": [
+      "Ibsen"
+    ],
+    "fact": "He also wrote the verse drama Peer Gynt.",
+    "difficulty": 0.67
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-ae9aee61ac84c9-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Chekhov's play about Madame Ranevskaya, an estate is auctioned to pay debts.",
+    "question": "What planted area gives the play its English title?",
+    "answer": "Cherry orchard",
+    "aliases": [
+      "the cherry orchard"
+    ],
+    "fact": "The sound of an axe is heard near the end.",
+    "difficulty": 0.71
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-77f010b30541dc-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A Russian playwright set The Seagull, Three Sisters and Uncle Vanya on country estates or in provincial households.",
+    "question": "Who wrote these plays?",
+    "answer": "Anton Chekhov",
+    "aliases": [
+      "Chekhov",
+      "Chekov"
+    ],
+    "fact": "The Moscow Art Theatre adopted a seagull as its emblem.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-2aba9a5fcc05ae-authored",
+    "subtopic": "plays and playwrights",
+    "context": "One American playwright portrayed a Salem witch trial in The Crucible and a struggling salesman in another play.",
+    "question": "Who wrote both works?",
+    "answer": "Arthur Miller",
+    "aliases": [
+      "Miller"
+    ],
+    "fact": "He drew on historical records for the Salem setting.",
+    "difficulty": 0.64
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-139c4a8f17639e-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Death of a Salesman, Linda's husband tries to measure his life by the success of his sales career.",
+    "question": "What is the salesman's name?",
+    "answer": "Willy Loman",
+    "aliases": [
+      "Willy",
+      "Loman"
+    ],
+    "fact": "His sons Biff and Happy return home as his troubles mount.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-14a4a2131c77b3-authored",
+    "subtopic": "plays and playwrights",
+    "context": "Arthur Miller set The Crucible in a Puritan community during the Massachusetts witch trials.",
+    "question": "Which town gives those trials their usual name?",
+    "answer": "Salem",
+    "aliases": [],
+    "fact": "The action draws on events from 1692.",
+    "difficulty": 0.55
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-c8a99f4e589eae-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A Raisin in the Sun follows the Younger family as it debates the use of an insurance payment.",
+    "question": "Which playwright wrote it?",
+    "answer": "Lorraine Hansberry",
+    "aliases": [
+      "Hansberry"
+    ],
+    "fact": "The title comes from Langston Hughes's poem Harlem.",
+    "difficulty": 0.75
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-879670eb5a122e-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In A Raisin in the Sun, the Younger family shares a cramped apartment on the South Side.",
+    "question": "In which American city is the play set?",
+    "answer": "Chicago",
+    "aliases": [],
+    "fact": "The decision to buy a house connects the family's story to residential segregation.",
+    "difficulty": 0.57
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-e9149790849427-authored",
+    "subtopic": "plays and playwrights",
+    "context": "An American playwright wrote roles for Blanche DuBois in A Streetcar Named Desire and Amanda Wingfield in The Glass Menagerie.",
+    "question": "Who wrote these plays?",
+    "answer": "Tennessee Williams",
+    "aliases": [
+      "Williams"
+    ],
+    "fact": "Both women look back to earlier lives in the American South.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-6c48e91f750219-authored",
+    "subtopic": "plays and playwrights",
+    "context": "Blanche DuBois visits Stella and Stanley in the French Quarter in A Streetcar Named Desire.",
+    "question": "Which city is the play's setting?",
+    "answer": "New Orleans",
+    "aliases": [],
+    "fact": "The streetcar in the title was named for an actual street.",
+    "difficulty": 0.55
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-6632156d00afd9-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Tennessee Williams's The Glass Menagerie, Laura Wingfield keeps a collection in her apartment.",
+    "question": "What fragile objects does she collect?",
+    "answer": "Glass animals",
+    "aliases": [
+      "glass figurines",
+      "glass animal figurines"
+    ],
+    "fact": "One of her favorites is a tiny unicorn.",
+    "difficulty": 0.68
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-5447abfddcb329-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A cycle of ten plays including Fences and The Piano Lesson explores Black American life across the twentieth century.",
+    "question": "Who wrote the cycle?",
+    "answer": "August Wilson",
+    "aliases": [
+      "Wilson"
+    ],
+    "fact": "Nine of the plays are set in Pittsburgh's Hill District.",
+    "difficulty": 0.77
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-11ded94abaf186-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In August Wilson's Fences, Troy Maxson looks back on his years playing in the Negro leagues.",
+    "question": "What sport did Troy play?",
+    "answer": "Baseball",
+    "aliases": [],
+    "fact": "His memories shape how he responds to his son's ambitions in a different sport.",
+    "difficulty": 0.53
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-c73f72432146c5-authored",
+    "subtopic": "plays and playwrights",
+    "context": "A snowbound guesthouse called Monkswell Manor is the setting of the stage mystery The Mousetrap.",
+    "question": "Which detective novelist wrote this play?",
+    "answer": "Agatha Christie",
+    "aliases": [
+      "Christie"
+    ],
+    "fact": "The London production opened in 1952.",
+    "difficulty": 0.6
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-f931a763908d8f-authored",
+    "subtopic": "plays and playwrights",
+    "context": "The Importance of Being Earnest follows two men whose invented identities complicate their romances.",
+    "question": "Which Irish playwright wrote it?",
+    "answer": "Oscar Wilde",
+    "aliases": [
+      "Wilde"
+    ],
+    "fact": "The subtitle calls it a trivial comedy for serious people.",
+    "difficulty": 0.61
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-2c92364f4de3bb-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In The Importance of Being Earnest, Jack explains how he was found as a baby at Victoria Station.",
+    "question": "What piece of luggage contained him?",
+    "answer": "Handbag",
+    "aliases": [
+      "a handbag"
+    ],
+    "fact": "The discovery makes Lady Bracknell object to his suitability as a husband.",
+    "difficulty": 0.76
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b485ce3cd81e1e-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Pygmalion, a professor tries to transform Eliza Doolittle's prospects by changing the way she speaks.",
+    "question": "Which Irish playwright wrote the original play?",
+    "answer": "George Bernard Shaw",
+    "aliases": [
+      "Bernard Shaw",
+      "Shaw"
+    ],
+    "fact": "The play takes its title from a myth about a sculptor and his creation.",
+    "difficulty": 0.67
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-64a17834f0e632-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Edmond Rostand's play, a gifted poet supplies romantic words for his handsome friend Christian.",
+    "question": "Which long-nosed title character loves Roxane himself?",
+    "answer": "Cyrano de Bergerac",
+    "aliases": [
+      "Cyrano"
+    ],
+    "fact": "The original French play is written in verse.",
+    "difficulty": 0.69
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b2feedb639a723-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In a Sophocles tragedy, a young woman defies King Creon to bury her brother Polyneices.",
+    "question": "Which title character takes that risk?",
+    "answer": "Antigone",
+    "aliases": [],
+    "fact": "Ismene initially urges her sister to obey the ruler.",
+    "difficulty": 0.73
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-b9fbf004b22695-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In a comedy by Aristophanes, an Athenian woman leads a plan to force an end to the Peloponnesian War.",
+    "question": "What is the title character's name?",
+    "answer": "Lysistrata",
+    "aliases": [],
+    "fact": "Women from rival cities cooperate in the play's imagined peace campaign.",
+    "difficulty": 0.85
+  },
+  {
+    "topic": "stage",
+    "sourceKey": "rusty-aa3fff20196af5-authored",
+    "subtopic": "plays and playwrights",
+    "context": "In Samuel Beckett's play, a boy repeatedly tells Vladimir and Estragon that their expected visitor will arrive later.",
+    "question": "Who are they waiting for?",
+    "answer": "Godot",
+    "aliases": [],
+    "fact": "The awaited figure never appears onstage.",
+    "difficulty": 0.57
+  }
+]

@@ -1472,5 +1472,4423 @@
     ],
     "fact": "A cheesemaker can divide the cooked curd from one vat to form two wheels.",
     "difficulty": 0.74
+  },
+  {
+    "sourceKey": "b9feea504dc8fbc561428fcba4acc1ad",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A diner pulls off thick green bracts one at a time and eats the tender base of each before reaching the heart.",
+    "question": "Which unopened flower head is being eaten?",
+    "answer": "Artichoke",
+    "aliases": [],
+    "fact": "If left to open, the plant produces a large purple flower related to a thistle.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "be5efdc0bbf3fe51dbd1a7e65e3c2953",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "In spring, cooks harvest tender green or white spears before they branch into fern-like growth.",
+    "question": "What vegetable is this?",
+    "answer": "Asparagus",
+    "aliases": [],
+    "fact": "The white version is grown away from light, preventing the shoots from turning green.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "ed2a932c7936a5b78edce9653ebf1c78",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook splits a long, mild onion relative lengthwise to rinse sand from between its layers.",
+    "question": "What vegetable has a thick white shank and flat green leaves?",
+    "answer": "Leek",
+    "aliases": [],
+    "fact": "It gives the Welsh dish cawl a characteristic savory note.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "d1cafee30498f7d9404b9eadf289e93e",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "At a vegetable stand, leaves sprout from a round green or purple swelling just above the soil.",
+    "question": "What cabbage relative has this edible swollen stem?",
+    "answer": "Kohlrabi",
+    "aliases": [],
+    "fact": "It can be peeled and eaten raw for a crisp texture or cooked until tender.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "3a92a9f72e8cf9024ca9a767253edb4a",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A knobbly pale vegetable has a flavor reminiscent of celery and is often shredded into a French rémoulade.",
+    "question": "What is this vegetable called?",
+    "answer": "Celeriac",
+    "aliases": [
+      "Celery root"
+    ],
+    "fact": "The edible swelling includes tissue from both the lower stem and upper root.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "b6227376853d92189492d89a6ff287b1",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook slices a pale layered bulb beneath feathery fronds, releasing a mild anise aroma.",
+    "question": "Which Mediterranean vegetable is this?",
+    "answer": "Fennel",
+    "aliases": [],
+    "fact": "The seeds of the same plant are used as a spice in some Italian sausages.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "222ac016b8f4bfc4f4bcf7e97517bc34",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A Belgian salad uses tightly packed pale leaf heads grown by forcing chicory roots in darkness.",
+    "question": "What is this slightly bitter vegetable called?",
+    "answer": "Endive",
+    "aliases": [
+      "Belgian endive",
+      "Witloof"
+    ],
+    "fact": "Shielding the developing heads from light keeps the leaves pale and tender.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "2a009b6f5dbc8c61968eb38673a3f131",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "An Italian salad combines bitter white-ribbed, burgundy leaves from a head of chicory.",
+    "question": "What is this red chicory called?",
+    "answer": "Radicchio",
+    "aliases": [],
+    "fact": "Grilling can soften its crunch and make its bitterness seem milder.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "2717172900a80fa47920f0981f5d6f0f",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "An Italian bean soup calls for a broad-leaved, mildly bitter relative of curly endive.",
+    "question": "Which leafy chicory is typically used?",
+    "answer": "Escarole",
+    "aliases": [],
+    "fact": "Its inner, paler leaves can be used raw while the tougher outer leaves suit soups.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "9de436608c556439ff70ab808dbc29da",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "In a stir-fry, a Chinese cabbage has crisp spoon-shaped stalks with dark green leaves at the ends.",
+    "question": "What is this vegetable called?",
+    "answer": "Bok choy",
+    "aliases": [
+      "Pak choi",
+      "Pak choy"
+    ],
+    "fact": "Adding the thicker stalks before the leaves helps both finish cooking together.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "f31d7bcd384b34fb11b7f7a95023de0d",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook preparing baechu kimchi cuts a long, tightly packed cabbage with crinkled pale leaves.",
+    "question": "What cabbage is traditionally used?",
+    "answer": "Napa cabbage",
+    "aliases": [
+      "Chinese cabbage",
+      "Chinese leaf"
+    ],
+    "fact": "Salting the leaves draws out water and makes them flexible enough to season.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "81bc1dbb2db2bc390d5e6693777640b8",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "Grated alongside tempura, a long white root provides a mild radish bite.",
+    "question": "What is this Japanese radish called?",
+    "answer": "Daikon",
+    "aliases": [
+      "Mooli"
+    ],
+    "fact": "Its name combines Japanese words for “large” and “root.”.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "e502f5922c223a214e8b4576c0f617f0",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A Mexican fruit cup may include crisp pale sticks cut from the root of a climbing bean plant.",
+    "question": "What root vegetable is this?",
+    "answer": "Jicama",
+    "aliases": [
+      "Mexican yam bean"
+    ],
+    "fact": "The juicy flesh is often eaten raw with lime and chili.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "8b67269b92987c3f7b121aee974adfab",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A roasted root vegetable resembles an ivory-colored carrot and develops a sweet, earthy flavor.",
+    "question": "What is it called?",
+    "answer": "Parsnip",
+    "aliases": [],
+    "fact": "The two vegetables belong to the same botanical family as parsley and celery.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "e125397eef1322e400d3d51e3d6e2ae4",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A tart red or green stalk is cooked with strawberries in pie, while the leaves are discarded.",
+    "question": "What plant supplies these edible stalks?",
+    "answer": "Rhubarb",
+    "aliases": [],
+    "fact": "Although it is often treated like fruit in desserts, the part used is a leafstalk.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "e37aeeb90d89b389752e38b91e15a90c",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "In gumbo, sliced green pods can thicken the pot because they release a slippery substance.",
+    "question": "Which vegetable contributes this texture?",
+    "answer": "Okra",
+    "aliases": [],
+    "fact": "The pods are harvested young, before their walls become tough and fibrous.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "707f2552c620422689b0bfa2896b1536",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook slices a firm green banana relative, fries it, flattens it, and fries it again to make tostones.",
+    "question": "What starchy fruit is being used?",
+    "answer": "Plantain",
+    "aliases": [],
+    "fact": "As it ripens, more of its starch turns to sugar and it can be fried into sweet maduros.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "f27a095f03a35c3ca953443637ec7e99",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "Traditional Hawaiian poi is made by pounding a cooked starchy corm until smooth.",
+    "question": "Which crop supplies that corm?",
+    "answer": "Taro",
+    "aliases": [
+      "Kalo"
+    ],
+    "fact": "In Hawaiian the plant is called kalo, and many cultivated varieties have different textures and colors.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "342f009b58865a8880d71bdd10c099d9",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A large tropical fruit has a starchy flesh that can be roasted and eaten as a staple while still firm.",
+    "question": "What Pacific staple gets its English name from a bread-like texture?",
+    "answer": "Breadfruit",
+    "aliases": [],
+    "fact": "It grows on a tree in the same plant family as jackfruit and mulberry.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "3efdbb9dd7affb6986f18127da829b36",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook shreds young pieces of a large bumpy tropical fruit to produce a texture resembling pulled meat.",
+    "question": "Which fruit is being used?",
+    "answer": "Jackfruit",
+    "aliases": [],
+    "fact": "When ripe, its sweet yellow bulbs are eaten very differently from the young green flesh.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "c71e80e60a51b323cc73fc905c91c5a8",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A hard fragrant fruit is cooked into Spain's thick, sliceable membrillo paste.",
+    "question": "What apple relative is this?",
+    "answer": "Quince",
+    "aliases": [],
+    "fact": "Its high pectin content helps the paste set as the fruit cooks down.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "0bbc7493bd83ed1a933837e9727709fb",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook waits for a Hachiya fruit to soften fully to avoid the mouth-drying effect of its tannins.",
+    "question": "What orange fruit comes in Hachiya and Fuyu varieties?",
+    "answer": "Persimmon",
+    "aliases": [],
+    "fact": "Fuyu types can usually be eaten while still firm.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "421ffeb17e909b118b1a19fc88742d15",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A fruit breaks open to reveal hundreds of jewel-like red edible structures around internal partitions.",
+    "question": "What fruit is it?",
+    "answer": "Pomegranate",
+    "aliases": [],
+    "fact": "Each juicy structure is an aril associated with a seed.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "94fe6e83e4597949c9e6133c18f28a1c",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A baker scoops tart golden pulp speckled with black seeds from a small wrinkled tropical fruit.",
+    "question": "Which fruit is commonly used for this pulp?",
+    "answer": "Passion fruit",
+    "aliases": [
+      "Maracuja",
+      "Maracuyá"
+    ],
+    "fact": "Its vine bears elaborate flowers that inspired its European common name.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "e514847f3e51ff1f85043f99f05f45d7",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook cuts a yellow ridged tropical fruit crosswise to make naturally star-shaped garnishes.",
+    "question": "What is this fruit called?",
+    "answer": "Star fruit",
+    "aliases": [
+      "Carambola",
+      "Starfruit"
+    ],
+    "fact": "Its ridges usually form five points in a slice.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e0c0c1d402a19327938733c8b2dda1c3",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A diner peels a rough pink-red shell to find translucent sweet flesh surrounding a large brown seed.",
+    "question": "What small fruit is this?",
+    "answer": "Lychee",
+    "aliases": [
+      "Litchi"
+    ],
+    "fact": "Rambutan is a relative whose outer covering has longer hair-like projections.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "071513c31cd39d08e114e3f90a963a54",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A fruit resembling a lychee is covered with long soft red or yellow hairlike spines.",
+    "question": "What is this Southeast Asian fruit called?",
+    "answer": "Rambutan",
+    "aliases": [],
+    "fact": "Its name is related to a Malay word for hair.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "b021a0735636915c80096ace8a9f4302",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A spiny tropical fruit divides opinion because its rich custard-like flesh has a famously strong smell.",
+    "question": "What is the fruit called?",
+    "answer": "Durian",
+    "aliases": [],
+    "fact": "Its seeds lie inside separate fleshy chambers beneath the heavy husk.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "5c8afdaf835e89c3f08c617711fa6f01",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A small tropical fruit has a deep purple rind surrounding white flesh divided into plump segments.",
+    "question": "What fruit is sometimes nicknamed the queen of fruits?",
+    "answer": "Mangosteen",
+    "aliases": [],
+    "fact": "The rind can stain fingers a deep reddish-purple color.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "de9adb60511bcbb8c1789c01f7c17a07",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook peels away a thick layer of white pith to reach the segments of the largest of the familiar cultivated citrus fruits.",
+    "question": "What fruit is this ancestor of grapefruit?",
+    "answer": "Pomelo",
+    "aliases": [
+      "Pummelo"
+    ],
+    "fact": "Grapefruit arose from a cross involving this citrus and sweet orange.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "4b85494cd26c75564b5370b955bb9cb0",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A tiny orange citrus fruit is often eaten whole because its peel is sweet and the flesh tart.",
+    "question": "What is this bite-sized fruit called?",
+    "answer": "Kumquat",
+    "aliases": [],
+    "fact": "It can also be sliced and cooked with its peel into marmalade.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "1e02287546b1ea32f95d56132322222f",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A Japanese cook uses a knobbly aromatic citrus for ponzu sauce and to scent a hot bath near the winter solstice.",
+    "question": "Which citrus is this?",
+    "answer": "Yuzu",
+    "aliases": [],
+    "fact": "Both its juice and intensely fragrant zest are used in cooking.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "a3eeb9567d83447b32b502ab7864a683",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "The distinctive citrus perfume in Earl Grey tea comes from oil pressed from a fragrant fruit's rind.",
+    "question": "Which citrus supplies the oil?",
+    "answer": "Bergamot",
+    "aliases": [],
+    "fact": "Production of this aromatic oil is closely associated with Calabria in southern Italy.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "fddf91d8a75aa8b79188d20bc05145dd",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A mill removes the bran and germ from brown rice, leaving the pale starchy center.",
+    "question": "What is the resulting rice generally called?",
+    "answer": "Polished rice",
+    "aliases": [
+      "White rice"
+    ],
+    "fact": "Much of the grain's natural fiber is concentrated in the layers removed by this process.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "fddb7b93cbdfd7ccd8ef588f44f2d3b2",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "An Italian risotto recipe asks for a plump rice variety named for a town in Piedmont.",
+    "question": "Which common risotto rice is this?",
+    "answer": "Arborio",
+    "aliases": [],
+    "fact": "Its exterior releases starch while the grain can retain a firmer center.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "f0bf5cbea80c40e69f7962ec7b245d30",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A long-grain aromatic rice from the Indian subcontinent is prized for grains that elongate and stay relatively separate.",
+    "question": "What is this rice called?",
+    "answer": "Basmati",
+    "aliases": [],
+    "fact": "A major contributor to its scent is also found in fragrant pandan leaves.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "ce0ebcd2e0300680ef738253c087c548",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A Thai meal is served with a soft fragrant long-grain rice whose name suggests a white flower.",
+    "question": "What is this rice called?",
+    "answer": "Jasmine rice",
+    "aliases": [
+      "Thai fragrant rice"
+    ],
+    "fact": "The cooked grains typically cling a little more than those of basmati rice.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "0198fc656440cda84fd99af734a278fd",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A dark, slender North American grain used in soups is harvested from aquatic grasses in the genus Zizania.",
+    "question": "What is its familiar culinary name?",
+    "answer": "Wild rice",
+    "aliases": [],
+    "fact": "It belongs to a different genus from Asian cultivated rice, Oryza.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "ee5df9e31e9d5693432a229acf4754d0",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "An Italian grain salad calls for chewy kernels of hulled wheat, often emmer.",
+    "question": "What Italian market name is commonly used for these grains?",
+    "answer": "Farro",
+    "aliases": [],
+    "fact": "Pearled versions cook faster because some of the outer layers have been removed.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "01887994a4f1174c7ae7b807f39001ad",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "Tabbouleh commonly contains small pieces of wheat that have already been parboiled, dried, and cracked.",
+    "question": "What is this prepared grain called?",
+    "answer": "Bulgur",
+    "aliases": [
+      "Bulgur wheat",
+      "Burghul"
+    ],
+    "fact": "Fine grades can soften in hot water without a long simmer.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "0bd9731a07d58257a657dba970cea165",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "Japanese soba and Breton galettes can be made with a flour from triangular seeds of a plant unrelated to wheat.",
+    "question": "What is this grain-like seed called?",
+    "answer": "Buckwheat",
+    "aliases": [],
+    "fact": "The plant belongs to the same family as rhubarb and sorrel.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "b343e8b3a501b050302eee64f5e4c37a",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "A cook prepares a porridge from very small round cereal grains, including varieties known as pearl and finger.",
+    "question": "What grain family is named on the packet?",
+    "answer": "Millet",
+    "aliases": [],
+    "fact": "Different species grown under this name are important staples in dry regions of Africa and Asia.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "fa1b9dfea5266562843a0509f52db1d6",
+    "topic": "food",
+    "subtopic": "ingredients and pantry",
+    "context": "An East African cook grinds a drought-tolerant cereal that can also be grown for a sweet stalk syrup.",
+    "question": "What is this grain called?",
+    "answer": "Sorghum",
+    "aliases": [],
+    "fact": "Some varieties produce grains that can be popped into tiny white puffs.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "fba2690b44b529c3defa65885813fcb9",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook beats cream by hand with loops of wire attached to a handle.",
+    "question": "What is this kitchen tool called?",
+    "answer": "Whisk",
+    "aliases": [
+      "Balloon whisk"
+    ],
+    "fact": "A broad balloon shape can incorporate more air into cream or egg whites.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "5638370d62235fe4b6b840ba9b276022",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A baker presses a cylinder back and forth over pastry dough to make an even sheet.",
+    "question": "What is this tool called?",
+    "answer": "Rolling pin",
+    "aliases": [],
+    "fact": "A tapered French version has no separate handles.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "c54da3921642ca69364d94a5c01edaf1",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook wants to lift the entire underside of a pancake and flip it in one motion.",
+    "question": "What broad flat utensil is commonly used?",
+    "answer": "Spatula",
+    "aliases": [
+      "Turner",
+      "Fish slice"
+    ],
+    "fact": "A thin flexible blade can slide under delicate food without tearing it.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "697a844a02ead550be4ec8f0e249f255",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook lifts a hot baked potato by squeezing together two long arms joined at one end.",
+    "question": "What kitchen tool is this?",
+    "answer": "Tongs",
+    "aliases": [],
+    "fact": "Spring-loaded versions can be locked closed to take up less drawer space.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "7a939ff3b5d4f936340c40e3d66f070c",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook lifts dumplings from simmering water using a spoon that lets liquid drain back through its bowl.",
+    "question": "What kind of spoon does the job?",
+    "answer": "Slotted spoon",
+    "aliases": [
+      "Skimmer"
+    ],
+    "fact": "A wire spider serves a similar purpose for larger batches of fried or boiled food.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "0e65ff64bc329bc87133eed83c73fd1a",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "At a soup pot, a server dips a deep bowl attached to a long handle into the broth.",
+    "question": "What is this serving utensil called?",
+    "answer": "Ladle",
+    "aliases": [],
+    "fact": "Its bowl shape makes it useful for portioning thin batter as well as soup.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "ca09a4526f1d5a6192f0d830d0d06980",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A baker shakes powdered sugar through fine mesh to catch lumps before it goes into frosting.",
+    "question": "What is this mesh tool called?",
+    "answer": "Sieve",
+    "aliases": [
+      "Sifter",
+      "Fine-mesh strainer"
+    ],
+    "fact": "A finer mesh removes smaller particles but takes longer to pass a thick mixture.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "81a0a0074d43a2dfb27cc2f2731b50a7",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A chef rubs a whole nutmeg across a narrow rasp with many small sharp teeth.",
+    "question": "What style of grater is often used for this?",
+    "answer": "Microplane",
+    "aliases": [
+      "Rasp grater",
+      "Zester"
+    ],
+    "fact": "The same fine teeth can take colored citrus zest without much bitter white pith.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "d56f9d1372c5f4ede3487c8603cde8de",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook stands a hollow four-sided grater on a cutting board to shred cheese.",
+    "question": "What is this common grater shape called?",
+    "answer": "Box grater",
+    "aliases": [],
+    "fact": "Different faces usually offer coarse shredding, fine grating, and slicing.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "22d8d667e9c79172f27907d7b356fae0",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A mashed-potato recipe calls for squeezing cooked potato through small holes to create fine fluffy strands.",
+    "question": "What hand tool does this?",
+    "answer": "Potato ricer",
+    "aliases": [
+      "Ricer"
+    ],
+    "fact": "Working the potato only once helps limit the gummy texture caused by overmixing.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "c85ee99e8cf6936d00ef44e2e42c34b5",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook turns a crank that pushes cooked tomatoes through a perforated plate while holding back skins and seeds.",
+    "question": "What is this hand-operated tool called?",
+    "answer": "Food mill",
+    "aliases": [
+      "Mouli"
+    ],
+    "fact": "Interchangeable plates can produce coarse or fine purées.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "a637720841d2263e5b93c936f16bb838",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook puts washed lettuce in a basket and rotates it rapidly inside a larger bowl.",
+    "question": "What device dries the leaves this way?",
+    "answer": "Salad spinner",
+    "aliases": [],
+    "fact": "Dry leaves hold an oil-based dressing better than leaves covered with water.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "6877fd4d01fb24bedd451e97edbf2b85",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A baker uses several curved metal strips joined to a handle to cut cold butter into flour.",
+    "question": "What tool is this?",
+    "answer": "Pastry blender",
+    "aliases": [
+      "Pastry cutter"
+    ],
+    "fact": "Leaving small pieces of fat intact helps give some doughs a flaky texture.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "00cdcba3e0181dd9e4d36c33d85d0f09",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A bread baker gathers sticky dough and clears flour from the worktop with a rectangular blade.",
+    "question": "What is this handheld tool called?",
+    "answer": "Bench scraper",
+    "aliases": [
+      "Dough scraper",
+      "Bench knife"
+    ],
+    "fact": "It can divide dough without the sawing motion of a bread knife.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "04a2a2ac7096e102cf26413815c5307f",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A baker presses frosting out of a tapered cloth or plastic cone fitted with a star tip.",
+    "question": "What is this tool called?",
+    "answer": "Piping bag",
+    "aliases": [
+      "Pastry bag"
+    ],
+    "fact": "Changing the metal tip alters the shape of the frosting without changing the mixture.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "4df9228e95ff01538c80c372ccabef69",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cake decorator spreads frosting with a narrow, blunt blade whose handle sits above the working surface.",
+    "question": "What offset tool keeps the hand clear of the cake?",
+    "answer": "Palette knife",
+    "aliases": [
+      "Offset spatula",
+      "Icing spatula"
+    ],
+    "fact": "A short version is useful for lifting small cookies and smoothing batter into pan corners.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "70d296d2f9c96f58309b58834a2b316f",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cheesecake is baked in a round pan whose sides open with a latch.",
+    "question": "What is this removable-sided pan called?",
+    "answer": "Springform pan",
+    "aliases": [
+      "Springform tin"
+    ],
+    "fact": "Releasing the ring allows a delicate cake to be served without inverting it.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "d7a2e03e1b767a327e0e6fb465ba9736",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A baker pours cake batter into a decorative ring-shaped mold with a central tube and fluted sides.",
+    "question": "What trademark-derived pan name is commonly used?",
+    "answer": "Bundt pan",
+    "aliases": [
+      "Bundt"
+    ],
+    "fact": "The hole lets heat reach the middle of a large, dense cake more readily.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "1311b26dce178e2740486e5590e04448",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A heavy black skillet develops a durable cooking surface as thin films of oil are heated onto it.",
+    "question": "What metal is the classic skillet made from?",
+    "answer": "Cast iron",
+    "aliases": [
+      "Cast-iron skillet"
+    ],
+    "fact": "Its mass helps it retain heat when a cool ingredient first touches the pan.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "8f9c5e5e0e24530db46c9b19bb46d181",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A restaurant cook tosses vegetables rapidly up the sloping sides of a very hot round-bottomed pan.",
+    "question": "What is this pan called?",
+    "answer": "Wok",
+    "aliases": [],
+    "fact": "Its shape offers a hot central area and cooler sides in the same vessel.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "2715a56de8bdebc8637e91085a0356d5",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A diner cooks eggs and pancakes side by side on a broad, smooth heated surface with no deep walls.",
+    "question": "What is this style of cooking surface called?",
+    "answer": "Griddle",
+    "aliases": [
+      "Flat top",
+      "Plancha"
+    ],
+    "fact": "A large flat surface makes it easy to cook several portions at once.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "b9d6f5bb4110522345c6dc62f335103a",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A sealed pot traps steam and lets water boil above its normal boiling temperature.",
+    "question": "What appliance cooks beans and stews this way?",
+    "answer": "Pressure cooker",
+    "aliases": [],
+    "fact": "The lid's seal and pressure-regulating valve maintain the higher cooking pressure.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "2479d8d7dc552312490ba45f6ce3b4fc",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook braises meat under a heavy lid in a thick-walled pot that moves from stovetop to oven.",
+    "question": "What is this type of pot commonly called in the United States?",
+    "answer": "Dutch oven",
+    "aliases": [
+      "Cocotte"
+    ],
+    "fact": "Enameled versions have a protective glassy coating over the cast iron.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "37b15fba0efb412f950756783f29fe21",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "At a dim sum restaurant, dumplings arrive in round, stackable woven trays that sit over simmering water.",
+    "question": "What kind of cooking basket is this?",
+    "answer": "Bamboo steamer",
+    "aliases": [
+      "Steamer basket"
+    ],
+    "fact": "Stacking the baskets lets several layers cook over the same source of steam.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "50ec5d2730bab04519111b86a51fab6f",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook sears food on a ridged pan, leaving dark parallel lines across the surface.",
+    "question": "What are these lines called?",
+    "answer": "Grill marks",
+    "aliases": [],
+    "fact": "They form where the food touches hot ridges, so the unmarked areas can brown less.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "cce8088899b8c1e17b0cf4c0d23ecb9a",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A chef browns the outside of a steak quickly in a very hot pan before finishing the interior more gently.",
+    "question": "What is the initial high-heat technique called?",
+    "answer": "Searing",
+    "aliases": [
+      "Sear"
+    ],
+    "fact": "Browning creates flavor through reactions at the surface rather than sealing the juices inside.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "57538752b49a3d25bb869461cbd067a0",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "After browning mushrooms, a cook adds liquid to a hot pan and loosens the browned material with a spoon.",
+    "question": "What is this sauce-making step called?",
+    "answer": "Deglazing",
+    "aliases": [
+      "Deglaze"
+    ],
+    "fact": "The loosened deposits are known as fond and contribute concentrated flavor.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "71c5163f0317ea8e2c805517155b1830",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook simmers a sauce uncovered until water evaporates and the remaining flavor becomes more concentrated.",
+    "question": "What is the resulting thickened sauce, or process, called?",
+    "answer": "Reduction",
+    "aliases": [
+      "Reducing"
+    ],
+    "fact": "A heavily salted sauce can become too salty if it is concentrated far enough.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "18ca1cb75e58c9daa7d22ff207e96bf9",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook briefly plunges green beans into boiling water, then often transfers them to ice water.",
+    "question": "What is the brief hot-water step called?",
+    "answer": "Blanching",
+    "aliases": [
+      "Blanch"
+    ],
+    "fact": "The cold plunge stops residual heat from continuing to soften the vegetables.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "fa662c5b35a414b120265863477230fc",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook partially boils potato chunks before roasting them until crisp.",
+    "question": "What term describes this preliminary, incomplete boiling?",
+    "answer": "Parboiling",
+    "aliases": [
+      "Parboil"
+    ],
+    "fact": "Roughened surfaces after draining create extra edges that can brown in the oven.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "9b2e82c1ba88ab5894c45ba0e1294a65",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A pot of soup has small bubbles breaking the surface gently instead of a turbulent rolling boil.",
+    "question": "What cooking method is being used?",
+    "answer": "Simmering",
+    "aliases": [
+      "Simmer"
+    ],
+    "fact": "A gentle heat helps delicate ingredients stay intact during a long cook.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "2f8acdceedc9e4f7b3b8715d182aee5c",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook cuts vegetables small and cooks them quickly in a little fat over fairly high heat.",
+    "question": "What French-named technique is this?",
+    "answer": "Sautéing",
+    "aliases": [
+      "Saute"
+    ],
+    "fact": "Overcrowding the pan can trap steam and reduce surface browning.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "be05dba5692f0e25ccf9590a3b1f6576",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook suspends broccoli over boiling water so vapor heats it without submerging it.",
+    "question": "What is this cooking method called?",
+    "answer": "Steaming",
+    "aliases": [
+      "Steam"
+    ],
+    "fact": "A fitted lid reduces heat loss and keeps steam circulating around the food.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "3664b2e4813ba1c27c0cf5723a8093ed",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A whole chicken cooks uncovered in dry oven heat until its skin browns.",
+    "question": "What is this cooking method called?",
+    "answer": "Roasting",
+    "aliases": [
+      "Roast"
+    ],
+    "fact": "A rack allows air to reach more of the surface and lets drippings collect underneath.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "f543c75fc6ada9a19246b791dc96ba6f",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "In an American oven, a cook puts cheese toast just beneath a powerful upper heating element.",
+    "question": "What is this direct overhead cooking method called in the United States?",
+    "answer": "Broiling",
+    "aliases": [
+      "Grilling"
+    ],
+    "fact": "Its intense radiant heat can brown a surface quickly while the interior stays relatively cool.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "72e50566d787370401a1aac1574ccabf",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook seals food in a bag and holds it in a water bath kept at a precise temperature.",
+    "question": "What French-named technique is this?",
+    "answer": "Sous vide",
+    "aliases": [],
+    "fact": "A quick sear afterward can add a browned surface that the bath does not produce.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "6e0f3369f69287f4ac0a5ce2ae036d41",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "Duck legs are slowly cooked while submerged in fat, a traditional French preparation.",
+    "question": "What is this method called?",
+    "answer": "Confit",
+    "aliases": [],
+    "fact": "The technique was historically associated with preserving salted meat beneath a layer of fat.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "18d592975cca22ec769e093a143497d6",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook encloses fish and herbs in a folded parchment parcel before putting it in the oven.",
+    "question": "What French term describes cooking in this packet?",
+    "answer": "En papillote",
+    "aliases": [
+      "Papillote"
+    ],
+    "fact": "The parcel traps the food's moisture and puffs as steam collects inside.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "fbfcc18928e1028753b69f07d935c70e",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "An Italian cook tests pasta and stops when it still offers slight resistance to the teeth.",
+    "question": "What two-word term describes this texture?",
+    "answer": "Al dente",
+    "aliases": [],
+    "fact": "Pasta finished in a hot sauce can continue softening after it leaves the boiling water.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "8eccf21423f395aefd494e5ac2a42b99",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook moves small, evenly cut pieces rapidly through hot oil in a wok.",
+    "question": "What is this quick cooking method called?",
+    "answer": "Stir-frying",
+    "aliases": [
+      "Stir fry"
+    ],
+    "fact": "Having every ingredient ready before heating the wok helps avoid overcooking the first additions.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "fb0684582ff35c0092c98f80de8ce634",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "For a Chinese stir-fry, thin pieces of meat are often coated with starch and sometimes egg white before brief cooking.",
+    "question": "What is this tenderizing preparation called?",
+    "answer": "Velveting",
+    "aliases": [
+      "Velvet"
+    ],
+    "fact": "The coating helps protect the surface of the meat as it cooks over high heat.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "dafd24f8aef5501f7e96adfee72a25d7",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook heats plain sugar until it melts, turns amber, and develops deeper flavors.",
+    "question": "What browning process is this?",
+    "answer": "Caramelization",
+    "aliases": [
+      "Caramelisation"
+    ],
+    "fact": "Unlike the Maillard reaction, it can occur without any amino acids or proteins present.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "b68c5af8121e12faf0a4d65cde02d1cf",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "The surface of freshly toasted bread develops brown color and a complex roasted aroma through reactions between sugars and amino compounds.",
+    "question": "What is this reaction called?",
+    "answer": "Maillard reaction",
+    "aliases": [
+      "Maillard"
+    ],
+    "fact": "The same family of reactions helps brown seared meat and roasted coffee.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "4e57c1c7a67c2d8a71244f5560e0bd16",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "After a steak leaves the skillet, a layer of browned savory deposits remains stuck to the pan.",
+    "question": "What term do cooks use for this flavorful residue?",
+    "answer": "Fond",
+    "aliases": [],
+    "fact": "If the deposits burn black, the flavor of a resulting pan sauce can become bitter.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "17fea8a8cb019727be234235f5e27e08",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook stirs flour into hot fat and cooks the paste before whisking in stock.",
+    "question": "What is this classic sauce thickener called?",
+    "answer": "Roux",
+    "aliases": [],
+    "fact": "A darker version develops a deeper flavor but generally thickens less than a lighter one.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "44859e649bfb517e63728150aa57ba20",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "To thicken a simmering sauce smoothly, a cook stirs cornstarch into a little cold water first.",
+    "question": "What is this starch-and-liquid mixture called?",
+    "answer": "Slurry",
+    "aliases": [],
+    "fact": "Adding dry starch directly to hot liquid can create lumps with dry centers.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "b2cb56e0f470397ffcced6917d83d6ea",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "Mayonnaise stays blended because small oil droplets are dispersed through a water-based phase.",
+    "question": "What type of mixture is this?",
+    "answer": "Emulsion",
+    "aliases": [
+      "Emulsification"
+    ],
+    "fact": "Lecithin from egg yolk helps keep the droplets from easily joining back together.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "8f6ef0997cf609e8dc9aab020a287bce",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook separates melted butterfat from water and milk solids to make a more heat-tolerant fat.",
+    "question": "What is the resulting butterfat called?",
+    "answer": "Clarified butter",
+    "aliases": [
+      "Clarified"
+    ],
+    "fact": "Keeping the milk solids out reduces the material that can scorch in a hot pan.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "d7d26df2c581fc9c8463c0a8ea74eded",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "In South Asian cooking, butter is heated until its water evaporates and the milk solids brown before straining.",
+    "question": "What is this aromatic butterfat called?",
+    "answer": "Ghee",
+    "aliases": [],
+    "fact": "Browning the solids gives it a nuttier flavor than gently clarified butter usually has.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "d4afde94e61ebde565ab7fcabe63e588",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A pastry cook heats butter until its milk solids turn hazelnut-brown and fragrant.",
+    "question": "What is this ingredient called in English?",
+    "answer": "Brown butter",
+    "aliases": [
+      "Beurre noisette"
+    ],
+    "fact": "The small brown flecks carry much of its toasted aroma and are often kept in the finished dish.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "b93c3e1d3e8579f64dad5033f7d500b6",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A French cook kneads equal parts softened butter and flour together and stirs small pieces into a hot sauce.",
+    "question": "What is this uncooked thickening paste called?",
+    "answer": "Beurre manié",
+    "aliases": [],
+    "fact": "The fat coats flour particles before they enter the liquid, which helps limit clumping.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "3f935e8a3eca4555f219d046923b4621",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A French cook whisks cold butter into a reduction of white wine or vinegar and shallots.",
+    "question": "What pale, emulsified sauce results?",
+    "answer": "Beurre blanc",
+    "aliases": [],
+    "fact": "Gentle heat helps the sauce hold together while the butter is incorporated.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "cf4a544382823a80ad4ba21b6c9e09d9",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A French cook whisks milk into a pale roux to make a smooth white mother sauce.",
+    "question": "What is this sauce called?",
+    "answer": "Béchamel",
+    "aliases": [
+      "White sauce"
+    ],
+    "fact": "Adding grated cheese produces a Mornay sauce.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "f33a76f0ea49bf9177ad2eae02613e27",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A chef thickens a light stock with a pale roux in the classic French mother-sauce system.",
+    "question": "What sauce does this produce?",
+    "answer": "Velouté",
+    "aliases": [],
+    "fact": "The stock may come from chicken, veal, or fish, depending on the dish.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "ffbd57ddc7ef266e724c2d40ab3f1599",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "On eggs Benedict, a warm yellow sauce emulsifies butter with egg yolks and lemon juice.",
+    "question": "What is this sauce called?",
+    "answer": "Hollandaise",
+    "aliases": [],
+    "fact": "A related sauce, béarnaise, typically adds an acidic shallot and tarragon reduction.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "873563597b56919467b88fa143efb80d",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A Provençal or Catalan garlic sauce is traditionally made by working garlic with olive oil into an emulsion.",
+    "question": "What is the sauce called?",
+    "answer": "Aioli",
+    "aliases": [],
+    "fact": "Some modern styles add egg yolk, bringing the technique closer to mayonnaise.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "8df1cd8b9238616a7bf0e22d09c0f008",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A salad dressing is made by whisking oil with vinegar and seasonings.",
+    "question": "What French-derived name describes this basic dressing?",
+    "answer": "Vinaigrette",
+    "aliases": [],
+    "fact": "Mustard can help dispersed oil and vinegar stay mixed for longer.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "86b856686678f2a4e3eeda43d5ce26a1",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A chef cuts a carrot into thin strips resembling matchsticks.",
+    "question": "What is the French term for this cut?",
+    "answer": "Julienne",
+    "aliases": [
+      "Julienning"
+    ],
+    "fact": "Turning those strips and finely dicing them is one route to a brunoise.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "038e1f3c2f0cb45173ab486ab4a5df99",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook cuts onion into roughly even cubes so the pieces cook at a similar rate.",
+    "question": "What cutting term describes the cube shape?",
+    "answer": "Dice",
+    "aliases": [
+      "Dicing"
+    ],
+    "fact": "The target size can range from a fine dice to a much larger one depending on the dish.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "d1b3c278e2ec95b030ef547a51135065",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook rocks a knife through garlic until the pieces are much smaller than a typical dice.",
+    "question": "What cutting technique is this?",
+    "answer": "Mince",
+    "aliases": [
+      "Mincing"
+    ],
+    "fact": "The smaller pieces expose more surface area and can brown very quickly.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "e15744bc1ce5605f00e8078d5b8c607d",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook makes shallow cuts across the skin of a duck breast without cutting deeply into the meat.",
+    "question": "What is this surface-cutting technique called?",
+    "answer": "Score",
+    "aliases": [
+      "Scoring"
+    ],
+    "fact": "The cuts help fat beneath the skin render during cooking.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "bcf4cbd6495c88a132d995a1588a7d1b",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "Before roasting poultry, a cook binds the legs and sometimes secures the wings close to the body.",
+    "question": "What is this tying technique called?",
+    "answer": "Trussing",
+    "aliases": [
+      "Truss"
+    ],
+    "fact": "It helps compact the bird and makes it easier to handle during cooking.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "1f6155423df4072ce5de9ac5dfab8ebd",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook removes a chicken's backbone and presses the bird flat before roasting.",
+    "question": "What poultry preparation is this?",
+    "answer": "Spatchcocking",
+    "aliases": [
+      "Spatchcock",
+      "Butterflying"
+    ],
+    "fact": "The flatter shape exposes more skin to the heat and can shorten cooking time.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "7a5375974649730e6788d27547822a26",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook pours vegetable stock through mesh after simmering to keep the liquid and remove the solids.",
+    "question": "What is this separation step called?",
+    "answer": "Straining",
+    "aliases": [
+      "Strain"
+    ],
+    "fact": "For a very clear result, the cook can allow the stock to drain without pressing the solids.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "989d052f4859769d18784e125183bb47",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook removes foam and floating impurities from the top of a simmering stock with a shallow spoon.",
+    "question": "What is this surface-clearing step called?",
+    "answer": "Skimming",
+    "aliases": [
+      "Skim"
+    ],
+    "fact": "A gentle simmer makes the surface material easier to collect than a rolling boil.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "5fa24d5ad7bbdd1f0709ae0b71364afd",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "After roasting, a cook leaves meat untouched for a short time before slicing it.",
+    "question": "What is this pause called?",
+    "answer": "Resting",
+    "aliases": [
+      "Rest"
+    ],
+    "fact": "During the pause, residual heat can continue raising the temperature in the center.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "734be741ce67d27ce11f927833758ca8",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A roast's center temperature keeps increasing after it has been removed from the oven.",
+    "question": "What term describes this continued cooking?",
+    "answer": "Carryover cooking",
+    "aliases": [
+      "Carry-over cooking"
+    ],
+    "fact": "The effect is usually greater in large cuts with a large temperature difference between outside and center.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "02acda125f33c6777563c5fa241be1ae",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook preserves cucumbers in an acidic solution that gives them a sour taste.",
+    "question": "What preservation process is this?",
+    "answer": "Pickling",
+    "aliases": [
+      "Pickle"
+    ],
+    "fact": "Some versions use vinegar directly, while others generate acid through fermentation.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "d7485583637299cb462e709e53ea9194",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook salts the surface of a chicken hours before roasting it, without submerging it in a salt solution.",
+    "question": "What kind of brining is this?",
+    "answer": "Dry brining",
+    "aliases": [
+      "Dry brine"
+    ],
+    "fact": "Given sufficient time, salt moves below the surface and seasons more than the exterior.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "12015b62af9b36006d4b741b93e92629",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook exposes food to the aromatic products of smoldering wood.",
+    "question": "What is this flavoring and preservation technique called?",
+    "answer": "Smoking",
+    "aliases": [
+      "Smoke curing"
+    ],
+    "fact": "In cold versions, the smoke is kept cool enough to flavor the food without cooking it through.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e17929e30ee6392e65c467cf2e8d841a",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A pastry cook tosses sliced strawberries with sugar and leaves them until they release juice.",
+    "question": "What is this softening and flavoring process called?",
+    "answer": "Maceration",
+    "aliases": [
+      "Macerating"
+    ],
+    "fact": "The released fruit juice dissolves some of the sugar and forms a syrup without heating.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "0670849cfb113b7024b8f7c9190385ae",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A bartender gently presses mint or fruit in the bottom of a glass to release its flavor.",
+    "question": "What is this technique called?",
+    "answer": "Muddling",
+    "aliases": [
+      "Muddle"
+    ],
+    "fact": "Bruising mint gently releases aromatic oils while limiting harsh flavors from heavily crushed leaves.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "c95626bd9e7831072d4f9a8881c25715",
+    "topic": "food",
+    "subtopic": "kitchen tools and techniques",
+    "context": "A cook leaves vanilla or tea leaves in a liquid so their aromatic compounds transfer into it.",
+    "question": "What is this extraction process called?",
+    "answer": "Infusion",
+    "aliases": [
+      "Infusing",
+      "Steeping"
+    ],
+    "fact": "Temperature and time both influence which flavors are extracted.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "ed29b3c71c3643ddae4d03cb9bcd77a1",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At an Italian trattoria",
+    "question": "What small, soft Italian dumplings are commonly made from potato, flour, and egg?",
+    "answer": "Gnocchi",
+    "aliases": [
+      "Potato gnocchi"
+    ],
+    "fact": "Grooves rolled into the dumplings help catch sauce.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "9b1956e9c258fd271b684bf671252116",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In northern Italian cooking",
+    "question": "What rice dish gets its creamy texture as hot stock is gradually added to the pot?",
+    "answer": "Risotto",
+    "aliases": [],
+    "fact": "Arborio and Carnaroli are two rice varieties cooks use for the dish.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "ba09adc6cbc2017297f566edbaa9b1f5",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In an Italian pasta workshop",
+    "question": "What pasta is made by enclosing filling between sheets of dough and cutting out little parcels?",
+    "answer": "Ravioli",
+    "aliases": [],
+    "fact": "Fillings can include ricotta, squash, mushrooms, or meat.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "c845d2f3623dbad607e2c77a23f1f4fe",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "When preparing a baked Italian pasta casserole",
+    "question": "Which broad pasta sheets are layered with sauce and filling to build the dish that shares their name?",
+    "answer": "Lasagna",
+    "aliases": [
+      "Lasagne"
+    ],
+    "fact": "In Bologna, the pasta dough is sometimes colored green with spinach.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "0f5e5c7034308f6603aae7b767d62ab0",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a northern Italian table",
+    "question": "What porridge is made by cooking ground corn into a soft mound?",
+    "answer": "Polenta",
+    "aliases": [],
+    "fact": "After cooling, the porridge can be sliced and grilled.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "ead7005cfe80b7fc7d10ad18b237ed0c",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In an Italian bakery near Genoa",
+    "question": "What flat, dimpled bread is commonly topped with olive oil and coarse salt?",
+    "answer": "Focaccia",
+    "aliases": [],
+    "fact": "Bakers press dimples in the dough so little pools of oil can collect.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "6e3f6585f26aad7ecc917a658d48747b",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "With a mortar and pestle in Liguria",
+    "question": "What green pasta sauce brings together basil, pine nuts, garlic, hard cheese, and olive oil?",
+    "answer": "Pesto",
+    "aliases": [],
+    "fact": "The sauce is traditionally made without cooking the basil leaves.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "51623ce5c9147c7b32e05f372c0dca4f",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In southern Spain on a hot afternoon",
+    "question": "What Andalusian soup is traditionally served cold and often includes tomatoes, peppers, and cucumbers?",
+    "answer": "Gazpacho",
+    "aliases": [],
+    "fact": "Some traditional versions use bread to thicken the mixture.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "fae7a4674265f1ecdee2c3158667daa7",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Spanish café serving thick drinking chocolate",
+    "question": "What ridged sticks of fried dough are often dipped into the chocolate?",
+    "answer": "Churros",
+    "aliases": [
+      "Churro"
+    ],
+    "fact": "A star-shaped nozzle gives the dough its ridges before frying.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "1ccbe10818bbcd9f360a7f385a7800a8",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Madrid tapas bar, a thick round wedge arrives at room temperature.",
+    "question": "What Spanish egg dish folds sliced potatoes into a large, pan-cooked omelet?",
+    "answer": "Tortilla española",
+    "aliases": [
+      "Spanish tortilla",
+      "Spanish omelette",
+      "Tortilla de patatas"
+    ],
+    "fact": "Cooks differ sharply over whether onion belongs in the classic version.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "525506a01fc51a32fd3f3244bfbd466c",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Polish kitchen",
+    "question": "What crescent-shaped dumplings might be filled with potato and cheese, cabbage, or fruit?",
+    "answer": "Pierogi",
+    "aliases": [
+      "Pierogies",
+      "Pierogy"
+    ],
+    "fact": "The Polish word pierogi is already plural, with pieróg as its singular.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "16eca3989a8c8c5984e604c768d53df4",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Ukrainian soup pot",
+    "question": "What beet-based soup often gets a spoonful of sour cream before serving?",
+    "answer": "Borscht",
+    "aliases": [
+      "Borsch",
+      "Borshch"
+    ],
+    "fact": "Versions can be served hot or chilled and may include beans or cabbage.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "e93bfe8043bab7991b4351754197bc2e",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Viennese restaurant",
+    "question": "What breaded, thinly pounded cutlet is traditionally made from veal in its Viennese version?",
+    "answer": "Schnitzel",
+    "aliases": [
+      "Wiener schnitzel"
+    ],
+    "fact": "A loosely attached, rippled coating is a prized feature of the finished cutlet.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "f8ab92a971c450635dc7574116dbfd84",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a German-style fermentation crock",
+    "question": "What sour side dish develops when shredded cabbage ferments in its own salty brine?",
+    "answer": "Sauerkraut",
+    "aliases": [],
+    "fact": "Lactic acid bacteria supply the characteristic tang.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "e2cf5278eaa10896d21fb8bf1c33d734",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Swiss table, diners share a pot called a caquelon.",
+    "question": "What melted-cheese dish do diners eat by dipping bread on long forks?",
+    "answer": "Fondue",
+    "aliases": [
+      "Cheese fondue"
+    ],
+    "fact": "Wine is a common ingredient in Swiss versions of the cheese mixture.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "cb0d84047141d1393d4422dee1094119",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In the Swiss Alps",
+    "question": "Which cheese dish takes its name from the French verb for scraping melted cheese onto a plate?",
+    "answer": "Raclette",
+    "aliases": [],
+    "fact": "Boiled potatoes and pickles commonly accompany the hot cheese.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "f8e88cedfe5ac5db96253782ff7288dc",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In Quebec, crisp fries go into a bowl with cheese curds.",
+    "question": "What dish is finished by pouring hot brown gravy over the fries and curds?",
+    "answer": "Poutine",
+    "aliases": [],
+    "fact": "Fresh curds can squeak against the teeth when bitten.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "a7ac7c332f030d20f302234bd50b4192",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Along Peru's Pacific coast",
+    "question": "What dish features raw fish marinated in citrus juice, often with onion and chili?",
+    "answer": "Ceviche",
+    "aliases": [
+      "Cebiche",
+      "Seviche"
+    ],
+    "fact": "The flavorful liquid left from the marinade is known as leche de tigre.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "4f02deac890b08018d75335a5585275c",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In Colombian and Venezuelan kitchens",
+    "question": "What round corn cake can be split and stuffed with cheese, meat, or beans?",
+    "answer": "Arepa",
+    "aliases": [
+      "Arepas"
+    ],
+    "fact": "The dough is shaped into discs that can be griddled before serving.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "3baf58754fdd07fe75bfb996f625b8ed",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a bakery in Argentina",
+    "question": "What folded pastry encloses a savory filling and is often sealed with a crimped edge?",
+    "answer": "Empanada",
+    "aliases": [
+      "Empanadas"
+    ],
+    "fact": "Distinctive edge folds can help identify different fillings in the same batch.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "766d29a4c110a9f54789aa878fbd72f0",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Mexican steamer",
+    "question": "What bundle of masa and filling cooks inside a corn husk or banana leaf?",
+    "answer": "Tamale",
+    "aliases": [
+      "Tamal",
+      "Tamales"
+    ],
+    "fact": "The wrapper helps the dough keep its shape and is removed before eating.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "8c86b188f709e4a244254017196e3920",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a festival in Puebla",
+    "question": "What family of Mexican sauces includes a dark version made with chilies, seeds, spices, and sometimes chocolate?",
+    "answer": "Mole",
+    "aliases": [
+      "Mole sauce"
+    ],
+    "fact": "Oaxaca is associated with several distinct styles, including yellow and green varieties.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "4da5d8cb5d74f00c16afc2b26bd809cd",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Levantine mezze table",
+    "question": "What parsley-heavy salad includes bulgur, mint, lemon, and tomato?",
+    "answer": "Tabbouleh",
+    "aliases": [
+      "Tabouli",
+      "Tabouleh"
+    ],
+    "fact": "Traditional Lebanese versions can use much more parsley than grain.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "526968070ac2b15b583a1e5e714231e0",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a mezze table, a cook scoops the smoky flesh from a roasted eggplant.",
+    "question": "Which Levantine dip combines the eggplant with tahini and lemon?",
+    "answer": "Baba ghanoush",
+    "aliases": [
+      "Baba ganoush",
+      "Baba ghanouj"
+    ],
+    "fact": "Charring the skin before scooping out the flesh gives the dip a smoky aroma.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "2bcdabcc1c648c3aadb4b05078128e25",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In Moroccan cooking",
+    "question": "What name applies both to a slow-cooked dish and the pot with a conical lid used to cook it?",
+    "answer": "Tagine",
+    "aliases": [
+      "Tajine"
+    ],
+    "fact": "Steam condenses on the sloping inside of the lid and drips back into the food.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "4f1b29a6f11bd487f58a554318a1af9d",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a North African table",
+    "question": "What tiny rolled semolina granules are traditionally steamed above a simmering stew?",
+    "answer": "Couscous",
+    "aliases": [],
+    "fact": "The traditional two-part steamer is often called a couscoussier in French.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "23b7d2d60d19baceb4d4a7c1eba5c97e",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In South Asian cooking",
+    "question": "What short word can mean split pulses as well as a dish cooked from them?",
+    "answer": "Dal",
+    "aliases": [
+      "Dahl",
+      "Daal",
+      "Dhal"
+    ],
+    "fact": "A final addition of spices bloomed in hot fat is often called a tadka.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "bfa9908554835d360ab7df4115b4f915",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a South Asian tandoor",
+    "question": "What leavened flatbread can be baked against the inside wall of the clay oven?",
+    "answer": "Naan",
+    "aliases": [],
+    "fact": "Its dough can puff and blister quickly against the hot oven wall.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "d06f373f524a1082bf993aa378a1e927",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a South Indian kitchen, fermented rice-and-lentil batter is spread thin on a hot griddle.",
+    "question": "What is the name of the crisp, savory crepe?",
+    "answer": "Dosa",
+    "aliases": [
+      "Dosai"
+    ],
+    "fact": "A masala version often wraps a spiced potato filling.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "ffb4b61a1d44f50d52f5bd85075fdb5e",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a South Indian breakfast",
+    "question": "What soft, round cakes are made by steaming a fermented rice-and-lentil batter?",
+    "answer": "Idli",
+    "aliases": [
+      "Idly"
+    ],
+    "fact": "The cakes are usually cooked in shallow molds so they emerge as small domes.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "0f1c7fd30f845484169c9446c05670c2",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In the Punjab, a drink may be blended with mango or seasoned with salt.",
+    "question": "What yogurt-based drink comes in both sweet and savory versions?",
+    "answer": "Lassi",
+    "aliases": [],
+    "fact": "Roasted cumin can flavor a savory glass.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "f9ef89409d5aa3197e561ad826c1feed",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Vietnamese sandwich counter",
+    "question": "What sandwich uses a baguette and often includes pickled carrot, daikon, cilantro, and chilies?",
+    "answer": "Banh mi",
+    "aliases": [],
+    "fact": "The Vietnamese name can refer to the bread itself as well as the filled sandwich.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "3de05fa6b9b859505bfaa34a3195bd62",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Korean meal",
+    "question": "What fermented vegetable side dish is often made with napa cabbage and chili powder?",
+    "answer": "Kimchi",
+    "aliases": [
+      "Gimchi"
+    ],
+    "fact": "Radish and cucumber are also used for different varieties.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "82fc847b16eb6065900ed86c7fd40163",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Korean restaurant, rice comes topped with vegetables, sauce, and sometimes an egg.",
+    "question": "Which dish takes its name from mixing the toppings into the rice?",
+    "answer": "Bibimbap",
+    "aliases": [],
+    "fact": "A hot stone bowl can leave the bottom layer of rice crisp.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "776f5c72e03767d111e4d707bda326d5",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Japanese skillet, small dumplings are browned on one side and then steamed.",
+    "question": "What Japanese dumplings are commonly filled with pork and cabbage?",
+    "answer": "Gyoza",
+    "aliases": [],
+    "fact": "The dipping sauce often combines soy sauce with rice vinegar.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "d70e607209f85cce085a038672f035df",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a Japanese noodle counter",
+    "question": "Which thick, chewy Japanese noodles are traditionally made from wheat flour?",
+    "answer": "Udon",
+    "aliases": [],
+    "fact": "Sanuki-style noodles are closely associated with Kagawa Prefecture on Shikoku.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "f795e458b58b4b05b73a835533db14d8",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Japanese noodle shop",
+    "question": "Which noodles traditionally get their distinctive flavor and brownish color from buckwheat flour?",
+    "answer": "Soba",
+    "aliases": [],
+    "fact": "A cold serving may be arranged on a bamboo tray with a dipping sauce.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "62ece277475d86ceb6e2d79da34c3943",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Japanese lunchbox",
+    "question": "What handheld rice ball is often shaped into a triangle and wrapped with a strip of seaweed?",
+    "answer": "Onigiri",
+    "aliases": [
+      "Omusubi"
+    ],
+    "fact": "Its center can hold a salted plum called umeboshi.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "23abc854b3635adc9afdfb3d0ea0de41",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In a Japanese kitchen",
+    "question": "What fermented soybean paste gives the soup served with tofu and seaweed its name?",
+    "answer": "Miso",
+    "aliases": [],
+    "fact": "Different raw materials and fermentation times produce pale and dark varieties.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "9aff46e27f970478f74c07c6efa1c99c",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At a soymilk workshop",
+    "question": "What food forms when soy milk is coagulated and the curds are gathered?",
+    "answer": "Tofu",
+    "aliases": [
+      "Bean curd"
+    ],
+    "fact": "The amount of water left in the curd helps determine its firmness.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "a8958058e13b75be15b5fb89a40fc26e",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In Indonesian cooking",
+    "question": "What dense cake of whole soybeans is held together by a network of fungal growth?",
+    "answer": "Tempeh",
+    "aliases": [
+      "Tempe"
+    ],
+    "fact": "Its firm structure makes it easy to slice before frying.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "3be6355da8113e604e1254bc81fb76a9",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "At an Indonesian street-food stall",
+    "question": "What name is used for small skewers of seasoned meat grilled over coals?",
+    "answer": "Satay",
+    "aliases": [
+      "Sate"
+    ],
+    "fact": "Peanut sauce is a familiar accompaniment, but regional versions use other sauces too.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "9c02fa010221930fd6a14d7b28ac2c9a",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "In an East Asian breakfast bowl",
+    "question": "What soft porridge is made by cooking rice in plenty of liquid until the grains break down?",
+    "answer": "Congee",
+    "aliases": [
+      "Jook"
+    ],
+    "fact": "Savory toppings can include scallions, preserved egg, or shredded meat.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "e86594f4cfb9b0a9981b7632d1cf241f",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "Before making hummus, a cook grinds sesame seeds until smooth.",
+    "question": "What is the resulting sesame paste called?",
+    "answer": "Tahini",
+    "aliases": [
+      "Tahina"
+    ],
+    "fact": "It also forms the base of sauces that thicken briefly when lemon juice is added.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "13fb21335dc695a2d38469db1e5fbfb6",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "Beside slices of sashimi",
+    "question": "What green Japanese condiment is traditionally made by grating the stem of a mustard-family plant?",
+    "answer": "Wasabi",
+    "aliases": [],
+    "fact": "The pungent aroma fades soon after grating.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "4310a450d1e739492d9b970dbb850320",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "At a sushi counter",
+    "question": "What Japanese name is given to the dried seaweed sheets used to wrap maki rolls?",
+    "answer": "Nori",
+    "aliases": [],
+    "fact": "Sheets are made from edible red algae that darken during processing.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "d9304973c3290701dfbe5192d89663b8",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "For a Japanese dashi broth",
+    "question": "What dried kelp is steeped to lend the broth a savory taste?",
+    "answer": "Kombu",
+    "aliases": [],
+    "fact": "Its naturally occurring glutamate helped scientists identify the taste called umami.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "84ed2944032e9d24d66845c8092d26eb",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a pot of traditional Japanese dashi",
+    "question": "What Japanese ingredient consists of paper-thin shavings from cured and smoked skipjack tuna?",
+    "answer": "Katsuobushi",
+    "aliases": [
+      "Bonito flakes"
+    ],
+    "fact": "On a hot pancake, rising air can make the delicate shavings appear to dance.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "a631fd7b9ecb0e182a4747a36f1c6170",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In Thai and Vietnamese kitchens",
+    "question": "What salty amber seasoning is traditionally made by fermenting small fish with salt?",
+    "answer": "Fish sauce",
+    "aliases": [
+      "Nam pla",
+      "Nuoc mam"
+    ],
+    "fact": "Anchovies are a common base, and the finished liquid is usually strained clear.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "58d1b22588b8978fdd495acb487650f7",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a North Indian spice box",
+    "question": "What aromatic blend has a Hindi name often translated as warming spices?",
+    "answer": "Garam masala",
+    "aliases": [],
+    "fact": "Different households may include cardamom, cloves, cinnamon, or black pepper in their blends.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "f797e32d9096f082cdd1f3e918c715db",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a saucepan of pad thai sauce",
+    "question": "What tart brown pulp comes from pods of a tropical tree?",
+    "answer": "Tamarind",
+    "aliases": [],
+    "fact": "The sticky pulp surrounds hard, shiny seeds.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "26305295563b9f27bec0e63385aec9f5",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "On a Middle Eastern platter, a cook sprinkles a deep red spice over onions.",
+    "question": "What ground berry spice provides a lemony tartness?",
+    "answer": "Sumac",
+    "aliases": [],
+    "fact": "It is one common ingredient in the spice blend za'atar.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "d08f9beb2d23cbea3338ca8fb654ea64",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a Tunisian kitchen",
+    "question": "What North African chili paste often combines peppers with garlic, oil, and spices?",
+    "answer": "Harissa",
+    "aliases": [],
+    "fact": "A spoonful can be stirred into couscous broth or served as a condiment.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "bb8f7b7469763f679ea70e21651a9462",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "When coating a Japanese tonkatsu cutlet",
+    "question": "What light, flaky Japanese breadcrumbs give the fried coating its texture?",
+    "answer": "Panko",
+    "aliases": [],
+    "fact": "The flakes are usually larger and airier than finely ground dry crumbs.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "f75087d6cdb707a7a122268d5c94112c",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a lemon sauce for piccata",
+    "question": "What small green flower buds are preserved in brine or salt?",
+    "answer": "Capers",
+    "aliases": [
+      "Caper buds"
+    ],
+    "fact": "If the plant flowers and sets fruit, the larger fruits are sold as caper berries.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "9982efaa4cdde68cf3b015fbf9f56db7",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a classic bagna càuda, garlic and olive oil are warmed with salty little fish.",
+    "question": "What fish gives the Piedmontese dipping sauce its savory base?",
+    "answer": "Anchovy",
+    "aliases": [
+      "Anchovies"
+    ],
+    "fact": "Salt curing softens the flesh so the fillets can dissolve into a warm sauce.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "82315e3a3a3ee5d44a69d00a24c2949c",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In traditional pesto alla Genovese",
+    "question": "What small pale seeds from cones are ground along with basil and cheese?",
+    "answer": "Pine nuts",
+    "aliases": [
+      "Pignoli"
+    ],
+    "fact": "Harvesters remove the edible kernels from inside hard seed coats.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "476ebdcb1eea217acaf6544194e6e96b",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "Inside the fruit of a nutmeg tree",
+    "question": "Which spice comes from the lacy red covering around the seed?",
+    "answer": "Mace",
+    "aliases": [],
+    "fact": "Drying usually changes the covering's color from red toward orange or yellow.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "064c2f0d26838f360679a478295a41b9",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "Inside a spice jar, tiny brown stems end in rounded heads.",
+    "question": "Which spice consists of dried unopened flower buds?",
+    "answer": "Cloves",
+    "aliases": [
+      "Clove"
+    ],
+    "fact": "Their nail-like shape is reflected in the French name clou de girofle.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "45acec960e13c32dff44d5b5838eb78b",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In Mexican and South Asian spice blends",
+    "question": "Which earthy spice comes from slender ridged seeds and is distinct from caraway?",
+    "answer": "Cumin",
+    "aliases": [],
+    "fact": "Cumin belongs to the same broad plant family as carrots and parsley.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "0c5410bcf467977d4962c05da073cb9c",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "While simmering a stew",
+    "question": "Which aromatic leaf from the culinary laurel is usually removed whole before serving?",
+    "answer": "Bay leaf",
+    "aliases": [
+      "Laurel leaf"
+    ],
+    "fact": "Bay leaves remain stiff after cooking, even when they have given up much of their aroma.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "c4a60736aefec10d0b96459ab5e4016f",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a Thai soup pot",
+    "question": "What fibrous stalk gives a citrus aroma without adding citrus juice?",
+    "answer": "Lemongrass",
+    "aliases": [
+      "Lemon grass"
+    ],
+    "fact": "Cooks often bruise the stalk to help release its fragrant oils.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "4404ace405833e7ee1bea6278128e153",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "In a bowl of Sichuan hot pot",
+    "question": "What spice from prickly ash gives the lips a characteristic tingling numbness?",
+    "answer": "Sichuan pepper",
+    "aliases": [
+      "Szechuan pepper",
+      "Sichuan peppercorn"
+    ],
+    "fact": "The fragrant part used as a spice is the dried outer husk of the fruit.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "df4e7f14d13a371d67e46d8e52737871",
+    "topic": "food",
+    "subtopic": "spices and ingredients",
+    "context": "On a French mustard label",
+    "question": "Which city in Burgundy gave its name to a smooth, sharp style of mustard?",
+    "answer": "Dijon",
+    "aliases": [],
+    "fact": "The traditional recipe can use verjuice, the acidic juice of unripe grapes.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "8c75518e18875da316c75bdb259dd3dd",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "When a chef lowers an egg into hot water",
+    "question": "What gentle cooking method uses liquid kept below a rolling boil?",
+    "answer": "Poaching",
+    "aliases": [
+      "Poach"
+    ],
+    "fact": "The same technique is used for delicate fish and fruit such as pears.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "a575e31d7de426cf6a2686279568c305",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "In a heavy covered pot, browned short ribs sit partly submerged in stock.",
+    "question": "What slow cooking method combines searing with a long finish in a little liquid?",
+    "answer": "Braising",
+    "aliases": [
+      "Braise"
+    ],
+    "fact": "Connective tissue softens during the long cook and enriches the surrounding liquid.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "3b373e0ad20bd937ce3207d750532d5e",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "At a roasting pan, a cook repeatedly spoons juices over the surface of the food.",
+    "question": "What is the term for that repeated coating during cooking?",
+    "answer": "Basting",
+    "aliases": [
+      "Baste"
+    ],
+    "fact": "Some cooks use a bulb-ended tube to draw liquid up from the bottom of the pan.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "9e47d9be0b3048da091b77f616256e0b",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "Before mixing cake batter, a baker shakes flour through a fine screen.",
+    "question": "What is the term for passing a dry ingredient through the screen?",
+    "answer": "Sifting",
+    "aliases": [
+      "Sift"
+    ],
+    "fact": "A sieve also catches larger lumps that would be harder to break up in batter.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "1c329f871399a9a2018172d626186c6a",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "On a floured work surface, a baker stretches and folds dough with the heels of the hands.",
+    "question": "What is the name of this dough-working action?",
+    "answer": "Kneading",
+    "aliases": [
+      "Knead"
+    ],
+    "fact": "A well-developed wheat dough can stretch into a thin film in a windowpane test.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "6798d67e0e1ede586b14d6016728e898",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "After shaping yeast rolls, a baker waits for the dough to expand before putting it in the oven.",
+    "question": "What is this final rise called?",
+    "answer": "Proofing",
+    "aliases": [
+      "Proving",
+      "Final proof"
+    ],
+    "fact": "A warm kitchen usually speeds the rise because yeast is more active there.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "ef1feb87861f744489293060cfaf1bfe",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "When making a tart with a cold filling",
+    "question": "What is the term for baking the pastry shell before adding its filling?",
+    "answer": "Blind baking",
+    "aliases": [
+      "Baking blind"
+    ],
+    "fact": "Pie weights or dried beans can keep the shell from puffing while it bakes.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "79d92b7063e5395e72ba557b78831a57",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "At a croissant bakery",
+    "question": "What process creates repeated alternating layers of dough and butter by rolling and folding?",
+    "answer": "Lamination",
+    "aliases": [
+      "Laminating"
+    ],
+    "fact": "If the butter melts into the dough too early, the separate flaky layers are harder to achieve.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "391fa23bfee89e42d45523885bcb4667",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "In a chocolatier's workshop",
+    "question": "What controlled heating and cooling process gives chocolate a glossy finish and a clean snap?",
+    "answer": "Tempering",
+    "aliases": [
+      "Chocolate tempering"
+    ],
+    "fact": "The process favors a stable crystal structure in the cocoa butter.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "3064c8dcd567c0d9a37599d0fe3bd7b5",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "A cook slices a thick chicken breast almost in half, then opens it flat like a book.",
+    "question": "What wing-inspired verb describes this cut?",
+    "answer": "Butterfly",
+    "aliases": [
+      "Butterflying"
+    ],
+    "fact": "The thinner, more even piece cooks more uniformly than the original thick cut.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "0cef4ce09c56fcda30bcd82b8bd0d42d",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "A baker grates only the colored outer surface of a lemon.",
+    "question": "What is that fragrant outer peel called?",
+    "answer": "Zest",
+    "aliases": [
+      "Zesting"
+    ],
+    "fact": "The white layer beneath it is the pith and can taste bitter.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "bd5949719c91f4fc886b2aee756c4f02",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "A chef stacks basil leaves, rolls them into a cylinder, and slices across the roll.",
+    "question": "What French term is used for the resulting thin ribbons of leafy herbs?",
+    "answer": "Chiffonade",
+    "aliases": [],
+    "fact": "The same cut can be used on larger leaves such as spinach.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "5f769ed03831c084796caed5c456def2",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "After cutting vegetables into thin matchsticks, a cook turns the pile and dices across it.",
+    "question": "What French term describes the tiny, regular cubes created by this cut?",
+    "answer": "Brunoise",
+    "aliases": [],
+    "fact": "The uniform pieces cook evenly and can be used as a fine garnish.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "5fc70de64b45aafdef162899996e0d6f",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "At the start of a French stock, diced onion, carrot, and celery go into the pot.",
+    "question": "What French name describes this aromatic vegetable mixture?",
+    "answer": "Mirepoix",
+    "aliases": [],
+    "fact": "A traditional proportion uses about twice as much onion as either carrot or celery by weight.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "540af5ed9eba693cb31e9bd2544467ae",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "A bundle of parsley stems, thyme, and bay leaf simmers in a French soup.",
+    "question": "What is the French name for a removable bundle of herbs?",
+    "answer": "Bouquet garni",
+    "aliases": [],
+    "fact": "The herbs can be tied with string or enclosed in cheesecloth.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "2ba7f3268dd41da32a51f42758de8323",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "In a kitchen preparing individual soufflés",
+    "question": "What small ovenproof dish with straight sides holds a single serving?",
+    "answer": "Ramekin",
+    "aliases": [],
+    "fact": "Ramekins are also used to serve chilled desserts and small portions of sauces.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "4a99cd796eae5f5af19198ed7193cd1b",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "A cook slides a potato across a flat board fitted with a blade.",
+    "question": "What adjustable kitchen slicer produces very thin, uniform slices?",
+    "answer": "Mandoline",
+    "aliases": [
+      "Mandolin slicer"
+    ],
+    "fact": "A hand guard can hold the vegetable while keeping fingertips away from the cutting edge.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "26e32a4f33e3ea9dd2cd92a840ce8530",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "Over the sink after a pot of pasta is cooked",
+    "question": "What bowl with many drainage holes lets the cooking water run out?",
+    "answer": "Colander",
+    "aliases": [],
+    "fact": "A colander can also rinse vegetables while letting excess water drain away.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "a40e12cbbdf3b83b0a1c671d0ecfbae4",
+    "topic": "food",
+    "subtopic": "cooking techniques",
+    "context": "A pesto maker crushes basil with a pestle.",
+    "question": "What is the name of the heavy bowl that holds the leaves?",
+    "answer": "Mortar",
+    "aliases": [
+      "Mortar bowl"
+    ],
+    "fact": "A rough interior helps grind ingredients instead of letting them slide around.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "5f185e1e3f13da47ab2bf2ebca3da1d8",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At a chocolate shop, warm cream is poured over chopped chocolate.",
+    "question": "What smooth mixture can become a glaze or be rolled into truffle centers?",
+    "answer": "Ganache",
+    "aliases": [],
+    "fact": "The proportion of cream to chocolate helps determine whether the mixture pours or holds its shape.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "5079f5b112b5b772a9156121bcde57dc",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "In a mixing bowl, a cook beats egg whites with sugar into a glossy foam.",
+    "question": "What sweet foam can be piped and baked into crisp shells?",
+    "answer": "Meringue",
+    "aliases": [],
+    "fact": "Even a little egg yolk can make it harder for the whites to hold their volume.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "806d3933f4ac32aa8d1ab0a5b22158c3",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At a Paris pâtisserie",
+    "question": "Which sandwich cookie pairs two smooth almond-meringue shells around a filling?",
+    "answer": "Macaron",
+    "aliases": [
+      "French macaron"
+    ],
+    "fact": "The ruffled rim at the base of a well-made shell is called its foot.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "3f7c3c85c3ca3d0d31e98dcc9713904b",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "In a French bakery display",
+    "question": "Which oblong choux pastry is filled with cream and usually finished with a glossy topping?",
+    "answer": "Éclair",
+    "aliases": [],
+    "fact": "Steam puffs the dough during baking, leaving a hollow interior for the filling.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "dbb85321bc59932876810201936151a3",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At a dessert buffet",
+    "question": "What small round choux pastry is split or piped with cream and may be served with chocolate sauce?",
+    "answer": "Profiterole",
+    "aliases": [
+      "Cream puff",
+      "Choux à la crème"
+    ],
+    "fact": "The pastry dough is cooked on the stove before eggs are beaten into it.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "9727af2ebe5b8883e6e3d7b157402a90",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "In an Italian café",
+    "question": "Which crunchy, twice-baked cookies are often dipped into coffee or sweet wine?",
+    "answer": "Biscotti",
+    "aliases": [
+      "Cantucci"
+    ],
+    "fact": "The dough is baked as a log, sliced, then baked again to dry the slices.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "844a39340a5e42251c1f3a2cb9ba4603",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At an Italian frozen-dessert counter",
+    "question": "What Italian word names the dense frozen dessert often served slightly warmer than American-style ice cream?",
+    "answer": "Gelato",
+    "aliases": [],
+    "fact": "Traditional gelato is usually churned with less air than many commercial ice creams.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "2b5b3e5d9296d7b578bf54c7ce8c0808",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "In a frozen-dessert case",
+    "question": "What fruit-based frozen dessert is traditionally made from purée or juice and sugar without dairy?",
+    "answer": "Sorbet",
+    "aliases": [],
+    "fact": "Sugar helps limit the formation of large ice crystals as the mixture freezes.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "3b09848d88c33580dae4e077bc9c4202",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At a Latin American dessert table",
+    "question": "What caramel-topped custard is often inverted so the sauce flows over the top?",
+    "answer": "Flan",
+    "aliases": [
+      "Crème caramel",
+      "Creme caramel"
+    ],
+    "fact": "The brown sauce begins as caramelized sugar in the bottom of the mold.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "1ea6f184cfdb41dc569dd6eb5694183e",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At a Sicilian bakery",
+    "question": "Which crisp pastry tubes are traditionally filled with sweetened ricotta?",
+    "answer": "Cannoli",
+    "aliases": [
+      "Cannolo"
+    ],
+    "fact": "The shells are often filled shortly before serving to keep them crisp.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "de715d2a5bc5a65645100e7fa13a58a2",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At an Italian Christmas table",
+    "question": "Which tall, domed sweet bread from Milan is traditionally studded with raisins and candied peel?",
+    "answer": "Panettone",
+    "aliases": [],
+    "fact": "Some bakers cool the loaves upside down to protect their soft, airy structure.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "4166fb03aa47a55e87a6b85ebf9056a3",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "In an Italian dessert kitchen",
+    "question": "Which set cream dessert has an Italian name meaning cooked cream?",
+    "answer": "Panna cotta",
+    "aliases": [],
+    "fact": "Gelatin lets the cream hold a delicate molded shape when chilled.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "39190cd0f9be597d06d140684b893f77",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "At a South American bakery",
+    "question": "What caramel-like milk spread is made by slowly heating sweetened milk?",
+    "answer": "Dulce de leche",
+    "aliases": [
+      "Manjar"
+    ],
+    "fact": "It can sandwich two alfajor cookies or fill a pastry.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "be897321773866b8425ea20577c12cf1",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "In a traditional tiramisu",
+    "question": "What long, light sponge biscuits absorb the coffee between layers of mascarpone?",
+    "answer": "Ladyfingers",
+    "aliases": [
+      "Savoiardi"
+    ],
+    "fact": "Their Italian name savoiardi connects them to the historical region of Savoy.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "e777b1e935faec387d2bf59e5685d87d",
+    "topic": "food",
+    "subtopic": "baking and desserts",
+    "context": "A jam maker wants fruit juice to form a gel as it cools.",
+    "question": "What plant substance, abundant in some fruit peels, helps jams and jellies set?",
+    "answer": "Pectin",
+    "aliases": [],
+    "fact": "Apples and citrus peels are common sources for commercially extracted pectin.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "180b39b8e3d9ad98450b7a1d602702f2",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At an espresso bar, hot water is added to a shot.",
+    "question": "What is the resulting diluted espresso drink called?",
+    "answer": "Americano",
+    "aliases": [
+      "Caffè Americano"
+    ],
+    "fact": "The water changes the drink's concentration without adding milk.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "ce3acddd68c23cbb6d3de32bec12da9d",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At an Italian coffee bar",
+    "question": "Which espresso drink takes its name from the brown robes associated with Capuchin friars?",
+    "answer": "Cappuccino",
+    "aliases": [],
+    "fact": "Its foam layer traditionally distinguishes it from a less foamy caffè latte.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "f98239eed29b2feb16d7ef2a8492c0b5",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In an Italian coffee order, a shot of espresso is marked with a little milk.",
+    "question": "What is the Italian name for the marked espresso?",
+    "answer": "Macchiato",
+    "aliases": [
+      "Espresso macchiato"
+    ],
+    "fact": "A latte version reverses the emphasis by marking milk with espresso.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "1c216b3b0c294edd93e50b35c1ca8c6f",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At the boundary between coffee and dessert",
+    "question": "What Italian preparation pours hot espresso over a scoop of gelato?",
+    "answer": "Affogato",
+    "aliases": [],
+    "fact": "Its Italian name means drowned, referring to the melting scoop.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "2374efb0f28d61cce9de503e07d8b2c6",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At an orchard pressing apples for fermentation",
+    "question": "What alcoholic drink is made by fermenting apple juice?",
+    "answer": "Cider",
+    "aliases": [
+      "Apple cider",
+      "Hard cider"
+    ],
+    "fact": "The equivalent fermented drink made from pear juice is traditionally called perry.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "11aad85807087c3498ac2fd509156052",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At a traditional English orchard",
+    "question": "What is the traditional name for the fermented drink made from pear juice?",
+    "answer": "Perry",
+    "aliases": [
+      "Pear cider"
+    ],
+    "fact": "Some heritage pear varieties are grown specifically for making this drink.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "eb40d46be3db3f4688491abf2323773b",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At a Mexican taquería, a chilled rice drink is commonly flavored with cinnamon.",
+    "question": "What is this pale, sweet drink called?",
+    "answer": "Horchata",
+    "aliases": [],
+    "fact": "In Valencia, a related drink with the same name is made from tiger nuts.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "72685d23edcfe0299e9cae4262cfbad4",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In a jar of sweetened tea, a culture of bacteria and yeast ferments the liquid.",
+    "question": "What tart, often fizzy drink does this produce?",
+    "answer": "Kombucha",
+    "aliases": [],
+    "fact": "The floating cellulose layer is made by bacteria during fermentation.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "68ef023625711fd692ddb62a6e227a5c",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At an Indian tea stall",
+    "question": "What spiced tea, often simmered with milk, has a Hindi name that simply means tea?",
+    "answer": "Chai",
+    "aliases": [
+      "Masala chai"
+    ],
+    "fact": "Masala versions may include ginger, cardamom, cloves, or black pepper.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "907a5156e104ad4ee09e37ef777f8b79",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At a distillery in Jalisco, sugars from blue agave are fermented and distilled.",
+    "question": "What spirit is made from that plant under a Mexican designation of origin?",
+    "answer": "Tequila",
+    "aliases": [],
+    "fact": "A blanco version can be bottled without prolonged aging in oak.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "d60baa5e7a2b12ac74d7cebf7531b5f5",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "In an Italian dairy, a cheesemaker heats the whey left from another cheese.",
+    "question": "Which fresh cheese has a name meaning recooked?",
+    "answer": "Ricotta",
+    "aliases": [],
+    "fact": "Its mild flavor works in both savory pasta fillings and sweet pastries.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "d8a8654af931a88608db7a3e51e79fc8",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "An Italian fresh cheese looks like a ball of mozzarella until it is cut open.",
+    "question": "What cheese encloses cream and soft curd strands inside a mozzarella shell?",
+    "answer": "Burrata",
+    "aliases": [],
+    "fact": "The creamy filling of loose strands is called stracciatella.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "b648c237becbf6f1e329dc9c2596986c",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "On a grill in Cyprus",
+    "question": "What brined cheese can be browned in slices while largely holding its shape?",
+    "answer": "Halloumi",
+    "aliases": [
+      "Hallumi"
+    ],
+    "fact": "Traditional production heats the curds in whey before the cheese is salted.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "897123e6caf7e15e0cc1bb160fec3c11",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "A cook is assembling tiramisu.",
+    "question": "What rich Italian fresh cheese makes the dessert's creamy layers?",
+    "answer": "Mascarpone",
+    "aliases": [],
+    "fact": "Mascarpone is made from cream and has a higher fat content than many fresh cheeses.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "424e7199302b6555cc6a01054262048b",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "On a Normandy cheeseboard",
+    "question": "Which soft French cow's-milk cheese shares its name with a village in the Orne department?",
+    "answer": "Camembert",
+    "aliases": [],
+    "fact": "The white bloomy rind helps the paste ripen from the outside inward.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "1cb611b8eaba0759ea135620b33cb2fc",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "At a French cheeseboard, a wedge comes from a large flat wheel with a soft white rind.",
+    "question": "What cheese takes its name from a region east of Paris?",
+    "answer": "Brie",
+    "aliases": [],
+    "fact": "Traditional varieties include Brie de Meaux and Brie de Melun.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "ac6f23c0dcd12066f5d24fd5e643f75b",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "In Spain's La Mancha region",
+    "question": "Which firm cheese is traditionally made from the milk of Manchega sheep?",
+    "answer": "Manchego",
+    "aliases": [],
+    "fact": "The patterned rind recalls the woven molds once used to shape the wheels.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "ceb7b374cb0f09c7fc310b15fd2493e7",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "At a Swiss cheesemaker's cellar",
+    "question": "Which Swiss cheese named for the Emme valley is famous for large round holes?",
+    "answer": "Emmental",
+    "aliases": [
+      "Emmentaler",
+      "Emmenthal"
+    ],
+    "fact": "Gas released by bacteria during ripening helps form the holes, which cheesemakers call eyes.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "e2b909d4a1cdc9063819e286f3accb8e",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "After milk curdles in a cheesemaking vat",
+    "question": "What liquid drains away from the curds?",
+    "answer": "Whey",
+    "aliases": [],
+    "fact": "It retains dissolved lactose and proteins that can be recovered for other foods.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "55735dbd9620c7d65680b8ca614b0eb2",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "In cheesemaking, an enzyme causes milk proteins to clump.",
+    "question": "What name is given to the soft solids separated from the whey?",
+    "answer": "Curds",
+    "aliases": [
+      "Curd"
+    ],
+    "fact": "Cutting the solids into smaller pieces helps more liquid escape from them.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "60411eb8d65b36b2d3fce91fc5dc3cd0",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "In a jar of fermenting milk",
+    "question": "What reusable bead-like clusters of microbes are traditionally used to make kefir?",
+    "answer": "Kefir grains",
+    "aliases": [],
+    "fact": "The clusters can grow and be divided to start a fresh batch.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "303b32b6c1bc854a5920b7a1fea5c959",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A bread baker mixes just flour and water, then lets them rest before adding salt and yeast.",
+    "question": "What French-named rest is this?",
+    "answer": "Autolyse",
+    "aliases": [
+      "Autolysis"
+    ],
+    "fact": "During the rest, the flour hydrates and the dough begins building structure with little mixing.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "57644c4da236d26a809ac432e73fda80",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker lists the flour at 100%, the water at 68%, and the salt at 2%, even though the numbers do not add to 100.",
+    "question": "What system expresses each ingredient relative to the flour's weight?",
+    "answer": "Baker's percentage",
+    "aliases": [
+      "Bakers math"
+    ],
+    "fact": "It lets a baker scale a dough up without changing the proportions.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "3108326e07f612fd9a9ef2373fd10352",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A dough formula calls for 700 grams of water for every kilogram of flour.",
+    "question": "What term describes this 70% proportion?",
+    "answer": "Hydration",
+    "aliases": [],
+    "fact": "Whole-grain flour can take up more water than white flour because the bran and germ also absorb it.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "9ce9738bcc093931f2f3f3db8504599f",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker ferments equal weights of flour and water with a little commercial yeast before mixing the final dough.",
+    "question": "What is the French baking term for this liquid preferment?",
+    "answer": "Poolish",
+    "aliases": [],
+    "fact": "Its wet consistency makes it easier to stir into the remaining dough than a stiff preferment.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "d82d7e256dd92c0d6eb1b345a02b865a",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "An Italian baker mixes a relatively stiff preferment with flour, water, and a little yeast before making a ciabatta dough.",
+    "question": "What is this traditional Italian preferment called?",
+    "answer": "Biga",
+    "aliases": [],
+    "fact": "It can contribute both structure and fermentation flavor to the final loaf.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "3f94944b2656a517d34e27df382f0d07",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A shaped loaf rises in a floured, coiled basket that leaves rings on the crust.",
+    "question": "What is the basket called?",
+    "answer": "Banneton",
+    "aliases": [
+      "Brotform",
+      "Proofing basket"
+    ],
+    "fact": "The loaf is tipped out before baking, so the basket itself never enters the oven.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "f3aa4cff05d14eb32bf235bf4e5722f9",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker holds a razor blade mounted on a short handle to slash the top of a baguette.",
+    "question": "What is the baker's tool called?",
+    "answer": "Lame",
+    "aliases": [
+      "Bread lame"
+    ],
+    "fact": "A shallow cut at an angle can produce the raised edge bakers call an ear.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "3508cd50d6f91295c612d78191435bed",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A loaf's volume jumps during the first minutes after it enters a hot oven.",
+    "question": "What do bakers call this sudden expansion?",
+    "answer": "Oven spring",
+    "aliases": [],
+    "fact": "The expansion tapers off as the crust sets and the dough loses flexibility.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "daed6b8179e95c52568fc5b1bc166d17",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker stretches a small piece of dough into a membrane thin enough for light to pass through.",
+    "question": "Which test checks gluten development this way?",
+    "answer": "Windowpane test",
+    "aliases": [
+      "Windowpane"
+    ],
+    "fact": "A piece that tears immediately may need more mixing or resting before it can stretch far enough.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "18c759c22ce2ef60513f1a467c613fb2",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "An artisan bakery labels a round, ball-shaped loaf using a French word for its shape.",
+    "question": "What is this loaf shape called?",
+    "answer": "Boule",
+    "aliases": [],
+    "fact": "A round proofing basket supports this shape as the loaf rises.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "7567ea542b303d67566fcf4e6efa2424",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "An artisan baker shapes a French loaf that is oval, shorter, and generally wider than a baguette.",
+    "question": "What is this loaf shape called?",
+    "answer": "Bâtard",
+    "aliases": [],
+    "fact": "It can fit into an oblong proofing basket and often receives one long score.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "af31dad09952f4a5ddb5e7c6d23bc9ae",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A bakery scores a long, narrow French loaf with a row of overlapping slashes.",
+    "question": "What is this loaf called?",
+    "answer": "Baguette",
+    "aliases": [],
+    "fact": "Its large crust-to-crumb ratio helps explain why a fresh one goes stale relatively quickly.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "edb9721c29fe1968ef9980e5723f7d6d",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A ring of yeasted dough is briefly boiled or poached before it goes into the oven.",
+    "question": "What familiar breakfast bread is made this way?",
+    "answer": "Bagel",
+    "aliases": [],
+    "fact": "The water bath gelatinizes starch on the surface and helps produce a chewy crust.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "8f3da0fc4667462a26710bec46da40ab",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A twisted loop of dough is dipped in an alkaline bath before it is baked and sprinkled with coarse salt.",
+    "question": "What bread is being made?",
+    "answer": "Pretzel",
+    "aliases": [],
+    "fact": "The alkaline surface encourages browning and contributes to the distinctive flavor of its crust.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "5753c5c2437050d217325c9ce3b5bda3",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker enriches a French yeast dough with enough butter and egg to produce a tender yellow crumb.",
+    "question": "What bread is this?",
+    "answer": "Brioche",
+    "aliases": [],
+    "fact": "A traditional small version has a rounded knob of dough on top.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "8509c4d1d57cdaef7091b392af48cd79",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A braided egg bread often accompanies the Jewish Sabbath meal.",
+    "question": "What is this bread called?",
+    "answer": "Challah",
+    "aliases": [],
+    "fact": "For Rosh Hashanah, it is often shaped into a round loaf instead of a long braid.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "f2a5351bbd7f0073d12484ce2246fe75",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A flat round of wheat dough goes into a very hot oven and inflates into a pocket.",
+    "question": "What bread is being baked?",
+    "answer": "Pita",
+    "aliases": [],
+    "fact": "Steam separates the layers while the outside cooks quickly enough to trap it.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "2f23a5747c2229d7033a03f89e8e101b",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "An Armenian baker stretches a thin sheet of dough and slaps it against the wall of a traditional tonir oven.",
+    "question": "What flatbread is this?",
+    "answer": "Lavash",
+    "aliases": [],
+    "fact": "It can be eaten soft when fresh or dried for storage and later moistened.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "1eda237f13f7d958ea5ca926bc581764",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A large, sour Ethiopian flatbread has a spongy surface that soaks up stews served over it.",
+    "question": "What is the flatbread called?",
+    "answer": "Injera",
+    "aliases": [],
+    "fact": "Teff is the traditional grain, and the batter ferments before it is cooked on a griddle.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "2f690c0f800c4a548f2094a2e54f88d2",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "Ethiopian injera is traditionally made from a grain so small that thousands of seeds fit in a handful.",
+    "question": "What is the grain called?",
+    "answer": "Teff",
+    "aliases": [],
+    "fact": "Whole seeds can be milled into flour without separating off the bran.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "6a961909cadf3d60e2203874745df151",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A dark Westphalian loaf uses coarse rye and traditionally spends many hours in a low oven.",
+    "question": "What is this German bread called?",
+    "answer": "Pumpernickel",
+    "aliases": [],
+    "fact": "Long, slow baking gives the traditional style a dark color without relying on added coloring.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "0bd7a4890244cbb390134abf7dae6a0c",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "At a British cream tea, a small baked round is split and served with jam and clotted cream.",
+    "question": "What is the baked item called?",
+    "answer": "Scone",
+    "aliases": [],
+    "fact": "Mixing the dough lightly helps avoid developing too much gluten.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "3de3244591bc3d93ac4b8e52dc727a49",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A thin American egg batter rises dramatically in deep cups and leaves a hollow center.",
+    "question": "What is this airy roll called?",
+    "answer": "Popover",
+    "aliases": [],
+    "fact": "Steam provides most of its lift, much as it does in Yorkshire pudding.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "b8aa65ade308f1cf85a78176d43c4aba",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "In a traditional British roast dinner, a batter of eggs, milk, and flour puffs up in hot drippings.",
+    "question": "What savory accompaniment is this?",
+    "answer": "Yorkshire pudding",
+    "aliases": [],
+    "fact": "Small individual versions and a single large baked version use essentially the same batter.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "1848c9ce18738a6d213f1d42e7fe3d80",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "An American breakfast pancake is baked in a hot skillet so the sides puff up well above the center.",
+    "question": "What “baby” name is commonly used for it?",
+    "answer": "Dutch baby",
+    "aliases": [
+      "German pancake"
+    ],
+    "fact": "It usually collapses a little as the steam escapes after baking.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "4979d5572b54055a6a24bd63ec48a303",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A cook swirls a very thin batter across a flat pan and folds the result around fruit or cheese.",
+    "question": "What French pancake is this?",
+    "answer": "Crepe",
+    "aliases": [],
+    "fact": "In Brittany, savory versions are often made with buckwheat flour.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "cd08edcf5797465eaed6643d718ba5c3",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A British griddle bread has an open, hole-filled top that readily absorbs melted butter.",
+    "question": "What is this teatime bread called?",
+    "answer": "Crumpet",
+    "aliases": [],
+    "fact": "Metal rings help the loose batter hold its circular shape while the first side cooks.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "cf2ece8c3a0b58753ce8a19eeda31daa",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A Central European layer cake pairs nut meringue layers with buttercream and a characteristic feathered pattern on top.",
+    "question": "What aristocratic family name does this torte carry?",
+    "answer": "Esterházy torte",
+    "aliases": [
+      "Esterhazy cake"
+    ],
+    "fact": "Fine lines of chocolate are dragged through pale icing to make its web-like design.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "cb4e0a2e453ebc224bc2ebc0ece5a66c",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A Hungarian cake stacks sponge and chocolate buttercream beneath a hard, glossy caramel lid.",
+    "question": "What is this torte called?",
+    "answer": "Dobos torte",
+    "aliases": [
+      "Dobostorta",
+      "Dobos cake"
+    ],
+    "fact": "The caramel top is often cut into wedges before it hardens completely.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "6469576ff2881765d9cba7a295a599bb",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A Viennese chocolate cake is paired with apricot jam and covered in a smooth dark glaze.",
+    "question": "What cake developed for Prince Metternich's household is this?",
+    "answer": "Sachertorte",
+    "aliases": [
+      "Sacher torte"
+    ],
+    "fact": "In Vienna it is traditionally served with unsweetened whipped cream.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "3240337111a9182ca9cc08cc6c1109c0",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A French baker cooks apples in caramel underneath pastry, then inverts the finished tart.",
+    "question": "What is the tart called?",
+    "answer": "Tarte Tatin",
+    "aliases": [],
+    "fact": "Traditional accounts tie its name to two sisters who ran a hotel in Lamotte-Beuvron.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "bbcaf942bc2f8f72f8382b652807dc76",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A pastry chef fills a tart with an almond-rich cream before baking it beneath sliced pears.",
+    "question": "What is this classic filling called?",
+    "answer": "Frangipane",
+    "aliases": [],
+    "fact": "In classical French pastry it can be made by combining almond cream with pastry cream.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "fc68bed0a874d40abf667b82f5892e24",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A pastry chef cooks milk, sugar, egg yolks, and starch into a thick custard for fruit tarts.",
+    "question": "What is this filling called?",
+    "answer": "Pastry cream",
+    "aliases": [
+      "Crème pâtissière",
+      "Creme patissiere"
+    ],
+    "fact": "Unlike a pouring custard, its added starch lets it hold its shape when piped.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "60facc57479b0f952783d9dcab846e95",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A chef gently stirs milk, yolks, and sugar into a pourable custard sauce without added starch.",
+    "question": "What French name is given to the sauce?",
+    "answer": "Crème anglaise",
+    "aliases": [
+      "English custard"
+    ],
+    "fact": "The test called nappe checks whether it coats the back of a spoon.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "14c677077ca55275f9d83032cb92845f",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A chef chills a baked custard, covers it with a thin layer of sugar, and torches the top.",
+    "question": "What dessert has the shattering caramel lid?",
+    "answer": "Crème brûlée",
+    "aliases": [
+      "Burnt cream"
+    ],
+    "fact": "The custard can stay cool beneath the hot crust because the sugar layer heats so quickly.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "c90ffe2430e5276399463a1b5081778e",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker cooks flour in hot butter and water before beating in eggs to make dough for cream puffs.",
+    "question": "What is this dough called?",
+    "answer": "Pâte à choux",
+    "aliases": [
+      "Choux",
+      "Choux pastry"
+    ],
+    "fact": "Much of its rise comes from steam expanding inside the wet dough.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "0a28471c4deb683265bc5a547a211f14",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A confectioner cooks nuts with sugar until caramelized, cools the mixture, then grinds it for a French pastry filling.",
+    "question": "What is the resulting nut-and-caramel paste called?",
+    "answer": "Praline",
+    "aliases": [],
+    "fact": "Hazelnuts or almonds are common, and grinding releases their oils into the paste.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "13f4c32a821018c74973d4d9b8576f1f",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A candy maker pours a hard caramel mixed with nuts onto a sheet and breaks it into irregular shards when cool.",
+    "question": "What type of candy is this?",
+    "answer": "Brittle",
+    "aliases": [
+      "Peanut brittle"
+    ],
+    "fact": "Some recipes add baking soda, which creates small bubbles and a lighter bite.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "f53a2dfcfdd179e9fdad839bb2a082f9",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A confectioner whips a sweet syrup with gelatin into a soft foam, then dusts and cuts it into cubes.",
+    "question": "What candy is this?",
+    "answer": "Marshmallow",
+    "aliases": [],
+    "fact": "Its name comes from a plant whose root was once used in an earlier version.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "54bf2499c35c545039ecd7663f4ab08d",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A confectioner combines finely ground almonds with sugar to make a smooth paste that can be modeled into tiny fruits.",
+    "question": "What is this confection called?",
+    "answer": "Marzipan",
+    "aliases": [],
+    "fact": "It can also form a smooth layer between a fruitcake and its icing.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "5105cbdaf80968262d718c5d4454ab16",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A candy maker folds nuts into a sweet aerated mixture often based on whipped egg whites and hot syrup.",
+    "question": "What confection is this?",
+    "answer": "Nougat",
+    "aliases": [],
+    "fact": "French nougat from Montélimar is especially associated with almonds and honey.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "3afeced498888b7ff7a70c412683ad78",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A recipe for buttermilk pancakes uses a single alkaline powder to react with the acidic milk.",
+    "question": "What pantry leavener is this?",
+    "answer": "Baking soda",
+    "aliases": [
+      "Sodium bicarbonate",
+      "Bicarbonate of soda"
+    ],
+    "fact": "Its reaction releases carbon dioxide bubbles that help lighten the batter.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "2f0e54b0a48b6e289c23a15979c4e558",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker needs a dry leavener that already contains both a base and an acid.",
+    "question": "What pantry ingredient fits the job?",
+    "answer": "Baking powder",
+    "aliases": [],
+    "fact": "A double-acting version releases gas during mixing and again as the batter heats.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "2cf2bf2e638a3408f664be881f1beaf9",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker adds a small amount of acidic white powder to help stabilize whipped egg whites.",
+    "question": "What baking ingredient comes from crystals formed during winemaking?",
+    "answer": "Cream of tartar",
+    "aliases": [
+      "Potassium bitartrate"
+    ],
+    "fact": "It can also supply the acid in a homemade baking-powder mixture.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "1b4bbffb62466143e20b8afbdb452693",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "As cane sugar crystallizes during refining, a dark syrup remains after the crystals are removed.",
+    "question": "What is this syrup called?",
+    "answer": "Molasses",
+    "aliases": [
+      "Treacle"
+    ],
+    "fact": "Later boilings generally produce darker syrup with a stronger flavor.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "e777598605e636ca692063ccff8de0b6",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker packs a moist, tan-colored sugar into the measuring cup rather than scooping loose white crystals.",
+    "question": "What sugar gets its color and moisture from molasses?",
+    "answer": "Brown sugar",
+    "aliases": [],
+    "fact": "It can harden when it dries out, which is why an airtight container helps keep it soft.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "9c07eb74a96e058cceb9d90f6dc4e019",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A baker dusts a finished cake with finely milled white sugar that looks like snow.",
+    "question": "What is this form of sugar called?",
+    "answer": "Powdered sugar",
+    "aliases": [
+      "Confectioners sugar",
+      "Icing sugar"
+    ],
+    "fact": "Commercial versions often include a little starch to prevent clumping.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "8b7afc61f005e7242ebf63275f334752",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A British recipe calls for granulated sugar with finer crystals that dissolve quickly in meringue.",
+    "question": "What is this sugar usually called in Britain?",
+    "answer": "Caster sugar",
+    "aliases": [
+      "Superfine sugar",
+      "Castor sugar"
+    ],
+    "fact": "It is still granular, unlike the powdery sugar used for smooth icing.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "c92e058dfcb7fc7dca33e9cf50009ebc",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A confectioner breaks sucrose into glucose and fructose to make a syrup that resists crystallization.",
+    "question": "What is this sugar mixture called?",
+    "answer": "Invert sugar",
+    "aliases": [
+      "Invert syrup"
+    ],
+    "fact": "Its name refers to the change in how the solution rotates polarized light.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "29883fabb91b29e1e7018630d6212176",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "To test a sugar syrup for fudge, a confectioner drops a little into cold water, where it forms a pliable sphere.",
+    "question": "What candy-making stage is this?",
+    "answer": "Soft-ball stage",
+    "aliases": [
+      "Soft ball"
+    ],
+    "fact": "A thermometer can replace the cold-water test by tracking how concentrated the syrup has become.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "e0225e59a8cb49abf0d7ee44795f3f4f",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A cocoa manufacturer treats powder with an alkali to reduce its acidity and darken its color.",
+    "question": "What process is this called?",
+    "answer": "Dutch process",
+    "aliases": [
+      "Dutching",
+      "Alkalizing"
+    ],
+    "fact": "Its altered acidity can affect the choice of chemical leavener in a chocolate cake.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "2526498c7975d09396d39417d7ce5e95",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "Chocolate makers separate cacao into solids and a pale fat that melts near body temperature.",
+    "question": "What is the fat called?",
+    "answer": "Cocoa butter",
+    "aliases": [],
+    "fact": "White chocolate contains this ingredient even though it contains no nonfat cocoa solids.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "86e34378cdda30f70f030e11fbd573d9",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "A chocolatier needs a fluid chocolate with enough cocoa butter to coat thin, even shells.",
+    "question": "What trade term describes chocolate especially suited to coating and molding?",
+    "answer": "Couverture",
+    "aliases": [
+      "Couverture chocolate"
+    ],
+    "fact": "Proper tempering gives the finished coating its shine and clean snap.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "82dae83217ae5d33a978584f7a393dee",
+    "topic": "food",
+    "subtopic": "bread and pastry",
+    "context": "After chilling a cream-and-chocolate emulsion, a pastry chef whips it to make a light, pipeable filling.",
+    "question": "What is this aerated form of ganache called?",
+    "answer": "Ganache montée",
+    "aliases": [
+      "Whipped ganache"
+    ],
+    "fact": "The mixture must cool enough for its fat to provide structure as air is incorporated.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "123edd7fbd5a478309358a1208ba8e36",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A classic sour uses cognac for its base and balances orange liqueur against fresh lemon juice.",
+    "question": "What cocktail shares a name with a motorcycle attachment?",
+    "answer": "Sidecar",
+    "aliases": [],
+    "fact": "The International Bartenders Association's recipe uses equal amounts of triple sec and lemon juice.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "5ee4ec877bef2d93994330bc9d0cc133",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A bartender stirs equal portions of gin, Campari, and sweet red vermouth over ice.",
+    "question": "Which Italian cocktail is this?",
+    "answer": "Negroni",
+    "aliases": [],
+    "fact": "Replacing the gin with whiskey makes the closely related Boulevardier.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "2b744d8a09352b734313ee32582d1530",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A whiskey drinker orders the cousin of a Negroni made with Campari and sweet vermouth.",
+    "question": "What cocktail is this?",
+    "answer": "Boulevardier",
+    "aliases": [],
+    "fact": "The IBA formula gives the whiskey a larger measure than either of the other two ingredients.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "0f0316da947b8e1664163a4eaee83a38",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A Cuban highball freshens white rum and lime with mint and soda.",
+    "question": "Which cocktail is this?",
+    "answer": "Mojito",
+    "aliases": [],
+    "fact": "Its cane sugar is mixed with the mint and lime before the drink is topped up.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "701d12a23becdb6973c75913ea3b3943",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At a Cuban-style bar, white rum is balanced with fresh lime juice and sugar, then shaken without fruit purée.",
+    "question": "Which classic three-ingredient sour is this?",
+    "answer": "Daiquiri",
+    "aliases": [],
+    "fact": "The original-style drink is strained into a chilled glass rather than served as a frozen blend.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "6ff0db47660fe7facfd17f72f99ab20e",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A Brazilian drink combines lime wedges and sugar in the glass, then adds cachaça.",
+    "question": "What is this national cocktail called?",
+    "answer": "Caipirinha",
+    "aliases": [],
+    "fact": "The base spirit is distilled from sugarcane juice.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "a76f0321594266a000dcc20d03be7c26",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A bar serves vodka, ginger beer, and lime in the copper mug associated with this drink.",
+    "question": "Which cocktail has just been served?",
+    "answer": "Moscow Mule",
+    "aliases": [],
+    "fact": "The ginger beer gives the drink its strong spiced flavor and carbonation.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "2aa98edd6079349429cc99924472504b",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A tropical cocktail blends pineapple and coconut cream with white rum.",
+    "question": "What is the drink called?",
+    "answer": "Piña Colada",
+    "aliases": [],
+    "fact": "The name refers to strained pineapple, and the drink is closely associated with Puerto Rico.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "92ec4bfcff574ef96e690a335b2c111e",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A tequila sour balances lime with orange liqueur and often arrives with salt on the rim.",
+    "question": "What is this cocktail called?",
+    "answer": "Margarita",
+    "aliases": [],
+    "fact": "Tommy's version replaces the orange liqueur with agave nectar.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "f20dcbcfed9a8e4c3de4400ac24aab4c",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A bartender adds grenadine to tequila and orange juice so red color settles toward the bottom of the glass.",
+    "question": "What cocktail is named for the resulting appearance?",
+    "answer": "Tequila Sunrise",
+    "aliases": [],
+    "fact": "The grenadine is poured in after the other ingredients to preserve the layered effect.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "d525da6241d56f2979ebd7f23f31b22e",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In a Mexican highball, tequila, lime, and salt meet a pink citrus soda.",
+    "question": "What is this grapefruit cocktail called?",
+    "answer": "Paloma",
+    "aliases": [],
+    "fact": "The standard recipe uses a highball glass and a wedge of lime as garnish.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "bdcfbb2edf243d709609956dc2b46ebe",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Rum and cola become a cocktail named for “Free Cuba” when fresh lime is included.",
+    "question": "What is its Spanish name?",
+    "answer": "Cuba Libre",
+    "aliases": [],
+    "fact": "The IBA formula uses white rum and serves it over ice in a highball glass.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "cf2b0c975a3ff5f76f51e97ad0c9a514",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "An Italian sparkling cocktail combines white peach purée with Prosecco.",
+    "question": "What is the Venetian drink called?",
+    "answer": "Bellini",
+    "aliases": [],
+    "fact": "The classic proportion uses about twice as much sparkling wine as peach purée.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "9c9a4b4c5307d6c3bbadf2a8279c2f6e",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A brunch cocktail combines chilled sparkling wine and orange juice.",
+    "question": "What is this drink called?",
+    "answer": "Mimosa",
+    "aliases": [],
+    "fact": "The IBA version specifies equal parts fresh orange juice and Prosecco.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "9b9c9322466459630fba58428538ab14",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A French aperitif colors dry white wine with a little blackcurrant liqueur.",
+    "question": "What is the short name of the drink?",
+    "answer": "Kir",
+    "aliases": [],
+    "fact": "Using Champagne instead of still wine produces the variation called a royale.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "9d95dee7aeaebd33594c941cd5d40354",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A modern classic pairs citrus vodka and orange liqueur with cranberry and lime juices.",
+    "question": "What is the pink drink commonly called?",
+    "answer": "Cosmopolitan",
+    "aliases": [
+      "Cosmo"
+    ],
+    "fact": "Its cranberry juice provides the recognizable color without being the largest ingredient.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "db2efa1abf6adf0ef22d86819f74dd0e",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A savory brunch cocktail seasons tomato juice and vodka with lemon, Worcestershire sauce, and pepper.",
+    "question": "What is it called?",
+    "answer": "Bloody Mary",
+    "aliases": [],
+    "fact": "Celery salt and hot pepper sauce can adjust the drink's seasoning independently.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "89e4c5a342bb72867a7f23255fdcdacf",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Gin, triple sec, and lemon make a classic cocktail with the same sour structure as a Sidecar.",
+    "question": "What is this two-word gin cocktail called?",
+    "answer": "White Lady",
+    "aliases": [],
+    "fact": "The IBA recipe gives gin the largest share of the three ingredients.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "fac29bfc7b2d4b140344c550a6eb8edf",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A gin-and-lemon sour becomes a tall sparkling cocktail when it is topped with Champagne.",
+    "question": "Which cocktail has a number in its name?",
+    "answer": "French 75",
+    "aliases": [],
+    "fact": "Its name alludes to a French artillery piece, rather than a wine vintage.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "3a0c663049a6f6785a2791a2cfc57de8",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A stirred whiskey drink combines rye, sweet red vermouth, and aromatic bitters.",
+    "question": "What New York borough gives the drink its name?",
+    "answer": "Manhattan",
+    "aliases": [],
+    "fact": "A cherry garnish is traditional, and the classic drink is strained off the mixing ice.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "2f2cc5746f51464a2bc769063f49905b",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A bartender dissolves a bitters-soaked sugar cube with water, adds whiskey, and stirs over ice.",
+    "question": "What classic whiskey cocktail is this?",
+    "answer": "Old Fashioned",
+    "aliases": [],
+    "fact": "Both rye and bourbon are accepted in the International Bartenders Association's recipe.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "152b1c6d133e848b41d0dc9796c20c91",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "At the Kentucky Derby, a traditional cocktail combines bourbon and mint with sugar and crushed ice.",
+    "question": "What drink is associated with the race?",
+    "answer": "Mint Julep",
+    "aliases": [
+      "Julep"
+    ],
+    "fact": "Its traditional metal cup frosts on the outside as the contents are stirred with ice.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "b09ee6e5a45608d92dee206feb90303a",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A two-ingredient cocktail pairs vodka with coffee liqueur but leaves out the cream used in its pale relative.",
+    "question": "What is the drink called?",
+    "answer": "Black Russian",
+    "aliases": [],
+    "fact": "The IBA mix uses more vodka than coffee liqueur.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "319be4dfbed9c78603c6f6f89fcf90b3",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A bartender shakes vodka and coffee liqueur with a freshly pulled shot, producing a foamy dark drink.",
+    "question": "What cocktail is this?",
+    "answer": "Espresso Martini",
+    "aliases": [],
+    "fact": "Its name refers to the style of glass and presentation, although it contains no vermouth.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "3697319f5f30094eac10f6f5db321fea",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Green mint liqueur, white chocolate liqueur, and cream make an after-dinner drink named for an insect.",
+    "question": "What is the cocktail called?",
+    "answer": "Grasshopper",
+    "aliases": [],
+    "fact": "The IBA recipe calls for equal measures of its three ingredients.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "9161cd19e5c372a8dd4acd7584d698ff",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In a gin sour, maraschino liqueur and a little crème de violette give a floral character and pale violet tint.",
+    "question": "What flight-themed cocktail is this?",
+    "answer": "Aviation",
+    "aliases": [],
+    "fact": "Fresh lemon supplies the sour component of the classic recipe.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "7a4957943e21ee173f597719a2e91509",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A Prohibition-era cocktail uses equal parts gin, green Chartreuse, maraschino liqueur, and lime.",
+    "question": "What is the four-ingredient drink called?",
+    "answer": "Last Word",
+    "aliases": [],
+    "fact": "Its equal-parts structure influenced modern cocktails such as the Paper Plane.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "13eff506243e90e2ebe6f0a0811b35a3",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "An equal-parts modern sour uses bourbon, Aperol, Amaro Nonino, and lemon juice.",
+    "question": "What cocktail takes its name from a song by M.I.A.?",
+    "answer": "Paper Plane",
+    "aliases": [],
+    "fact": "The recipe balances two bitter aperitif ingredients against whiskey and citrus.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "a0f1f8f1484050daf55b4b1a4bc73a09",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A tropical rum cocktail brings bitterness to pineapple juice and lime by adding Campari.",
+    "question": "What bird-named drink is this?",
+    "answer": "Jungle Bird",
+    "aliases": [],
+    "fact": "The drink originated in Kuala Lumpur and is associated with the city's former Hilton hotel.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "99cc064cc8606a266107ece8d670d015",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "An after-dinner whisky cocktail mixes Scotch with Drambuie and is usually served over ice.",
+    "question": "What hardware-themed name does it have?",
+    "answer": "Rusty Nail",
+    "aliases": [],
+    "fact": "Drambuie adds honey and herbal flavors to the underlying Scotch.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "632dee44c7c53fc1587fb1ebd607580c",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A classic two-ingredient after-dinner cocktail mixes cognac with white crème de menthe.",
+    "question": "What is its one-word name?",
+    "answer": "Stinger",
+    "aliases": [],
+    "fact": "White mint liqueur keeps the drink from taking on the vivid green of a Grasshopper.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "aac0adb56a3616df70808edad190fe3f",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A New Orleans cocktail uses an absinthe rinse and Peychaud's bitters with cognac or rye whiskey.",
+    "question": "What is this cocktail called?",
+    "answer": "Sazerac",
+    "aliases": [],
+    "fact": "The excess absinthe is discarded after it has coated the glass.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "e6b5900221b90925a1b16c78d5b9f78e",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A James Bond cocktail combines gin, vodka, and Lillet instead of using the usual dry vermouth.",
+    "question": "What is this drink called?",
+    "answer": "Vesper",
+    "aliases": [],
+    "fact": "Bond orders its original version in Ian Fleming's novel Casino Royale.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "0a0b311ad6c6763d589719ead739660f",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A bartender finishes a whiskey sour by floating a layer of red wine on its foam.",
+    "question": "What city-named variation is this?",
+    "answer": "New York Sour",
+    "aliases": [],
+    "fact": "Pouring the wine gently over a spoon helps keep the layers distinct.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "5e1838ed96deb81d62f2cb3bb1774057",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In a French Connection cocktail, cognac is paired in equal proportion with a sweet, almond-flavored Italian liqueur.",
+    "question": "Which liqueur is used?",
+    "answer": "Amaretto",
+    "aliases": [],
+    "fact": "Despite the almond aroma, some versions draw much of their flavor from apricot kernels.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "13d59182ea947456c45aa28433137075",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A Mai Tai gets part of its sweetness and distinctive nut flavor from an almond syrup.",
+    "question": "What is the syrup called?",
+    "answer": "Orgeat",
+    "aliases": [],
+    "fact": "The drink also includes lime and orange curaçao, which keep the syrup from dominating.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "c6fd1b67326670fa7e46066b1fb446d0",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In a Kir, one strongly flavored fruit liqueur is used in a much smaller amount than the white wine.",
+    "question": "What is the French blackcurrant liqueur called?",
+    "answer": "Crème de cassis",
+    "aliases": [
+      "Cassis"
+    ],
+    "fact": "The classic recipe uses roughly nine parts wine to one part liqueur.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "e415d374af5ec6f130824b5d5ea44843",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "For a Tequila Sunrise, a bartender needs a dense red syrup that sinks through orange juice.",
+    "question": "What pomegranate-based syrup gives the drink its gradient?",
+    "answer": "Grenadine",
+    "aliases": [],
+    "fact": "The syrup can supply both sweetness and color to nonalcoholic drinks such as a Shirley Temple.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "b2bcbb22bc29a7b70809946ff5dbbeff",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A Dark 'n' Stormy pairs dark rum with a spicy, carbonated mixer.",
+    "question": "Which mixer is used?",
+    "answer": "Ginger beer",
+    "aliases": [],
+    "fact": "The IBA recipe names Goslings rum and a lime garnish.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "51a09cccfbc168ea38ad0e4bba1b2043",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "When a Pisco Sour is shaken, a white cap of foam forms above the drink.",
+    "question": "Which part of an egg provides that foam?",
+    "answer": "Egg white",
+    "aliases": [
+      "Egg whites"
+    ],
+    "fact": "The base spirit, pisco, is distilled from grapes.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "6150a97d331adafcb08f6b26f1b0fb8c",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A Vieux Carré adds a small measure of a French herbal liqueur to rye, cognac, and sweet vermouth.",
+    "question": "What is the liqueur called?",
+    "answer": "Bénédictine",
+    "aliases": [],
+    "fact": "Its abbreviation D.O.M. appears on bottles and refers to a Latin dedication.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "b1d9937d2132f600e626e7cd4b56d2a4",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In a caipirinha, lime and sugar are combined with a Brazilian spirit made from fresh cane juice.",
+    "question": "What spirit supplies the alcohol?",
+    "answer": "Cachaça",
+    "aliases": [],
+    "fact": "It differs in raw material from the many rums distilled from molasses.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "84b6796e7017946ae8414ab11638623a",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "In a Paloma, tequila is lengthened with a pink citrus soda distinct from the lime juice also added.",
+    "question": "Which fruit gives the soda its flavor?",
+    "answer": "Grapefruit",
+    "aliases": [
+      "Pink grapefruit"
+    ],
+    "fact": "The drink can be built in its serving glass rather than shaken and strained.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "c61ae65ed41fd5be888ae7785ba4af3a",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "A Manhattan's rye and vermouth are seasoned with a dash of a strongly aromatic botanical preparation.",
+    "question": "What type of concentrated bar seasoning is this?",
+    "answer": "Bitters",
+    "aliases": [
+      "Aromatic bitters",
+      "Angostura bitters"
+    ],
+    "fact": "A dash can noticeably alter the aroma even though it barely changes the drink's volume.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "0a86e060b1a3d8a685cc2c1c2826a52e",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Fries can be made with potato strips and hot oil.",
+    "question": "What mineral seasoning is also used in the recipe?",
+    "answer": "salt",
+    "aliases": [],
+    "fact": "Its crystals dissolve readily in the moisture in a dish.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "13ee4a42907f9440876f6170875b4c38",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Baklava can be made with phyllo and walnuts.",
+    "question": "What nut used to make marzipan is also used in the recipe?",
+    "answer": "almond",
+    "aliases": [],
+    "fact": "An almond grows inside the hard stone of a fruit.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "be8219e65f25e721cd2d7d79e55a406c",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Moussaka can be made with tomato sauce and pepper.",
+    "question": "What bulb vegetable with layers is also used in the recipe?",
+    "answer": "onion",
+    "aliases": [],
+    "fact": "Cooking gently brings out the sweetness of an onion.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "d7a04516feaa4e1d63c2d852e810cd71",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Goulash can be made with olive oil and tomato paste.",
+    "question": "What orange root vegetable is also often used?",
+    "answer": "carrot",
+    "aliases": [],
+    "fact": "Orange carrots get much of their color from beta-carotene.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "e25599c28e967c26900ff37d41e718d3",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "On a cheese board in Italy, you might find Parmesan.",
+    "question": "Which animal traditionally supplies the milk for Parmesan?",
+    "answer": "Cow",
+    "aliases": [
+      "cow’s milk"
+    ],
+    "fact": "Cows produce milk with a yellowish fat that can deepen the natural color of a cheese.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "2382fdd850783b792e1d561bcd6632c0",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Turkish delight can be made with starch.",
+    "question": "Which sweet crystals refined from cane or beet also goes into Turkish delight?",
+    "answer": "sugar",
+    "aliases": [],
+    "fact": "Sugar can form a crisp caramel layer when heated.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "5ec11d753fb397c4f696f33be68034a8",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Greek salad can be made with olives and olive oil.",
+    "question": "What red fruit used like a vegetable is also often used?",
+    "answer": "tomato",
+    "aliases": [],
+    "fact": "Its seeds grow in small gel-filled chambers.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "36e4714ae8a74781a678b458e6edf11a",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Bibimbap can be made with egg and gochujang.",
+    "question": "Which cereal grain also used in risotto also goes into bibimbap?",
+    "answer": "rice",
+    "aliases": [
+      "cooked rice"
+    ],
+    "fact": "Its starch helps determine whether cooked grains cling together.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "5fd54d77e2233be5fd84e5d026424838",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Potato pancake can be made with onion and vegetable oil.",
+    "question": "What ingredient laid by a hen is also used in the recipe?",
+    "answer": "egg",
+    "aliases": [],
+    "fact": "Its white and yolk set at different temperatures.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "d18835435a75ca5fb653324caa9c1d5c",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Croquette can be made with egg and béchamel.",
+    "question": "What small pieces of dried bread is also often used?",
+    "answer": "bread crumbs",
+    "aliases": [],
+    "fact": "Coarse crumbs and fine crumbs make noticeably different crusts.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "10906ba0a4c98e2852e5e6ea9c2c713d",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Piña Colada can be made with cream of coconut and pineapple juice.",
+    "question": "Which pale spirit made from sugarcane also goes into Piña Colada?",
+    "answer": "white rum",
+    "aliases": [],
+    "fact": "Filtering can remove color from an aged rum.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "fa5219cbd6c37f3623747571ae3efe30",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Chicken Kiev can be made with bread crumbs and chicken breast.",
+    "question": "What solid dairy fat made by churning cream is also often used?",
+    "answer": "butter",
+    "aliases": [],
+    "fact": "Butter contains water as well as fat, which matters when baking.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "0037d4460eee83bd645172cb15771a1f",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "On a cheese board in Italy, you might find pecorino.",
+    "question": "Which animal traditionally supplies the milk for pecorino?",
+    "answer": "Sheep",
+    "aliases": [
+      "sheep’s milk"
+    ],
+    "fact": "Sheep’s milk generally has more fat and protein per liter than cow’s milk.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "e569fa1bf19d6f7bb6e7af913a87c860",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Koshari can be made with fried onion and tomato sauce.",
+    "question": "Which small lens-shaped pulse also goes into koshari?",
+    "answer": "lentil",
+    "aliases": [],
+    "fact": "Split lentils often cook more quickly than intact lentils.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "6241e99c4b63b93dedbb3ac66b8c41b8",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Pisco Sour can be made with pisco and egg white.",
+    "question": "What juice from a yellow citrus fruit is also often used?",
+    "answer": "lemon juice",
+    "aliases": [],
+    "fact": "A squeeze of lemon adds acidity without adding salt.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "7144ed9fc27b7a8b42f22184a5a98e31",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Sex on the Beach can be made with cranberry juice and vodka.",
+    "question": "What juice squeezed from a sweet citrus fruit is also used in the recipe?",
+    "answer": "orange juice",
+    "aliases": [
+      "OJ"
+    ],
+    "fact": "Orange zest comes from the colored outer peel rather than the juice.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "89ed3b4b58b447965c7bea63e19fa676",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Beef Wellington can be made with beef tenderloin.",
+    "question": "What laminated pastry that separates into flaky sheets is also used in the recipe?",
+    "answer": "puff pastry",
+    "aliases": [],
+    "fact": "Steam pushes the dough layers apart as puff pastry bakes.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "1992aca815663c6b4c3d4631115ab72d",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "White Russian can be made with coffee liqueur and cream.",
+    "question": "What neutral spirit often associated with Eastern Europe is also often used?",
+    "answer": "vodka",
+    "aliases": [],
+    "fact": "Vodka can be distilled from grain as well as potatoes.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "72c80132d35362986fda3789e5721af1",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Tarte flambée can be made with bacon and onion.",
+    "question": "What rich layer of fat separated from milk is also used in the recipe?",
+    "answer": "cream",
+    "aliases": [],
+    "fact": "Chilled cream can trap air when whipped.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "9a0356c9d3026d21739a6e96789cde6f",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "S'more can be made with marshmallow and graham cracker.",
+    "question": "What ingredient made from roasted cacao beans is also often used?",
+    "answer": "chocolate",
+    "aliases": [],
+    "fact": "Cocoa butter is the fat naturally found in cacao beans.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "06b34edacfd5be8c6c8de818e32515cd",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Cendol can be made with coconut milk and salt.",
+    "question": "What flour milled from a staple cereal of Asian cooking is also often used?",
+    "answer": "rice flour",
+    "aliases": [],
+    "fact": "Rice flour contains no gluten-forming wheat proteins.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "384a4f8ef4e55ad6b56a24567f7c6d77",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Kalimotxo can be made with cola.",
+    "question": "What fermented drink colored by grape skins is also used in the recipe?",
+    "answer": "red wine",
+    "aliases": [],
+    "fact": "Contact with the skins helps give a red wine its color.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "86b39717cf3d8f73b6e8c8d866d87935",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Mango sticky rice can be made with glutinous rice and mango.",
+    "question": "What liquid pressed from grated tropical nut flesh is also often used?",
+    "answer": "coconut milk",
+    "aliases": [],
+    "fact": "The fat in coconut milk can rise to form a thicker layer of cream.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "124e63bf096f03a5b45c1da149b5af93",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Pizza quattro formaggi can be made with Parmesan and Gorgonzola.",
+    "question": "What stretchy Italian cheese used on pizza is also often used?",
+    "answer": "mozzarella",
+    "aliases": [],
+    "fact": "The curd is heated and stretched to build mozzarella’s distinctive texture.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "d1931e9907de63998274b84427236cb3",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Sazerac can be made with absinthe and Peychaud's Bitters.",
+    "question": "What French grape brandy from a protected region is also often used?",
+    "answer": "cognac",
+    "aliases": [],
+    "fact": "Cognac is aged in oak after distillation.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "472e08485e16fc6dcfd5595f33a88a88",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Bun cha can be made with fish sauce and rice vermicelli.",
+    "question": "What meat from a pig is also used in the recipe?",
+    "answer": "pork",
+    "aliases": [
+      "pig meat"
+    ],
+    "fact": "Pork shoulder is suited to slow cooking because of its connective tissue.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "34e1e5d435c55982d2e8569fc97018e8",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Toum can be made with lemon juice and vegetable oil.",
+    "question": "Which aromatic bulb made of cloves also goes into toum?",
+    "answer": "garlic",
+    "aliases": [],
+    "fact": "Crushing a garlic clove releases its characteristic pungent aroma.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "c81bab1a7590594048977438abe62957",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "French 75 can be made with gin and lemon juice.",
+    "question": "What sparkling wine from the region around Reims is also often used?",
+    "answer": "champagne",
+    "aliases": [],
+    "fact": "Traditional bottle fermentation produces the bubbles in Champagne.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "48acc91d4fcc6c06066a9e844db314de",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Vesper can be made with Lillet and vodka.",
+    "question": "What juniper-flavored spirit is also used in the recipe?",
+    "answer": "gin",
+    "aliases": [],
+    "fact": "Juniper berries give gin its pine-like aroma.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "83c2bd9f92a9e922a1825faba02be39d",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "On a cheese board in France, you might find Pouligny-saint-pierre.",
+    "question": "Which animal traditionally supplies the milk for Pouligny-saint-pierre?",
+    "answer": "Goat",
+    "aliases": [
+      "goat’s milk"
+    ],
+    "fact": "Goats convert much of the carotene in their feed into vitamin A, which helps keep goat cheese pale.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "d2d80d945f9293a059eccd05010cede0",
+    "topic": "food",
+    "subtopic": "cheese and dairy",
+    "context": "Moretum can be made with cheese and vinegar.",
+    "question": "What oil pressed from the fruit of a Mediterranean tree is also used in the recipe?",
+    "answer": "olive oil",
+    "aliases": [],
+    "fact": "Extra virgin olive oil is extracted mechanically.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "057e8ff8afbd81581323c65a6ca935bd",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Kamikaze can be made with vodka and lime juice.",
+    "question": "Which orange-flavored liqueur also goes into Kamikaze?",
+    "answer": "triple sec",
+    "aliases": [],
+    "fact": "Orange peel contributes the characteristic flavor of triple sec.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "ce2a26a6a7bcffc108efd97b522784af",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Polbo á feira can be made with olive oil and salt.",
+    "question": "What red spice made from ground dried peppers is also used in the recipe?",
+    "answer": "paprika",
+    "aliases": [],
+    "fact": "Paprika can be sweet, hot, or smoky depending on the peppers and preparation.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "2e174f3843c0ad953b55ec7cbb5f5183",
+    "topic": "food",
+    "subtopic": "world cuisines",
+    "context": "Angels on horseback can be made with oyster.",
+    "question": "What cured pork often sold in strips is also often used?",
+    "answer": "bacon",
+    "aliases": [],
+    "fact": "Curing changes the flavor and keeping qualities of pork before cooking.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "f232384582287242a1ffaed46d9d4dd7",
+    "topic": "food",
+    "subtopic": "drinks",
+    "context": "Sea Breeze can be made with vodka and grapefruit juice.",
+    "question": "What tart red juice also used in a Cosmopolitan is also used in the recipe?",
+    "answer": "cranberry juice",
+    "aliases": [],
+    "fact": "Cranberries have air pockets that let them float during wet harvesting.",
+    "difficulty": 0.48
   }
 ]

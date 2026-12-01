@@ -2,6 +2,8 @@
 
 Play at [rustytrivia.vercel.app](https://rustytrivia.vercel.app).
 
+Reference collections and data licenses are listed in the [question credits](https://rustytrivia.vercel.app/question-credits).
+
 **An endless trivia road trip with Rusty, a freckled copper car who drives, dives, flies, and occasionally needs rocket boosters.**
 
 Each card introduces its subject in one line, then asks a direct question. Players have 30 seconds

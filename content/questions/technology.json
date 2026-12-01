@@ -1578,5 +1578,4786 @@
     ],
     "fact": "With ordinary insertions and no deletions, a negative result is definitive even though a positive result can be wrong.",
     "difficulty": 0.88
+  },
+  {
+    "sourceKey": "atlas-original-143bd70d0ec2",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A news story can jump to a source when you click highlighted text.",
+    "question": "What do you call that clickable connection between web pages?",
+    "answer": "Hyperlink",
+    "aliases": [
+      "link"
+    ],
+    "fact": "Links can jump to a named spot within the same document.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-fa613e7586d3",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A published page contains a link with a trailing number sign and a section name.",
+    "question": "Which part of a URL identifies a spot within the destination document?",
+    "answer": "Fragment",
+    "aliases": [
+      "fragment identifier",
+      "anchor"
+    ],
+    "fact": "Browsers generally handle fragments locally after fetching the document.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "atlas-original-22bc1b55ddd2",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A form asks for a delivery address.",
+    "question": "Which HTML element associates the words “Street address” with the box where you type?",
+    "answer": "Label",
+    "aliases": [
+      "label element"
+    ],
+    "fact": "Clicking an associated label can move focus into its input.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "atlas-original-d1178bb48dac",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A survey lets each person choose exactly one shirt size.",
+    "question": "Which round form controls let selecting one choice clear another?",
+    "answer": "Radio buttons",
+    "aliases": [
+      "radio button"
+    ],
+    "fact": "In HTML, the controls belong to the same group when they share a name.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-e9df37d7274d",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A registration form lets you pick several interests at once.",
+    "question": "What square control usually toggles each interest on or off?",
+    "answer": "Checkbox",
+    "aliases": [
+      "check box",
+      "checkboxes"
+    ],
+    "fact": "The indeterminate appearance can show that only some items in a group are selected.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-937c7b60925b",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A restaurant wants reviewers to enter several lines of comments.",
+    "question": "Which HTML form element supplies a multiline plain-text editing box?",
+    "answer": "Textarea",
+    "aliases": [
+      "text area"
+    ],
+    "fact": "Browsers can let the user resize this field by dragging a corner.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-2d3a41b10889",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A browser can suggest a city name while still allowing you to enter a different city.",
+    "question": "Which HTML element supplies the list of suggestions for a text input?",
+    "answer": "Datalist",
+    "aliases": [
+      "data list"
+    ],
+    "fact": "A select element typically restricts the choice to its listed options.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-a3134ac2412d",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A long settings page groups related choices inside a border.",
+    "question": "Which HTML element groups form controls and can have a legend?",
+    "answer": "Fieldset",
+    "aliases": [
+      "field set"
+    ],
+    "fact": "Disabling a fieldset normally disables the controls inside it.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-702a44ffc18d",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A band posts a clip with selectable captions.",
+    "question": "Which HTML element adds timed text to a video or audio element?",
+    "answer": "Track",
+    "aliases": [
+      "track element"
+    ],
+    "fact": "WebVTT files can carry captions, subtitles or chapter markers.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-8ad6aa4973ac",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A photographer writes a short description for visitors who cannot see a picture.",
+    "question": "What HTML attribute holds its text alternative?",
+    "answer": "Alt",
+    "aliases": [
+      "alt attribute",
+      "alt text"
+    ],
+    "fact": "A purely decorative image can use an empty value for this attribute.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "atlas-original-c87580599673",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A photo gallery shows small previews and much larger originals.",
+    "question": "Which HTML image attribute lists alternative image files with their widths or pixel densities?",
+    "answer": "Srcset",
+    "aliases": [
+      "source set"
+    ],
+    "fact": "A sizes attribute can help the browser choose among width-based candidates.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-6b23f18f3715",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A newspaper wants a wide landscape photo on desktop and a closer crop on a phone.",
+    "question": "Which HTML element wraps source choices for this kind of art direction?",
+    "answer": "Picture",
+    "aliases": [
+      "picture element"
+    ],
+    "fact": "An img element inside the wrapper provides the fallback image.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-14f428529b4c",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A long article hides extra detail until a reader opens a disclosure triangle.",
+    "question": "Which native HTML element pairs with a summary element to do this?",
+    "answer": "Details",
+    "aliases": [
+      "details element"
+    ],
+    "fact": "Its open attribute controls whether the extra contents are visible.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-1c9a4c0eb7bd",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A product page displays the remaining storage on a drive.",
+    "question": "Which HTML element represents a measurement within a known range?",
+    "answer": "Meter",
+    "aliases": [
+      "meter element"
+    ],
+    "fact": "The low, high and optimum attributes can mark meaningful parts of the range.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-12b3aecc34cb",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A browser is uploading a large file and shows how far it has got.",
+    "question": "Which HTML element represents completion of an ongoing task?",
+    "answer": "Progress",
+    "aliases": [
+      "progress element"
+    ],
+    "fact": "Leaving out the value makes the indicator indeterminate.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "atlas-original-c7b191f3f561",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A site wants a genuine numbered sequence of assembly steps.",
+    "question": "Which two-letter HTML element creates the outer numbered list?",
+    "answer": "OL",
+    "aliases": [
+      "ordered list"
+    ],
+    "fact": "Its start attribute can make the first visible number something other than one.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-2eae9f04c9aa",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An article includes a diagram plus a short explanation directly below it.",
+    "question": "Which HTML element supplies a caption inside a figure?",
+    "answer": "Figcaption",
+    "aliases": [
+      "figure caption"
+    ],
+    "fact": "A figure can contain source code or a table as well as an image.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-737dae6c7d36",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A paragraph quotes a long passage from a speech.",
+    "question": "Which HTML element marks an extended quotation as its own block?",
+    "answer": "Blockquote",
+    "aliases": [
+      "block quote"
+    ],
+    "fact": "The optional cite attribute can hold a URL for the quotation's source.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-cb46d4469402",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An author marks up a keyboard combination in a how-to article.",
+    "question": "Which three-letter HTML tag denotes user input like a keystroke?",
+    "answer": "Kbd",
+    "aliases": [
+      "keyboard input element"
+    ],
+    "fact": "Its companion samp element can mark sample output from a program.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-25a2648ffbd5",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A store page gives a meeting time in a readable local format.",
+    "question": "Which HTML attribute on a time element records the machine-readable date or time?",
+    "answer": "Datetime",
+    "aliases": [
+      "date time"
+    ],
+    "fact": "Software can parse this value even when the displayed date uses local month names.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-d55bebc5e48c",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A dictionary includes pronunciation annotations above East Asian characters.",
+    "question": "Which HTML element wraps a base character together with those annotations?",
+    "answer": "Ruby",
+    "aliases": [
+      "ruby element"
+    ],
+    "fact": "An rt element holds the pronunciation or other annotation.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "atlas-original-7279ccd0fe66",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A website embeds an entire map page inside another page.",
+    "question": "Which HTML element creates that nested browsing area?",
+    "answer": "Iframe",
+    "aliases": [
+      "inline frame"
+    ],
+    "fact": "An iframe can load a document whose origin differs from the surrounding page.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-181fa8e12bfb",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A browser receives markup for reusable content that should stay hidden until a script copies it.",
+    "question": "Which HTML element holds that inert fragment?",
+    "answer": "Template",
+    "aliases": [
+      "template element"
+    ],
+    "fact": "Its content property exposes the fragment separately from the visible document.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-aff50e35628f",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A customized component lets the surrounding page supply the text of its button.",
+    "question": "Which HTML element marks the insertion point inside a shadow tree?",
+    "answer": "Slot",
+    "aliases": [
+      "slot element"
+    ],
+    "fact": "Named slots can place different pieces of supplied content in different positions.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "atlas-original-3e2d2c61b4ce",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "On a calendar site, a pop-up asks users to confirm a change.",
+    "question": "Which native HTML element can be opened modally with showModal()?",
+    "answer": "Dialog",
+    "aliases": [
+      "dialog element"
+    ],
+    "fact": "A modal dialog places the surrounding document outside normal interaction.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-5a36b29c7e2d",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A page is being printed on paper and should hide its navigation.",
+    "question": "Which CSS at-rule can target the print output type?",
+    "answer": "Media",
+    "aliases": [
+      "media query",
+      "@media"
+    ],
+    "fact": "The same mechanism can respond to viewport width or motion preferences.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-d6cee4d3c40f",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A headline needs breathing room inside its colored border.",
+    "question": "Which CSS box-model property adds space between the content and the border?",
+    "answer": "Padding",
+    "aliases": [],
+    "fact": "The element's background normally extends into this space.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-406ea1f58482",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "Two cards need space outside their borders.",
+    "question": "Which CSS box-model property controls that outer space?",
+    "answer": "Margin",
+    "aliases": [],
+    "fact": "Vertical margins between block boxes can collapse under certain conditions.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "atlas-original-412fcecc2526",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A boxed panel must stay exactly the specified width with its border and padding included.",
+    "question": "Which box-sizing value makes that happen?",
+    "answer": "Border-box",
+    "aliases": [
+      "border box"
+    ],
+    "fact": "The alternative content-box measures the content area alone.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-1b1013d4d55e",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A design places three columns and two rows into one layout.",
+    "question": "Which CSS layout system explicitly defines tracks in both dimensions?",
+    "answer": "Grid",
+    "aliases": [
+      "CSS Grid",
+      "grid layout"
+    ],
+    "fact": "Its fr unit can allocate a fraction of the space left in a track sizing calculation.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "atlas-original-9f124b3a6292",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A navigation bar arranges buttons in a row that can wrap.",
+    "question": "Which CSS layout model is built around a main axis and a cross axis?",
+    "answer": "Flexbox",
+    "aliases": [
+      "flex layout",
+      "flexible box layout"
+    ],
+    "fact": "Changing flex-direction can switch the main axis from horizontal to vertical.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-d2cc3363ee0b",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A grid layout needs evenly spaced gutters between its tracks.",
+    "question": "Which CSS property sets row and column spacing without adding outer margins?",
+    "answer": "Gap",
+    "aliases": [
+      "grid-gap"
+    ],
+    "fact": "With two values, the row spacing comes first.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "atlas-original-059fccbce7e9",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A long row of flexible cards has room left after the items have been sized.",
+    "question": "Which CSS property distributes that space along the main axis?",
+    "answer": "Justify-content",
+    "aliases": [
+      "justify content"
+    ],
+    "fact": "The space-between value places the first and last items at opposite ends when there is spare space.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-5f93428564e9",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A single card in a flex row needs a different cross-axis alignment from its neighbors.",
+    "question": "Which CSS property overrides the container's alignment for this one item?",
+    "answer": "Align-self",
+    "aliases": [
+      "align self"
+    ],
+    "fact": "Its auto value normally defers to the alignment defined by the parent.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-b793678c7279",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A section heading should scroll normally until it reaches the top of its scroll container.",
+    "question": "Which CSS positioning value can keep it there while the section passes?",
+    "answer": "Sticky",
+    "aliases": [
+      "position sticky"
+    ],
+    "fact": "A non-auto inset such as top supplies the threshold for that axis.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "atlas-original-d1ae921ca7ee",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A designer wants a banner pinned to the viewport even while the page scrolls.",
+    "question": "Which CSS positioning value usually does that?",
+    "answer": "Fixed",
+    "aliases": [
+      "position fixed"
+    ],
+    "fact": "Some transformed ancestors establish a different containing block for a fixed element.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "atlas-original-51fa47a8d647",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "Two positioned menus overlap.",
+    "question": "Which CSS property gives each menu its stacking level within its stacking context?",
+    "answer": "Z-index",
+    "aliases": [
+      "z index"
+    ],
+    "fact": "An element cannot outrank an unrelated higher stacking context merely by raising its own value.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-68eae1f750db",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An avatar's file is rectangular but its frame must stay square.",
+    "question": "Which object-fit value fills the frame by cropping excess image area?",
+    "answer": "Cover",
+    "aliases": [
+      "object-fit cover"
+    ],
+    "fact": "Object-position can change which part of the cropped image remains visible.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-35b904a99e99",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A large poster must fit a smaller box with every edge visible.",
+    "question": "Which object-fit value preserves the whole image and may leave empty space?",
+    "answer": "Contain",
+    "aliases": [
+      "object-fit contain"
+    ],
+    "fact": "The image keeps its intrinsic aspect ratio during the fit.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-33cc6b73a7b4",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A photo is displayed in grayscale by the browser without changing its file.",
+    "question": "Which CSS property applies grayscale(), blur() and similar visual effects?",
+    "answer": "Filter",
+    "aliases": [
+      "CSS filter"
+    ],
+    "fact": "Multiple filter functions are applied in the order they appear.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-2a95618a3420",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "The corners of a button should look rounded.",
+    "question": "Which CSS property sets the curvature of its corners?",
+    "answer": "Border-radius",
+    "aliases": [
+      "border radius"
+    ],
+    "fact": "A sufficiently large radius on a square can give it a circular outline.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "atlas-original-e1adc1987e7e",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A button should fade smoothly between two colors when hovered.",
+    "question": "Which CSS feature interpolates a property when its value changes?",
+    "answer": "Transition",
+    "aliases": [
+      "CSS transition"
+    ],
+    "fact": "Its timing function controls how quickly the value changes during different parts of the duration.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "atlas-original-74488d6dd8d4",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A logo needs a multi-stage animation with poses at chosen percentages.",
+    "question": "Which CSS at-rule defines its named sequence of stages?",
+    "answer": "Keyframes",
+    "aliases": [
+      "@keyframes"
+    ],
+    "fact": "A percentage in the sequence measures elapsed animation time.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "atlas-original-18f01c34845f",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A game icon rotates correctly but seems to orbit around a distant corner.",
+    "question": "Which CSS property sets the point about which the icon rotates?",
+    "answer": "Transform-origin",
+    "aliases": [
+      "transform origin"
+    ],
+    "fact": "Percentages can position the pivot relative to the element's own reference box.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-2795a987e602",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A designer makes an overlay translucent and notices its text fades too.",
+    "question": "Which CSS property makes an entire element and its descendants transparent together?",
+    "answer": "Opacity",
+    "aliases": [],
+    "fact": "An alpha value on only the background color can leave the text fully opaque.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "atlas-original-9cea4e800e8b",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An article specifies type in units tied to the root element's font size.",
+    "question": "Which three-letter CSS unit does it use?",
+    "answer": "Rem",
+    "aliases": [
+      "root em"
+    ],
+    "fact": "This unit lets unrelated components share one typography scale.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-5a02935badc9",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A television web app sizes text using one percent of the visible area's width.",
+    "question": "Which CSS viewport unit measures that fraction?",
+    "answer": "Vw",
+    "aliases": [
+      "viewport width unit"
+    ],
+    "fact": "The corresponding height-based unit is vh.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-cd95ffba5b23",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A designer wants type to scale fluidly but stay between a minimum and a maximum.",
+    "question": "Which CSS function takes those two bounds around a preferred value?",
+    "answer": "Clamp",
+    "aliases": [
+      "clamp()"
+    ],
+    "fact": "The preferred value can combine a fixed length with a viewport-relative length.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-c12b93bfefc3",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An app stores its accent color in a CSS custom property.",
+    "question": "Which CSS function retrieves the stored value and can supply a fallback?",
+    "answer": "Var",
+    "aliases": [
+      "var()"
+    ],
+    "fact": "Custom-property names start with two hyphens and are case-sensitive.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-dc638ed0fdde",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "Two CSS rules target the same element in the same cascade layer and origin.",
+    "question": "What measure compares the selector weights before source order breaks a tie?",
+    "answer": "Specificity",
+    "aliases": [
+      "CSS specificity"
+    ],
+    "fact": "An ID selector outweighs any number of ordinary class selectors in the usual specificity comparison.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-49c4071e57ba",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A designer needs to style an input only while it has keyboard focus worth highlighting.",
+    "question": "Which CSS pseudo-class lets the browser decide when a focus cue should be visible?",
+    "answer": "Focus-visible",
+    "aliases": [
+      ":focus-visible"
+    ],
+    "fact": "A browser can match this state after keyboard navigation even when a pointer click would not match.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-b40985f28698",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A list alternates shading on every second row.",
+    "question": "Which CSS pseudo-class accepts an index such as 2n to select matching siblings?",
+    "answer": "Nth-child",
+    "aliases": [
+      ":nth-child"
+    ],
+    "fact": "Sibling positions are counted starting at one.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-0a89dfa34bc7",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A page is too wide on a phone because the browser initially lays it out like a desktop page.",
+    "question": "What meta setting commonly uses width=device-width to choose a mobile layout width?",
+    "answer": "Viewport",
+    "aliases": [
+      "viewport meta tag"
+    ],
+    "fact": "The initial-scale value can set the starting zoom level.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-e7450e777753",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A designer sketches a website using simple boxes without final artwork.",
+    "question": "What do designers call that early structural drawing?",
+    "answer": "Wireframe",
+    "aliases": [],
+    "fact": "A first pass can be drawn on paper before any code exists.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-69c75ba161eb",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A software demo looks real and lets a tester click through several screens.",
+    "question": "What do designers call this interactive early model of the product?",
+    "answer": "Prototype",
+    "aliases": [
+      "interactive prototype"
+    ],
+    "fact": "A prototype can simulate a workflow while using entirely fake data.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "atlas-original-cc9b35038c36",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A navigation row reads “Home › Travel › Packing”.",
+    "question": "What is this trail of links to parent sections called?",
+    "answer": "Breadcrumbs",
+    "aliases": [
+      "breadcrumb trail",
+      "breadcrumb navigation"
+    ],
+    "fact": "Individual links let readers jump several levels up a hierarchy.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "atlas-original-d29ee3eee2c3",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A mobile app's three horizontal bars open a navigation panel.",
+    "question": "What food name is commonly given to this menu icon?",
+    "answer": "Hamburger",
+    "aliases": [
+      "hamburger menu",
+      "hamburger icon"
+    ],
+    "fact": "Its stacked strokes represent items arranged in a list.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "atlas-original-75db9f8cde8c",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A loading page shows pale rectangles shaped like the content that will arrive.",
+    "question": "What kind of loading screen uses those placeholders?",
+    "answer": "Skeleton screen",
+    "aliases": [
+      "skeleton loading",
+      "skeleton"
+    ],
+    "fact": "The placeholders can reserve the eventual content's space and reduce layout shifts.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "atlas-original-add124a9eb57",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A list waits to fetch the next photographs until you approach them.",
+    "question": "What loading strategy delays work until it is likely to be needed?",
+    "answer": "Lazy loading",
+    "aliases": [
+      "lazy-load",
+      "lazy load"
+    ],
+    "fact": "Image elements can ask for this behavior using the loading attribute.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "atlas-original-580d13fc5149",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A visitor follows a link to a vanished page.",
+    "question": "Which HTTP status code ordinarily means the requested resource was not found?",
+    "answer": "404",
+    "aliases": [
+      "four oh four",
+      "four hundred four"
+    ],
+    "fact": "A server may return a custom explanation along with the status code.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "atlas-original-44eb580e779a",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An article moves permanently to a new address.",
+    "question": "Which classic HTTP redirect code is called Moved Permanently?",
+    "answer": "301",
+    "aliases": [
+      "three oh one"
+    ],
+    "fact": "The response normally supplies the new address in its Location header.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "atlas-original-20d65c6fe85d",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A browser checks a cached file and the server says its copy is still valid.",
+    "question": "Which HTTP status code means Not Modified?",
+    "answer": "304",
+    "aliases": [
+      "three oh four"
+    ],
+    "fact": "The server can skip sending a full response body in this exchange.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-f98974abc2c2",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A client has requested a page too often and exceeded the server’s rate limit.",
+    "question": "Which HTTP status code means Too Many Requests?",
+    "answer": "429",
+    "aliases": [
+      "four twenty nine"
+    ],
+    "fact": "A Retry-After header can say how long to wait before trying again.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "atlas-original-0231222b5aae",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A web address starts with a scheme and ends with a path.",
+    "question": "Which part such as example.org names the destination machine or site?",
+    "answer": "Host",
+    "aliases": [
+      "hostname",
+      "host name"
+    ],
+    "fact": "A port may follow the host after a colon.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-4477d254877f",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A website moves unrelated shopping and support services to store.example.org and help.example.org.",
+    "question": "What are store and help called relative to example.org?",
+    "answer": "Subdomains",
+    "aliases": [
+      "subdomain"
+    ],
+    "fact": "A site can point different subdomains to completely different servers.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "atlas-original-011e475d6848",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A browser stores a small value so a site can recognize the same shopping session.",
+    "question": "What is the web term for that stored value sent on matching requests?",
+    "answer": "Cookie",
+    "aliases": [
+      "HTTP cookie"
+    ],
+    "fact": "A cookie's expiry can let it survive closing the browser.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "atlas-original-fb524013e22d",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A web app saves a draft with a browser feature that persists across ordinary browsing sessions.",
+    "question": "Which Web Storage object persists for the same origin until cleared?",
+    "answer": "LocalStorage",
+    "aliases": [
+      "local storage"
+    ],
+    "fact": "The companion sessionStorage object has a lifetime tied to a page session.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-a3c2da73e97c",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A reader keeps an article open after losing network access.",
+    "question": "Which browser-side worker can handle fetch events for an offline web app?",
+    "answer": "Service worker",
+    "aliases": [],
+    "fact": "A service worker can respond with a previously cached asset.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-cac6178da1de",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An image opens immediately on a second visit because a nearby copy was saved.",
+    "question": "What do we call temporary storage kept to make repeated access faster?",
+    "answer": "Cache",
+    "aliases": [
+      "browser cache"
+    ],
+    "fact": "A cache may discard older entries when it reaches its size limit.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-b89daa119357",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A web page requests JSON and receives a response later while remaining interactive.",
+    "question": "What word describes an operation that can finish independently of the current flow?",
+    "answer": "Asynchronous",
+    "aliases": [
+      "async"
+    ],
+    "fact": "JavaScript promises represent an eventual value or failure from such work.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-c598a573e0d5",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A downloadable article has type application/pdf.",
+    "question": "What kind of identifier tells software how to interpret the response body?",
+    "answer": "Media type",
+    "aliases": [
+      "MIME type",
+      "content type"
+    ],
+    "fact": "The Content-Type header carries this identifier in an HTTP response.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-c1f80516784e",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A server can send a photograph in pieces so a media player can jump to one part.",
+    "question": "What kind of HTTP request asks for just a byte interval of a resource?",
+    "answer": "Range request",
+    "aliases": [
+      "byte range request"
+    ],
+    "fact": "A successful partial response normally uses status 206.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-ea7fbb963368",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A video meeting needs a browser feature for real-time audio and video between peers.",
+    "question": "Which family of web APIs was designed for that job?",
+    "answer": "WebRTC",
+    "aliases": [
+      "web real-time communication"
+    ],
+    "fact": "The same technology supports data channels between peers.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-66c88671e074",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A server keeps a two-way conversation open with a browser after a handshake.",
+    "question": "Which web protocol uses ws or wss addresses for this connection?",
+    "answer": "WebSocket",
+    "aliases": [
+      "web sockets",
+      "websocket protocol"
+    ],
+    "fact": "Either peer can send messages while the connection stays open.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-9350cad4cd95",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A sports scoreboard should receive one-way updates from a web server over a persistent HTTP response.",
+    "question": "Which web feature uses the EventSource interface for these updates?",
+    "answer": "Server-sent events",
+    "aliases": [
+      "SSE",
+      "server sent events"
+    ],
+    "fact": "A client can reconnect and supply the identifier of the last event it received.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-3203c663fa01",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A script edits the browser's in-memory tree of elements.",
+    "question": "Which three-letter acronym names that tree interface?",
+    "answer": "DOM",
+    "aliases": [
+      "document object model"
+    ],
+    "fact": "A text node is part of this tree even though it is not an element.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-7c001f472cc7",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "Clicking a nested icon also triggers a click listener on its parent button.",
+    "question": "What event phase allows the click to travel outward through its ancestors?",
+    "answer": "Bubbling",
+    "aliases": [
+      "event bubbling",
+      "bubble phase"
+    ],
+    "fact": "Delegated listeners can use this behavior to handle several children in one place.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-2ed53057a5ee",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "An engineer avoids running a search on every keystroke and waits until the user pauses.",
+    "question": "What technique postpones a function until calls have gone quiet?",
+    "answer": "Debouncing",
+    "aliases": [
+      "debounce"
+    ],
+    "fact": "Throttling instead places a limit on how often a function can run.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-fd6eeab4767c",
+    "topic": "technology",
+    "subtopic": "web pages and interfaces",
+    "context": "A scroll handler is allowed to run at most once within each short time interval.",
+    "question": "Which technique caps its call rate even while the events keep coming?",
+    "answer": "Throttling",
+    "aliases": [
+      "throttle"
+    ],
+    "fact": "It can give regular updates throughout a long burst of input.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-ac497f374b62",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A digital photo looks blocky when enlarged far enough.",
+    "question": "What is one individual picture element called?",
+    "answer": "Pixel",
+    "aliases": [],
+    "fact": "An image's dimensions usually count these elements across and down.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-0338bc4d46f7",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A designer wants a logo that can grow from a business card to a billboard with smooth edges.",
+    "question": "What kind of graphic stores paths and shapes instead of a grid of dots?",
+    "answer": "Vector graphic",
+    "aliases": [
+      "vector",
+      "vector image"
+    ],
+    "fact": "Screen displays ultimately convert the shapes into pixels at the chosen size.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "atlas-original-8247c7e079e3",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photograph is stored as a fixed rectangular grid of colored samples.",
+    "question": "What general type of image is this, as opposed to a drawing made from paths?",
+    "answer": "Raster image",
+    "aliases": [
+      "raster",
+      "bitmap",
+      "bitmap image"
+    ],
+    "fact": "Its detail is limited by the number and spacing of its samples.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "atlas-original-7769fd87e4b2",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A screen mixes colored light from red, green and blue subpixels.",
+    "question": "What three-letter name identifies that color model?",
+    "answer": "RGB",
+    "aliases": [],
+    "fact": "Adding all three channels at full strength normally gives white.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "atlas-original-b2a08d54b873",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A printer lays down cyan, magenta and yellow inks plus a separate black ink.",
+    "question": "What four-letter abbreviation identifies that printing model?",
+    "answer": "CMYK",
+    "aliases": [],
+    "fact": "The separate black channel helps produce sharp text and dense dark tones.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-e1a53545a17e",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "An image editor stores opacity separately from red, green and blue.",
+    "question": "What Greek-letter name is given to this fourth channel?",
+    "answer": "Alpha",
+    "aliases": [
+      "alpha channel"
+    ],
+    "fact": "A partly transparent edge can blend smoothly with different backgrounds.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-a3047940875b",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A screenshot's sharp text should survive compression without losing detail.",
+    "question": "What kind of compression permits exact reconstruction of the original data?",
+    "answer": "Lossless",
+    "aliases": [
+      "lossless compression"
+    ],
+    "fact": "Such methods can exploit repetition without permanently discarding pixel values.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "atlas-original-67894cf3e8da",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A camera saves smaller files by throwing away some information the eye is less likely to notice.",
+    "question": "What type of compression makes that irreversible tradeoff?",
+    "answer": "Lossy",
+    "aliases": [
+      "lossy compression"
+    ],
+    "fact": "Repeated encoding can introduce additional visible artifacts.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "atlas-original-6313e09f33c8",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A small icon needs transparency and lossless pixels on a web page.",
+    "question": "Which common three-letter image format stands for Portable Network Graphics?",
+    "answer": "PNG",
+    "aliases": [],
+    "fact": "It supports both indexed colors and full-color images.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "atlas-original-2307867d89cb",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "Early web animations often consisted of a short loop with a limited color palette.",
+    "question": "Which image format uses the extension named for Graphics Interchange Format?",
+    "answer": "GIF",
+    "aliases": [],
+    "fact": "Each frame can use a palette containing up to 256 entries.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-714ff6e31bc2",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A camera offers a common compressed photo format named for a photographic experts group.",
+    "question": "What familiar four-letter abbreviation names this format?",
+    "answer": "JPEG",
+    "aliases": [
+      "JPG"
+    ],
+    "fact": "Heavy compression can reveal boundaries between small image blocks.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-5412f5b58170",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A logo file contains text describing geometric shapes in XML.",
+    "question": "Which web image format is short for Scalable Vector Graphics?",
+    "answer": "SVG",
+    "aliases": [],
+    "fact": "The file can include accessible text descriptions as well as paths.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "atlas-original-8f707964739a",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photographer wants the sensor measurements before the camera's usual final color processing.",
+    "question": "What kind of camera file preserves that data for later development?",
+    "answer": "RAW",
+    "aliases": [
+      "raw image",
+      "camera raw"
+    ],
+    "fact": "Different camera makers use different formats for these files.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "atlas-original-47b63aaab9b2",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photo file's embedded metadata identifies shutter speed, lens and original capture time.",
+    "question": "What four-letter metadata standard carries these camera details?",
+    "answer": "Exif",
+    "aliases": [
+      "exchangeable image file format"
+    ],
+    "fact": "Some cameras also store GPS coordinates in the same metadata group.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-15f658c28c5b",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A print designer needs a file that preserves page layout and embeds fonts.",
+    "question": "Which format stands for Portable Document Format?",
+    "answer": "PDF",
+    "aliases": [],
+    "fact": "A single document can mix vector drawings, text and raster photographs.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-da5abff6a384",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A scan archivist needs a tagged image format that can hold multiple pages in one file.",
+    "question": "What format commonly uses the .tif extension?",
+    "answer": "TIFF",
+    "aliases": [
+      "tagged image file format"
+    ],
+    "fact": "The container permits several compression methods, including lossless options.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "atlas-original-ddb58bf169c5",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photo contains private camera metadata but its visible pixels are fine.",
+    "question": "What does the word metadata mean here?",
+    "answer": "Data about data",
+    "aliases": [
+      "descriptive data",
+      "information about data"
+    ],
+    "fact": "Removing metadata need not alter the picture's visible content.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-7bbf1f086ac8",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "An editor turns a color portrait into an image containing only shades between black and white.",
+    "question": "What image mode is that commonly called?",
+    "answer": "Grayscale",
+    "aliases": [
+      "greyscale",
+      "grayscale mode"
+    ],
+    "fact": "The stored brightness can still have many levels between its extremes.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-31698d61f27e",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A picture file stores a small table of colors and a table index for each pixel.",
+    "question": "What is that table of colors called?",
+    "answer": "Palette",
+    "aliases": [
+      "color palette",
+      "colour palette"
+    ],
+    "fact": "Several pixel values can reference entries in the same shared table.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-f1e6f7ddcd74",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A design uses tiny dots of different colors to suggest tones absent from its limited palette.",
+    "question": "What is this technique called?",
+    "answer": "Dithering",
+    "aliases": [
+      "dither"
+    ],
+    "fact": "The eye averages neighboring dots when viewed from sufficient distance.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-da543bcfdcf4",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "An image editor softens the jagged steps on the edge of a diagonal line.",
+    "question": "What rendering technique reduces that stair-step appearance?",
+    "answer": "Anti-aliasing",
+    "aliases": [
+      "antialiasing"
+    ],
+    "fact": "Gray or partially covered pixels can make a high-contrast edge appear smoother.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-2bbbc239ed40",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A tiny version of a detailed fabric pattern shows false ripples after resizing.",
+    "question": "What name is given to the large interference-like pattern?",
+    "answer": "Moiré",
+    "aliases": [
+      "moire",
+      "moiré pattern"
+    ],
+    "fact": "Fine repeating patterns can interact with a camera's sampling grid.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-a19cf7ffea8b",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photo editor lets the user work on the sky independently of the foreground.",
+    "question": "What stacked image components make this possible?",
+    "answer": "Layers",
+    "aliases": [
+      "image layers",
+      "layer"
+    ],
+    "fact": "Layers can be rearranged to change which artwork covers another.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "atlas-original-01a9a6f605d8",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A retoucher hides parts of a layer using a separate grayscale control image.",
+    "question": "What is that control image called?",
+    "answer": "Layer mask",
+    "aliases": [
+      "mask"
+    ],
+    "fact": "Painting white or black can reveal or conceal the corresponding layer regions.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-a0210db54b72",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "An illustrator draws a smooth curve by moving endpoints and control handles.",
+    "question": "What mathematical curve widely used in vector editors is named for a French engineer?",
+    "answer": "Bézier curve",
+    "aliases": [
+      "Bezier curve",
+      "Bezier"
+    ],
+    "fact": "A cubic version uses two endpoints and two additional control points.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-efd0510b03e8",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "An illustrator wants lettering to display the same way even if the recipient lacks the font.",
+    "question": "What does a vector editor convert letters into when it replaces them with editable paths?",
+    "answer": "Outlines",
+    "aliases": [
+      "letter outlines",
+      "glyph outlines"
+    ],
+    "fact": "The resulting geometric shapes can display without the original font file.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "atlas-original-778fe8927d45",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A graphic combines a foreground and background into one visual result.",
+    "question": "What is the general term for combining image elements this way?",
+    "answer": "Compositing",
+    "aliases": [
+      "image compositing"
+    ],
+    "fact": "Alpha values can control how much of the background shows through.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-67fb922b454b",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photograph's horizontal span is 16 units for every 9 units of height.",
+    "question": "What name describes this relationship between width and height?",
+    "answer": "Aspect ratio",
+    "aliases": [],
+    "fact": "Changing it without cropping or padding can distort the image.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-fc011335e80a",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photo editor trims the left edge and the top while leaving the remaining pixels at their original scale.",
+    "question": "What operation is this?",
+    "answer": "Cropping",
+    "aliases": [
+      "crop"
+    ],
+    "fact": "A crop can change the aspect ratio without stretching the image.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-add963ae65c9",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A smooth gradient breaks into broad visible stripes on a screen.",
+    "question": "What artifact is caused by too few distinguishable tonal steps?",
+    "answer": "Banding",
+    "aliases": [
+      "color banding",
+      "colour banding"
+    ],
+    "fact": "Higher bit depth can reduce banding before the final display stage.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-73f3f74b5bfa",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A digital color channel stores more possible levels when it uses more bits per sample.",
+    "question": "What image specification describes that number of bits?",
+    "answer": "Bit depth",
+    "aliases": [
+      "color depth",
+      "colour depth"
+    ],
+    "fact": "Eight bits can represent 256 distinct levels in a single channel.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-e80833e7ed5a",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "An image histogram piles up against the brightest available value, hiding differences between bright clouds.",
+    "question": "What does a photographer call this loss at the recording limit?",
+    "answer": "Clipping",
+    "aliases": [
+      "highlight clipping",
+      "clipped highlights"
+    ],
+    "fact": "Once every affected channel reaches its maximum, some detail is unrecoverable.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-1b4140b07dad",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photo looks too blue under indoor lighting because the camera guessed the lamp color incorrectly.",
+    "question": "Which adjustment is intended to make neutral objects look neutral?",
+    "answer": "White balance",
+    "aliases": [
+      "color balance",
+      "colour balance"
+    ],
+    "fact": "A gray card can provide a known neutral reference.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "atlas-original-3fe4a8aafb7f",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A photographer combines several exposures to capture detail in both shadows and bright windows.",
+    "question": "What three-letter term describes the expanded brightness range?",
+    "answer": "HDR",
+    "aliases": [
+      "high dynamic range"
+    ],
+    "fact": "Tone mapping can fit the captured range onto a more limited display.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "atlas-original-495ea23b0547",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A display specification lists a set of colors such as sRGB or Display P3.",
+    "question": "What is the range of colors a device can reproduce called?",
+    "answer": "Gamut",
+    "aliases": [
+      "color gamut",
+      "colour gamut"
+    ],
+    "fact": "Two displays can have the same resolution but reproduce different sets of colors.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-25e7fea868f4",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A paper brochure is printed with color extending beyond the intended cut line.",
+    "question": "What is this extra image area called in print production?",
+    "answer": "Bleed",
+    "aliases": [
+      "print bleed"
+    ],
+    "fact": "It prevents thin white edges if trimming shifts slightly.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "atlas-original-d93fe73f1bd6",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "Two neighboring letters look too far apart even though the rest of the word looks right.",
+    "question": "What typographic adjustment changes spacing for that individual pair?",
+    "answer": "Kerning",
+    "aliases": [
+      "kern"
+    ],
+    "fact": "An uppercase A beside a V often benefits from this adjustment.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-0b3aa2ea777a",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A paragraph looks cramped because its baselines are too close together.",
+    "question": "What traditional typography term means the vertical distance from one baseline to the next?",
+    "answer": "Leading",
+    "aliases": [
+      "line spacing",
+      "line height"
+    ],
+    "fact": "The name recalls strips of lead once placed between lines of metal type.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-2c04cb0cc097",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "Two neighboring letters such as f and i are drawn together as a single glyph.",
+    "question": "What is that combined glyph called?",
+    "answer": "Ligature",
+    "aliases": [
+      "typographic ligature"
+    ],
+    "fact": "A font can substitute it without changing the underlying text characters.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-afc69750dd69",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A coding editor displays a narrow i and a wide W in equal-width character cells.",
+    "question": "What category of typeface does it use?",
+    "answer": "Monospaced",
+    "aliases": [
+      "monospace",
+      "fixed-width"
+    ],
+    "fact": "Equal character widths help line up columns in plain text.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "atlas-original-18b08be7ffed",
+    "topic": "technology",
+    "subtopic": "digital pictures and design",
+    "context": "A printed capital T has small finishing strokes at the ends of its main lines.",
+    "question": "What are those small typographic strokes called?",
+    "answer": "Serifs",
+    "aliases": [
+      "serif"
+    ],
+    "fact": "Sans serif literally describes typefaces without these strokes.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-0af065bca6a9",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An older radio broadcast contains just one audio channel even when heard through two speakers.",
+    "question": "What term describes this single-channel sound?",
+    "answer": "Mono",
+    "aliases": [
+      "monaural",
+      "monophonic"
+    ],
+    "fact": "Playing one signal through two speakers does not create independent stereo information.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "atlas-original-62aae0662d0f",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A microphone converts changes in air pressure into an electrical signal.",
+    "question": "What general engineering term describes a device that converts one form of energy into another?",
+    "answer": "Transducer",
+    "aliases": [],
+    "fact": "A loudspeaker performs a corresponding conversion in the other direction.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-abee15c6c739",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An audio engineer digitizes a waveform by measuring it many times a second.",
+    "question": "What quantity, expressed in hertz, counts those measurements per second?",
+    "answer": "Sample rate",
+    "aliases": [
+      "sampling rate",
+      "sampling frequency"
+    ],
+    "fact": "A standard audio CD uses 44,100 samples per second per channel.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "atlas-original-d8e61a8a217a",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A converter assigns each measured audio amplitude to one of a finite number of levels.",
+    "question": "What is this rounding of a continuous value to a discrete level called?",
+    "answer": "Quantization",
+    "aliases": [
+      "quantisation"
+    ],
+    "fact": "Using more bits per sample generally reduces the size of each step.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-0eba7880d748",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An audio recording stores sequences of numerical waveform samples directly.",
+    "question": "Which three-letter encoding method is short for pulse-code modulation?",
+    "answer": "PCM",
+    "aliases": [],
+    "fact": "Linear PCM is commonly used for uncompressed digital audio.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-5a3232642cec",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An audio editor shows the signal's amplitude rising and falling along a time axis.",
+    "question": "What is this familiar picture of a sound signal called?",
+    "answer": "Waveform",
+    "aliases": [
+      "waveform display"
+    ],
+    "fact": "A spectrogram instead shows how energy is distributed across frequencies over time.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-866d470e8038",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A researcher plots time horizontally, frequency vertically and intensity as color.",
+    "question": "What visualization of a changing sound is this?",
+    "answer": "Spectrogram",
+    "aliases": [],
+    "fact": "A bird call can make a distinctive pattern in this display.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "atlas-original-f21b4b03b4c1",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A sound engineer raises a signal until its peaks flatten against the device's limit.",
+    "question": "What kind of distortion produces these flattened peaks?",
+    "answer": "Clipping",
+    "aliases": [
+      "audio clipping"
+    ],
+    "fact": "A clipped waveform often introduces additional high-frequency components.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-62265787a009",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A voice recording has soft syllables and loud peaks that need to be closer in level.",
+    "question": "What audio processor reduces the differences above a chosen threshold?",
+    "answer": "Compressor",
+    "aliases": [
+      "dynamic range compressor",
+      "audio compressor"
+    ],
+    "fact": "Its ratio sets how much a level increase above the threshold is reduced.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "atlas-original-3c2c3a459d15",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A mastering engineer wants to prevent peaks exceeding a ceiling.",
+    "question": "What dynamics processor acts like a compressor with a very high ratio?",
+    "answer": "Limiter",
+    "aliases": [
+      "peak limiter"
+    ],
+    "fact": "A look-ahead design can respond in time to catch brief peaks.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "atlas-original-48cd020279f4",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A studio device greatly reduces the signal when its level falls below a threshold.",
+    "question": "Which processor can silence the pauses between microphone phrases?",
+    "answer": "Noise gate",
+    "aliases": [
+      "gate"
+    ],
+    "fact": "A release control can make the return to silence gradual.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-c658c7aead8a",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A singer hears lingering reflected sound in a stone hall after a note ends.",
+    "question": "What audio effect simulates that dense tail of reflections?",
+    "answer": "Reverb",
+    "aliases": [
+      "reverberation"
+    ],
+    "fact": "Larger rooms can produce longer decay times when their surfaces reflect sound.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-f6ca2ac409fd",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A guitarist hears distinct repeats of a note at regular time intervals.",
+    "question": "What common effects-pedal name describes these timed repeats?",
+    "answer": "Delay",
+    "aliases": [
+      "echo",
+      "delay effect"
+    ],
+    "fact": "Feeding some delayed output back to the input can create multiple repeats.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "atlas-original-9ca32a80f8e5",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An audio engineer wants to reduce strong bass while leaving higher frequencies largely intact.",
+    "question": "What type of filter passes frequencies above a cutoff?",
+    "answer": "High-pass filter",
+    "aliases": [
+      "high pass filter",
+      "low-cut filter"
+    ],
+    "fact": "The cutoff can be gradual rather than a perfectly sharp boundary.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-5ffbdf8e8d82",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A synthesizer control removes the buzzy high harmonics while keeping the bass.",
+    "question": "Which type of filter passes frequencies below its cutoff?",
+    "answer": "Low-pass filter",
+    "aliases": [
+      "low pass filter",
+      "high-cut filter"
+    ],
+    "fact": "Changing its cutoff during a note can alter the perceived timbre.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-cc9dbb0f28e1",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An unwanted hum sits near one narrow frequency in an audio recording.",
+    "question": "What kind of filter cuts a thin frequency band while preserving much of the rest?",
+    "answer": "Notch filter",
+    "aliases": [
+      "band-stop filter",
+      "band reject filter"
+    ],
+    "fact": "A high-Q filter affects a narrower range around its center frequency.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-e444881d9e70",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A mixing desk has separate controls for bass, midrange and treble.",
+    "question": "What device or processing function changes the level of selected frequency bands?",
+    "answer": "Equalizer",
+    "aliases": [
+      "equaliser",
+      "EQ"
+    ],
+    "fact": "A parametric version can adjust the center frequency and bandwidth.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "atlas-original-2a41115334b9",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A studio wants to move a recorded instrument toward the left side of a stereo mix.",
+    "question": "Which mixer control adjusts its left-right placement?",
+    "answer": "Pan",
+    "aliases": [
+      "pan control",
+      "panning"
+    ],
+    "fact": "A centered position generally sends signal to both sides.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "atlas-original-61d17deeed06",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A keyboard sends note numbers, velocities and timing messages to a synthesizer.",
+    "question": "Which standard carries these musical instructions rather than recorded sound?",
+    "answer": "MIDI",
+    "aliases": [
+      "musical instrument digital interface"
+    ],
+    "fact": "The same performance data can trigger completely different instrumental sounds.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-e12d106916e7",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A digital instrument plays back a recorded piano note whenever a key is pressed.",
+    "question": "What is the name for a device or program built around triggering recorded sounds?",
+    "answer": "Sampler",
+    "aliases": [],
+    "fact": "A recording can be mapped to different notes or to different playing strengths.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "atlas-original-d085208382b9",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A synthesizer uses a repeating electrical waveform as a basic sound source.",
+    "question": "Which circuit or software component generates that periodic signal?",
+    "answer": "Oscillator",
+    "aliases": [
+      "audio oscillator"
+    ],
+    "fact": "Changing its repetition frequency changes the perceived pitch.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-af32c6ac5884",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A synthesizer's envelope has stages called attack, decay, sustain and release.",
+    "question": "What standard four-letter abbreviation names the envelope?",
+    "answer": "ADSR",
+    "aliases": [],
+    "fact": "Sustain usually describes a level, while the other three stages describe times.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-6518638216fa",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A producer makes one track fade out while the next track fades in over it.",
+    "question": "What is this overlapping transition called?",
+    "answer": "Crossfade",
+    "aliases": [
+      "cross-fade"
+    ],
+    "fact": "The shape of the two gain curves affects the perceived loudness through the transition.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-d32266f9e6b1",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A listener hears old magnetic tape hiss in a quiet passage.",
+    "question": "What term compares the desired signal level with the background noise level?",
+    "answer": "Signal-to-noise ratio",
+    "aliases": [
+      "SNR",
+      "signal noise ratio"
+    ],
+    "fact": "The ratio is commonly expressed in decibels.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "atlas-original-d2bf1f371a43",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An audio plugin's bypassed and processed copies arrive at slightly different times and partly cancel.",
+    "question": "What filtering effect gives the frequency response a row of regularly spaced dips?",
+    "answer": "Comb filtering",
+    "aliases": [
+      "comb filter"
+    ],
+    "fact": "The spacing between dips depends on the time difference.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "atlas-original-06e254a0c0bd",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "Two tuning forks sound almost, but not quite, the same pitch.",
+    "question": "What periodic changes in loudness occur when their tones overlap?",
+    "answer": "Beats",
+    "aliases": [
+      "acoustic beats",
+      "beating"
+    ],
+    "fact": "The beat frequency equals the difference between the original frequencies.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "atlas-original-14bef817da29",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A screen around a vocal microphone catches the burst of air from a pronounced P.",
+    "question": "What studio accessory is this?",
+    "answer": "Pop filter",
+    "aliases": [
+      "pop screen",
+      "pop shield"
+    ],
+    "fact": "A fabric or metal mesh can disperse the moving air before it reaches the microphone.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "atlas-original-0748fafe78ee",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A microphone picks up sound mainly in front and less directly behind.",
+    "question": "What heart-shaped polar pattern describes this response?",
+    "answer": "Cardioid",
+    "aliases": [
+      "cardioid pattern"
+    ],
+    "fact": "The pattern's name comes from its heart-like shape on a polar graph.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-63c446dc85ed",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A field recordist wants sound from all directions around a microphone.",
+    "question": "What pickup pattern is designed for roughly equal sensitivity around it?",
+    "answer": "Omnidirectional",
+    "aliases": [
+      "omni",
+      "omnidirectional pattern"
+    ],
+    "fact": "Even a nominally omnidirectional microphone can become more directional at high frequencies.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-2233e418c35e",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A studio condenser microphone gets DC through the same balanced cable that carries its audio.",
+    "question": "What is this power arrangement called?",
+    "answer": "Phantom power",
+    "aliases": [
+      "phantom"
+    ],
+    "fact": "A common professional implementation supplies 48 volts.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-c1c6e553df0c",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A live microphone is held too close to the speaker playing its amplified output.",
+    "question": "What loop produces a growing squeal?",
+    "answer": "Feedback",
+    "aliases": [
+      "acoustic feedback",
+      "audio feedback"
+    ],
+    "fact": "Reducing loop gain below the point of oscillation can stop the sustained tone.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-3317798827ef",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A guitarist plugs directly into an interface but hears the note noticeably after playing it.",
+    "question": "What term describes that time delay in a digital audio system?",
+    "answer": "Latency",
+    "aliases": [
+      "audio latency"
+    ],
+    "fact": "A smaller audio buffer can reduce delay at the cost of more frequent processing.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-7bd43cbc9f75",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A listener wants a compressed album that decodes exactly to its original audio samples.",
+    "question": "Which open format abbreviates Free Lossless Audio Codec?",
+    "answer": "FLAC",
+    "aliases": [],
+    "fact": "It is designed for audio and can carry metadata such as track titles.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-d9d5ad774bdd",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An early portable player advertised support for MPEG Audio Layer III.",
+    "question": "What common three-character name identifies this compressed-audio format?",
+    "answer": "MP3",
+    "aliases": [],
+    "fact": "Its encoder can discard information judged hard to perceive in context.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-bd20d20b7c62",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "An interactive voice call needs an open audio codec designed for both speech and music.",
+    "question": "Which codec was standardized by the IETF in RFC 6716?",
+    "answer": "Opus",
+    "aliases": [],
+    "fact": "It can change its coding behavior to suit low-latency speech or higher-fidelity music.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-8e888d74bef2",
+    "topic": "technology",
+    "subtopic": "audio and recording",
+    "context": "A digital audio stream is sampled at a given rate.",
+    "question": "What surname names the frequency equal to half that sample rate?",
+    "answer": "Nyquist",
+    "aliases": [
+      "Harry Nyquist"
+    ],
+    "fact": "Frequency components above that limit can appear spuriously at lower frequencies unless filtered.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-d2a6f9e0aa25",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A video editor plays a sequence of still pictures quickly enough to show motion.",
+    "question": "What does FPS stand for in a frame-rate setting?",
+    "answer": "Frames per second",
+    "aliases": [
+      "frame per second"
+    ],
+    "fact": "The frame rate describes timing independently of image dimensions.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-da416a231cdb",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A film camera's aperture controls the size of the opening admitting light.",
+    "question": "What camera setting controls how long each exposure lasts?",
+    "answer": "Shutter speed",
+    "aliases": [
+      "exposure time",
+      "shutter time"
+    ],
+    "fact": "Long exposures make movement more likely to appear as blur.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-8bce6f4b8245",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A film shot keeps an actor sharp while the background becomes pleasantly blurred.",
+    "question": "What term describes the range of distances that appear acceptably sharp?",
+    "answer": "Depth of field",
+    "aliases": [
+      "DOF"
+    ],
+    "fact": "A wider aperture generally reduces this range when the other conditions stay similar.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-cfceb13f4aee",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A video editor changes the point of sharp focus from a nearby actor to someone behind them within one shot.",
+    "question": "What is this deliberate focus shift called?",
+    "answer": "Rack focus",
+    "aliases": [
+      "focus pull",
+      "pull focus"
+    ],
+    "fact": "It can guide attention while the camera stays in the same position.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-1a1be9d9ac27",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A filmmaker takes separate still images at intervals as a flower opens.",
+    "question": "What technique plays them back to make the slow event appear fast?",
+    "answer": "Time-lapse",
+    "aliases": [
+      "timelapse photography",
+      "time lapse"
+    ],
+    "fact": "The apparent speed depends on both the capture interval and the playback rate.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-aa223a7eaf2d",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A model is moved a small amount between each photographed frame.",
+    "question": "Which animation method makes it appear to move by itself?",
+    "answer": "Stop motion",
+    "aliases": [
+      "stop-motion animation"
+    ],
+    "fact": "Clay animation and puppet animation can both use this method.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-6903b0b7b686",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "An animator explicitly sets an object's pose at the beginning and end of a movement.",
+    "question": "What are these defining frames called?",
+    "answer": "Keyframes",
+    "aliases": [
+      "key frames",
+      "keyframe"
+    ],
+    "fact": "Software can interpolate the frames that lie between them.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-50ed9471bce7",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "An animation app automatically calculates the positions between two drawn poses.",
+    "question": "What traditional animation term is shortened to “tweening”?",
+    "answer": "Inbetweening",
+    "aliases": [
+      "in-betweening",
+      "inbetween animation"
+    ],
+    "fact": "The spacing of intermediate poses helps convey acceleration.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-fee1db1e6f65",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A camera pan shows different parts of the landscape as the camera turns left on its tripod.",
+    "question": "Which camera movement rotates the view upward or downward instead?",
+    "answer": "Tilt",
+    "aliases": [
+      "tilting"
+    ],
+    "fact": "Neither movement requires the camera to translate through space.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-3f1610c9bd00",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "In a movie, a camera actually moves closer to an actor along a track.",
+    "question": "What is this movement called, distinct from changing the lens's focal length?",
+    "answer": "Dolly in",
+    "aliases": [
+      "dolly",
+      "track in",
+      "push in"
+    ],
+    "fact": "The physical movement changes perspective between foreground and background.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "atlas-original-02ba8f8c357f",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A green backdrop disappears behind a weather presenter and is replaced by a map.",
+    "question": "Which compositing technique removes pixels selected by their color?",
+    "answer": "Chroma key",
+    "aliases": [
+      "chroma keying",
+      "color keying"
+    ],
+    "fact": "The backdrop color is chosen to contrast with the presenter and wardrobe.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "atlas-original-b326dd5ec39a",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A director records dialogue later in a studio while an actor matches the filmed mouth movements.",
+    "question": "What three-letter abbreviation is commonly used for automated dialogue replacement?",
+    "answer": "ADR",
+    "aliases": [],
+    "fact": "Matching timing and room sound helps the replacement fit the scene.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-703d2eb30314",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A sound artist records footsteps and rustling fabric in sync with a finished movie.",
+    "question": "What is this postproduction craft called?",
+    "answer": "Foley",
+    "aliases": [
+      "Foley art"
+    ],
+    "fact": "The name commemorates sound-effects artist Jack Foley.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-3d2c34091fed",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A compressed video occasionally stores a complete picture that can be decoded independently of adjacent pictures.",
+    "question": "Which frame type is commonly called an I-frame?",
+    "answer": "Intra frame",
+    "aliases": [
+      "intraframe",
+      "intra-coded frame"
+    ],
+    "fact": "Other frame types can describe changes relative to reference pictures.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-a9534255eff7",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A video file holds a picture track, several audio languages and optional subtitles.",
+    "question": "What general file-format role does MP4 or Matroska play?",
+    "answer": "Container",
+    "aliases": [
+      "media container",
+      "container format"
+    ],
+    "fact": "The same container can often hold data compressed with different codecs.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "atlas-original-13854d9d35f6",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A streaming service reduces a video's data per second to accommodate a slow connection.",
+    "question": "What rate is commonly measured in kilobits or megabits per second?",
+    "answer": "Bitrate",
+    "aliases": [
+      "bit rate"
+    ],
+    "fact": "Video dimensions alone do not determine the amount of data sent per second.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "atlas-original-0a5e91c5d652",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A player changes between several differently encoded versions of the same program as network conditions change.",
+    "question": "What kind of streaming is this?",
+    "answer": "Adaptive bitrate streaming",
+    "aliases": [
+      "adaptive streaming",
+      "ABR streaming"
+    ],
+    "fact": "A player can switch quality at boundaries between media segments.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-6cbb7232ccf4",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A traditional television picture draws alternate lines in separate fields.",
+    "question": "What display scanning method does this describe?",
+    "answer": "Interlacing",
+    "aliases": [
+      "interlaced scanning",
+      "interlaced video"
+    ],
+    "fact": "The letter i in a label such as 1080i indicates this method.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-e1ce3ef671b5",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A video label ends in p, as in 720p.",
+    "question": "What scanning method draws each frame's lines in sequence instead of alternating fields?",
+    "answer": "Progressive scan",
+    "aliases": [
+      "progressive scanning",
+      "progressive"
+    ],
+    "fact": "Motion can look different from interlaced footage at the same nominal line count.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-5eafe364816d",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A camera sensor reads successive rows at slightly different times, making a fast-moving propeller look bent.",
+    "question": "What shutter readout causes this artifact?",
+    "answer": "Rolling shutter",
+    "aliases": [],
+    "fact": "A global shutter records the rows at essentially the same exposure time.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-483c0b4e0e81",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A letterboxed film is displayed on a taller screen without cutting off the sides.",
+    "question": "Where do the black bars appear in this arrangement?",
+    "answer": "Top and bottom",
+    "aliases": [
+      "above and below",
+      "top bottom"
+    ],
+    "fact": "Black bars at the sides of a narrower picture are called pillarboxing.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-055343f1ddc8",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A broadcaster transmits an image using one brightness signal and two color-difference signals.",
+    "question": "What is the usual term for the brightness-like Y component in digital video?",
+    "answer": "Luma",
+    "aliases": [
+      "Y prime"
+    ],
+    "fact": "Chroma information can often be sampled less densely than the luma information.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "atlas-original-f643fc4a3114",
+    "topic": "technology",
+    "subtopic": "moving pictures",
+    "context": "A video signal marked 4:2:0 stores color at a lower spatial resolution than brightness.",
+    "question": "What general technique does this notation describe?",
+    "answer": "Chroma subsampling",
+    "aliases": [
+      "chrominance subsampling"
+    ],
+    "fact": "It takes advantage of the eye's greater sensitivity to fine brightness detail.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "atlas-original-6a420ceccf3f",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A bicycle chain links a large toothed wheel at the pedals to smaller ones at the back.",
+    "question": "What are the toothed wheels that engage a chain commonly called?",
+    "answer": "Sprockets",
+    "aliases": [
+      "sprocket",
+      "chain wheels"
+    ],
+    "fact": "A different number of teeth changes the distance traveled per pedal turn.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-79d7523c7658",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "On a multispeed bicycle, a moving arm shifts the chain sideways between gears.",
+    "question": "What is that shifting mechanism called?",
+    "answer": "Derailleur",
+    "aliases": [
+      "derailer"
+    ],
+    "fact": "A rear version also takes up slack as the chain path changes.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "atlas-original-7595c74d264e",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A cyclist stops pedaling but the rear wheel keeps turning freely.",
+    "question": "What mechanism in the rear hub or sprocket assembly allows this coasting?",
+    "answer": "Freewheel",
+    "aliases": [
+      "freehub",
+      "one-way clutch"
+    ],
+    "fact": "Small pawls or other one-way mechanisms engage again when the rider pedals.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-e1d583dad48c",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A door swings around the metal hardware along one edge.",
+    "question": "What mechanical joint allows this rotation?",
+    "answer": "Hinge",
+    "aliases": [
+      "hinges"
+    ],
+    "fact": "An ordinary pin hinge permits rotation mainly about one axis.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-8052d9e7eca3",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A heavy door eases itself shut through an oil-damped arm overhead.",
+    "question": "What device both stores opening energy and regulates the return speed?",
+    "answer": "Door closer",
+    "aliases": [
+      "automatic door closer"
+    ],
+    "fact": "A spring supplies the force while hydraulic resistance slows the closing motion.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "atlas-original-ec00d59da47e",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A wrench with a long handle turns a stubborn nut more easily.",
+    "question": "What rotational effect increases when the same force acts farther from the pivot?",
+    "answer": "Torque",
+    "aliases": [
+      "moment of force",
+      "turning moment"
+    ],
+    "fact": "Only the force component perpendicular to the lever arm contributes to the turning effect.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "atlas-original-8c1fedf681bb",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A crowbar rests on a small block as it pries up a board.",
+    "question": "What is the support point about which the bar turns called?",
+    "answer": "Fulcrum",
+    "aliases": [
+      "pivot"
+    ],
+    "fact": "Moving the fulcrum changes the relative lengths of the two lever arms.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "atlas-original-2155aca46a89",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A flagpole rope passes around a grooved wheel at the top.",
+    "question": "What simple machine changes the direction of the pull?",
+    "answer": "Pulley",
+    "aliases": [
+      "fixed pulley"
+    ],
+    "fact": "A single fixed wheel ideally changes direction without multiplying the applied force.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-a85aa4a4938e",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A hoist uses several loops of rope between a fixed set of pulleys and a moving one.",
+    "question": "What is this compound lifting arrangement called?",
+    "answer": "Block and tackle",
+    "aliases": [
+      "block-and-tackle"
+    ],
+    "fact": "Additional supporting rope segments reduce the force needed but require pulling more rope.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-8431a41290dc",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A screw jack raises a heavy load when a handle turns a threaded shaft.",
+    "question": "Which simple machine is effectively wrapped around the shaft to make the thread?",
+    "answer": "Inclined plane",
+    "aliases": [
+      "ramp"
+    ],
+    "fact": "The thread trades a long turning distance for a small upward movement.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "atlas-original-13eaab9979a4",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "The tip of a screwdriver repeatedly slips out of a recess before a screw is fully driven.",
+    "question": "What term describes the tool being forced out in this way?",
+    "answer": "Cam-out",
+    "aliases": [
+      "cam out",
+      "camming out"
+    ],
+    "fact": "The tendency depends partly on the geometry of the drive recess.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "atlas-original-fd7f9fcf2aee",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A screw is specified by its diameter and the axial distance between successive thread peaks.",
+    "question": "What is the name of that spacing?",
+    "answer": "Pitch",
+    "aliases": [
+      "thread pitch"
+    ],
+    "fact": "On a single-start thread, one full turn advances by one pitch.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-9a6f1b79ebc3",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A threaded fastener has several intertwined helical paths.",
+    "question": "What term describes its axial travel per complete revolution?",
+    "answer": "Lead",
+    "aliases": [
+      "screw lead",
+      "thread lead"
+    ],
+    "fact": "The lead can exceed the pitch when there is more than one thread start.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-e1893b14043e",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A fastener has a smooth shank and is secured by deforming its far end into a second head.",
+    "question": "What permanent mechanical fastener is this?",
+    "answer": "Rivet",
+    "aliases": [],
+    "fact": "Aircraft skins and metal bridges have both used riveted joints.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-c6450e278dd8",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A workbench tool holds a part between two jaws while it is filed.",
+    "question": "What is the traditional screw-operated holding device called?",
+    "answer": "Vise",
+    "aliases": [
+      "vice",
+      "bench vise",
+      "bench vice"
+    ],
+    "fact": "Soft jaw liners can protect finished surfaces from the hard metal jaws.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-e313e8e4533d",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A woodworking clamp can hold boards while glue sets.",
+    "question": "What general mechanical force presses the boards together rather than pulling them apart?",
+    "answer": "Compression",
+    "aliases": [
+      "compressive force"
+    ],
+    "fact": "A member in tension experiences the opposite sort of loading.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-83c8f3fe9545",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A thrust bearing carries a load along a rotating shaft.",
+    "question": "What is the name for a load perpendicular to the shaft instead?",
+    "answer": "Radial load",
+    "aliases": [
+      "radial force",
+      "radial"
+    ],
+    "fact": "Many bearings are rated separately for axial and radial loads.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "atlas-original-686018abb5bb",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A wheel hub contains hardened spheres between inner and outer races.",
+    "question": "What type of bearing reduces friction in this way?",
+    "answer": "Ball bearing",
+    "aliases": [
+      "ball bearings"
+    ],
+    "fact": "The rolling elements can carry load while reducing sliding contact.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "atlas-original-68dbd7753ce6",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A rotating shaft runs directly inside a smooth sleeve instead of resting on balls.",
+    "question": "What simple bearing component is that sleeve commonly called?",
+    "answer": "Bushing",
+    "aliases": [
+      "bush",
+      "plain bearing",
+      "sleeve bearing"
+    ],
+    "fact": "Some porous bushings carry a supply of oil within their material.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-84cba594b0fc",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A crank mechanism turns a piston's back-and-forth travel into rotation.",
+    "question": "Which shaft is offset from the piston by a connecting rod?",
+    "answer": "Crankshaft",
+    "aliases": [
+      "crank shaft"
+    ],
+    "fact": "A flywheel can smooth the uneven delivery of rotation over a cycle.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-a4e694acc18a",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A sewing machine times its needle motion with a rotating part of varying profile.",
+    "question": "What part converts its shaped surface into a follower's movement?",
+    "answer": "Cam",
+    "aliases": [],
+    "fact": "A cam can hold the follower still for part of each turn.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-68345c75506e",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A rotating machine must smooth brief changes in speed.",
+    "question": "What heavy spinning wheel stores energy by rotational inertia?",
+    "answer": "Flywheel",
+    "aliases": [],
+    "fact": "Energy storage increases with the square of its rotational speed.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "atlas-original-8316e0c4acd7",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A toothed wheel allows a wrench to turn a nut in one direction and return without undoing it.",
+    "question": "What mechanism allows that one-way stepping motion?",
+    "answer": "Ratchet",
+    "aliases": [
+      "ratchet mechanism"
+    ],
+    "fact": "A small pawl catches successive teeth during the driving stroke.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "atlas-original-598a770f08f7",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "Inside a traditional mechanical clock, a gear is allowed to advance one small step at a time.",
+    "question": "What mechanism meters out energy to the pendulum or balance wheel?",
+    "answer": "Escapement",
+    "aliases": [],
+    "fact": "The regular release of its teeth produces the familiar ticking sound.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-38797596f5ae",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A mechanical watch uses an oscillating wheel instead of a long swinging pendulum.",
+    "question": "What thin spiral spring returns the balance wheel toward its central position?",
+    "answer": "Hairspring",
+    "aliases": [
+      "balance spring"
+    ],
+    "fact": "The wheel and spring together set the timekeeping rhythm.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-dc397a114690",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A quartz clock uses an electrically driven crystal as a timing reference.",
+    "question": "What effect links mechanical deformation of the crystal to an electrical response?",
+    "answer": "Piezoelectric effect",
+    "aliases": [
+      "piezoelectricity",
+      "piezoelectric"
+    ],
+    "fact": "The crystal's stable mechanical resonance provides a regular frequency.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-77dc845a2757",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A one-piece rule measures ordinary lengths but cannot directly measure a shaft's internal opening.",
+    "question": "Which measuring tool uses opposing jaws and often has a sliding scale?",
+    "answer": "Caliper",
+    "aliases": [
+      "calipers",
+      "callipers"
+    ],
+    "fact": "Many versions have separate jaws for inside and outside measurements.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-b1ba7c350d11",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A machinist measures wire thickness by turning a finely threaded spindle against an anvil.",
+    "question": "What precision measuring tool is this?",
+    "answer": "Micrometer",
+    "aliases": [
+      "micrometer screw gauge",
+      "micrometre"
+    ],
+    "fact": "Its screw converts a small rotation into a repeatable distance.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "atlas-original-b8cb6c913cfd",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A sliding caliper has two scales whose lines align successively as the jaw moves.",
+    "question": "What is the auxiliary scale called?",
+    "answer": "Vernier",
+    "aliases": [
+      "vernier scale"
+    ],
+    "fact": "Reading the aligned pair allows finer measurements than the main scale spacing.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-30ccb9ea23a3",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A carpenter checks whether a shelf is horizontal using a liquid-filled tube with a bubble.",
+    "question": "What tool is this?",
+    "answer": "Spirit level",
+    "aliases": [
+      "bubble level",
+      "level"
+    ],
+    "fact": "A second vial set at right angles can check whether a surface is vertical.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-72a58252c0e5",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A builder suspends a pointed weight from a string beside a wall.",
+    "question": "What is this traditional vertical reference called?",
+    "answer": "Plumb bob",
+    "aliases": [
+      "plumb line",
+      "plummet"
+    ],
+    "fact": "The string aligns with the local direction of gravity.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-061bb4d68c91",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A carpenter marks a circle before cutting a round opening.",
+    "question": "Which two-legged drawing tool pivots about one point while the other marks the arc?",
+    "answer": "Compass",
+    "aliases": [
+      "pair of compasses",
+      "drawing compass"
+    ],
+    "fact": "The distance between its tips sets the circle's radius.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "atlas-original-4e8e7da0e064",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A measuring tape can bend lengthwise but stays fairly stiff when extended.",
+    "question": "What cross-sectional shape gives a typical steel tape much of this stiffness?",
+    "answer": "Curved",
+    "aliases": [
+      "curved cross section",
+      "concave",
+      "arched"
+    ],
+    "fact": "Flattening the strip makes it easier for the extended tape to buckle.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "atlas-original-33998c6bb2d1",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A machine removes chips with a rotating multi-edged cutter moved across a clamped part.",
+    "question": "What machining process is this?",
+    "answer": "Milling",
+    "aliases": [
+      "mill machining"
+    ],
+    "fact": "Some cutters machine flat faces while others cut slots and contours.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "atlas-original-8878c915ade2",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A printer builds a plastic part by laying down one thin layer after another.",
+    "question": "What broad manufacturing approach builds up material this way?",
+    "answer": "Additive manufacturing",
+    "aliases": [
+      "3D printing",
+      "additive manufacturing process"
+    ],
+    "fact": "A sliced digital model describes the successive cross sections.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-6c4cf686b7a2",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A filament 3D printer deposits molten thermoplastic through a nozzle.",
+    "question": "What three-letter process acronym is short for fused deposition modeling?",
+    "answer": "FDM",
+    "aliases": [
+      "fused deposition modelling"
+    ],
+    "fact": "The bead must bond to the previously deposited material as it cools.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-f208a45043f3",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A resin printer uses patterned light to harden successive parts of a liquid bath.",
+    "question": "What material change happens when the liquid reacts under light?",
+    "answer": "Photopolymerization",
+    "aliases": [
+      "photopolymerisation",
+      "photocuring"
+    ],
+    "fact": "The exposure converts selected liquid regions into solid polymer.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-b2744693c1b0",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A three-dimensional design is divided into toolpaths at many heights before printing.",
+    "question": "What is the software performing that conversion usually called?",
+    "answer": "Slicer",
+    "aliases": [
+      "slicing software"
+    ],
+    "fact": "Its settings determine layer height and support placement.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "atlas-original-c1cf22caf88e",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A print has a hollow-looking interior made of a sparse repeating lattice beneath its top and side walls.",
+    "question": "What do 3D-printing programs call that interior fill pattern?",
+    "answer": "Infill",
+    "aliases": [],
+    "fact": "Its density trades material and print time against mechanical performance.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-a7034da21ca1",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A manufactured part can vary slightly from the target size and still fit.",
+    "question": "What is the allowed dimensional variation called?",
+    "answer": "Tolerance",
+    "aliases": [
+      "dimensional tolerance"
+    ],
+    "fact": "A close fit usually requires tighter control of both mating parts.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "atlas-original-9a7a87d92caa",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "Two parts must press together firmly because the shaft is slightly larger than the hole.",
+    "question": "What engineering fit describes this deliberate overlap?",
+    "answer": "Interference fit",
+    "aliases": [
+      "press fit",
+      "force fit"
+    ],
+    "fact": "A clearance fit leaves room for the parts to move relative to one another.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-99ad09c724b7",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "Two meshing gears reverse direction and move slightly before the next pair of tooth faces touch.",
+    "question": "What is this lost motion called?",
+    "answer": "Backlash",
+    "aliases": [
+      "gear backlash"
+    ],
+    "fact": "It can reduce positioning accuracy in machines that repeatedly reverse direction.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-4d36a237a8c5",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "Two external spur gears mesh directly on parallel shafts.",
+    "question": "In what relative directions do the two gears rotate?",
+    "answer": "Opposite directions",
+    "aliases": [
+      "opposite",
+      "oppositely"
+    ],
+    "fact": "An additional idler gear can reverse the final direction again.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "atlas-original-007242eeb76d",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A screwlike gear meshes with a toothed wheel to produce a large speed reduction.",
+    "question": "What gear is the screwlike part called?",
+    "answer": "Worm",
+    "aliases": [
+      "worm gear",
+      "worm screw"
+    ],
+    "fact": "Its axis is usually arranged at right angles to the wheel's axis.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-52bc70cd1555",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A gearbox has a central sun gear, outer ring gear and smaller gears that travel around the center.",
+    "question": "What celestial term names this gear arrangement?",
+    "answer": "Planetary gearset",
+    "aliases": [
+      "planetary gears",
+      "epicyclic gearing"
+    ],
+    "fact": "Holding different members still changes the available reduction ratios.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-92cb562b4656",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A rotating belt has molded teeth that fit matching grooves in pulleys.",
+    "question": "What type of belt maintains a fixed relationship between the pulleys' rotations?",
+    "answer": "Timing belt",
+    "aliases": [
+      "synchronous belt",
+      "toothed belt"
+    ],
+    "fact": "A smooth belt can slip relative to its pulleys.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "atlas-original-aa5fa94fe7fd",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A machine uses a flexible rubber seal squeezed into a circular groove.",
+    "question": "What simple ring-shaped seal is this?",
+    "answer": "O-ring",
+    "aliases": [
+      "O ring"
+    ],
+    "fact": "Its round cross-section deforms to close a leakage path.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-bcea89bd2bab",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A rigid pump housing joins another part along flat mating surfaces.",
+    "question": "What compressible piece placed between the surfaces helps prevent leakage?",
+    "answer": "Gasket",
+    "aliases": [
+      "flat gasket"
+    ],
+    "fact": "A gasket accommodates small irregularities that metal-to-metal contact may leave.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "atlas-original-d56c93b6e6c1",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A faucet opens and allows water to pass through a spring-loaded one-way device.",
+    "question": "What kind of valve prevents the water from flowing backward?",
+    "answer": "Check valve",
+    "aliases": [
+      "non-return valve",
+      "one-way valve"
+    ],
+    "fact": "The valve's closing element can be a flap, ball or spring-loaded poppet.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "atlas-original-4161cffd7d43",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A quarter-turn handle rotates a bored sphere to open or close a pipe.",
+    "question": "Which valve design uses this moving sphere?",
+    "answer": "Ball valve",
+    "aliases": [],
+    "fact": "When open, the bore lines up with the pipe.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "atlas-original-0b3c5f5a5bad",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A hydraulic system can move a heavy load because applied pressure acts throughout a confined liquid.",
+    "question": "Which French scientist gives this pressure-transmission principle its name?",
+    "answer": "Blaise Pascal",
+    "aliases": [
+      "Pascal"
+    ],
+    "fact": "A larger output piston can exert more force while moving a shorter distance.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "atlas-original-88a68b43dd3c",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A bicycle pump compresses air in a cylinder.",
+    "question": "Which movable component changes the volume of that cylinder?",
+    "answer": "Piston",
+    "aliases": [
+      "plunger"
+    ],
+    "fact": "A one-way valve helps prevent the compressed air from returning on the next stroke.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-7ce0fc340531",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A pump transfers a measured amount of fluid by trapping pockets and moving them toward its outlet.",
+    "question": "What broad class of pump operates this way?",
+    "answer": "Positive displacement pump",
+    "aliases": [
+      "positive-displacement",
+      "positive displacement"
+    ],
+    "fact": "Gear and piston pumps are common members of the class.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-81edbc64f0b5",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A centrifugal pump rotates a vaned wheel inside its casing.",
+    "question": "What is this rotating wheel called?",
+    "answer": "Impeller",
+    "aliases": [],
+    "fact": "The housing helps convert part of the fluid's velocity into pressure.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-e79490ed8f7b",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A liquid's local pressure falls so low inside a pump that bubbles form and then collapse.",
+    "question": "What phenomenon can pit an impeller's surface?",
+    "answer": "Cavitation",
+    "aliases": [],
+    "fact": "The damage can occur even when there was little dissolved air in the liquid.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-0518847235c7",
+    "topic": "technology",
+    "subtopic": "how everyday machines work",
+    "context": "A squeeze pump carries fluid through a flexible tube by compressing the tube in a traveling sequence.",
+    "question": "Which type of pump imitates muscular waves in the digestive tract?",
+    "answer": "Peristaltic pump",
+    "aliases": [
+      "peristaltic"
+    ],
+    "fact": "The pumped fluid contacts the tube rather than the moving rollers.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "atlas-original-ae21abff2a00",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A refrigerator uses electricity while making its interior colder.",
+    "question": "Where does the heat it removes ultimately go in an ordinary kitchen?",
+    "answer": "Room air",
+    "aliases": [
+      "kitchen air",
+      "surrounding air",
+      "the room",
+      "outside the refrigerator"
+    ],
+    "fact": "The refrigerator also releases the energy supplied to its compressor.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "atlas-original-ea2cfcfffac8",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A heat pump warms a building by moving heat from outside.",
+    "question": "What energy transfer happens when its refrigerant boils at the outdoor coil?",
+    "answer": "Heat absorption",
+    "aliases": [
+      "absorbing heat",
+      "absorbs heat",
+      "heat is absorbed"
+    ],
+    "fact": "The vapor can later release heat as it condenses inside.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "atlas-original-2fb50ee3415b",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "In a vapor-compression refrigerator, hot high-pressure vapor gives up heat and turns into liquid.",
+    "question": "Which heat exchanger performs this job?",
+    "answer": "Condenser",
+    "aliases": [
+      "condenser coil"
+    ],
+    "fact": "The evaporator on the cold side performs the opposite phase change.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-7087ac7338b8",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A refrigerator's low-pressure refrigerant boils while drawing heat from the chilled compartment.",
+    "question": "Which coil is named for this vapor-forming step?",
+    "answer": "Evaporator",
+    "aliases": [
+      "evaporator coil"
+    ],
+    "fact": "The compressor draws the resulting vapor onward through the cycle.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-8586114aa7a4",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A reversible heat pump can switch from heating a room to cooling it.",
+    "question": "Which valve changes the refrigerant flow so the coils trade roles?",
+    "answer": "Reversing valve",
+    "aliases": [
+      "four-way reversing valve"
+    ],
+    "fact": "The same indoor coil can therefore act as an evaporator in one mode and a condenser in the other.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-03597d063225",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A cooling system chills damp room air below its dew point.",
+    "question": "What collects in the drain pan as moisture leaves the air?",
+    "answer": "Condensate",
+    "aliases": [
+      "water",
+      "liquid water",
+      "condensation"
+    ],
+    "fact": "Removing moisture can make a room more comfortable without a large temperature drop.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "atlas-original-363fb3f2abb0",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A building's thermostat compares the air temperature with a chosen target.",
+    "question": "What is that target value called in control engineering?",
+    "answer": "Setpoint",
+    "aliases": [
+      "set point"
+    ],
+    "fact": "Controllers can use a small dead band to avoid constant switching near the target.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-75bad529b636",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A mechanical thermostat contains two bonded metals that expand by different amounts.",
+    "question": "What is this bending temperature-sensitive strip called?",
+    "answer": "Bimetallic strip",
+    "aliases": [
+      "bimetal strip"
+    ],
+    "fact": "Coiling the strip can make its small motion easier to use.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-ab48a6675bf5",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A household appliance converts electric current to heat in a high-resistance wire.",
+    "question": "What general electrical heating effect powers a toaster?",
+    "answer": "Joule heating",
+    "aliases": [
+      "resistive heating",
+      "resistance heating"
+    ],
+    "fact": "The wire glows when its temperature becomes high enough for visible thermal emission.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "atlas-original-8ad173c9a69d",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "An electric kettle can stop heating when steam reaches a temperature-sensitive switch.",
+    "question": "What phase change produces that steam as bubbles throughout the water?",
+    "answer": "Boiling",
+    "aliases": [
+      "vaporization",
+      "vapourisation"
+    ],
+    "fact": "The boiling temperature depends on the surrounding pressure.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-a20b552428ee",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "An induction cooktop uses a changing magnetic field beneath the pan.",
+    "question": "What circulating currents can heat the conductive cookware?",
+    "answer": "Eddy currents",
+    "aliases": [
+      "eddy current"
+    ],
+    "fact": "The glass surface is warmed mainly through its contact with the hot pan.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-518c19b2f1db",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A microwave oven's turntable slowly moves the food around.",
+    "question": "Which problem do the changing positions help reduce in the food?",
+    "answer": "Uneven heating",
+    "aliases": [
+      "hot spots",
+      "uneven cooking",
+      "cold spots"
+    ],
+    "fact": "Different points inside the cavity can experience different electric-field strengths.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-95f4d84504cf",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A vacuum flask has two walls separated by a region with very few molecules.",
+    "question": "Which heat-transfer process through bulk fluid motion does that gap suppress?",
+    "answer": "Convection",
+    "aliases": [],
+    "fact": "Reflective surfaces can further reduce heat transferred by radiation.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "atlas-original-84d6294c8fe5",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A thick oven mitt traps pockets of air between fibers.",
+    "question": "Which kind of heat transfer through direct contact is it chiefly slowing?",
+    "answer": "Conduction",
+    "aliases": [
+      "thermal conduction"
+    ],
+    "fact": "Compressing the insulating material can reduce the amount of trapped air.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "atlas-original-2f437647a312",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A ceiling fan makes a person feel cooler at the same room temperature.",
+    "question": "Which process does moving air speed up when sweat is present?",
+    "answer": "Evaporation",
+    "aliases": [
+      "sweat evaporation"
+    ],
+    "fact": "A fan can also increase heat transfer by convection at the skin.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "atlas-original-f989c85ab37f",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A ventilation system lets outgoing stale air warm incoming fresh air through separating surfaces.",
+    "question": "What general device transfers heat between streams while keeping them apart?",
+    "answer": "Heat exchanger",
+    "aliases": [
+      "air-to-air heat exchanger"
+    ],
+    "fact": "A counterflow layout can maintain a useful temperature difference along much of its length.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "atlas-original-7ebe773c6809",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A ground-source heat pump circulates fluid through pipes buried below a building.",
+    "question": "Which relatively stable local temperature does it use as a heat source or sink?",
+    "answer": "Ground temperature",
+    "aliases": [
+      "soil temperature",
+      "earth temperature",
+      "underground temperature"
+    ],
+    "fact": "The ground several feet down usually changes temperature less than the outdoor air does each day.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "atlas-original-f3c4b2178de1",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A solar panel generates electric current directly from sunlight.",
+    "question": "What effect gives this kind of cell its name?",
+    "answer": "Photovoltaic effect",
+    "aliases": [
+      "photovoltaic",
+      "photovoltaics"
+    ],
+    "fact": "A solar thermal collector instead captures sunlight chiefly as heat.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-da59071e0931",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "Sun-tracking mirrors surround a tower and aim light at a central receiver.",
+    "question": "What is one movable sun-tracking mirror called?",
+    "answer": "Heliostat",
+    "aliases": [
+      "heliostats"
+    ],
+    "fact": "The receiver can heat a working fluid for later electricity production.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-e8cdfa2569ed",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A solar photovoltaic panel produces direct current, but household circuits use alternating current.",
+    "question": "Which power-electronics device converts the former into the latter?",
+    "answer": "Inverter",
+    "aliases": [
+      "power inverter"
+    ],
+    "fact": "A grid-connected unit synchronizes its output with the electrical supply.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "atlas-original-f6b3575895f6",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A phone charger accepts alternating current and delivers a direct-current output.",
+    "question": "Which circuit stage converts current flowing both ways into current flowing mainly one way?",
+    "answer": "Rectifier",
+    "aliases": [
+      "bridge rectifier"
+    ],
+    "fact": "Filtering and regulation can smooth and adjust the output afterward.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "atlas-original-1061dce52675",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A transformer has two coils linked by a magnetic core.",
+    "question": "What changing physical field transfers energy between the coils?",
+    "answer": "Magnetic field",
+    "aliases": [
+      "magnetic flux"
+    ],
+    "fact": "A steady DC current alone cannot sustain an induced voltage in the secondary winding.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "atlas-original-2bef442d0c34",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "Power is transmitted long distances at high voltage for a given delivered power.",
+    "question": "What happens to the required current when transmission voltage increases?",
+    "answer": "It decreases",
+    "aliases": [
+      "decreases",
+      "lower",
+      "falls"
+    ],
+    "fact": "A lower current reduces resistive heating in the transmission wires.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "atlas-original-2cd47c8e11a9",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A power plant spins coils or magnets relative to one another to generate electricity.",
+    "question": "What machine converts this mechanical input into electrical output?",
+    "answer": "Generator",
+    "aliases": [
+      "electric generator"
+    ],
+    "fact": "An electric motor performs the reverse energy conversion.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-ceacce374f90",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "Wind changes direction while a horizontal-axis turbine should face into it.",
+    "question": "What term describes turning the nacelle around the tower's vertical axis?",
+    "answer": "Yaw",
+    "aliases": [
+      "yawing",
+      "yaw control"
+    ],
+    "fact": "Pitch adjustment instead rotates each blade about its own long axis.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "atlas-original-d67e3513d51c",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A wind turbine rotates each blade slightly along its lengthwise axis to control aerodynamic force.",
+    "question": "What blade angle is being changed?",
+    "answer": "Pitch",
+    "aliases": [
+      "blade pitch",
+      "pitch angle"
+    ],
+    "fact": "Pitch control can reduce captured power in strong winds.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "atlas-original-ee6bced8f3f8",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "The generator and drivetrain of a large wind turbine sit in a housing at tower height.",
+    "question": "What is that housing called?",
+    "answer": "Nacelle",
+    "aliases": [],
+    "fact": "The rotor hub is attached in front of or behind the housing depending on the turbine design.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-9e02709c1099",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A hydropower station sends water from a reservoir through a large enclosed conduit to the turbine.",
+    "question": "What is this pressure conduit called?",
+    "answer": "Penstock",
+    "aliases": [],
+    "fact": "The elevation difference helps determine the pressure available at the turbine.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "atlas-original-ac248b980a32",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A pumped-storage plant moves water uphill when other electricity is plentiful.",
+    "question": "What form of energy increases as the upper reservoir fills?",
+    "answer": "Gravitational potential energy",
+    "aliases": [
+      "potential energy"
+    ],
+    "fact": "Later the water can flow downhill through a turbine to return electricity to the grid.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "atlas-original-8852023637b0",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A hydropower station with high head and relatively low flow uses jets striking cups around a wheel.",
+    "question": "What impulse turbine is named for its American inventor?",
+    "answer": "Pelton wheel",
+    "aliases": [
+      "Pelton turbine",
+      "Pelton"
+    ],
+    "fact": "A splitter divides each jet between the two sides of a bucket.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-5fe7ab996ff7",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "In a geothermal plant, underground hot fluid heats a second fluid with a lower boiling point.",
+    "question": "What type of geothermal cycle uses these separate fluids?",
+    "answer": "Binary cycle",
+    "aliases": [
+      "binary geothermal cycle",
+      "binary"
+    ],
+    "fact": "The geothermal fluid can be reinjected without entering the turbine.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "atlas-original-1609ba008e8b",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "Fuel cells feed reactants continuously to electrodes and produce electricity through electrochemical reactions.",
+    "question": "In a hydrogen fuel cell supplied with oxygen, what familiar substance is the main reaction product?",
+    "answer": "Water",
+    "aliases": [
+      "H2O"
+    ],
+    "fact": "The process also releases heat that can be recovered in some systems.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "atlas-original-5b590ab54d35",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "An electrical meter measures how much energy a home used over the month.",
+    "question": "What common billing unit combines kilowatts with a duration?",
+    "answer": "Kilowatt-hour",
+    "aliases": [
+      "kWh",
+      "kilowatt hour"
+    ],
+    "fact": "A kilowatt alone measures power, the rate of energy use.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "atlas-original-5bc743fc876a",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "An electrical load uses one joule of energy per second.",
+    "question": "Which SI unit expresses this rate?",
+    "answer": "Watt",
+    "aliases": [
+      "watts",
+      "W"
+    ],
+    "fact": "The unit honors the engineer James Watt.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "atlas-original-e33c41c107e9",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A battery's label gives ampere-hours.",
+    "question": "What electrical quantity does current multiplied by time measure?",
+    "answer": "Charge",
+    "aliases": [
+      "electric charge",
+      "electrical charge"
+    ],
+    "fact": "Energy storage also depends on the battery's voltage.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "atlas-original-9fca1ddbf727",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A power tool marks one battery terminal with a plus sign.",
+    "question": "During discharge, which electrode is the site of reduction?",
+    "answer": "Cathode",
+    "aliases": [
+      "positive electrode"
+    ],
+    "fact": "In electrochemistry, reduction means gaining electrons.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "atlas-original-1cf157280f56",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A rechargeable cell lets ions travel internally while electrons pass through the external circuit.",
+    "question": "What medium carries those mobile ions inside the cell?",
+    "answer": "Electrolyte",
+    "aliases": [],
+    "fact": "An ion-conducting medium can be liquid, gel or solid.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "atlas-original-ff71512df314",
+    "topic": "technology",
+    "subtopic": "household energy and power",
+    "context": "A station needs electricity without interruption while backup power takes over.",
+    "question": "Which three-letter name describes a battery-backed uninterruptible power supply?",
+    "answer": "UPS",
+    "aliases": [],
+    "fact": "A UPS can keep equipment running briefly during a power outage.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "atlas-original-0ec6a7f6ed8d",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "You need to move a sentence without retyping it.",
+    "question": "Which editing command places a copy on the clipboard while removing the original?",
+    "answer": "Cut",
+    "aliases": [],
+    "fact": "Pasting later inserts the clipboard contents at the new location.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "atlas-original-64273a64324e",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A word processor has just removed a paragraph by mistake.",
+    "question": "Which familiar command reverses the most recent edit?",
+    "answer": "Undo",
+    "aliases": [],
+    "fact": "Many editors keep several earlier changes in their undo history.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "atlas-original-19565e1e5189",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "You reversed an edit and then decided it was correct after all.",
+    "question": "Which command reapplies the action you just undid?",
+    "answer": "Redo",
+    "aliases": [],
+    "fact": "Some programs clear the redo history after a new edit.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "atlas-original-3df103e6544e",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A student wants the same picture in two documents while keeping the first picture in place.",
+    "question": "Which clipboard command should come before Paste?",
+    "answer": "Copy",
+    "aliases": [],
+    "fact": "The source can remain in one document while the copy is inserted into another.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "atlas-original-4085209cde52",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A row of keyboard keys is numbered F1 through F12.",
+    "question": "What does the F stand for in their group name?",
+    "answer": "Function",
+    "aliases": [
+      "function key"
+    ],
+    "fact": "Their assigned actions can vary with the active application.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "atlas-original-c3f8a358fd46",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "Two blank spaces appear because a typist pressed the long horizontal key twice.",
+    "question": "What is this key called?",
+    "answer": "Space bar",
+    "aliases": [
+      "spacebar",
+      "space key"
+    ],
+    "fact": "Many media players use the same key to pause or resume playback.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "atlas-original-afdfc90a305e",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A form moves its focus to the next field when a user presses a particular key.",
+    "question": "Which keyboard key normally performs that action?",
+    "answer": "Tab",
+    "aliases": [
+      "Tab key"
+    ],
+    "fact": "Holding Shift with it commonly moves focus in the opposite direction.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "atlas-original-a42c0e767dde",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A keyboard key changes whether letters remain uppercase after the Shift key is released.",
+    "question": "What is that locking key called?",
+    "answer": "Caps Lock",
+    "aliases": [
+      "capslock"
+    ],
+    "fact": "On many keyboards an indicator light shows when it is active.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-02be73654b2a",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A desktop keyboard has a small light indicating that its numeric keypad types digits.",
+    "question": "Which locking key toggles this mode?",
+    "answer": "Num Lock",
+    "aliases": [
+      "number lock",
+      "NumLock"
+    ],
+    "fact": "With the mode off, the same keys can perform navigation commands.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-e3e303f9e02a",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A dialog box has opened but you want to dismiss it from the keyboard.",
+    "question": "Which key abbreviated Esc commonly cancels the current action?",
+    "answer": "Escape",
+    "aliases": [
+      "Escape key"
+    ],
+    "fact": "The same key can often leave a full-screen view.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "atlas-original-74291d96b6ea",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A laptop lacks a separate mouse but has a flat pointing surface below its keys.",
+    "question": "What is this built-in input surface called?",
+    "answer": "Trackpad",
+    "aliases": [
+      "touchpad"
+    ],
+    "fact": "Many models recognize multi-finger gestures for scrolling or zooming.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-c9207d766236",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A mouse pointer sits above an icon and a user presses and releases the main button twice rapidly.",
+    "question": "What is this gesture called?",
+    "answer": "Double-click",
+    "aliases": [
+      "double click",
+      "doubleclick"
+    ],
+    "fact": "Systems often let users change the allowed time between the two clicks.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "atlas-original-3d274ab296ca",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "Place a pointer on a file, hold the button, move to another folder and release.",
+    "question": "What is this familiar move-and-release method called?",
+    "answer": "Drag and drop",
+    "aliases": [
+      "drag-and-drop"
+    ],
+    "fact": "The same gesture can rearrange slides in a presentation.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-6b54079df122",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A touch-screen photo becomes larger when two fingers slide away from one another.",
+    "question": "Which family of two-finger gestures is commonly used for this kind of zoom?",
+    "answer": "Pinch to zoom",
+    "aliases": [
+      "pinch zoom",
+      "pinch gesture"
+    ],
+    "fact": "Moving the fingers together commonly zooms back out.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "atlas-original-5e7c7466bcfd",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A poster displays a square black-and-white pattern that a phone can scan to open a link.",
+    "question": "What kind of two-dimensional code is this?",
+    "answer": "QR code",
+    "aliases": [
+      "QR",
+      "quick response code"
+    ],
+    "fact": "The square position markers help a scanner find the code's orientation.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "atlas-original-82c9860f6c7f",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "At a checkout, a scanner reads a sequence of printed dark bars and light spaces.",
+    "question": "What machine-readable marking is this?",
+    "answer": "Barcode",
+    "aliases": [
+      "bar code",
+      "linear barcode"
+    ],
+    "fact": "The pattern ordinarily identifies an item so a system can look up its price.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-7c4a43a56e0d",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A video call has picture but nobody can hear you speak.",
+    "question": "Which input device captures your voice?",
+    "answer": "Microphone",
+    "aliases": [
+      "mic"
+    ],
+    "fact": "A small icon often shows whether the captured sound is muted.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "atlas-original-56c7e6664cff",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A desktop video call needs a camera pointed toward the person sitting at the screen.",
+    "question": "What common computer accessory supplies that live picture?",
+    "answer": "Webcam",
+    "aliases": [
+      "web camera"
+    ],
+    "fact": "Some models include a microphone in the same housing.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "atlas-original-f398c44bec57",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "Music should play for one listener without filling the room.",
+    "question": "What pair of wearable speakers fits over or against the ears?",
+    "answer": "Headphones",
+    "aliases": [
+      "headset",
+      "earphones"
+    ],
+    "fact": "An open-back design lets more outside sound pass through.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "atlas-original-9c84c0f53603",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A presenter needs the laptop's picture on a large wall for a meeting.",
+    "question": "What device throws an enlarged image onto a screen?",
+    "answer": "Projector",
+    "aliases": [
+      "video projector"
+    ],
+    "fact": "The projected image becomes harder to see in bright ambient light.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-b83069756f23",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A paper photograph must become a digital image on a computer.",
+    "question": "Which flatbed device captures the original from a glass surface?",
+    "answer": "Scanner",
+    "aliases": [
+      "flatbed scanner",
+      "image scanner"
+    ],
+    "fact": "A scanner measures light from many points across the page.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "atlas-original-42d29737c4ae",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A searchable PDF begins as a photograph of a printed page.",
+    "question": "Which three-letter technology turns the shapes of its letters into editable characters?",
+    "answer": "OCR",
+    "aliases": [
+      "optical character recognition"
+    ],
+    "fact": "Recognition errors are more common with poor contrast or damaged print.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-15b0b9f06b23",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A person dictates a text message instead of typing it.",
+    "question": "What technology converts spoken words into written words?",
+    "answer": "Speech recognition",
+    "aliases": [
+      "speech to text",
+      "voice recognition",
+      "dictation"
+    ],
+    "fact": "The resulting text can still be edited before sending.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-6e729313fe60",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone reads a written message aloud using a synthetic voice.",
+    "question": "What technology performs the reverse of speech recognition?",
+    "answer": "Text-to-speech",
+    "aliases": [
+      "text to speech",
+      "speech synthesis",
+      "TTS"
+    ],
+    "fact": "The same written sentence can be rendered with different voices.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "atlas-original-79176204e668",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A navigation app shows where a phone is based partly on timing signals from orbit.",
+    "question": "Which U.S. satellite navigation system supplies these signals?",
+    "answer": "GPS",
+    "aliases": [
+      "Global Positioning System"
+    ],
+    "fact": "A receiver can determine its position without having to transmit back to the satellites.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "atlas-original-aeff0d6eebd2",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A messaging app will allow calls but should not know your precise location.",
+    "question": "Which phone setting controls whether the app can access that sensor data?",
+    "answer": "Permission",
+    "aliases": [
+      "permissions",
+      "location permission",
+      "app permissions"
+    ],
+    "fact": "Operating systems commonly manage microphone and camera access in a similar way.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "atlas-original-4de75ff61ea7",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone dims and its screen stops responding when it is held against an ear during a call.",
+    "question": "What sensor detects that something is close to the screen?",
+    "answer": "Proximity sensor",
+    "aliases": [
+      "proximity"
+    ],
+    "fact": "Detecting the nearby face can prevent accidental touch input.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-a216fcc4b995",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone automatically switches from portrait to landscape as you turn it.",
+    "question": "Which motion sensor measures acceleration, including the direction of gravity?",
+    "answer": "Accelerometer",
+    "aliases": [],
+    "fact": "A gyroscope adds information about rotation rather than just linear acceleration.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-92ae65d00cab",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A game reacts when a player twists a handheld controller.",
+    "question": "Which sensor measures the rate at which the controller rotates?",
+    "answer": "Gyroscope",
+    "aliases": [
+      "gyro sensor",
+      "gyro"
+    ],
+    "fact": "It can work alongside an accelerometer in the same motion-tracking device.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-9c979d73542f",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone brightens in sunshine and dims in a darker room.",
+    "question": "Which sensor measures the surrounding illumination for automatic brightness?",
+    "answer": "Ambient light sensor",
+    "aliases": [
+      "light sensor"
+    ],
+    "fact": "The device can adjust its screen even when no one touches the brightness slider.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-df3cff9af926",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A smartwatch gives a short buzz on the wrist when a timer ends.",
+    "question": "What adjective describes feedback delivered through touch or vibration?",
+    "answer": "Haptic",
+    "aliases": [
+      "haptic feedback",
+      "tactile"
+    ],
+    "fact": "Different vibration patterns can communicate different notifications.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-29c9b47325da",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A reader saves a website address in the browser for a future visit.",
+    "question": "What is that saved shortcut commonly called?",
+    "answer": "Bookmark",
+    "aliases": [
+      "favorite",
+      "favourite"
+    ],
+    "fact": "Saved links can usually be grouped into folders.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "atlas-original-9ec96ed20dfb",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A browser displays several pages in a single window, each with its own labeled strip at the top.",
+    "question": "What is one of these page holders called?",
+    "answer": "Tab",
+    "aliases": [
+      "browser tab"
+    ],
+    "fact": "Dragging one out can open it in a separate window.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "atlas-original-f7a888ef6396",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A page still shows an old score until someone uses the circular-arrow button.",
+    "question": "What common browser action fetches or rechecks the page again?",
+    "answer": "Refresh",
+    "aliases": [
+      "reload",
+      "reload page"
+    ],
+    "fact": "A browser can reuse some cached resources during an ordinary refresh.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-13e60fb6884d",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A user clicks the left-pointing arrow after following several links.",
+    "question": "Which navigation command returns to the previous history entry?",
+    "answer": "Back",
+    "aliases": [
+      "go back"
+    ],
+    "fact": "The forward command can return to a later entry after going back.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-c681269f61ff",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A browser's start page has a field for words such as “nearest library.”",
+    "question": "What online service looks through indexed pages for relevant results?",
+    "answer": "Search engine",
+    "aliases": [
+      "web search engine"
+    ],
+    "fact": "The index can be updated at a different time from the original website.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "atlas-original-9bf8c5224c4c",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A large banner covers a web page but stays anchored while the page behind it darkens.",
+    "question": "What general interface term describes a dialog that requires attention before interaction can continue elsewhere?",
+    "answer": "Modal",
+    "aliases": [
+      "modal dialog",
+      "modal window"
+    ],
+    "fact": "A well-designed modal can return keyboard focus to the control that opened it.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-901a79b545f6",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A small label appears beside a toolbar icon when the pointer pauses above it.",
+    "question": "What is this brief explanatory label called?",
+    "answer": "Tooltip",
+    "aliases": [
+      "tool tip"
+    ],
+    "fact": "Some interfaces also show it when keyboard focus reaches the control.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-cb8eb87d877b",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A photo album displays small previews so people can browse many pictures quickly.",
+    "question": "What are these reduced-size previews called?",
+    "answer": "Thumbnails",
+    "aliases": [
+      "thumbnail images",
+      "thumbnail"
+    ],
+    "fact": "Selecting one commonly opens a larger original.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "atlas-original-1780a3a64e8d",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A reader scrolls down a document by moving a bar along its side.",
+    "question": "What is the bar called?",
+    "answer": "Scrollbar",
+    "aliases": [
+      "scroll bar"
+    ],
+    "fact": "Its movable thumb can indicate both the current position and how much of the document is visible.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-c2a0436962f7",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A long list of search results is split into pages with numbered links.",
+    "question": "What is this interface technique called?",
+    "answer": "Pagination",
+    "aliases": [
+      "paging"
+    ],
+    "fact": "The controls can let a user jump directly to a later group of results.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-55a5054c3f48",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A catalog keeps adding more products as the shopper reaches the bottom.",
+    "question": "What common term describes this continuous browsing pattern?",
+    "answer": "Infinite scroll",
+    "aliases": [
+      "infinite scrolling",
+      "endless scrolling"
+    ],
+    "fact": "Fetching new results can happen before the current end enters the viewport.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "atlas-original-00151c7e5e2c",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A visitor enters a search query, and suggestions appear before the word is finished.",
+    "question": "What feature offers likely completions as the user types?",
+    "answer": "Autocomplete",
+    "aliases": [
+      "autosuggest",
+      "typeahead"
+    ],
+    "fact": "Suggestions can come from saved entries or from a remote search service.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "atlas-original-871f88de6216",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A mobile keyboard changes a misspelled word automatically as someone types.",
+    "question": "What is this automatic spelling feature called?",
+    "answer": "Autocorrect",
+    "aliases": [
+      "automatic correction",
+      "auto correct"
+    ],
+    "fact": "A custom dictionary can influence which replacements it suggests.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-5eeabc90803d",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "The word “recieve” is marked with a wavy underline in a document.",
+    "question": "Which writing tool is flagging the possible error?",
+    "answer": "Spell checker",
+    "aliases": [
+      "spellcheck",
+      "spell check",
+      "spelling checker"
+    ],
+    "fact": "A spell checker can miss a correctly spelled word used in the wrong context.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "atlas-original-597db542867a",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A writer makes a word darker and thicker than the surrounding text.",
+    "question": "Which common text style is that?",
+    "answer": "Bold",
+    "aliases": [
+      "boldface"
+    ],
+    "fact": "A font family can supply several different weights in addition to regular and bold.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "atlas-original-14928ad338f2",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A document editor tilts a word to the right to emphasize it.",
+    "question": "Which common text style is used?",
+    "answer": "Italic",
+    "aliases": [
+      "italics",
+      "italic type"
+    ],
+    "fact": "True italic letterforms can differ in shape from simply slanted upright letters.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-b7cfc40abeb7",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "An editor draws a line through the middle of text while leaving the text readable.",
+    "question": "What formatting style is this?",
+    "answer": "Strikethrough",
+    "aliases": [
+      "strikeout",
+      "strike through"
+    ],
+    "fact": "It is often used to show a deletion or a replaced price.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-8df311eddf79",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A report needs the same title printed at the top of every page.",
+    "question": "What page area is normally used for this repeated top content?",
+    "answer": "Header",
+    "aliases": [
+      "page header",
+      "running header"
+    ],
+    "fact": "An editor can give the first page a different version.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "atlas-original-146d6bced20a",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A page number repeats at the bottom of each printed sheet.",
+    "question": "What document area below the main body usually contains it?",
+    "answer": "Footer",
+    "aliases": [
+      "page footer"
+    ],
+    "fact": "Facing pages can use different footer positions for left and right pages.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "atlas-original-f3b7a203248c",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A writer wants the next chapter to start on a new sheet without adding many blank lines.",
+    "question": "Which document command forces that new page?",
+    "answer": "Page break",
+    "aliases": [
+      "insert page break",
+      "manual page break"
+    ],
+    "fact": "The new chapter can remain on its own page after earlier text changes.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-86213123a084",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A file editor saves a new name and location while keeping the original file on disk.",
+    "question": "Which familiar menu command commonly does this?",
+    "answer": "Save As",
+    "aliases": [
+      "save a copy"
+    ],
+    "fact": "The new file may also be written in a different format.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "atlas-original-96d9d5659c6b",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "Someone shuts a laptop before remembering to save the latest changes.",
+    "question": "Which feature can periodically preserve a document while the person works?",
+    "answer": "Autosave",
+    "aliases": [
+      "auto save",
+      "automatic saving"
+    ],
+    "fact": "Version history can sometimes recover older saved forms of a document.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "atlas-original-0216603b6a78",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A family stores an additional copy of irreplaceable photographs on a separate drive.",
+    "question": "What is that recovery copy called?",
+    "answer": "Backup",
+    "aliases": [
+      "back-up",
+      "backup copy"
+    ],
+    "fact": "A usable backup can restore files after the main drive fails.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "atlas-original-35ab300e4ab0",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone updates an address book on a laptop after a contact changes.",
+    "question": "What process keeps these separate copies of information aligned?",
+    "answer": "Synchronization",
+    "aliases": [
+      "sync",
+      "synchronisation",
+      "syncing"
+    ],
+    "fact": "Deleting an item may propagate to other devices when syncing is enabled.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-3f5d72144b47",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A file is accessible through the internet from work and from home without carrying its original drive.",
+    "question": "What common term describes this remote file storage?",
+    "answer": "Cloud storage",
+    "aliases": [
+      "the cloud",
+      "online storage"
+    ],
+    "fact": "A local device can sometimes keep an offline copy for use without a connection.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "atlas-original-79b7e1e89eda",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A user now needs a file that was moved to the computer's trash.",
+    "question": "What command returns a recoverable file to its previous location on many desktop systems?",
+    "answer": "Restore",
+    "aliases": [
+      "put back",
+      "recover"
+    ],
+    "fact": "Emptying the trash changes which recovery options are available.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "atlas-original-c0594b93dc4d",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A folder arrives as one compact file ending in .zip.",
+    "question": "What action expands the archive back into its individual contents?",
+    "answer": "Extract",
+    "aliases": [
+      "unzip",
+      "decompress",
+      "unarchive"
+    ],
+    "fact": "The archive itself can remain intact after extraction.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "atlas-original-8859cc9dc791",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "Two filenames end in .pdf and .jpg.",
+    "question": "What are these suffixes called?",
+    "answer": "Extensions",
+    "aliases": [
+      "file extensions",
+      "filename extensions"
+    ],
+    "fact": "Changing the suffix alone does not convert the file's internal format.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "atlas-original-face4ebc206e",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A file browser shows Home, Documents and Reports separated by slashes.",
+    "question": "What is the sequence of directories leading to a file called?",
+    "answer": "Path",
+    "aliases": [
+      "file path",
+      "directory path"
+    ],
+    "fact": "A relative version starts from a current location rather than the filesystem root.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "atlas-original-d14866797406",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A spreadsheet labels its vertical sets of cells A, B and C.",
+    "question": "What are those vertical sets called?",
+    "answer": "Columns",
+    "aliases": [
+      "column"
+    ],
+    "fact": "The letter and a row number can identify an individual cell.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-b21bffd89a37",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "In a spreadsheet, numbered lines of cells extend horizontally across the sheet.",
+    "question": "What are the horizontal lines called?",
+    "answer": "Rows",
+    "aliases": [
+      "row"
+    ],
+    "fact": "Inserting a new row can shift the rows below it downward.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "atlas-original-eb32ed84b770",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A spreadsheet highlights the intersection of column B and row 3.",
+    "question": "What is the usual name for that one editable box?",
+    "answer": "Cell",
+    "aliases": [
+      "spreadsheet cell"
+    ],
+    "fact": "In A1-style references this particular location is written B3.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "atlas-original-ca081963fdcb",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A spreadsheet recalculates a value when one of its referenced cells changes.",
+    "question": "What expression, often starting with an equals sign, controls the calculation?",
+    "answer": "Formula",
+    "aliases": [
+      "spreadsheet formula"
+    ],
+    "fact": "A formula can reference cells on other sheets within the same workbook.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "atlas-original-8fa02b2b0c75",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A spreadsheet should keep its column titles in view as the user scrolls through hundreds of entries.",
+    "question": "Which common command locks those title rows in place on screen?",
+    "answer": "Freeze panes",
+    "aliases": [
+      "freeze rows",
+      "freeze",
+      "freeze top row"
+    ],
+    "fact": "The rows remain editable even while their display position stays fixed.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "atlas-original-1276273d6d2c",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A full screen of spreadsheet entries should show only items in the grocery category.",
+    "question": "Which feature temporarily hides rows that fail the chosen condition?",
+    "answer": "Filter",
+    "aliases": [
+      "filtering",
+      "data filter"
+    ],
+    "fact": "Removing the condition normally brings the hidden rows back into view.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-9aef0bb957dc",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A contacts table must list surnames from A to Z.",
+    "question": "Which data operation reorders rows according to the selected field?",
+    "answer": "Sort",
+    "aliases": [
+      "sorting",
+      "alphabetical sort"
+    ],
+    "fact": "Sorting whole rows keeps the accompanying contact information together.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-00ccd31ff738",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A spreadsheet recalculates low values in red and high values in green without manual recoloring.",
+    "question": "What feature changes formatting in response to rules?",
+    "answer": "Conditional formatting",
+    "aliases": [],
+    "fact": "The cell's underlying value can remain exactly the same.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-a8a97d345b33",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A speaker wants to show the contents of a document to everyone in a video meeting.",
+    "question": "What feature sends a live view of a window or display?",
+    "answer": "Screen sharing",
+    "aliases": [
+      "share screen",
+      "screen share"
+    ],
+    "fact": "Sharing one window can reveal less than sharing the entire desktop.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "atlas-original-178dc09b080e",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A meeting participant can hear everyone but wants to silence their own microphone temporarily.",
+    "question": "Which familiar control does that?",
+    "answer": "Mute",
+    "aliases": [
+      "mic mute",
+      "mute microphone"
+    ],
+    "fact": "Muting one's microphone need not silence incoming sound.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "atlas-original-50095948dc42",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A video meeting host divides one large call into smaller discussion groups.",
+    "question": "What are the separate temporary meeting spaces commonly called?",
+    "answer": "Breakout rooms",
+    "aliases": [
+      "breakout groups",
+      "breakout room"
+    ],
+    "fact": "The host can later bring participants back to the main session.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "atlas-original-d2ccea971fc8",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "Someone writes “See attached” and includes a photo with their email.",
+    "question": "What is the included file called?",
+    "answer": "Attachment",
+    "aliases": [
+      "email attachment"
+    ],
+    "fact": "A link to a remote file can work differently because access may depend on permissions.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "atlas-original-d584cd566ba9",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "An email has a To field and a CC field.",
+    "question": "What does CC traditionally stand for?",
+    "answer": "Carbon copy",
+    "aliases": [],
+    "fact": "The term comes from a paper copying technique used before email.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-223ead192fed",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "An email sender wants to address several recipients without revealing each one's address to the others.",
+    "question": "Which field, short for blind carbon copy, is designed for that?",
+    "answer": "BCC",
+    "aliases": [],
+    "fact": "Recipients in the standard To and CC fields remain visible.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "atlas-original-f1f1557ee284",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A reply should go to the original sender and the other visible recipients.",
+    "question": "Which common email command does this?",
+    "answer": "Reply all",
+    "aliases": [
+      "reply to all"
+    ],
+    "fact": "People originally included only as blind copies are not listed among the visible recipients.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "atlas-original-29688971cecd",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A long-running email discussion groups replies to one another in a single view.",
+    "question": "What is this grouped conversation commonly called?",
+    "answer": "Thread",
+    "aliases": [
+      "email thread",
+      "conversation thread"
+    ],
+    "fact": "A thread can contain messages from several participants.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "atlas-original-231016da8a9c",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A calendar event is scheduled for every Monday without creating each copy by hand.",
+    "question": "What kind of calendar event repeats by a rule?",
+    "answer": "Recurring event",
+    "aliases": [
+      "recurring appointment",
+      "recurrence",
+      "repeating event"
+    ],
+    "fact": "Many calendars let one occurrence change without changing the entire series.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "atlas-original-de4a0224a7da",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A traveler wants to use a map when reception disappears underground.",
+    "question": "What kind of saved map can work without a network connection?",
+    "answer": "Offline map",
+    "aliases": [
+      "downloaded map",
+      "offline maps"
+    ],
+    "fact": "Live traffic information usually still requires a current connection.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-3b70507b7ed3",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A traveler boards a plane and turns off the phone's cellular radio through a named setting.",
+    "question": "What common phone mode is this?",
+    "answer": "Airplane mode",
+    "aliases": [
+      "flight mode",
+      "aeroplane mode"
+    ],
+    "fact": "Many devices allow Wi-Fi or Bluetooth to be enabled separately afterward.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "atlas-original-cf3ca413d71a",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone provides internet access to a nearby laptop through its mobile data connection.",
+    "question": "What common name describes that shared wireless access point?",
+    "answer": "Hotspot",
+    "aliases": [
+      "mobile hotspot",
+      "personal hotspot"
+    ],
+    "fact": "The data generally travels over the phone's cellular connection.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "atlas-original-0ad9f5302c4b",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone connects wirelessly to nearby earbuds over a short-range radio link.",
+    "question": "Which widely used wireless technology normally handles that connection?",
+    "answer": "Bluetooth",
+    "aliases": [],
+    "fact": "Many devices first establish a trusted pairing before reconnecting automatically.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "atlas-original-b649c5a39f24",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A person taps a phone close to a payment terminal.",
+    "question": "Which short-range radio technology, abbreviated with three letters, enables many of these tap interactions?",
+    "answer": "NFC",
+    "aliases": [
+      "near field communication"
+    ],
+    "fact": "The short operating distance makes physical positioning important.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "atlas-original-bfa141e4daf8",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A phone shows a symbol of connected curved bars while joined to a home's wireless network.",
+    "question": "What everyday network name is normally associated with that symbol?",
+    "answer": "Wi-Fi",
+    "aliases": [
+      "wifi",
+      "wireless LAN"
+    ],
+    "fact": "The phone can remain connected to the local network even during an internet service outage.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "atlas-original-b1f8ffbd37c2",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A receiver attached to a TV responds to a traditional remote pointed at it.",
+    "question": "Which invisible band of light carries commands in many such remotes?",
+    "answer": "Infrared",
+    "aliases": [
+      "IR",
+      "infrared light"
+    ],
+    "fact": "A physical obstruction can block this direct optical path.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "atlas-original-819fe7c54374",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "Two nearby phones or computers first establish a trusted Bluetooth relationship.",
+    "question": "What common setup process are they completing?",
+    "answer": "Pairing",
+    "aliases": [
+      "Bluetooth pairing"
+    ],
+    "fact": "Afterward, the devices may reconnect without repeating the initial setup.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "atlas-original-4298a64b53d6",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A laptop can continue running for a while after its charger is unplugged.",
+    "question": "Which built-in component stores the electrical energy it uses?",
+    "answer": "Battery",
+    "aliases": [
+      "rechargeable battery"
+    ],
+    "fact": "Its usable capacity commonly declines over many charge cycles.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "atlas-original-8983b0941e46",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "One keyboard cable has a reversible rounded rectangular plug found on many modern phones.",
+    "question": "What common USB connector design is this?",
+    "answer": "USB-C",
+    "aliases": [
+      "USB Type-C",
+      "Type C"
+    ],
+    "fact": "The connector shape alone does not specify every supported speed or charging level.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "atlas-original-46b950b9025f",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A television receives digital picture and sound over a single cable from a game console.",
+    "question": "Which common connection is short for High-Definition Multimedia Interface?",
+    "answer": "HDMI",
+    "aliases": [],
+    "fact": "A single cable can carry multiple channels of digital audio.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "atlas-original-c13f2097ee36",
+    "topic": "technology",
+    "subtopic": "everyday digital tools",
+    "context": "A photographer wants to replace the scenery in a portrait while keeping the person.",
+    "question": "What picture area lies behind the foreground subject?",
+    "answer": "Background",
+    "aliases": [
+      "backdrop"
+    ],
+    "fact": "Separating the subject into its own layer makes background changes easier.",
+    "difficulty": 0.28
   }
 ]

@@ -1423,5 +1423,4837 @@
     "aliases": [],
     "fact": "Shedinja has only one hit point, but its Wonder Guard ability blocks most damaging moves.",
     "difficulty": 0.83
+  },
+  {
+    "sourceKey": "ab5c158e8e4f61a42d3ede254c5846c4",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Half-Life 2, Gordon can catch a spinning saw blade and fling it back across the room.",
+    "question": "Which tool lets him pick up and launch loose objects at a distance?",
+    "answer": "Gravity Gun",
+    "aliases": [
+      "Zero Point Energy Field Manipulator"
+    ],
+    "fact": "Alyx introduces the tool at Black Mesa East, where Dog plays fetch with it.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "75f26904b7f888f70658f26801317ab0",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Early in Half-Life, Gordon Freeman needs to break through boarded passageways.",
+    "question": "Which red-handled hand tool becomes his signature melee weapon?",
+    "answer": "Crowbar",
+    "aliases": [],
+    "fact": "The original game's opening tram ride lets the player look around before Gordon gets any weapons.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "e5c4042b726cd192d71a0f64f24ec7a1",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Chell can drop through a portal at tremendous speed without breaking her legs.",
+    "question": "What are the spring-loaded pieces of footwear called in Portal 2?",
+    "answer": "Long Fall Boots",
+    "aliases": [
+      "Long Fall Boot"
+    ],
+    "fact": "Aperture's promotional film shows the boots keeping a portal device upright when it lands.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "4a7f138f97012e1eade92f58a0f72bff",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "One of Portal's test chambers gives Chell a special weighted block marked with pink hearts.",
+    "question": "What is this block called?",
+    "answer": "Companion Cube",
+    "aliases": [
+      "Weighted Companion Cube"
+    ],
+    "fact": "Players must eventually drop the block into an incinerator to finish the test.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "fdbe42bd9af3f03668e98c122bee5448",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "At the border of fictional Arstotzka, players cross-check passports against a growing rule book.",
+    "question": "Which game makes stamping entry documents its central mechanic?",
+    "answer": "Papers, Please",
+    "aliases": [],
+    "fact": "A day's pay must cover the inspector's family's food, heat, and rent.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "8a894d44d5b0ae4c2f35259ee3750406",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Doom (2016), a staggered demon flashes and can be finished off at close range.",
+    "question": "What is this finisher called?",
+    "answer": "Glory kill",
+    "aliases": [
+      "glory kills"
+    ],
+    "fact": "These finishers drop health, giving the player a reason to move toward a weakened enemy.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "5014d6211ff5a7ec81c990561bd964b7",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the first Dark Souls, resting at a checkpoint refills Estus but also brings back most ordinary enemies.",
+    "question": "What kind of checkpoint is it?",
+    "answer": "Bonfire",
+    "aliases": [
+      "bonfires"
+    ],
+    "fact": "Kindling one can increase the number of Estus charges obtained when resting there.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "77602be9e9f6d7a13bd18f383b4c948c",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Dark Souls, an Undead adventurer sips from a reusable bottle that refills at bonfires.",
+    "question": "What is the bottle called?",
+    "answer": "Estus Flask",
+    "aliases": [
+      "Estus"
+    ],
+    "fact": "A Fire Keeper can strengthen its healing effect in exchange for a Fire Keeper Soul.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "3b00f9bfe06bd71e08cbf10c52298139",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Bloodborne, a hunter risks losing the currency collected since their last visit to a lamp.",
+    "question": "What is this currency called?",
+    "answer": "Blood Echoes",
+    "aliases": [
+      "echoes"
+    ],
+    "fact": "An enemy can pick it up, in which case its glowing eyes mark where to recover it.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "d3da09860ccaf5a74c2b1f6d479418e9",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Sekiro, repeated deflections can open the enemy to a deathblow even with vitality left.",
+    "question": "What defense meter do those deflections wear down?",
+    "answer": "Posture",
+    "aliases": [],
+    "fact": "An opponent with low vitality recovers this meter more slowly.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "8a46588ae94cbfe5f36a552ddb3d97da",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Elden Ring, small martyr statues gather multiplayer signs for nearby cooperative play.",
+    "question": "What kind of multiplayer point does a player activate at one of these statues?",
+    "answer": "Summoning Pool",
+    "aliases": [
+      "effigy of the martyr"
+    ],
+    "fact": "A Small Golden Effigy sends the player's own cooperative sign to activated pools.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "b04d06cdd02414d13441e414fe886bac",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "The first BioShock takes place in a city reached by descending from a lighthouse in a bathysphere.",
+    "question": "What is the name of the underwater city?",
+    "answer": "Rapture",
+    "aliases": [],
+    "fact": "Its founder, Andrew Ryan, intended the city to be isolated from surface governments.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "745df74db9296a85e78a00b95187f2d8",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In BioShock, Jack can shock a pool of water with Electro Bolt or ignite an oil slick with Incinerate!",
+    "question": "What are these injectable powers collectively called?",
+    "answer": "Plasmids",
+    "aliases": [
+      "Plasmid"
+    ],
+    "fact": "They draw on EVE, which is tracked separately from the player's health.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "4a8978d9b433107788b967954859c24d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In one role-playing series, cartoon mascot Vault Boy demonstrates survival perks in the menus.",
+    "question": "Which game series features him?",
+    "answer": "Fallout",
+    "aliases": [],
+    "fact": "The character is associated with Vault-Tec, the corporation behind the numbered underground shelters.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "21b00b1deb250b2a23569754e9940a26",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Fallout: New Vegas, a wasteland trader will usually accept the small metal tops from soda bottles.",
+    "question": "What currency do these traders use?",
+    "answer": "Bottle caps",
+    "aliases": [
+      "Caps"
+    ],
+    "fact": "Legion coins and NCR banknotes also circulate in the Mojave.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "e770666f74c15afe8639aca1fab5a796",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Fallout 4, a fusion core powers a frame that the character steps into from the rear.",
+    "question": "What kind of armor uses this frame?",
+    "answer": "Power armor",
+    "aliases": [
+      "Power armour"
+    ],
+    "fact": "The individual plates can be repaired or replaced at a dedicated station.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "7ddb478711fbfb457a7977502c54b966",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Fallout 3, the player reads maps and tunes a radio on a chunky device strapped to the forearm.",
+    "question": "What is that device called?",
+    "answer": "Pip-Boy",
+    "aliases": [
+      "Pipboy"
+    ],
+    "fact": "Its screen can light up to illuminate the area around the character.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "7f6a9ce2c17bb4f615a4186fb96011df",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Skyrim, the Dragonborn learns three words that together can send enemies flying backward.",
+    "question": "What three words make up the fully powered shout called Unrelenting Force?",
+    "answer": "Fus Ro Dah",
+    "aliases": [],
+    "fact": "The first word is learned at Bleak Falls Barrow, before the Greybeards teach the later words.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "f665e27b4fd320687de5fa5821071bd5",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Skyrim, the player character absorbs the soul of a slain dragon outside Whiterun.",
+    "question": "What title do the guards give someone with this gift?",
+    "answer": "Dragonborn",
+    "aliases": [
+      "Dovahkiin"
+    ],
+    "fact": "The Greybeards call the character to High Hrothgar after the encounter.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "6da9ea479e635870ba25c242255b7440",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Assassin's Creed, a signature tool extends from beneath the wearer's forearm.",
+    "question": "What is the series' concealed blade called?",
+    "answer": "Hidden Blade",
+    "aliases": [
+      "Wrist blade"
+    ],
+    "fact": "Altaïr wears one on his left arm in the original game.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "9b776e3e5160da69b25ac40334af7919",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An assassin in the early Assassin's Creed games can briefly view allies, targets, and enemies in different colors.",
+    "question": "What is this special perception called?",
+    "answer": "Eagle Vision",
+    "aliases": [],
+    "fact": "Ezio can use it to spot hidden glyphs on buildings in Assassin's Creed II.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "dec6f04fcd54236fa24639f13e6c28fd",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Assassins in Assassin's Creed often leave a high viewpoint by diving into a haystack.",
+    "question": "What is this signature dive called?",
+    "answer": "Leap of Faith",
+    "aliases": [],
+    "fact": "Synchronizing at viewpoints reveals information about the surrounding area on the map.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "6a222d44b4e762457d1afa6c7ae28bd5",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Assassin's Creed, Desmond lies in a machine to experience memories from his ancestors.",
+    "question": "What is the machine called?",
+    "answer": "Animus",
+    "aliases": [],
+    "fact": "The Bleeding Effect lets skills and visions from these sessions carry over into the present.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "71d839424cadde0e2654d825836323a8",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Ocarina of Time, playing a melody learned at Lon Lon Ranch helps Link befriend a horse.",
+    "question": "What is that horse's name?",
+    "answer": "Epona",
+    "aliases": [],
+    "fact": "As an adult, Link can race Ingo at the ranch to win the horse.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "8183fe20293f293b23b4e5a3c27d2a08",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In A Link to the Past, Link collects three pendants before drawing a blade in the Lost Woods.",
+    "question": "What is the name of the blade?",
+    "answer": "Master Sword",
+    "aliases": [],
+    "fact": "Two dwarven swordsmiths can later temper it, increasing its attack power.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "efe3fa3f7c9b26bbbb55da3956d470e2",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Breath of the Wild, one Sheikah Slate rune raises and drags metal objects from a distance.",
+    "question": "What is the rune called?",
+    "answer": "Magnesis",
+    "aliases": [],
+    "fact": "Metal objects glow in the rune's scan view, even when they lie underwater.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "765f300d5176442171f36672cb4e3a99",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Tears of the Kingdom, Link constructs a raft by joining logs to a fan.",
+    "question": "Which arm ability lets him join the parts?",
+    "answer": "Ultrahand",
+    "aliases": [],
+    "fact": "Autobuild can reproduce previously assembled creations, substituting zonaite for missing parts.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "54965f847ca2901afffe6afc3d83efa5",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Tears of the Kingdom, Link can rise through a cave ceiling and emerge on the ground above.",
+    "question": "What is the name of this ability?",
+    "answer": "Ascend",
+    "aliases": [],
+    "fact": "The player can preview the exit point and cancel before leaving the surface.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "acbfc92a3de7533e48a4aee6d7c4c4e7",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Tears of the Kingdom, a fallen sky rock can carry Link upward if he sends it back along its original path.",
+    "question": "Which time-altering ability makes that possible?",
+    "answer": "Recall",
+    "aliases": [],
+    "fact": "The same ability can reverse the path of an object thrown at Link.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "47fb87dfbec3adbe27e671c4e6c8aaf4",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Link repeatedly relives three days in Termina while a huge moon descends toward Clock Town.",
+    "question": "Which Zelda game puts this time limit at the center of the story?",
+    "answer": "Majora's Mask",
+    "aliases": [],
+    "fact": "Playing the Song of Time resets the clock and preserves major items while many smaller gains disappear.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "2bca4b0289a5fc9f07b601c1c261ced4",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Super Mario Odyssey, Mario gathers crescent-shaped collectibles to power his red airship.",
+    "question": "What are these collectibles called?",
+    "answer": "Power Moon",
+    "aliases": [
+      "Power Moons"
+    ],
+    "fact": "The Mushroom Kingdom's versions are shaped like stars but still count toward the same total.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "fa265d74f2702be63321ec59a6b1c2a3",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Super Mario Odyssey, Mario can take control of a Goomba by throwing a sentient cap.",
+    "question": "What is the cap's name?",
+    "answer": "Cappy",
+    "aliases": [],
+    "fact": "This companion comes from the Cap Kingdom and is searching for his sister Tiara.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "34f7ad8490a57aaeed07fd615bb8fdcc",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Super Mario Sunshine, Mario carries a talking water pack on Isle Delfino.",
+    "question": "What is the pack called?",
+    "answer": "FLUDD",
+    "aliases": [
+      "F.L.U.D.D."
+    ],
+    "fact": "Its interchangeable nozzles let Mario hover, rocket upward, or dash across water.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "48bf0094902bc966e2fd95f5415f23f5",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A trailing Mario Kart racer fires a homing item that ordinarily targets the leader.",
+    "question": "What is the common color-based name for this shell?",
+    "answer": "Blue shell",
+    "aliases": [
+      "Spiny Shell"
+    ],
+    "fact": "The item first appeared in Mario Kart 64, where it also hit racers along its path.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "9d48889be014585ddf52bd70e53b73c4",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "The final cup in many Mario Kart games closes with a multicolored track suspended high above the ground.",
+    "question": "What recurring track is this?",
+    "answer": "Rainbow Road",
+    "aliases": [],
+    "fact": "The Super Mario Kart version features flashing Thwomps and lacks guardrails.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "888ff76e301508bbe4b45cdd50d3f03b",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Super Mario Bros., a red-spotted power-up makes small Mario grow taller.",
+    "question": "What power-up causes the transformation?",
+    "answer": "Super Mushroom",
+    "aliases": [
+      "Mushroom"
+    ],
+    "fact": "The larger form can break brick blocks by jumping into them from below.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "dc679b5fe6be31c7e385cb343463caba",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Splatoon, the original playable characters switch between a humanoid form and a squid form.",
+    "question": "What are these characters called?",
+    "answer": "Inkling",
+    "aliases": [
+      "Inklings"
+    ],
+    "fact": "Swimming through friendly ink refills the character's ink tank.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "e2d639087fa5ebd337be8adab0dd76f6",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Splatoon's standard three-minute mode, two teams try to cover the most ground with their own ink.",
+    "question": "What is the mode called?",
+    "answer": "Turf War",
+    "aliases": [],
+    "fact": "Ink on walls helps players climb but does not count toward the final ground coverage.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "cc7e32892532d0e15ccfb17716bff919",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In many Pokémon games, a trainer can bring the entire party to a nurse for free healing.",
+    "question": "What facility provides this service?",
+    "answer": "Poké Center",
+    "aliases": [
+      "Pokémon Center",
+      "Pokemon Center"
+    ],
+    "fact": "In classic games, a computer inside also lets trainers access stored Pokémon.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "bdf8e83bef1751984203dad0208ba2bc",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In early Pokémon games, an item temporarily discourages encounters with wild Pokémon weaker than the lead party member.",
+    "question": "What is the basic version of this item called?",
+    "answer": "Repel",
+    "aliases": [],
+    "fact": "Its stronger and longer-lasting versions are sold as Super and Max varieties.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "06656f61b4c1bb917e5a40fdecc715bc",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Pokémon Gold and Silver, players can leave two compatible Pokémon with a couple on Route 34.",
+    "question": "What is the facility called?",
+    "answer": "Day Care",
+    "aliases": [
+      "Pokémon Day Care",
+      "Daycare"
+    ],
+    "fact": "An Egg can be collected from the man outside when the pair is compatible.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "b8cb6bd45b507efb39e86a8b4cc1bce6",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Kirby games, common round enemies have orange bodies, brownish feet, and no visible mouth.",
+    "question": "What are these creatures called?",
+    "answer": "Waddle Dee",
+    "aliases": [
+      "Waddle Dees"
+    ],
+    "fact": "A bandana-wearing member of the species often fights alongside Kirby with a spear.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "622801a26a053c57956d39ecff100163",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Metroid, Samus Aran compresses her suit into a sphere to roll through small tunnels.",
+    "question": "What is this transformation called?",
+    "answer": "Morph Ball",
+    "aliases": [],
+    "fact": "Bomb upgrades let Samus plant explosives while curled into this form.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "fc5112afa7468b2d0d25ea23533cfba7",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Late in several Metroid games, Samus can destroy enemies by contacting them during a spinning jump.",
+    "question": "Which upgrade grants this attack?",
+    "answer": "Screw Attack",
+    "aliases": [],
+    "fact": "The upgrade's lightning-bolt symbol also appears on the franchise's emblem.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "8fd9aa60121047bdfa9fa5f6f4c9f664",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Super Metroid, Samus needs stronger armor to withstand the heat of Norfair.",
+    "question": "Which orange suit upgrade provides that protection?",
+    "answer": "Varia Suit",
+    "aliases": [
+      "Varia"
+    ],
+    "fact": "It also reduces the damage Samus takes from many attacks.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "2048b4759a9242b94a4abb79e4f05902",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Metroid's ancient birdlike civilization left statues that often hold upgrades for Samus.",
+    "question": "What are these beings called?",
+    "answer": "Chozo",
+    "aliases": [],
+    "fact": "Their technology helped shape Samus's Power Suit.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "504a0eec1996629afd3f8b0873285a1e",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Final Fantasy VII, Cloud Strife carries an enormous rectangular blade with two holes near its base.",
+    "question": "What is this signature sword called?",
+    "answer": "Buster Sword",
+    "aliases": [],
+    "fact": "Cloud receives it through Zack Fair, who had inherited it from Angeal.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "3f676db00642d2e92c013d42df75bae8",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Final Fantasy VII, colored orbs slot into weapons and armor to grant spells, summons, and abilities.",
+    "question": "What are these orbs called?",
+    "answer": "Materia",
+    "aliases": [],
+    "fact": "Linked equipment slots allow a support orb to modify the effect in its paired slot.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "e62ce6b47583da612bc8dfdab7a5692d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Final Fantasy characters often travel on large birds with long legs and bright yellow plumage.",
+    "question": "What are these birds called?",
+    "answer": "Chocobo",
+    "aliases": [],
+    "fact": "In Final Fantasy VII, breeding birds of special colors can open routes across mountains and water.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "042873293520bb35610a234d33bdfd53",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Final Fantasy, small creatures with antenna pompoms often punctuate their speech with “kupo.”",
+    "question": "What are these creatures called?",
+    "answer": "Moogle",
+    "aliases": [
+      "Mog"
+    ],
+    "fact": "In Final Fantasy IX they run a letter-delivery system called Mognet.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "f18cf426c4fe0fedc7668e32efc71dfe",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Final Fantasy VII, taking damage fills a gauge that unlocks a character's special attack.",
+    "question": "What is that attack called?",
+    "answer": "Limit Break",
+    "aliases": [],
+    "fact": "Cloud's final one, Omnislash, delivers a rapid succession of sword strikes.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "76f2938da7249b53a2847ba5ae4aaacb",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A fallen party member in many Final Fantasy games can be revived with an item named after a mythical bird's feather.",
+    "question": "What is this item called?",
+    "answer": "Phoenix Down",
+    "aliases": [
+      "Phoenix Downs"
+    ],
+    "fact": "In several games the revival effect can also damage or dispatch an undead foe.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "66aa08b1299060cfd3d52ae578e7e877",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Kingdom Hearts, Sora fights dark creatures whose emblem often resembles a red heart crossed by thorns.",
+    "question": "What is this group of enemies called?",
+    "answer": "Heartless",
+    "aliases": [],
+    "fact": "Pureblood members lack the emblem carried by the manufactured variety.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "95a3f21129a19d3633f9b2e2e51c23da",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Kingdom Hearts, Sora wields a weapon shaped like an oversized key.",
+    "question": "What is this weapon called?",
+    "answer": "Keyblade",
+    "aliases": [],
+    "fact": "He uses it to seal the keyholes of different worlds.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "bf4b88a087513c34045967b74996b635",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Donald Duck and Goofy search for the wielder of a key-shaped weapon in the original Kingdom Hearts.",
+    "question": "What is the name of the boy they meet in Traverse Town?",
+    "answer": "Sora",
+    "aliases": [],
+    "fact": "He begins the story on Destiny Islands with Riku and Kairi.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "b736606991b1f8020ac11d5fc5ee9e99",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Minecraft, obsidian only drops as a block when broken with a sufficiently strong pickaxe.",
+    "question": "What is the lowest material tier of pickaxe that can harvest it?",
+    "answer": "Diamond pickaxe",
+    "aliases": [
+      "Diamond"
+    ],
+    "fact": "A bucket of water poured over stationary lava can create an obsidian block.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "36e6c82f626c470300b22dc0ddde2c1b",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Minecraft, a pickaxe normally turns a mined stone block into cobblestone.",
+    "question": "What enchantment lets it retrieve the original block instead?",
+    "answer": "Silk Touch",
+    "aliases": [],
+    "fact": "It can also preserve fragile blocks such as glass when they are harvested.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "dec24f30657a4c69e21ebadb7ee52aff",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Minecraft circuits run on a reddish dust that can power doors, lamps, and pistons.",
+    "question": "What in-game material is it?",
+    "answer": "Redstone",
+    "aliases": [],
+    "fact": "A line of this dust carries a signal only a limited distance before a repeater is needed.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "f4b5c68bd3182aa42a8ae7e2c88188e7",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Minecraft, throwing an item dropped by Endermen teleports the player to where it lands.",
+    "question": "What is the item called?",
+    "answer": "Ender Pearl",
+    "aliases": [
+      "Ender Pearls"
+    ],
+    "fact": "Combining one with blaze powder produces an Eye of Ender.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "16f0b195066abe75db513d3090244a5b",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A Minecraft player needs a container whose contents stay inside it after it is picked up.",
+    "question": "Which box crafted from shells found in End cities does this?",
+    "answer": "Shulker Box",
+    "aliases": [],
+    "fact": "The boxes can be dyed to help distinguish stored supplies.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "81368edbd6ef09fdc3b1d0bfde5a9d86",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Minecraft's End dimension, some floating ships hold a pair of wings in an item frame.",
+    "question": "What is the wearable gliding item called?",
+    "answer": "Elytra",
+    "aliases": [],
+    "fact": "Firework rockets can boost a gliding player through the air.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "18d3d31f18b79010e6e07de3436d6a4b",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Animal Crossing: New Horizons, completing everyday goals earns a second currency alongside Bells.",
+    "question": "What is this reward currency called?",
+    "answer": "Nook Miles",
+    "aliases": [],
+    "fact": "It can buy a ticket for a trip to a mystery island.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "1600324b9195f5d16b85dbc78ead5b70",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Animal Crossing, the museum curator accepts insects despite being terrified of them.",
+    "question": "What is the owl curator's name?",
+    "answer": "Blathers",
+    "aliases": [],
+    "fact": "His younger sister Celeste studies the stars and can give the player celestial crafting recipes.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "394c8b6d61a3bc8a9fadace362334bf3",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A white dog with a guitar gives regular concerts in the Animal Crossing series.",
+    "question": "What is his stage name?",
+    "answer": "K.K. Slider",
+    "aliases": [
+      "KK Slider"
+    ],
+    "fact": "Players can collect recordings of his songs and play them on furniture at home.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "3d099cf6abf0e5c7abef910338650fa9",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Animal Crossing: New Horizons, Daisy Mae sells turnips on Sunday mornings and prices fluctuate through the week.",
+    "question": "What punning name does the game use for this market?",
+    "answer": "Stalk Market",
+    "aliases": [
+      "Turnip market"
+    ],
+    "fact": "Unsold turnips spoil when the following Sunday arrives.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "c53fe6c3789f11df928defa9e6aa9ea3",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Stardew Valley, small forest spirits accept bundles of items in the ruined Community Center.",
+    "question": "What are the spirits called?",
+    "answer": "Junimos",
+    "aliases": [
+      "Junimo"
+    ],
+    "fact": "A hut can later let these creatures harvest ripe crops on the farm.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "89efec911be8cf464fa9238e7520e3ac",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Stardew Valley, carrying a rainbow-colored mineral between three pillars in the desert grants the Galaxy Sword.",
+    "question": "What mineral does the player need?",
+    "answer": "Prismatic Shard",
+    "aliases": [],
+    "fact": "It is also one of the items that can be donated to the museum.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "9be36c71597485ab80065077de421271",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Stardew Valley's farm lies just outside a small community whose mayor is Lewis.",
+    "question": "What is the town called?",
+    "answer": "Pelican Town",
+    "aliases": [],
+    "fact": "Its general store belongs to Pierre, who lives there with his family.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "6d0a04da704eeac96e8bb83ef9bc43fe",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Seven different four-square pieces fall into a well as the player tries to fill horizontal rows.",
+    "question": "Which classic video game uses this rule?",
+    "answer": "Tetris",
+    "aliases": [],
+    "fact": "Its name draws on the Greek prefix for four and the creator's love of tennis.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "6ab8a6093b32079031684fde8eaca84c",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In modern Tetris, one control sends the active piece straight to its lowest possible position and usually locks it immediately.",
+    "question": "What is this move called?",
+    "answer": "Hard drop",
+    "aliases": [],
+    "fact": "A ghost piece can show the landing position before the player commits.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "bccb1b245b15b283e8bfd552c6052a99",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Modern Tetris often provides a small slot beside the playfield for one unused piece.",
+    "question": "What feature lets a player save a piece there for later?",
+    "answer": "Hold",
+    "aliases": [
+      "Hold queue"
+    ],
+    "fact": "A piece can normally be swapped this way once before the current placement is locked.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "1a27df270c19c57b14f7dd62243e5e5f",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Four ghosts chase a yellow character through a maze filled with dots and power pellets.",
+    "question": "Which arcade game introduced this setup?",
+    "answer": "Pac-Man",
+    "aliases": [],
+    "fact": "In the original arcade maze, side tunnels connect the left and right edges.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "bd8b75695c4242815cfd247e95393fc0",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Pac-Man's ghosts have English nicknames that include Blinky, Pinky, and Clyde.",
+    "question": "What is the cyan ghost's nickname?",
+    "answer": "Inky",
+    "aliases": [],
+    "fact": "Its target depends partly on both Pac-Man's position and the red ghost's position.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "9298dd8439d9d965e5041678d16600a9",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the original Pac-Man, four large dots sit near the corners of the maze.",
+    "question": "What kind of pellet temporarily makes the ghosts edible?",
+    "answer": "Power pellet",
+    "aliases": [
+      "Energizer"
+    ],
+    "fact": "Eating several frightened ghosts in succession increases the score for each one.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "b75f644eb80291cb25f5712d707aa9b2",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Street Fighter, Ryu thrusts both hands forward to release his signature energy projectile.",
+    "question": "What is the move called?",
+    "answer": "Hadouken",
+    "aliases": [
+      "Hadoken"
+    ],
+    "fact": "The classic command ends with a punch input after a quarter-circle motion.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "b4ba285f190a6c324aabaa37563dce6a",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Street Fighter II introduced an Interpol fighter known for rapid kicking attacks and twin hair buns.",
+    "question": "What is her name?",
+    "answer": "Chun-Li",
+    "aliases": [],
+    "fact": "Her spinning upside-down kick is called the Spinning Bird Kick.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "8f5e9fca7606a3744bef61e52ab424a2",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A yellow-clad Mortal Kombat fighter pulls foes toward him while shouting “Get over here!”",
+    "question": "What is his fighting name?",
+    "answer": "Scorpion",
+    "aliases": [],
+    "fact": "His longtime rivalry with Sub-Zero became a recurring part of the series' story.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "574908230e9ff97984499b806e967096",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Mortal Kombat, a victorious fighter can enter a special sequence after the announcer says “Finish him!”",
+    "question": "What is the classic finishing move category called?",
+    "answer": "Fatality",
+    "aliases": [
+      "Fatalities"
+    ],
+    "fact": "The series later added deliberately comic alternatives known as Friendships.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e7fcfa570767c3026e688e0354177636",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Early in Portal 2, Chell meets a talkative British personality core that helps her escape her room.",
+    "question": "What is the core's name?",
+    "answer": "Wheatley",
+    "aliases": [],
+    "fact": "Stephen Merchant voices the character in English.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "da826ea71c2879412fa1833d1dbbe38e",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Players drive rocket-powered cars, hit an oversized ball, and try to score in opposing goals.",
+    "question": "Which game puts these rocket-powered teams on the pitch?",
+    "answer": "Rocket League",
+    "aliases": [],
+    "fact": "Players can use boost and aerial rolls to hit the ball while airborne.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "24d464679e7fe390eeff330767ca6acc",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Rocket League, pressing jump again while steering in midair makes the car lunge in that direction.",
+    "question": "What is this directional second-jump move commonly called?",
+    "answer": "Dodge",
+    "aliases": [
+      "Flip"
+    ],
+    "fact": "With no direction held, the second jump instead sends the car straight upward.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "e8edf7f6fe2e58f9a8f252f85e39519c",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Supergiant's roguelike follows Zagreus as he repeatedly attempts to escape the Greek underworld.",
+    "question": "What is the game's one-word title?",
+    "answer": "Hades",
+    "aliases": [],
+    "fact": "Returning to the House between runs advances conversations with gods, shades, and servants.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "66469068451bc4a834387a5143a00495",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Hades, one pickup changes how the equipped Infernal Arm itself attacks.",
+    "question": "What hammer provides these weapon upgrades?",
+    "answer": "Daedalus Hammer",
+    "aliases": [
+      "Hammer of Daedalus"
+    ],
+    "fact": "Its choices depend on the weapon aspect Zagreus carried into the run.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "f4f523053f30ce5304894e28202ffc1f",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Along Celeste's mountain routes, Madeline can take optional detours for small red fruit collectibles.",
+    "question": "What fruit does she collect?",
+    "answer": "Strawberry",
+    "aliases": [
+      "Strawberries"
+    ],
+    "fact": "The number collected changes the appearance of a pie in the ending.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "0b659f2e44c1c6b2cae2ab0135a6311b",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Celeste, Madeline's hair turns blue after she uses a burst of movement in one of eight directions.",
+    "question": "What move has she just spent?",
+    "answer": "Dash",
+    "aliases": [],
+    "fact": "Touching solid ground or certain crystals restores its use.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "b7195aaf0e839ff9417fa2b1e3b442c2",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In many platformers, a character clings briefly to a vertical surface and springs away from it.",
+    "question": "What is this movement technique called?",
+    "answer": "Wall jump",
+    "aliases": [
+      "Wall kick"
+    ],
+    "fact": "Alternating between two facing walls can let the character climb a shaft.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "be30654ab1e1a356d66e46f83d9c5c05",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In strategy games, territory outside a player's current vision is darkened or covered.",
+    "question": "What is this concealment usually called?",
+    "answer": "Fog of war",
+    "aliases": [],
+    "fact": "Some games distinguish never-explored territory from mapped terrain that currently has no friendly observer.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "be82a16d9cf579ee1574319fdac817d2",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In a multiplayer role-playing game, a tank tries to keep enemies targeting them instead of the healer.",
+    "question": "What informal term describes this enemy attention?",
+    "answer": "Aggro",
+    "aliases": [
+      "Aggression"
+    ],
+    "fact": "A taunt is one common ability for redirecting that attention.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "b3848c2021b13e431241b2184c78492c",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "After using a powerful game ability, its icon may darken and display a countdown.",
+    "question": "What is the waiting period before using it again called?",
+    "answer": "Cooldown",
+    "aliases": [],
+    "fact": "Different abilities can share a global timer in addition to their individual timers.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "1e800fe92dadcd99acb75de4e0498cc9",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A game can register a hit even when the visible edges of two character models look slightly apart.",
+    "question": "What invisible geometric region determines whether a hit connects?",
+    "answer": "Hitbox",
+    "aliases": [],
+    "fact": "Developers can use several separate regions for a single character's head, torso, and limbs.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "4eb3501bb8a6bf45fcfca49f2b7a6a0d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A game image responds a fraction of a second after the player presses a button.",
+    "question": "What is this delay between the command and visible response called?",
+    "answer": "Input lag",
+    "aliases": [
+      "Input delay",
+      "Latency"
+    ],
+    "fact": "Display processing can contribute to it even in an offline game.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "007c5f36d0c6f9d696f1cd4780782682",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A platformer can still accept a jump for a few frames after the player has run off a ledge.",
+    "question": "What cartoon-inspired term describes this grace period?",
+    "answer": "Coyote time",
+    "aliases": [],
+    "fact": "Jump buffering handles the complementary case, remembering a jump pressed just before landing.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "ec6452d586101648cfbe1f42239a1bb6",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A player times an attempt to complete a game as quickly as possible under agreed rules.",
+    "question": "What is this kind of attempt called?",
+    "answer": "Speedrun",
+    "aliases": [
+      "Speedrunning"
+    ],
+    "fact": "A game's community may track separate categories for unrestricted runs and runs that avoid major glitches.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "cc723371eff0d0e9781ec303e5e2ef85",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A speedrunner wants the fastest valid finish without having to collect every item.",
+    "question": "What common percentage-based category do they choose?",
+    "answer": "Any%",
+    "aliases": [
+      "Any percent"
+    ],
+    "fact": "Rules about glitches vary by game and can create additional speedrun categories.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "c80dff7636442975310e45f6d1847147",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In a strategy campaign, a soldier who falls in battle is gone from the roster for good.",
+    "question": "What game rule makes death irreversible in that playthrough?",
+    "answer": "Permadeath",
+    "aliases": [
+      "Permanent death"
+    ],
+    "fact": "Fire Emblem often contrasts a classic mode using this rule with a more forgiving casual mode.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "cd24611ac541ffcabe24283716d580aa",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "After finishing a game, a player restarts its story while retaining selected equipment or abilities.",
+    "question": "What is this replay mode commonly called?",
+    "answer": "New Game Plus",
+    "aliases": [
+      "NG+",
+      "New Game+"
+    ],
+    "fact": "Chrono Trigger used the feature to make numerous alternate endings easier to reach.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "5a3c03a075fd6b5c6aa3b402cea05e08",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A cutscene suddenly shows a button prompt that must be pressed before a short timer expires.",
+    "question": "What is this kind of interactive sequence called?",
+    "answer": "Quick-time event",
+    "aliases": [
+      "QTE"
+    ],
+    "fact": "Shenmue helped popularize the term for these timed prompts.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "3875101776b4262fddfe1031dc82080d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A character can sprint for only a few seconds before a green bar empties and they must slow down.",
+    "question": "What resource is the bar tracking in many action games?",
+    "answer": "Stamina",
+    "aliases": [],
+    "fact": "In some games the same pool also pays for dodges, blocks, and heavy attacks.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "f6c406b1dc0de12426c4d4850d8d34c9",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An action-game player deflects a blow at precisely the moment it lands, opening the attacker to a counter.",
+    "question": "What is this timed defensive move commonly called?",
+    "answer": "Parry",
+    "aliases": [
+      "Deflect"
+    ],
+    "fact": "A riposte is a counterattack that can follow a successful deflection.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "cb9f42e6a769e5a49c4fef7d85e64566",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "During part of a dodge roll, a character can pass through an attack without taking damage.",
+    "question": "What do players call these brief invulnerable frames?",
+    "answer": "I-frames",
+    "aliases": [
+      "Invincibility frames",
+      "Invulnerability frames"
+    ],
+    "fact": "The protected interval can be shorter than the visible dodge animation.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "bbb94d0ee4f315a253e7bccdea745282",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "After being eliminated in a multiplayer match, a character reappears at their team's base.",
+    "question": "What is the standard gaming verb for this return?",
+    "answer": "Respawn",
+    "aliases": [],
+    "fact": "Some team games group several players into a single return wave.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "53029e54ccc2e201ae169b9f3207f8be",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A support character temporarily raises an ally's movement speed and attack power.",
+    "question": "What short gaming term describes a helpful status effect like this?",
+    "answer": "Buff",
+    "aliases": [],
+    "fact": "The same word is used when a balance update strengthens a character or ability.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "b2638f1636e262b316e16e1adb7a5f9d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An enemy spell reduces a character's accuracy and movement speed for ten seconds.",
+    "question": "What is the general gaming term for a negative status effect?",
+    "answer": "Debuff",
+    "aliases": [],
+    "fact": "Some games classify these effects separately so a cleansing skill removes only certain kinds.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "a91bc896891d398dde3da68b31f12de6",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An adventure-game shopkeeper speaks from a script instead of being controlled by another player.",
+    "question": "What three-letter abbreviation describes the shopkeeper?",
+    "answer": "NPC",
+    "aliases": [
+      "Nonplayer character",
+      "Non-player character"
+    ],
+    "fact": "The term also covers friendly companions and inhabitants who never enter combat.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "728e5c20f9b1eee8901c79cb2dd97511",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A fantasy-game spell can fail because the caster lacks enough of a blue resource.",
+    "question": "What common name is given to this magical energy supply?",
+    "answer": "Mana",
+    "aliases": [
+      "Magic points",
+      "MP"
+    ],
+    "fact": "Role-playing games often distinguish restoring this resource from restoring hit points.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "ac061e801de4e988632dadbd8c7e81d0",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Two vertical paddles knock a square ball back and forth across a black screen in Atari's early arcade hit.",
+    "question": "What is this table-tennis game called?",
+    "answer": "Pong",
+    "aliases": [],
+    "fact": "The score advances when a player fails to return the ball.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "3055cc7341e1d8f1de04330985308b45",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An arcade player guides an amphibian across traffic, then over a river using logs and turtles.",
+    "question": "What is this game called?",
+    "answer": "Frogger",
+    "aliases": [],
+    "fact": "The goal is to fill the home spaces at the far side of the screen.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "d008466fa75b5a9ab43d8c32cd24bd03",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Rows of alien sprites march sideways and gradually descend while a player shoots upward from behind shields.",
+    "question": "Which Taito arcade game introduced this formation?",
+    "answer": "Space Invaders",
+    "aliases": [],
+    "fact": "The rhythm of the attackers grows faster as fewer aliens remain.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "b0f473b6450c010f8583611e57a5e67d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A trackball-controlled arcade shooter sends a segmented insect winding down through a field of mushrooms.",
+    "question": "What is Atari's game called?",
+    "answer": "Centipede",
+    "aliases": [],
+    "fact": "Shooting a segment can divide the creature into two independently moving attackers.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "d836f6d155771fde78ee1d4e5c9bd840",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An orange arcade character changes the colors of cubes by hopping down a pyramid-shaped board.",
+    "question": "What is the character's name?",
+    "answer": "Q*bert",
+    "aliases": [
+      "Qbert"
+    ],
+    "fact": "Spinning disks at the edges can carry the character back toward the top.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "17bbe1ed7c135d056fb0f77213da5c5d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In a Namco arcade game, the player tunnels underground and inflates enemies with a pump.",
+    "question": "What is the game's rhyming name?",
+    "answer": "Dig Dug",
+    "aliases": [],
+    "fact": "Falling rocks provide an alternative way to defeat the underground enemies.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "0c8e6d628f07a42839fb23b01baee0d0",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Two arcade players ride flying ostriches and try to strike enemy riders while higher than their opponents.",
+    "question": "What is this medieval-sport-named arcade game?",
+    "answer": "Joust",
+    "aliases": [],
+    "fact": "Defeated riders can leave eggs that hatch if the player does not collect them.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "d1614488567732160cb3a18a6264f3b7",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An arcade boss can capture one of the player's ships with a tractor beam before the player rescues it.",
+    "question": "What Namco space shooter offers this double-ship mechanic?",
+    "answer": "Galaga",
+    "aliases": [],
+    "fact": "A rescued fighter joins the current one side by side, increasing the width of its fire.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "a91043e33eabba672b27d008a698c150",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An early Nintendo arcade hero jumps over rolling barrels to reach Pauline at the top of a construction site.",
+    "question": "Which game introduced this climb?",
+    "answer": "Donkey Kong",
+    "aliases": [],
+    "fact": "The hero was called Jumpman before becoming widely known as Mario.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "3d43d681fbc24f088749e979eb7007a3",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An Atari arcade player moves a paddle along the bottom of the screen to bounce a ball into rows of bricks.",
+    "question": "What single-word game is this?",
+    "answer": "Breakout",
+    "aliases": [],
+    "fact": "Clearing a path near the sides can let the ball travel behind the remaining bricks.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "d428fb18038024b2898b0cd8ea8f1f35",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "The King of All Cosmos tasks his tiny son with rolling everyday objects into an ever-growing sticky ball.",
+    "question": "What game introduced this premise?",
+    "answer": "Katamari Damacy",
+    "aliases": [
+      "Katamari"
+    ],
+    "fact": "As the ball grows, objects that were once obstacles become small enough for it to collect.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "5630bb8cdb29a7549f0db3cbe74a286c",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In an English village, a player-controlled bird steals a gardener's keys and honks at the residents.",
+    "question": "What deliberately untitled stealth-comedy game is this?",
+    "answer": "Untitled Goose Game",
+    "aliases": [],
+    "fact": "Its to-do lists turn small acts of mischief into objectives for each area.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "4557aa5fa3b230100206492d1dc53404",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Players in a chaotic cooperative kitchen chop ingredients, cook dishes, and get orders out before the timer runs down.",
+    "question": "What culinary game series features the Onion King?",
+    "answer": "Overcooked",
+    "aliases": [],
+    "fact": "Later kitchens can split apart or shift their counters while the team is working.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "643c94e491c9cf6c150a1ecc942694a1",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Crewmates complete tasks aboard a ship while hidden opponents sabotage systems and eliminate the crew.",
+    "question": "What social deduction game takes place on maps such as The Skeld?",
+    "answer": "Among Us",
+    "aliases": [],
+    "fact": "An emergency meeting gives surviving players a chance to discuss and eject a suspect.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "5ef9cadb122892153ba755add14bae30",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A crew meeting in Among Us tries to identify a player who can use sabotage to undermine the mission.",
+    "question": "What role is the crew looking for?",
+    "answer": "Impostor",
+    "aliases": [
+      "Imposter"
+    ],
+    "fact": "Some settings allow more than one player to hold this role in the same match.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "cf7f51cbc51f65ecd585ec3b6156e5de",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A crowd of brightly colored bean-shaped contestants races through obstacle courses, with some players eliminated after each round.",
+    "question": "What party game is this?",
+    "answer": "Fall Guys",
+    "aliases": [],
+    "fact": "The original game's subtitle was Ultimate Knockout.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "7160688a303744f27469bbd3735b283a",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "On the Far, Far Range, Beatrix LeBeau uses a vacuum backpack to collect round creatures and their plorts.",
+    "question": "What farming-adventure game stars Beatrix?",
+    "answer": "Slime Rancher",
+    "aliases": [],
+    "fact": "Feeding a slime its favorite food can increase the number of plorts it produces.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "4910375888dd6929fae5a4a4f726f3fe",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A mysterious island contains panels where a player draws continuous lines through grids and learns rules by observation.",
+    "question": "What puzzle game did Jonathan Blow release after Braid?",
+    "answer": "The Witness",
+    "aliases": [],
+    "fact": "Later puzzles ask the player to notice line shapes in the island's environment itself.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "5af3647d910ba753353a6035bb8ae3e8",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A puzzle platformer features a red-haired protagonist, Tim, who can rewind time to undo mistakes.",
+    "question": "What is Jonathan Blow's original one-word game?",
+    "answer": "Braid",
+    "aliases": [],
+    "fact": "Each world changes the way time affects movement, objects, or the player.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "3107162eac20edc85cdcd31bb3ea469d",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A small white adventurer named Gomez gains the ability to rotate an apparently two-dimensional world in quarter turns.",
+    "question": "What game is named for his red hat?",
+    "answer": "Fez",
+    "aliases": [],
+    "fact": "Changing perspective can join platforms that looked far apart from another angle.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "ba1a5a79c0471f51ae561387115b9bfa",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Chell solves test chambers by placing two linked openings on special surfaces and traveling between them.",
+    "question": "What is the original Valve puzzle game's one-word title?",
+    "answer": "Portal",
+    "aliases": [],
+    "fact": "An Aperture Science facility provides the setting for both the original game and its sequel.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "5ee056f3cbc7e26b32b3038004ad3b9e",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A sarcastic artificial intelligence oversees Chell's test chambers at Aperture Science.",
+    "question": "What is this Portal character called?",
+    "answer": "GLaDOS",
+    "aliases": [],
+    "fact": "Ellen McLain voices the character in the English-language games.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "d23e716071c60c97b12c15a74370a786",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Chell uses a handheld device that creates linked blue and orange openings on suitable walls.",
+    "question": "What common two-word name do players give this tool?",
+    "answer": "Portal gun",
+    "aliases": [
+      "Aperture Science Handheld Portal Device"
+    ],
+    "fact": "An object exiting an opening preserves its speed, enabling large jumps across test chambers.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "1e837661cdc73400d9b553029bb730e1",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "After the starship Aurora crashes, a survivor explores an alien ocean from a floating lifepod.",
+    "question": "What underwater survival game is this?",
+    "answer": "Subnautica",
+    "aliases": [],
+    "fact": "Managing oxygen limits how far the player can swim before returning to breathable air.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "df869dc18502df6ed023f680be6d01d8",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Subnautica players can build a small one-person submersible to explore farther than a swimmer can easily go.",
+    "question": "What is this early compact vehicle called?",
+    "answer": "Seamoth",
+    "aliases": [],
+    "fact": "It can dock in a Moonpool for charging and upgrades.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "3fafbb780ecfcf506c2a792bb305f12b",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A Hearthian astronaut explores a small solar system caught in a repeating time loop ending in a supernova.",
+    "question": "Which exploration game follows this astronaut?",
+    "answer": "Outer Wilds",
+    "aliases": [],
+    "fact": "Knowledge survives each loop, so understanding the world opens routes without a conventional upgrade tree.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "bc570c4cd66652543900aae5df6b0118",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A silent adventurer armed with a nail explores the ruined insect kingdom of Hallownest.",
+    "question": "Which Team Cherry game takes place there?",
+    "answer": "Hollow Knight",
+    "aliases": [],
+    "fact": "Resting at benches saves progress and provides a place to change equipped charms.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "5657b615a583473e650d93077e8b5641",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Hollow Knight, the small protagonist wields a blade with a name borrowed from a common fastener.",
+    "question": "What is this weapon called?",
+    "answer": "Nail",
+    "aliases": [],
+    "fact": "The Nailsmith can upgrade it to increase its damage.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "f4c741677b63d13303b57d3aa0c50839",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A blue-armored hero wields a digging tool and bounces off foes with its blade pointed downward.",
+    "question": "What is Yacht Club Games' title character called?",
+    "answer": "Shovel Knight",
+    "aliases": [],
+    "fact": "Its original campaign later received the subtitle Shovel of Hope.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "3f987a55a561d2b158f814e7247c16f3",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Two brothers with drinking vessels for heads gamble with the Devil and must collect soul contracts.",
+    "question": "What Studio MDHR game tells this story?",
+    "answer": "Cuphead",
+    "aliases": [],
+    "fact": "Its artwork and music evoke hand-drawn theatrical cartoons of the 1930s.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "180ef9b8a893e02fe241f205479628e2",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Cuphead's original cooperative adventure, the red-accented title character is joined by his blue-accented brother.",
+    "question": "What is the brother's name?",
+    "answer": "Mugman",
+    "aliases": [],
+    "fact": "The two characters share basic shooting, jumping, dashing, and parrying moves.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "d8727eee60b809b4926991560bde2f05",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A human child falls into a world of monsters where battles can often end by sparing the opponent.",
+    "question": "What Toby Fox game uses this premise?",
+    "answer": "Undertale",
+    "aliases": [],
+    "fact": "During enemy attacks, players move a small heart to dodge patterns inside a battle box.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "cb76c318a84ac465cde826ea6c9fcbb5",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Undertale, a laid-back skeleton in a blue jacket likes puns and has a taller brother named Papyrus.",
+    "question": "What is the skeleton's name?",
+    "answer": "Sans",
+    "aliases": [],
+    "fact": "His name and many of his speech lines reference the Comic Sans typeface.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "4319983000cc8b24a48dc7f8b066371f",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In a Sega driving game, a cab driver races against the clock to deliver passengers to marked destinations.",
+    "question": "What game gives its name to this frantic taxi service?",
+    "answer": "Crazy Taxi",
+    "aliases": [],
+    "fact": "Passengers pay more when daring maneuvers add tips to the fare.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "3444ab41dc93168920c62fd8630957ab",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A flat, paper-like dog repeats rhythmic phrases taught by characters including an onion-headed karate instructor.",
+    "question": "What is this PlayStation rhythm game called?",
+    "answer": "PaRappa the Rapper",
+    "aliases": [
+      "Parappa"
+    ],
+    "fact": "Matching the teacher's timing can be enough to pass, while improvisation can earn a higher rating.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "a3ce25350abfb95480a37e4c5eee9426",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An arcade rhythm player steps on directional panels as matching arrows reach a row of targets.",
+    "question": "Which Konami series popularized this setup?",
+    "answer": "Dance Dance Revolution",
+    "aliases": [
+      "DDR",
+      "Dancing Stage"
+    ],
+    "fact": "Two adjacent dance platforms can support doubles play by a single player.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "01788c4b85b3be2ad7c109be48282784",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A player holds colored fret buttons and strums a plastic guitar in time with falling notes.",
+    "question": "Which music game series first made this guitar controller a major console hit?",
+    "answer": "Guitar Hero",
+    "aliases": [],
+    "fact": "Sustaining selected notes can build Star Power, which temporarily increases the score multiplier.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "38126fe67dbc47aea3c85254e95d29cc",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Harmonix added drums and vocals to a living-room rhythm game designed to resemble a full group performance.",
+    "question": "What series debuted with this four-player setup?",
+    "answer": "Rock Band",
+    "aliases": [],
+    "fact": "A player who has failed can be brought back into the song when a bandmate activates Overdrive.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "994f52cb9e4cebf3552931a26dfe6474",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Captain Olimar commands tiny plantlike helpers that carry objects and follow his whistle.",
+    "question": "What Nintendo strategy series is named for these helpers?",
+    "answer": "Pikmin",
+    "aliases": [],
+    "fact": "Different colors grant different traits, such as the red variety's resistance to fire.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "00b72baac5b91b0359e0d3b4a8e40ac0",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Captain Olimar's logs in Pikmin describe the distant planet where he lives and works.",
+    "question": "What is Olimar's home planet called?",
+    "answer": "Hocotate",
+    "aliases": [],
+    "fact": "In the second game his employer needs treasure to settle a large debt.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "7d25b0346c79675357ae1fdeede24932",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "The Star Fox team's leader pilots an Arwing and fights alongside Falco, Slippy, and Peppy.",
+    "question": "What is the leader's full name?",
+    "answer": "Fox McCloud",
+    "aliases": [],
+    "fact": "His father, James, had led an earlier version of the same mercenary team.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "4d60544b990eeb1ad96f6641b00d8d17",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Star Fox pilots fly sleek fighter craft through the Lylat system.",
+    "question": "What is the team's signature spacecraft called?",
+    "answer": "Arwing",
+    "aliases": [],
+    "fact": "In several games its barrel roll can deflect incoming shots.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "d518f094dceb8841ee0f89b5284df628",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the original Resident Evil, a character needs a consumable item to save progress at a typewriter.",
+    "question": "What item does the typewriter require?",
+    "answer": "Ink Ribbon",
+    "aliases": [
+      "Ink ribbons"
+    ],
+    "fact": "Its limited supply makes saving progress a resource-management decision.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "babc9a6fe93374cf4703b4fcf23fc505",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In classic Resident Evil, a common healing plant can be combined with a red herb for a stronger recovery item.",
+    "question": "What color of herb provides basic healing on its own?",
+    "answer": "Green",
+    "aliases": [
+      "Green herb"
+    ],
+    "fact": "Blue herbs traditionally address poison instead of serving the same basic healing role.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "e4ed02c000e3527fddda69ee904e02ff",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Resident Evil 3, a hulking pursuer stalks Jill Valentine while repeatedly growling the name “S.T.A.R.S.”",
+    "question": "What is the pursuer called?",
+    "answer": "Nemesis",
+    "aliases": [],
+    "fact": "The original game included its name in the English subtitle.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "f966d37599ed0801a05ec5ebabf8c83a",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the early Resident Evil story, the Umbrella Corporation's fictional research is tied to the outbreak in the Spencer Mansion.",
+    "question": "Which letter-named fictional virus is central to that incident?",
+    "answer": "T-Virus",
+    "aliases": [
+      "Tyrant virus"
+    ],
+    "fact": "The series later introduced the distinct G-virus in the story of William Birkin.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "fd3761f389374e5167341891e57ec199",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "Tomb Raider follows an English archaeologist through ruins filled with puzzles and traps.",
+    "question": "What is the heroine's name?",
+    "answer": "Lara Croft",
+    "aliases": [],
+    "fact": "Croft Manor has served as a home base or training area in multiple games.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "4a4100af9041fb931558c07b3158874f",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "The Uncharted games star a treasure hunter who travels with mentor Victor “Sully” Sullivan.",
+    "question": "What is the treasure hunter's name?",
+    "answer": "Nathan Drake",
+    "aliases": [],
+    "fact": "The subtitle of his first main game was Drake's Fortune.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "64986b07c29a5b73165e6be26c32b621",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Ace Attorney, a spiky-haired defense lawyer punctuates courtroom challenges with “Objection!”",
+    "question": "What is his English-localized name?",
+    "answer": "Phoenix Wright",
+    "aliases": [],
+    "fact": "His early rival Miles Edgeworth usually appears on the prosecution side of the courtroom.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "b75027eb40c40386daf3a5ff81bb0ab5",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "A top-hatted gentleman solves puzzles with his apprentice Luke Triton in a Level-5 adventure series.",
+    "question": "What is the professor's name?",
+    "answer": "Professor Layton",
+    "aliases": [],
+    "fact": "The first main game was subtitled Curious Village in English.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "1bab026853c9053e8c228bb2b5832899",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In Pokémon Red and Blue, a scientist in Pallet Town gives the player a choice of three starting Pokémon.",
+    "question": "What is the professor's surname?",
+    "answer": "Oak",
+    "aliases": [
+      "Professor Oak"
+    ],
+    "fact": "His grandson chooses a starter after the player makes a selection.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "3f4df9d83bf04b8145ef92167982bb7e",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "An Animal Crossing business owner offers the player a home that can be paid for over time.",
+    "question": "What is the name of this tanuki character?",
+    "answer": "Tom Nook",
+    "aliases": [],
+    "fact": "In New Horizons he oversees the island getaway package and Resident Services.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "98b3ed65c835b1122b9581f3c73512ff",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2004, this entry in the Grand Theft Auto series features music by Michael Hunter.",
+    "question": "What subtitle follows Grand Theft Auto in the title of that release?",
+    "answer": "San Andreas",
+    "aliases": [
+      "Grand Theft Auto: San Andreas"
+    ],
+    "fact": "Versions appeared on Windows and Mac.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "9224671b9fae57a0af63f7dd41f136f1",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "Mario's first Super Mario Bros. level opens with the Ground Theme. Its composer later wrote the music for Super Mario 64.",
+    "question": "Who wrote that original Mario theme?",
+    "answer": "Koji Kondo",
+    "aliases": [
+      "Kondo"
+    ],
+    "fact": "Super Mario 64 uses the same gentle underwater melody in Jolly Roger Bay and Dire, Dire Docks.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "a94aad5dcec6f1314feac676b3b77066",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 1998 game Half-Life, the action is seen through the eyes of the character holding the weapon.",
+    "question": "What three-word genre describes the viewpoint and combat in Half-Life?",
+    "answer": "first-person shooter",
+    "aliases": [
+      "FPS"
+    ],
+    "fact": "Versions appeared on Linux and Windows.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "9c8ba8606c4586a68359e0d0b64e2bad",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2007 game Team Fortress 2, the action is seen through the eyes of the character holding the weapon.",
+    "question": "What three-word genre describes the viewpoint and combat in Team Fortress 2?",
+    "answer": "first-person shooter",
+    "aliases": [
+      "FPS"
+    ],
+    "fact": "Mike Morasky contributed music to Team Fortress 2.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "89370d4c70f889be371b161a022d0871",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Hay Day also worked on Clash of Clans.",
+    "question": "Which developer made both games?",
+    "answer": "Supercell",
+    "aliases": [],
+    "fact": "Clash of Clans appeared on Android.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "7269fb8cf6e92086b509fa67fb0213b2",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Spore also worked on The Sims.",
+    "question": "Which developer made both games?",
+    "answer": "Maxis",
+    "aliases": [],
+    "fact": "Marc Russo contributed music to The Sims.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "aea91609923f8d6be9077a192d540713",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "Red Dead Redemption 2 gives Arthur Morgan's journey both vocal songs and a separate instrumental score.",
+    "question": "Who composed the game's original score?",
+    "answer": "Woody Jackson",
+    "aliases": [
+      "Jackson"
+    ],
+    "fact": "He had previously collaborated with Tangerine Dream and others on the score for Grand Theft Auto V.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "1d9b7dc36c07feb204a082cbc063ee55",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2015, this entry in The Witcher 3 series was developed by CD Projekt RED.",
+    "question": "What subtitle follows The Witcher 3 in the title of that release?",
+    "answer": "Wild Hunt",
+    "aliases": [
+      "The Witcher 3: Wild Hunt"
+    ],
+    "fact": "Versions appeared on Windows and Xbox Series X/S.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "4134457d6aca825d50baefe1e5fea179",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The Legend of Zelda: Tears of the Kingdom and The Legend of Zelda: Breath of the Wild have a directing credit in common.",
+    "question": "Who directed both video games?",
+    "answer": "Hidemaro Fujibayashi",
+    "aliases": [
+      "Fujibayashi"
+    ],
+    "fact": "Manaka Kataoka contributed music to The Legend of Zelda: Breath of the Wild.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "ab1b1d09f12da8101b58be07f1752db8",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2008, this entry in the Call of Duty series features music by Sean Murray.",
+    "question": "What subtitle follows Call of Duty in the title of that release?",
+    "answer": "World at War",
+    "aliases": [
+      "Call of Duty: World at War"
+    ],
+    "fact": "Versions appeared on Wii and Windows.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "e9bd600c1f417cba02c490645d235fcf",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Arkanoid also worked on Space Invaders.",
+    "question": "Which developer made both games?",
+    "answer": "Taito",
+    "aliases": [],
+    "fact": "Tomohiro Nishikado received a design credit on Space Invaders.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "9e9493af507b071907970e5901a7dc4e",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2012 game Far Cry 3, the action is seen through the eyes of the character holding the weapon.",
+    "question": "What three-word genre describes the viewpoint and combat in Far Cry 3?",
+    "answer": "first-person shooter",
+    "aliases": [
+      "FPS"
+    ],
+    "fact": "Brian Tyler contributed music to Far Cry 3.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "b89c8a971d2d9f04e68364739085cd55",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2001 game Max Payne, the camera shows the armed character from outside their body.",
+    "question": "What three-word action genre includes Max Payne?",
+    "answer": "third-person shooter",
+    "aliases": [
+      "TPS"
+    ],
+    "fact": "Kimmo Kajasto contributed music to Max Payne.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "a80ec33d3a8e3c871d7604a723e3f4a9",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The Evil Within and Resident Evil 4 have a directing credit in common.",
+    "question": "Who directed both video games?",
+    "answer": "Shinji Mikami",
+    "aliases": [
+      "Mikami"
+    ],
+    "fact": "The game appeared on Windows and Wii.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "6a58c185b8e7dce4e1df50df63748660",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Square worked with composer Nobuo Uematsu on a game released in 1997.",
+    "question": "Which role-playing game came out of the collaboration?",
+    "answer": "Final Fantasy VII",
+    "aliases": [],
+    "fact": "Versions appeared on Windows and Android.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "da46ad197276de3575a78e0ee8124897",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "The original Modern Warfare 3 came out in 2011. Its composer went on to score Far Cry 3 a year later.",
+    "question": "Who composed the music for those two games?",
+    "answer": "Brian Tyler",
+    "aliases": [
+      "Tyler"
+    ],
+    "fact": "Far Cry 3 follows Jason Brody through the fictional Rook Islands.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "e53aea64bb40490ef9995b54349f875e",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Agar.io, released in 2015",
+    "question": "Which developer made the game Agar.io?",
+    "answer": "Matheus Valadares",
+    "aliases": [],
+    "fact": "A player can divide a large cell into smaller pieces to move or capture a rival.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "ed502712652697717c5af9e11681bec9",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "The theme “Ezio's Family” debuted in Assassin's Creed II, and its composer returned for Brotherhood.",
+    "question": "Who wrote Ezio's theme?",
+    "answer": "Jesper Kyd",
+    "aliases": [
+      "Kyd"
+    ],
+    "fact": "Brotherhood moves much of Ezio's story to Rome, where the Borgia family holds power.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "b658cf0e5fe9c76af8cf2f794d20b7d3",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2007, this entry in the S.T.A.L.K.E.R. series was developed by GSC Game World.",
+    "question": "What subtitle follows S.T.A.L.K.E.R. in the title of that release?",
+    "answer": "Shadow of Chernobyl",
+    "aliases": [
+      "S.T.A.L.K.E.R.: Shadow of Chernobyl"
+    ],
+    "fact": "S.T.A.L.K.E.R.: Shadow of Chernobyl appeared on Windows.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "824baddfb5cdc98d1adff965ef4830c4",
+    "topic": "video-games",
+    "subtopic": "game hardware and controls",
+    "context": "In Wii Sports boxing, the Wii Remote tracks one glove. A smaller controller plugs into it to track the other.",
+    "question": "What is the smaller controller called?",
+    "answer": "Nunchuk",
+    "aliases": [
+      "Wii Nunchuk",
+      "Nunchuck",
+      "Wii Nunchuck"
+    ],
+    "fact": "Bowling in Wii Sports needs only the Wii Remote.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "eaf892c147359aa4b590fe5167aa5a56",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Santa Monica Studio worked with composer Gerard Marino on a game released in 2005.",
+    "question": "Which action-adventure came out of the collaboration?",
+    "answer": "God of War",
+    "aliases": [],
+    "fact": "Versions appeared on PlayStation 3 and PlayStation Vita.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "69c2643c1facbc0d3c8f8385572b2f1d",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "EA Vancouver worked with composer Trevor Morris on a game released in 2006.",
+    "question": "Which racing game came out of the collaboration?",
+    "answer": "Need for Speed: Carbon",
+    "aliases": [],
+    "fact": "Versions appeared on Nintendo DS and PlayStation Portable.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "810bf33a3f172d18b00b302b1cffad54",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The credits for Age of Empires II: The Age of Kings and Age of Mythology share a game designer.",
+    "question": "Which designer worked on both titles?",
+    "answer": "Bruce Shelley",
+    "aliases": [
+      "Shelley"
+    ],
+    "fact": "Stephen Rippy contributed music to Age of Mythology.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "3c635942c0a9b510d3ed28953b1991f5",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 1998, this entry in The Legend of Zelda series features music by Koji Kondo.",
+    "question": "What subtitle follows The Legend of Zelda in the title of that release?",
+    "answer": "Ocarina of Time",
+    "aliases": [
+      "The Legend of Zelda: Ocarina of Time"
+    ],
+    "fact": "Link can travel between his childhood and adulthood by returning to the Temple of Time.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "110ccbcc81f9dce425f815fc758e740b",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Blizzard North worked with composer Matt Uelmen on a game released in 1996.",
+    "question": "Which role-playing game came out of the collaboration?",
+    "answer": "Diablo",
+    "aliases": [],
+    "fact": "Versions appeared on Classic Mac OS and Windows.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "bed2a92cfc8ba051686bac1322bb043e",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Core Design worked with composer Nathan McCree on a game released in 1996.",
+    "question": "Which action-adventure came out of the collaboration?",
+    "answer": "Tomb Raider",
+    "aliases": [],
+    "fact": "Versions appeared on DOS and Android.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "f9e192bba62f07eed38fce036e543712",
+    "topic": "video-games",
+    "subtopic": "strategy games",
+    "context": "A space victory in the original Civilization requires a colony ship to reach another star system.",
+    "question": "Which nearby system is its destination?",
+    "answer": "Alpha Centauri",
+    "aliases": [],
+    "fact": "A later Sid Meier strategy game begins with human colonists arriving in that same system.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "82c96a036a2226fcd09b5fb8985de1d3",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Silent Hill 4: The Room also worked on Silent Hill 2.",
+    "question": "Which developer made both games?",
+    "answer": "Team Silent",
+    "aliases": [],
+    "fact": "Akira Yamaoka contributed music to Silent Hill 2.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "3a4d8b9d5b74284fca254ce8b565422e",
+    "topic": "video-games",
+    "subtopic": "racing games",
+    "context": "On Mario Kart 8's anti-gravity sections, bumping another racer can actually give your kart a burst of speed.",
+    "question": "What does the game call that burst?",
+    "answer": "Spin Boost",
+    "aliases": [
+      "SpinBoost"
+    ],
+    "fact": "The wheels turn sideways when a kart enters an anti-gravity section.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "e06c771afbddbb46519bd6502416b346",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "Fallout: New Vegas has an exploration score alongside its radio music. Its composer also scored the original 2007 Crysis.",
+    "question": "Who composed the New Vegas score?",
+    "answer": "Inon Zur",
+    "aliases": [
+      "Zur"
+    ],
+    "fact": "Radio New Vegas plays licensed recordings, including Dean Martin's “Ain't That a Kick in the Head?”",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "3af94a48667ad8c55fb1a0f52b5f92d5",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Valve Corporation worked with composer Mike Morasky on a game released in 2009.",
+    "question": "Which first-person shooter came out of the collaboration?",
+    "answer": "Left 4 Dead 2",
+    "aliases": [],
+    "fact": "Versions appeared on Windows and Linux.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "ee0294871a748dc5d23f716242cc7968",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Ōkami and Resident Evil 2 have a directing credit in common.",
+    "question": "Who directed both video games?",
+    "answer": "Hideki Kamiya",
+    "aliases": [
+      "Kamiya"
+    ],
+    "fact": "Leon Kennedy and Claire Redfield are playable leads in Resident Evil 2.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "0d329e3869e13c603a411d253e164815",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 1999, this entry in the Resident Evil 3 series was developed by Capcom.",
+    "question": "What subtitle follows Resident Evil 3 in the title of that release?",
+    "answer": "Nemesis",
+    "aliases": [
+      "Resident Evil 3: Nemesis"
+    ],
+    "fact": "Versions appeared on Nintendo GameCube and Windows.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "c67988207276323a57b60788f0a69676",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "In North America, Super Mario Bros. 2 appeared in 1988 on Nintendo’s 8-bit home console.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "NES",
+    "aliases": [
+      "Nintendo Entertainment System"
+    ],
+    "fact": "Players can choose among Mario, Luigi, Toad, and Princess Toadstool at the start of a level.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "277bf2636bc2ea01637f05c2d0452476",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Life Is Strange, released in 2015",
+    "question": "Which developer made the game Life Is Strange?",
+    "answer": "Don’t Nod",
+    "aliases": [],
+    "fact": "Syd Matters contributed music to Life Is Strange.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "d1190fd7af794c463c2962f4c8e547c3",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Playdead worked with composer Martin Stig Andersen on a game released in 2010.",
+    "question": "Which platformer came out of the collaboration?",
+    "answer": "Limbo",
+    "aliases": [],
+    "fact": "Versions appeared on PlayStation Vita and Linux.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "fc8bdaedb6df44e9832731c7eb41a915",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2013 game Geometry Dash, leaps between ledges drive the action.",
+    "question": "What jumping-focused genre describes Geometry Dash?",
+    "answer": "platformer",
+    "aliases": [
+      "platform game",
+      "platforming game"
+    ],
+    "fact": "Versions appeared on Windows Phone and Android.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "06557c1bb26a32fd5467c5ae3092b002",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Battlefield 3 also worked on Battlefield 1.",
+    "question": "Which developer made both games?",
+    "answer": "DICE",
+    "aliases": [],
+    "fact": "Johan Söderqvist contributed music to Battlefield 1.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "81642ad38ae32e1ae525842f3d0d65e8",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 1994, this entry in the Warcraft series was developed by Blizzard Entertainment.",
+    "question": "What subtitle follows Warcraft in the title of that release?",
+    "answer": "Orcs & Humans",
+    "aliases": [
+      "Warcraft: Orcs & Humans"
+    ],
+    "fact": "Versions appeared on Classic Mac OS and DOS.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "556488b272a0c9a26e101e22eeae9a4b",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Twenty years after making the original Spyro the Dragon, the same studio released 2018's Marvel's Spider-Man.",
+    "question": "Which studio developed both games?",
+    "answer": "Insomniac Games",
+    "aliases": [
+      "Insomniac"
+    ],
+    "fact": "It also created the Ratchet & Clank series, which began on PlayStation 2.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "3bacfe3fc8e3d560eaef3bf504a7f7ac",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "The Legend of Zelda: A Link to the Past appeared in 1991 on Nintendo’s 16-bit console.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "Super Nintendo",
+    "aliases": [
+      "SNES",
+      "Super Nintendo Entertainment System"
+    ],
+    "fact": "The game pairs its Light World with a distorted counterpart called the Dark World.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "a3f3c8e3614cb7cc35d963b23560a7ad",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Ubisoft Toronto worked with composer Pedro Bromfman on a game released in 2021.",
+    "question": "Which first-person shooter came out of the collaboration?",
+    "answer": "Far Cry 6",
+    "aliases": [],
+    "fact": "Versions appeared on Xbox Series X/S and Windows.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "3e056c9e67890ce2f67071be203d1d05",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "No Man's Sky, released in 2016",
+    "question": "Which developer made the action-adventure No Man's Sky?",
+    "answer": "Hello Games",
+    "aliases": [],
+    "fact": "Players use spacecraft to travel between procedurally generated star systems.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "8d74737093e54ba59c08a174c5d5fb63",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Super Smash Bros. Brawl and Super Smash Bros. Ultimate have a directing credit in common.",
+    "question": "Who directed both video games?",
+    "answer": "Masahiro Sakurai",
+    "aliases": [
+      "Sakurai"
+    ],
+    "fact": "Hideki Sakamoto contributed music to Super Smash Bros. Ultimate.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "1ba6e12d8ae87fe615b1e535019a3280",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2006, this entry in The Legend of Zelda series was developed by Nintendo EAD.",
+    "question": "What subtitle follows The Legend of Zelda in the title of that release?",
+    "answer": "Twilight Princess",
+    "aliases": [
+      "The Legend of Zelda: Twilight Princess"
+    ],
+    "fact": "During the adventure, Link can take on a wolf form and travel with Midna.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "d54df7505918617640b939ebfce1c5d2",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2013 game Super Mario 3D World, leaps between ledges drive the action.",
+    "question": "What jumping-focused genre describes Super Mario 3D World?",
+    "answer": "platformer",
+    "aliases": [
+      "platform game",
+      "platforming game"
+    ],
+    "fact": "EAD Tokyo Group No. 2 developed Super Mario 3D World.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "4d1acffe588a06db5c2a2386b2b5f6f5",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "In 1987, Zelda II: The Adventure of Link appeared as an action RPG.",
+    "question": "Which video game series does the title belong to?",
+    "answer": "The Legend of Zelda",
+    "aliases": [],
+    "fact": "This installment combines an overhead world map with side-scrolling action areas.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "dc041ea85c88686d0dab5832bd2621c4",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2004, this entry in the Metal Gear Solid 3 series was developed by Konami.",
+    "question": "What subtitle follows Metal Gear Solid 3 in the title of that release?",
+    "answer": "Snake Eater",
+    "aliases": [
+      "Metal Gear Solid 3: Snake Eater"
+    ],
+    "fact": "Versions appeared on PlayStation Vita and Windows.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "e8b5440786f0e79be81f1aa53228a66d",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2011, this entry in the Need for Speed series features music by Brian Tyler.",
+    "question": "What subtitle follows Need for Speed in the title of that release?",
+    "answer": "The Run",
+    "aliases": [
+      "Need for Speed: The Run"
+    ],
+    "fact": "Versions appeared on Nintendo 3DS and Wii.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "b05f71debbf50c9c16d5e88fb59ed7d3",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The credits for Unreal and Gears of War share a game designer.",
+    "question": "Which designer worked on both titles?",
+    "answer": "Cliff Bleszinski",
+    "aliases": [
+      "Bleszinski"
+    ],
+    "fact": "Kevin Riepl contributed music to Gears of War.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "699ca87aba4546715325851e3e469ac3",
+    "topic": "video-games",
+    "subtopic": "racing games",
+    "context": "Crash Team Racing upgrades a kart's items when its driver collects ten pieces of a certain fruit.",
+    "question": "What is that fruit called?",
+    "answer": "Wumpa fruit",
+    "aliases": [
+      "Wumpa"
+    ],
+    "fact": "The racing games call the upgraded state “Juiced Up.”",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "a5fdc203bfd42647e868ba9b3a1b3cfd",
+    "topic": "video-games",
+    "subtopic": "racing games",
+    "context": "Gran Turismo 2 tests how precisely you can brake and corner before it lets you enter certain races.",
+    "question": "What qualifications do you earn by passing these tests?",
+    "answer": "Licenses",
+    "aliases": [
+      "Licences",
+      "License",
+      "Licence",
+      "Racing licenses",
+      "Driving licenses",
+      "Driving licences"
+    ],
+    "fact": "The North American PlayStation release put Arcade Mode and Simulation Mode on separate discs.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "b1610317b831c55a0924dba54a33f6be",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "Mario Kart 7 appeared in 2011 on Nintendo’s stereoscopic handheld.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "Nintendo 3DS",
+    "aliases": [],
+    "fact": "Kosuke Yabuki directed the production of Mario Kart 7.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "7833151bdca078367cf18dba1914a500",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Mortal Kombat 11 also worked on Mortal Kombat X.",
+    "question": "Which developer made both games?",
+    "answer": "NetherRealm Studios",
+    "aliases": [],
+    "fact": "Mortal Kombat X appeared on Windows.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "6acdec4e8d7c3b89b6036e6ef10f57b7",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Sekiro: Shadows Die Twice and Bloodborne have a directing credit in common.",
+    "question": "Who directed both video games?",
+    "answer": "Hidetaka Miyazaki",
+    "aliases": [
+      "Miyazaki"
+    ],
+    "fact": "Ryan Amon contributed music to Bloodborne.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "eafdbf9c42fe8d6a24437480afb453de",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "Rapture sits under the sea in BioShock 2, while Columbia floats above the clouds in BioShock Infinite. The same musician scored both.",
+    "question": "Who composed those games' scores?",
+    "answer": "Garry Schyman",
+    "aliases": [
+      "Schyman"
+    ],
+    "fact": "He had also scored the first BioShock, which introduced players to Rapture.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "686ee8912857636a8b3db8921de0ca77",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Square Enix worked with composer Yoko Shimomura on a game released in 2005.",
+    "question": "Which action RPG came out of the collaboration?",
+    "answer": "Kingdom Hearts II",
+    "aliases": [],
+    "fact": "Kingdom Hearts II appeared on PlayStation 3.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "acc7d3228da777cfea971693b85b58a3",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2020, this entry in the Animal Crossing series was developed by Nintendo Entertainment Planning & Development.",
+    "question": "What subtitle follows Animal Crossing in the title of that release?",
+    "answer": "New Horizons",
+    "aliases": [
+      "Animal Crossing: New Horizons"
+    ],
+    "fact": "The game won Best Family Game at The Game Awards.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "e7a0699ded97606d6b9f9cbf67259fe1",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2000, this entry in the Command & Conquer series was developed by Westwood Studios.",
+    "question": "What subtitle follows Command & Conquer in the title of that release?",
+    "answer": "Red Alert 2",
+    "aliases": [
+      "Command & Conquer: Red Alert 2"
+    ],
+    "fact": "Command & Conquer: Red Alert 2 appeared on Windows.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "e6c806e7440705c488598dc71014d92b",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "Super Smash Bros. Brawl appeared in 2008 on Nintendo’s motion-controlled home console.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "Wii",
+    "aliases": [],
+    "fact": "The game includes a long side-scrolling adventure called The Subspace Emissary.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "2bc527284df966e7f0c7049b5a9dc634",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Fate/stay night, released in 2004",
+    "question": "Which developer made the visual novel Fate/stay night?",
+    "answer": "Type‐Moon",
+    "aliases": [],
+    "fact": "Versions appeared on PlayStation Vita and Android.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "67124d52d923c113a13eb0cfcf5836f8",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2008, this entry in the God of War series was developed by Ready at Dawn.",
+    "question": "What subtitle follows God of War in the title of that release?",
+    "answer": "Chains of Olympus",
+    "aliases": [
+      "God of War: Chains of Olympus"
+    ],
+    "fact": "Versions appeared on PlayStation Portable and PlayStation 3.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "98e0a02858e2c628139f2da5bd9f072d",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "Kingdom Hearts opens with the piano piece “Dearly Beloved.” Its composer later scored Final Fantasy XV.",
+    "question": "Who wrote “Dearly Beloved”?",
+    "answer": "Yoko Shimomura",
+    "aliases": [
+      "Shimomura"
+    ],
+    "fact": "In the first Kingdom Hearts, the piece plays before the player even starts a new game.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "edd967edb0e96cd1e1c80a73d9338d20",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Postal 2, released in 2003",
+    "question": "Which developer made the first-person shooter Postal 2?",
+    "answer": "Running with Scissors",
+    "aliases": [],
+    "fact": "Michael J. Riedel received a design credit on Postal 2.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "487200c8011dc5f4fcc80bfe514ab35b",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2015, this entry in the Call of Duty series was developed by Treyarch.",
+    "question": "What subtitle follows Call of Duty in the title of that release?",
+    "answer": "Black Ops III",
+    "aliases": [
+      "Call of Duty: Black Ops III"
+    ],
+    "fact": "Versions appeared on PlayStation 3 and Windows.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "7c7cc53f579062c02c1682ad62628d7d",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "The 2013 Tomb Raider reboot tells the story of Lara's shipwreck on Yamatai. Its composer later made music for Far Cry Primal.",
+    "question": "Who scored the 2013 Tomb Raider?",
+    "answer": "Jason Graves",
+    "aliases": [
+      "Graves"
+    ],
+    "fact": "For Far Cry Primal, the composer used materials such as bone and wood to make sounds fitting its Stone Age setting.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "10e9a9f96aa7a29b7f6341d8187a1969",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "The composer of Call of Duty: Infinite Warfare also contributed to the score of Assassin's Creed Unity, set in Revolutionary Paris.",
+    "question": "Who composed the Infinite Warfare score?",
+    "answer": "Sarah Schachner",
+    "aliases": [
+      "Schachner"
+    ],
+    "fact": "Infinite Warfare puts the player in command of a spacecraft called the Retribution.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "46e93fb6e8f30a34797d65991f9dd321",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind The Simpsons: Hit & Run also worked on Prototype.",
+    "question": "Which developer made both games?",
+    "answer": "Radical Entertainment",
+    "aliases": [],
+    "fact": "Eric Holmes received a design credit on Prototype.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "cfc6369e3a64c7cdd10c07bd582d0af1",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2007, this entry in the Half-Life 2 series was developed by Valve Corporation.",
+    "question": "What subtitle follows Half-Life 2 in the title of that release?",
+    "answer": "Episode Two",
+    "aliases": [
+      "Half-Life 2: Episode Two"
+    ],
+    "fact": "Versions appeared on Linux and PlayStation 3.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "7f8b654e675f750279d261182306a663",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "In the original 1996 Tomb Raider, orchestral cues punctuate long stretches of Lara exploring in near silence.",
+    "question": "Who composed that first game's music?",
+    "answer": "Nathan McCree",
+    "aliases": [
+      "McCree"
+    ],
+    "fact": "Lara spends the original adventure searching for pieces of an artifact called the Scion.",
+    "difficulty": 0.88
+  },
+  {
+    "sourceKey": "3c1e309fb8f2bb5efcecec40043fb26b",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2016 game Tom Clancy's The Division, the camera shows the armed character from outside their body.",
+    "question": "What three-word action genre includes Tom Clancy's The Division?",
+    "answer": "third-person shooter",
+    "aliases": [
+      "TPS"
+    ],
+    "fact": "Tom Clancy's The Division appeared on Windows.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "5e279062afe102fa79debbc1bd910f9f",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Squad worked with composer Kevin MacLeod on a game released in 2015.",
+    "question": "Which sandbox game came out of the collaboration?",
+    "answer": "Kerbal Space Program",
+    "aliases": [],
+    "fact": "Versions appeared on Xbox Series X/S and Mac.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "96879a02cad6aa961c76a3b7b3393a89",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2015 game Splatoon, the camera shows the armed character from outside their body.",
+    "question": "What three-word action genre includes Splatoon?",
+    "answer": "third-person shooter",
+    "aliases": [
+      "TPS"
+    ],
+    "fact": "Nintendo Entertainment Analysis & Development developed Splatoon.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "8f3af4a7b2a0b8d5b5b75664a5f50eab",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2013, this entry in the God of War series was developed by Santa Monica Studio.",
+    "question": "What subtitle follows God of War in the title of that release?",
+    "answer": "Ascension",
+    "aliases": [
+      "God of War: Ascension"
+    ],
+    "fact": "God of War: Ascension appeared on PlayStation 3.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "603be05876513568980208d77cecb8de",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "New Super Mario Bros. appeared in 2006 on Nintendo’s dual-screen handheld.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "Nintendo DS",
+    "aliases": [],
+    "fact": "A Mega Mushroom can briefly make Mario enormous enough to smash pipes and blocks.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "faaf726b10658d5ed694d5a0d4a860c6",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "Westwood's strategy games Dune II and Command & Conquer: Red Alert shared a musician. Red Alert opens with his “Hell March.”",
+    "question": "Who wrote “Hell March”?",
+    "answer": "Frank Klepacki",
+    "aliases": [
+      "Klepacki"
+    ],
+    "fact": "He also performed voices for House Harkonnen in Dune II.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "ad52ce7014b51c4609208448669a4591",
+    "topic": "video-games",
+    "subtopic": "racing games",
+    "context": "The GameCube's Mario Kart: Double Dash!! lets friends crew the same kart in a Grand Prix.",
+    "question": "How many racers ride in each kart, even in single-player mode?",
+    "answer": "Two",
+    "aliases": [
+      "2",
+      "Two racers",
+      "Two riders"
+    ],
+    "fact": "The teammates can switch places mid-race.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "0a1cd88a1110ddcb7f5e07857497610b",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2004, this entry in the Prince of Persia series features music by Stuart Chatwood.",
+    "question": "What subtitle follows Prince of Persia in the title of that release?",
+    "answer": "Warrior Within",
+    "aliases": [
+      "Prince of Persia: Warrior Within"
+    ],
+    "fact": "Versions appeared on Nintendo GameCube and PlayStation 3.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "1e16375c51a53de30a33e418d07e2f97",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Team Ico worked with composer Kow Otani on a game released in 2005.",
+    "question": "Which action-adventure came out of the collaboration?",
+    "answer": "Shadow of the Colossus",
+    "aliases": [],
+    "fact": "The protagonist seeks out sixteen colossi across a largely empty landscape.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "6c15c80138a58d6be801f21fc3903585",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Insomniac Games worked with composer Stewart Copeland on a game released in 1998.",
+    "question": "Which platformer came out of the collaboration?",
+    "answer": "Spyro the Dragon",
+    "aliases": [],
+    "fact": "Spyro frees other dragons that have been trapped in crystal by Gnasty Gnorc.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "c90e524e17000d57e9294fcdb7909f57",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2000 game Need for Speed: Porsche Unleashed, performance is measured on the track.",
+    "question": "In what competitive driving genre does Need for Speed: Porsche Unleashed belong?",
+    "answer": "racing game",
+    "aliases": [
+      "racing",
+      "racer"
+    ],
+    "fact": "Need for Speed: Porsche Unleashed appeared on Windows.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "dba6c016afda208f59b51eeef723a808",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Midway Games worked with composer Dan Forden on a game released in 1992.",
+    "question": "Which fighting game came out of the collaboration?",
+    "answer": "Mortal Kombat",
+    "aliases": [],
+    "fact": "Versions appeared on DOS and PlayStation Portable.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "2ae866d15606496f6082647ea1321021",
+    "topic": "video-games",
+    "subtopic": "fighting games",
+    "context": "In Tekken 7, a fighter low on health can spend their red-aura state on a cinematic super attack.",
+    "question": "What is that attack called?",
+    "answer": "Rage Art",
+    "aliases": [
+      "Rage Arts"
+    ],
+    "fact": "Rage Drive is a different way to spend the same state, by powering up a particular move.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "7de1bf8a4df12dde017cd7c9c47fd8ec",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2019, this entry in the Call of Duty series features music by Sarah Schachner.",
+    "question": "What subtitle follows Call of Duty in the title of that release?",
+    "answer": "Modern Warfare",
+    "aliases": [
+      "Call of Duty: Modern Warfare"
+    ],
+    "fact": "Call of Duty: Modern Warfare appeared on Windows.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "2226e6973eda27e0f5740fa59bb88ac9",
+    "topic": "video-games",
+    "subtopic": "game characters",
+    "context": "In Star Wars: The Force Unleashed, Darth Vader secretly trains an apprentice named Galen Marek.",
+    "question": "What codename does the apprentice go by?",
+    "answer": "Starkiller",
+    "aliases": [
+      "Star Killer"
+    ],
+    "fact": "The original game's story fits between Revenge of the Sith and A New Hope.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "18a0f76b9f0271e4cfbd9802ec62f507",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Naughty Dog released Crash Team Racing in 1999.",
+    "question": "Which video game series does the title belong to?",
+    "answer": "Crash Bandicoot",
+    "aliases": [],
+    "fact": "Josh Mancell contributed music to Crash Team Racing.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "443d0896c1d9e264755769bfc92dfe1f",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "Super Smash Bros. appeared in 1999 on Nintendo’s cartridge console with a three-pronged controller.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "Nintendo 64",
+    "aliases": [
+      "N64"
+    ],
+    "fact": "Masahiro Sakurai directed the production of Super Smash Bros.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "981bf68eceb8e477a48b3ff7d367efb4",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Pokémon Yellow also worked on Pokémon Platinum.",
+    "question": "Which developer made both games?",
+    "answer": "Game Freak",
+    "aliases": [],
+    "fact": "Pokémon Platinum appeared on Nintendo DS.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "bc6f21913e0677b9f6bc78a0227847a0",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Guitar Hero, released in 2005",
+    "question": "Which developer made the rhythm game Guitar Hero?",
+    "answer": "Harmonix Music Systems",
+    "aliases": [],
+    "fact": "The original game used cover versions for many of the songs in its main setlist.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "376327e64aa25b376bf4de665316fe3b",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Mario Kart: Super Circuit also worked on Paper Mario.",
+    "question": "Which developer made both games?",
+    "answer": "Intelligent Systems",
+    "aliases": [],
+    "fact": "Yuka Tsujiyoko contributed music to Paper Mario.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "08c359781a591971c5694b99da92206e",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 1993 game SimCity 2000, players plan an urban layout and manage the services that keep it working.",
+    "question": "What simulation genre does SimCity 2000 belong to?",
+    "answer": "city builder",
+    "aliases": [
+      "city-building game",
+      "city building simulator"
+    ],
+    "fact": "The game appeared on Classic Mac OS and Nintendo 64.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "342bd5b1609ad3c8f2d94c823c0bb594",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Fruit Ninja, released in 2010",
+    "question": "Which developer made the game Fruit Ninja?",
+    "answer": "Halfbrick Studios",
+    "aliases": [],
+    "fact": "Versions appeared on Windows Phone and PlayStation Vita.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "9081e2b42cb91efa9de52cad4c7fac42",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2008, this entry in the S.T.A.L.K.E.R. series was developed by GSC Game World.",
+    "question": "What subtitle follows S.T.A.L.K.E.R. in the title of that release?",
+    "answer": "Clear Sky",
+    "aliases": [
+      "S.T.A.L.K.E.R.: Clear Sky"
+    ],
+    "fact": "S.T.A.L.K.E.R.: Clear Sky appeared on Windows.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "13ccc7bbe57aea9645136c337feb26ff",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2000, this entry in the Baldur's Gate II series was developed by Bioware.",
+    "question": "What subtitle follows Baldur's Gate II in the title of that release?",
+    "answer": "Shadows of Amn",
+    "aliases": [
+      "Baldur's Gate II: Shadows of Amn"
+    ],
+    "fact": "Versions appeared on Classic Mac OS and Linux.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "488361b2feae0484fd429ea3dfbea05a",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2010 game Need for Speed: Hot Pursuit, performance is measured on the track.",
+    "question": "In what competitive driving genre does Need for Speed: Hot Pursuit belong?",
+    "answer": "racing game",
+    "aliases": [
+      "racing",
+      "racer"
+    ],
+    "fact": "Criterion Games developed Need for Speed: Hot Pursuit.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "4dc1406660675e2176e7b8382f5093ac",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Nintendo Research & Development 1 worked with composer Kenji Yamamoto on a game released in 1994.",
+    "question": "Which action-adventure came out of the collaboration?",
+    "answer": "Super Metroid",
+    "aliases": [],
+    "fact": "Versions appeared on Super Nintendo and Wii.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "8eb6da3372cb153fbd106781a16b1c75",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Capcom worked with composer Masakazu Sugimori on a game released in 2001.",
+    "question": "Which visual novel came out of the collaboration?",
+    "answer": "Phoenix Wright: Ace Attorney",
+    "aliases": [],
+    "fact": "Versions appeared on Nintendo DS and Android.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "6e763385fbee66ea2bba47de3c13670e",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "In 2012, Bad Piggies appeared as a puzzle game.",
+    "question": "Which video game series does the title belong to?",
+    "answer": "Angry Birds",
+    "aliases": [],
+    "fact": "Players build vehicles from parts to carry the pigs across each level.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "7e432832011c47538d661ee0a0c51efa",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2017, this entry in the Wolfenstein II series features music by Mick Gordon.",
+    "question": "What subtitle follows Wolfenstein II in the title of that release?",
+    "answer": "The New Colossus",
+    "aliases": [
+      "Wolfenstein II: The New Colossus"
+    ],
+    "fact": "Wolfenstein II: The New Colossus appeared on Windows.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "127880d42cc4d6096308226fa4d1f14d",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2004, this entry in The Legend of Zelda series was developed by Capcom.",
+    "question": "What subtitle follows The Legend of Zelda in the title of that release?",
+    "answer": "The Minish Cap",
+    "aliases": [
+      "The Legend of Zelda: The Minish Cap"
+    ],
+    "fact": "The shrinking cap lets Link visit the tiny world of the Minish.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "a0c788ea13404df2b7fd1df042f61a72",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The credits for Banjo-Kazooie and Donkey Kong Country share a game designer.",
+    "question": "Which designer worked on both titles?",
+    "answer": "Gregg Mayles",
+    "aliases": [
+      "Mayles"
+    ],
+    "fact": "Tim Stamper directed the production of Donkey Kong Country.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "3045bb5c3a81b3904b374bb64e682e4c",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2009, this entry in the S.T.A.L.K.E.R. series was developed by GSC Game World.",
+    "question": "What subtitle follows S.T.A.L.K.E.R. in the title of that release?",
+    "answer": "Call of Pripyat",
+    "aliases": [
+      "S.T.A.L.K.E.R.: Call of Pripyat"
+    ],
+    "fact": "S.T.A.L.K.E.R.: Call of Pripyat appeared on Windows.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "e8f1e37e790a4b54bbe8b33ea5389950",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Dinosaur Game, released in 2014",
+    "question": "Which developer made the side-scroller Dinosaur Game?",
+    "answer": "Google",
+    "aliases": [],
+    "fact": "Google Chrome made the little runner available from its offline error page.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "6f62471d222f23dabfaf432c14534483",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "In 2011, Shift 2 Unleashed appeared as a racing game.",
+    "question": "Which video game series does the title belong to?",
+    "answer": "Need for Speed",
+    "aliases": [],
+    "fact": "Slightly Mad Studios developed Shift 2 Unleashed.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "55788c3858dfb5f1c0d24f97e320397e",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 1995, this entry in the Super Mario World 2 series was developed by Nintendo EAD.",
+    "question": "What subtitle follows Super Mario World 2 in the title of that release?",
+    "answer": "Yoshi's Island",
+    "aliases": [
+      "Super Mario World 2: Yoshi's Island"
+    ],
+    "fact": "Versions appeared on Super Nintendo and Super NES Classic Edition.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "7aa363cab16c00243abb503e6b741171",
+    "topic": "video-games",
+    "subtopic": "gameplay and genres",
+    "context": "In the 2001 game Sonic Adventure 2, leaps between ledges drive the action.",
+    "question": "What jumping-focused genre describes Sonic Adventure 2?",
+    "answer": "platformer",
+    "aliases": [
+      "platform game",
+      "platforming game"
+    ],
+    "fact": "Takashi Iizuka directed the production of Sonic Adventure 2.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "61c3d93759312561b093e9373cb649fe",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Thief II also worked on System Shock.",
+    "question": "Which developer made both games?",
+    "answer": "Looking Glass Studios",
+    "aliases": [],
+    "fact": "Doug Church directed the production of System Shock.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "3a6b08b58b32cdb92868bf30828c55a1",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 1994, this entry in The Elder Scrolls series was developed by Bethesda Softworks.",
+    "question": "What subtitle follows The Elder Scrolls in the title of that release?",
+    "answer": "Arena",
+    "aliases": [
+      "The Elder Scrolls: Arena"
+    ],
+    "fact": "Versions appeared on Windows and DOS.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "379748e1b92bc944aa09525027773205",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "FromSoftware worked with composer Motoi Sakuraba on a game released in 2016.",
+    "question": "Which action RPG came out of the collaboration?",
+    "answer": "Dark Souls III",
+    "aliases": [],
+    "fact": "Dark Souls III appeared on Windows.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "bbd632f52e5dabead7afe5e7fc9c6979",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "Billy Martin shared the composing credit on Rayman Legends with the musician who scored Beyond Good & Evil.",
+    "question": "Who was Martin's co-composer on Rayman Legends?",
+    "answer": "Christophe Héral",
+    "aliases": [
+      "Christophe Heral",
+      "Héral",
+      "Heral"
+    ],
+    "fact": "Rayman Legends has musical levels in which jumps and punches fall in time with the score.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "b2e621e531614440f07d9b4bff09b1ce",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "The original Metroid made Zebes sound eerie on the NES. The same composer later wrote Super Mario Land's Game Boy soundtrack.",
+    "question": "Who composed both soundtracks?",
+    "answer": "Hirokazu Tanaka",
+    "aliases": [
+      "Tanaka",
+      "Hip Tanaka",
+      "Chip Tanaka"
+    ],
+    "fact": "He later released electronic music under the name Chip Tanaka.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "c90aed049cd513daad2a7468fd7dbb37",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2000, this entry in the Cossacks series was developed by GSC Game World.",
+    "question": "What subtitle follows Cossacks in the title of that release?",
+    "answer": "European Wars",
+    "aliases": [
+      "Cossacks: European Wars"
+    ],
+    "fact": "Cossacks: European Wars appeared on Windows.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "59f27eedcf0cdd3897de0c88cf42fe52",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2008, this entry in the Battlefield series was developed by DICE.",
+    "question": "What subtitle follows Battlefield in the title of that release?",
+    "answer": "Bad Company",
+    "aliases": [
+      "Battlefield: Bad Company"
+    ],
+    "fact": "Battlefield: Bad Company appeared on PlayStation 3.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "2831c27ebc8121fbd0c69e13582695f5",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "Plague Inc., released in 2012",
+    "question": "Which developer made the simulation game Plague Inc.?",
+    "answer": "Ndemic Creations",
+    "aliases": [],
+    "fact": "Versions appeared on Android and Windows Phone.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "294e13c12b722af3e12e83b2d0e2a524",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The credits for Silent Hill: Shattered Memories and Silent Hill: Origins share a game designer.",
+    "question": "Which designer worked on both titles?",
+    "answer": "Sam Barlow",
+    "aliases": [
+      "Barlow"
+    ],
+    "fact": "Silent Hill: Origins follows a truck driver named Travis Grady.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "09adb64836674260593d36d5bfbeea5d",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "The original Spyro the Dragon trilogy was scored by the drummer from the rock band The Police.",
+    "question": "What is the drummer's name?",
+    "answer": "Stewart Copeland",
+    "aliases": [
+      "Copeland"
+    ],
+    "fact": "His percussion drives the music heard as Spyro explores the Dragon Realms.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "70582f1f6b51b5ca00184ad2dd209828",
+    "topic": "video-games",
+    "subtopic": "role-playing games",
+    "context": "Zelda II: The Adventure of Link lets players build up Attack, Magic, and Life by defeating enemies.",
+    "question": "What kind of points do those victories earn?",
+    "answer": "Experience points",
+    "aliases": [
+      "Experience",
+      "XP",
+      "EXP"
+    ],
+    "fact": "An overhead map connects the game's side-scrolling battles and dungeons.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "38aef43cceaf37b214c0867adb27f7b9",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "In 2003, Sonic Heroes appeared as a platformer.",
+    "question": "Which video game series does the title belong to?",
+    "answer": "Sonic the Hedgehog",
+    "aliases": [],
+    "fact": "Takashi Iizuka directed the production of Sonic Heroes.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "2c641acfeb50e9b85f0f3eccdbf0e2dc",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "In 2005, Shadow the Hedgehog appeared as a third-person shooter.",
+    "question": "Which video game series does the title belong to?",
+    "answer": "Sonic the Hedgehog",
+    "aliases": [],
+    "fact": "Takashi Iizuka directed the production of Shadow the Hedgehog.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "f41a9b321fb461c1f04b99ade68d674b",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Bloodborne also worked on Demon's Souls.",
+    "question": "Which developer made both games?",
+    "answer": "FromSoftware",
+    "aliases": [
+      "From Software"
+    ],
+    "fact": "Hidetaka Miyazaki directed the production of Demon's Souls.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "977d8f5d22952b1473fca91568aafa06",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "In 2014, Captain Toad: Treasure Tracker appeared as a puzzle game.",
+    "question": "Which larger Nintendo franchise is home to Captain Toad and Princess Peach?",
+    "answer": "Mario",
+    "aliases": [],
+    "fact": "Mahito Yokota contributed music to Captain Toad: Treasure Tracker.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "7aa49510e3cd891607ef12ba9809d906",
+    "topic": "video-games",
+    "subtopic": "game studios and creators",
+    "context": "The team behind Super Mario Party also worked on Mario Party 10.",
+    "question": "Which developer made both games?",
+    "answer": "Nintendo Cube",
+    "aliases": [
+      "NDcube",
+      "NDCube Co."
+    ],
+    "fact": "Mario Party 10 appeared on Wii U.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "88aba8d1e45b04c8d96d238595ad1014",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Insomniac Games worked with composer David Bergeaud on a game released in 2006.",
+    "question": "Which first-person shooter came out of the collaboration?",
+    "answer": "Resistance: Fall of Man",
+    "aliases": [],
+    "fact": "Resistance: Fall of Man appeared on PlayStation 3.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "9c64163f92c2ce99e2c2bbafdc5f8e38",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "In the original 2014 Watch Dogs, the score follows Aiden Pearce through Chicago and includes a track called “Vigilante.”",
+    "question": "Who composed that score?",
+    "answer": "Brian Reitzell",
+    "aliases": [
+      "Reitzell"
+    ],
+    "fact": "The album opens with “The Loop,” named for a district of Chicago, and closes with “Escape from Chicago.”",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "29b7175b1623b073bf908ec1ca96aea0",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Released in 2020, this entry in the Spider-Man series was developed by Insomniac Games.",
+    "question": "What subtitle follows Spider-Man in the title of that release?",
+    "answer": "Miles Morales",
+    "aliases": [
+      "Spider-Man: Miles Morales"
+    ],
+    "fact": "Spider-Man: Miles Morales appeared on Windows.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "47bc46adfb0713bb653ed24a6b7db63c",
+    "topic": "video-games",
+    "subtopic": "video game music",
+    "context": "One of the composers of Chrono Trigger went on to write the score of its follow-up, Chrono Cross.",
+    "question": "Who composed the Chrono Cross score?",
+    "answer": "Yasunori Mitsuda",
+    "aliases": [
+      "Mitsuda"
+    ],
+    "fact": "He later established his own music production company, Procyon Studio.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "8a002da7dc1b92ff3696f5435bc3b947",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Nintendo Research & Development 1 worked with composer Hirokazu Tanaka on a game released in 1990.",
+    "question": "Which puzzle game came out of the collaboration?",
+    "answer": "Dr. Mario",
+    "aliases": [],
+    "fact": "Versions appeared on NES and Game Boy.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "a4ee6f1fc2be27a11843bbc4e9154355",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Creative Assembly worked with composer Jeff van Dyck on a game released in 2002.",
+    "question": "Which real-time strategy game came out of the collaboration?",
+    "answer": "Medieval: Total War",
+    "aliases": [],
+    "fact": "Medieval: Total War appeared on Windows.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "808809bddb66ab0381765dd2bef7ca5e",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Insomniac Games worked with composer David Bergeaud on a game released in 2002.",
+    "question": "Which third-person shooter came out of the collaboration?",
+    "answer": "Ratchet & Clank",
+    "aliases": [],
+    "fact": "Versions appeared on PlayStation Vita and PlayStation 3.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "53e397cb53e4292ccd31d252a6dc4ed8",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "In Persona 3 Portable, Gekkoukan High School transforms into a tower during the hidden Dark Hour.",
+    "question": "What name does the game give the tower?",
+    "answer": "Tartarus",
+    "aliases": [],
+    "fact": "The members of S.E.E.S. climb its floors and battle creatures called Shadows.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "20b8481343a032d04d754ab1618780be",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Crystal Dynamics worked with composer Troels Brun Folmann on a game released in 2007.",
+    "question": "Which action-adventure came out of the collaboration?",
+    "answer": "Tomb Raider: Anniversary",
+    "aliases": [],
+    "fact": "Versions appeared on PlayStation Portable and Wii.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "67c5c1057775e6028782b154ace5d6c1",
+    "topic": "video-games",
+    "subtopic": "game worlds and stories",
+    "context": "Capcom worked with composer Manami Matsumae on a game released in 1987.",
+    "question": "Which platformer came out of the collaboration?",
+    "answer": "Mega Man",
+    "aliases": [],
+    "fact": "Versions appeared on NES and Android.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "46c92eecc8d88c63eeb6733bac393e97",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "Kirby's Adventure appeared in 1993 on Nintendo’s 8-bit home console.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "NES",
+    "aliases": [
+      "Nintendo Entertainment System"
+    ],
+    "fact": "Masahiro Sakurai directed the production of Kirby's Adventure.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "9c61568889691ff6834989a630af0c01",
+    "topic": "video-games",
+    "subtopic": "consoles and hardware history",
+    "context": "Mario Party 8 appeared in 2007 on Nintendo’s motion-controlled home console.",
+    "question": "Which gaming system was the release made for?",
+    "answer": "Wii",
+    "aliases": [],
+    "fact": "Hudson Soft developed Mario Party 8.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "73c491f163dabfba0683f6b736d97115",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Bulbasaur first appeared in the generation of Pokémon Red and Blue.",
+    "question": "In which region does the adventure in Red and Blue begin?",
+    "answer": "Kanto",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Ivysaur.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "1803f6b36e50ff3bb54e4f45ff724142",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Bulbasaur evolves by leveling up.",
+    "question": "What is the first level at which Bulbasaur normally becomes Ivysaur?",
+    "answer": "16",
+    "aliases": [
+      "Level 16"
+    ],
+    "fact": "Its usual form combines the Grass and Poison types.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "3c0fa6f813d5633f7da44b5371eb695a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Charmander has an ability that boosts its own Fire-type attacks at low health.",
+    "question": "What is this ability called?",
+    "answer": "Blaze",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Charmeleon.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "81136ece827301e49e53b3298a36e22f",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Charmeleon is known as the Flame Pokémon.",
+    "question": "Which species evolves directly into Charmeleon?",
+    "answer": "Charmander",
+    "aliases": [],
+    "fact": "Its Fire-type attacks gain power when its health falls low.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "4902b4d5ee054b33a51f896f85103d39",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Charmeleon can evolve into another species.",
+    "question": "Which Pokémon does Charmeleon turn into?",
+    "answer": "Charizard",
+    "aliases": [],
+    "fact": "Its usual form combines the Fire and Flying types.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "3cd9611a212e1f0f6e81d89512e5debe",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Squirtle has an ability that boosts its own Water-type attacks at low health.",
+    "question": "What is this ability called?",
+    "answer": "Torrent",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Wartortle.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "e213d5aad983fc28613adee20ef8cb3a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Turtle Pokémon.",
+    "question": "Which evolution of Squirtle fits that description?",
+    "answer": "Wartortle",
+    "aliases": [],
+    "fact": "Its Water-type attacks become stronger when its health falls low.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "2a4ad068c1dc85b0e153ca80d3555dd9",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Cocoon Pokémon.",
+    "question": "Which evolution of Caterpie fits that description?",
+    "answer": "Metapod",
+    "aliases": [],
+    "fact": "Shed Skin gives the Pokémon a chance to clear its own status condition.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "f8ecaa2f683e4f32843da16461ca37fb",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Weedle has two Pokémon types.",
+    "question": "Which type does Weedle share with Pinsir, alongside its Poison typing?",
+    "answer": "Bug",
+    "aliases": [
+      "Bug type"
+    ],
+    "fact": "Its evolutionary family also includes Kakuna.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "90ad9f1e4e8ee008a3c975e3128c8f1c",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Weedle can evolve into another species.",
+    "question": "Which Pokémon does Weedle turn into?",
+    "answer": "Kakuna",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Beedrill.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "003674760bc165250392db33f0803892",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Poison Bee Pokémon.",
+    "question": "Which evolution of Kakuna fits that description?",
+    "answer": "Beedrill",
+    "aliases": [],
+    "fact": "Its usual form combines the Bug and Poison types.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "da4904b9a4944e5a3123fe11f29f4030",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Pidgey has two Pokémon types.",
+    "question": "Which type does Pidgey share with Lickitung, alongside its Flying typing?",
+    "answer": "Normal",
+    "aliases": [
+      "Normal type"
+    ],
+    "fact": "Its evolutionary family also includes Pidgeotto.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "94b0457b8b7dd45e0c8a3408d31c0003",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Pidgey evolves by leveling up.",
+    "question": "What is the first level at which Pidgey normally becomes Pidgeotto?",
+    "answer": "18",
+    "aliases": [
+      "Level 18"
+    ],
+    "fact": "Its usual form combines the Normal and Flying types.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "c2188275e24db6287747b701dd16ffb0",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the original regional form, Rattata can evolve into another species.",
+    "question": "Which Pokémon does Rattata turn into?",
+    "answer": "Raticate",
+    "aliases": [],
+    "fact": "Raticate first appeared in the generation of Red and Blue, whose adventure starts in Kanto.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "41f20548dc754c23d12e851dff8a57f7",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Spearow has two Pokémon types.",
+    "question": "Which type does Spearow share with Meowth, alongside its Flying typing?",
+    "answer": "Normal",
+    "aliases": [
+      "Normal type"
+    ],
+    "fact": "Its evolutionary family also includes Fearow.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e86b443039b94200f99ed6b471851de1",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Pikachu is known as the Mouse Pokémon.",
+    "question": "Which species evolves directly into Pikachu?",
+    "answer": "Pichu",
+    "aliases": [],
+    "fact": "Opponents making contact can be paralyzed by its Static ability.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "2c3e260fadc62d64f6af4f9d6f82b688",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Sandshrew evolves into Sandslash when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Sandshrew to Sandslash?",
+    "answer": "Ice Stone",
+    "aliases": [],
+    "fact": "Sandslash can have an ability called Sand Veil in the main series.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "4ee78098c73e47413c965f4d89c68844",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Nidoran♀ can evolve into another species.",
+    "question": "Which Pokémon does Nidoran♀ turn into?",
+    "answer": "Nidorina",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Nidoqueen.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "d25bb00669817829c454d6425297a60b",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Nidorina evolves into Nidoqueen when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Nidorina to Nidoqueen?",
+    "answer": "Moon Stone",
+    "aliases": [],
+    "fact": "Its usual form combines the Poison and Ground types.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "03600ed39018fa39c817bdcecf726c29",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Nidoran♂ evolves by leveling up.",
+    "question": "What is the first level at which Nidoran♂ normally becomes Nidorino?",
+    "answer": "16",
+    "aliases": [
+      "Level 16"
+    ],
+    "fact": "An opponent making contact can be poisoned by Poison Point.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "5487d4fbe8543163ccacbf860be6b54b",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Cleffa can evolve into another species.",
+    "question": "Which Pokémon does Cleffa turn into?",
+    "answer": "Clefairy",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Clefable.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "acd5a53931e6c923595109ca7f570423",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Clefable is known as the Fairy Pokémon.",
+    "question": "Which species evolves directly into Clefable?",
+    "answer": "Clefairy",
+    "aliases": [],
+    "fact": "Clefable can have an ability called Cute Charm in the main series.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "85147405888affe55fac1d2613a5e12d",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Vulpix evolves into Ninetales when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Vulpix to Ninetales?",
+    "answer": "Ice Stone",
+    "aliases": [],
+    "fact": "Flash Fire can power up Fire-type attacks after the Pokémon absorbs a fire move.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "464d1a5478ea46780c95576ca89fb193",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Jigglypuff is known as the Balloon Pokémon.",
+    "question": "Which species evolves directly into Jigglypuff?",
+    "answer": "Igglybuff",
+    "aliases": [],
+    "fact": "Its usual form combines the Normal and Fairy types.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "67f1c5bdc682143029ee47103de04f09",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Zubat has two Pokémon types.",
+    "question": "Which type does Zubat share with Arbok, alongside its Flying typing?",
+    "answer": "Poison",
+    "aliases": [
+      "Poison type"
+    ],
+    "fact": "Its evolutionary family also includes Golbat.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "8c66f5f6eee92ac76faf7b9aeae156ef",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Zubat can evolve into another species.",
+    "question": "Which Pokémon does Zubat turn into?",
+    "answer": "Golbat",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Crobat.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "a4d174117054f646ba3cf40fb2bb7d47",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Oddish has two Pokémon types.",
+    "question": "Which type does Oddish share with Ekans, alongside its Grass typing?",
+    "answer": "Poison",
+    "aliases": [
+      "Poison type"
+    ],
+    "fact": "Its evolutionary family also includes Gloom.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "71f3c25592e6abae81c50de12fde3793",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Oddish can evolve into another species.",
+    "question": "Which Pokémon does Oddish turn into?",
+    "answer": "Gloom",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Vileplume and Bellossom.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "4092d3ed5a97ac1f33ea4b09778b6e7a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Paras has two Pokémon types.",
+    "question": "Which type does Paras share with Caterpie, alongside its Grass typing?",
+    "answer": "Bug",
+    "aliases": [
+      "Bug type"
+    ],
+    "fact": "Its evolutionary family also includes Parasect.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "dcd891ea57fa7da4f8a1349433abdef8",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Paras evolves by leveling up.",
+    "question": "What is the first level at which Paras normally becomes Parasect?",
+    "answer": "24",
+    "aliases": [
+      "Level 24"
+    ],
+    "fact": "Its usual form combines the Bug and Grass types.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "7660453fae613c801f38002746fdbdf3",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Venonat has two Pokémon types.",
+    "question": "Which type does Venonat share with Metapod, alongside its Poison typing?",
+    "answer": "Bug",
+    "aliases": [
+      "Bug type"
+    ],
+    "fact": "Its evolutionary family also includes Venomoth.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "ad04013003948a13e8840736a26b5538",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the original regional form, Diglett can evolve into another species.",
+    "question": "Which Pokémon does Diglett turn into?",
+    "answer": "Dugtrio",
+    "aliases": [],
+    "fact": "Dugtrio first appeared in the generation of Red and Blue, whose adventure starts in Kanto.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "ea85f5c265bcc78430ad907d6935753c",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Classy Cat Pokémon.",
+    "question": "Which evolution of Meowth fits that description?",
+    "answer": "Persian",
+    "aliases": [],
+    "fact": "Persian can have an ability called Limber in the main series.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "64a8638b31955e0d45351d4bbba72061",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Golduck is known as the Duck Pokémon.",
+    "question": "Which species evolves directly into Golduck?",
+    "answer": "Psyduck",
+    "aliases": [],
+    "fact": "Golduck can have an ability called Damp in the main series.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "10c7beb1e63690c9d1d8af478f41746a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Mankey can evolve into another species.",
+    "question": "Which Pokémon does Mankey turn into?",
+    "answer": "Primeape",
+    "aliases": [],
+    "fact": "Primeape first appeared in the generation of Red and Blue, whose adventure starts in Kanto.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "ad590bd032d8832c3cd86d82eae0fb7e",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Legendary Pokémon.",
+    "question": "Which evolution of Growlithe fits that description?",
+    "answer": "Arcanine",
+    "aliases": [],
+    "fact": "The Intimidate ability can lower an opponent’s Attack when the Pokémon enters battle.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "98dd2c8f7ab8201c12a8e219fe16cbe5",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Poliwag evolves by leveling up.",
+    "question": "What is the first level at which Poliwag normally becomes Poliwhirl?",
+    "answer": "25",
+    "aliases": [
+      "Level 25"
+    ],
+    "fact": "Water Absorb turns incoming Water-type moves into restored health.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "db26f1589cc475450a96b4a80e11fc23",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Poliwhirl evolves into Poliwrath when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Poliwhirl to Poliwrath?",
+    "answer": "Water Stone",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Fighting types.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "5545f9e89337ede26b347e1547ba8dee",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Kadabra is known as the Psi Pokémon.",
+    "question": "Which species evolves directly into Kadabra?",
+    "answer": "Abra",
+    "aliases": [],
+    "fact": "Kadabra can have an ability called Synchronize in the main series.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "47e221e319714e59fe9a82f6e168b0ee",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Kadabra can evolve into another species.",
+    "question": "Which Pokémon does Kadabra turn into?",
+    "answer": "Alakazam",
+    "aliases": [],
+    "fact": "Alakazam first appeared in the generation of Red and Blue, whose adventure starts in Kanto.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "2d05e8177e79655d5acb12f8db59fa3b",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Machoke is known as the Superpower Pokémon.",
+    "question": "Which species evolves directly into Machoke?",
+    "answer": "Machop",
+    "aliases": [],
+    "fact": "Guts can make the Pokémon’s physical attacks more dangerous when it has a status condition.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "60b052e991c20759ef7e91fa851efc81",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Bellsprout has two Pokémon types.",
+    "question": "Which type does Bellsprout share with Tangela, alongside its Poison typing?",
+    "answer": "Grass",
+    "aliases": [
+      "Grass type"
+    ],
+    "fact": "Its evolutionary family also includes Weepinbell.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "3fac60d8ac736b9d0f7d878b84771a54",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Tentacool has two Pokémon types.",
+    "question": "Which type does Tentacool share with Arbok, alongside its Water typing?",
+    "answer": "Poison",
+    "aliases": [
+      "Poison type"
+    ],
+    "fact": "Its evolutionary family also includes Tentacruel.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "96747f64b42fd4df6b53a3278c96135c",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Tentacool can evolve into another species.",
+    "question": "Which Pokémon does Tentacool turn into?",
+    "answer": "Tentacruel",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Poison types.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "1580028004578f025e9123d331d31503",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Geodude has two Pokémon types.",
+    "question": "Which type does Geodude share with Sandslash, alongside its Rock typing?",
+    "answer": "Ground",
+    "aliases": [
+      "Ground type"
+    ],
+    "fact": "Its evolutionary family also includes Graveler.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "0e2d77846a0d385fcf66a9fdd5fe8b34",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Geodude evolves by leveling up.",
+    "question": "What is the first level at which Geodude normally becomes Graveler?",
+    "answer": "25",
+    "aliases": [
+      "Level 25"
+    ],
+    "fact": "Its usual form combines the Rock and Ground types.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "4803ae24831859da96558cbfb804d03d",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the original regional form, Ponyta can evolve into another species.",
+    "question": "Which Pokémon does Ponyta turn into?",
+    "answer": "Rapidash",
+    "aliases": [],
+    "fact": "Rapidash first appeared in the generation of Red and Blue, whose adventure starts in Kanto.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "d76ce197bd962ad404543c6ab3f2cda4",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Slowpoke has two Pokémon types.",
+    "question": "Which type does Slowpoke share with Kingler, alongside its Psychic typing?",
+    "answer": "Water",
+    "aliases": [
+      "Water type"
+    ],
+    "fact": "Its evolutionary family also includes Slowbro and Slowking.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "618105518fab252c6d61766818f78c0f",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Hermit Crab Pokémon.",
+    "question": "Which evolution of Slowpoke fits that description?",
+    "answer": "Slowbro",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Psychic types.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "be23faf91397b4228e23cc8af91a5f31",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Magnemite has two Pokémon types.",
+    "question": "Which type does Magnemite share with Electrode, alongside its Steel typing?",
+    "answer": "Electric",
+    "aliases": [
+      "Electric type"
+    ],
+    "fact": "Its evolutionary family also includes Magneton.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "ca45a311d651a8a878bbb75228aaa2bb",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Magneton is known as the Magnet Pokémon.",
+    "question": "Which species evolves directly into Magneton?",
+    "answer": "Magnemite",
+    "aliases": [],
+    "fact": "Its usual form combines the Electric and Steel types.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "8ecbefb2ff7bb7c45866ec1c9739bf0a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Farfetch’d has two Pokémon types.",
+    "question": "Which type does Farfetch’d share with Porygon, alongside its Flying typing?",
+    "answer": "Normal",
+    "aliases": [
+      "Normal type"
+    ],
+    "fact": "Farfetch’d can have an ability called Keen Eye in the main series.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "be9c7ad937489e6f88f9a512a73b1553",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Seel can evolve into another species.",
+    "question": "Which Pokémon does Seel turn into?",
+    "answer": "Dewgong",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Ice types.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "d2943928a00326c63372a9e6838cbb47",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Muk is known as the Sludge Pokémon.",
+    "question": "Which species evolves directly into Muk?",
+    "answer": "Grimer",
+    "aliases": [],
+    "fact": "Muk can have an ability called Stench in the main series.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "10f8928bbb9ff10f50a6e056d5adf2d0",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Gastly can evolve into another species.",
+    "question": "Which Pokémon does Gastly turn into?",
+    "answer": "Haunter",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Gengar.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "75b82df3e87edc8bba6cc9da8e365e0d",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Drowzee can evolve into another species.",
+    "question": "Which Pokémon does Drowzee turn into?",
+    "answer": "Hypno",
+    "aliases": [],
+    "fact": "Hypno first appeared in the generation of Red and Blue, whose adventure starts in Kanto.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "920f5d3366452d39c5e98a00eab567a5",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Pincer Pokémon.",
+    "question": "Which evolution of Krabby fits that description?",
+    "answer": "Kingler",
+    "aliases": [],
+    "fact": "Kingler can have an ability called Hyper Cutter in the main series.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "b5a6d35de9bf033ea1ff02b826b00174",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Voltorb evolves into Electrode when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Voltorb to Electrode?",
+    "answer": "Leaf Stone",
+    "aliases": [],
+    "fact": "Electrode can have an ability called Soundproof in the main series.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "88cb0baefe1fcbb27df8a37aeed41c08",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Exeggcute has two Pokémon types.",
+    "question": "Which type does Exeggcute share with Tangela, alongside its Psychic typing?",
+    "answer": "Grass",
+    "aliases": [
+      "Grass type"
+    ],
+    "fact": "Its evolutionary family also includes Exeggutor.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "9e07ed2830d4d9b8159bba7df24dcbe7",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Coconut Pokémon.",
+    "question": "Which evolution of Exeggcute fits that description?",
+    "answer": "Exeggutor",
+    "aliases": [],
+    "fact": "Its usual form combines the Grass and Psychic types.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "7384027a5e7388574e3b5d64f2cf672f",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Bone Keeper Pokémon.",
+    "question": "Which evolution of Cubone fits that description?",
+    "answer": "Marowak",
+    "aliases": [],
+    "fact": "Rock Head protects its user from recoil caused by many attacks.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "2fc03a9b0e1625d57b14a765fe5863f4",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Kicking Pokémon.",
+    "question": "Which evolution of Tyrogue fits that description?",
+    "answer": "Hitmonlee",
+    "aliases": [],
+    "fact": "Hitmonlee can have an ability called Limber in the main series.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "13c3fa80c6e03e7cdd1d80c9e1a8b362",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Weezing is known as the Poison Gas Pokémon.",
+    "question": "Which species evolves directly into Weezing?",
+    "answer": "Koffing",
+    "aliases": [],
+    "fact": "Levitate usually keeps the Pokémon clear of damaging Ground-type moves.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "6a41ba0f1e0ad03ac787245c58fb95b6",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Rhyhorn has two Pokémon types.",
+    "question": "Which type does Rhyhorn share with Diglett, alongside its Rock typing?",
+    "answer": "Ground",
+    "aliases": [
+      "Ground type"
+    ],
+    "fact": "Its evolutionary family also includes Rhydon.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "fc7b4bf39befc70a94865cf34bc3e3a4",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Happiny can evolve into another species.",
+    "question": "Which Pokémon does Happiny turn into?",
+    "answer": "Chansey",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Blissey.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "4c97fecfbc60cfd9c73d7488c2b1de94",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Goldeen can evolve into another species.",
+    "question": "Which Pokémon does Goldeen turn into?",
+    "answer": "Seaking",
+    "aliases": [],
+    "fact": "Swift Swim makes the Pokémon faster in rainy weather.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "47412a9da534b41c75a1818dd5a88260",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Mr. Mime has two Pokémon types.",
+    "question": "Which type does Mr. Mime share with Drowzee, alongside its Fairy typing?",
+    "answer": "Psychic",
+    "aliases": [
+      "Psychic type"
+    ],
+    "fact": "Mr. Mime evolves from Mime Jr.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "8d72caf0441cfc74ec31442b045f451b",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Human Shape Pokémon.",
+    "question": "Which evolution of Smoochum fits that description?",
+    "answer": "Jynx",
+    "aliases": [],
+    "fact": "Its usual form combines the Ice and Psychic types.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "40795223023070fcde731df13ea4a881",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Elekid can evolve into another species.",
+    "question": "Which Pokémon does Elekid turn into?",
+    "answer": "Electabuzz",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Electivire.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "fb23a0bb24800b903a5a3284baf55498",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Red and Blue is classed as the Spitfire Pokémon.",
+    "question": "Which evolution of Magby fits that description?",
+    "answer": "Magmar",
+    "aliases": [],
+    "fact": "An opponent can be burned after making contact with Flame Body.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "782e1f78e7e3d8ab5ba2f0c0c2f32c1f",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Magikarp evolves by leveling up.",
+    "question": "What is the first level at which Magikarp normally becomes Gyarados?",
+    "answer": "20",
+    "aliases": [
+      "Level 20"
+    ],
+    "fact": "Its usual form combines the Water and Flying types.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "2c4215752b952c17a7ce05b577ac638c",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Lapras has two Pokémon types.",
+    "question": "Which type does Lapras share with Magikarp, alongside its Ice typing?",
+    "answer": "Water",
+    "aliases": [
+      "Water type"
+    ],
+    "fact": "Lapras first appeared in the generation of Red and Blue, whose adventure starts in Kanto.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "bf6cf81a04984bfe690d8c7d794d4b05",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Eevee evolves into Jolteon when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Eevee to Jolteon?",
+    "answer": "Thunder Stone",
+    "aliases": [],
+    "fact": "Jolteon can have an ability called Volt Absorb in the main series.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "409badd0ead0f3f71e583587c55ef935",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Omanyte has two Pokémon types.",
+    "question": "Which type does Omanyte share with Psyduck, alongside its Rock typing?",
+    "answer": "Water",
+    "aliases": [
+      "Water type"
+    ],
+    "fact": "Its evolutionary family also includes Omastar.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "d6a521017c4f13d29610fdc5ddc3d050",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Omastar is known as the Spiral Pokémon.",
+    "question": "Which species evolves directly into Omastar?",
+    "answer": "Omanyte",
+    "aliases": [],
+    "fact": "Its usual form combines the Rock and Water types.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "1d1228563149e7f00e9dc68f9685cd7e",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Snorlax is known as the Sleeping Pokémon.",
+    "question": "Which species evolves directly into Snorlax?",
+    "answer": "Munchlax",
+    "aliases": [],
+    "fact": "Snorlax can have an ability called Immunity in the main series.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "41f139727f9944b07032458f70308ebf",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Zapdos has two Pokémon types.",
+    "question": "Which type does Zapdos share with Pikachu, alongside its Flying typing?",
+    "answer": "Electric",
+    "aliases": [
+      "Electric type"
+    ],
+    "fact": "Zapdos can have an ability called Pressure in the main series.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "72544223742d062dadb44a72ac464670",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Moltres has two Pokémon types.",
+    "question": "Which type does Moltres share with Flareon, alongside its Flying typing?",
+    "answer": "Fire",
+    "aliases": [
+      "Fire type"
+    ],
+    "fact": "Moltres can have an ability called Pressure in the main series.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "21981a2c78c040502098142382cf56f6",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Dragonair can evolve into another species.",
+    "question": "Which Pokémon does Dragonair turn into?",
+    "answer": "Dragonite",
+    "aliases": [],
+    "fact": "Its usual form combines the Dragon and Flying types.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "cf9ad15d6dbd86547bcdaa2f0d7413b5",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the main Pokémon games, Chikorita has an ability that boosts its own Grass-type attacks at low health.",
+    "question": "What is this ability called?",
+    "answer": "Overgrow",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Bayleef.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "548561f267f2c60b200ede3bfd45a8da",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Bayleef is known as the Leaf Pokémon.",
+    "question": "Which species evolves directly into Bayleef?",
+    "answer": "Chikorita",
+    "aliases": [],
+    "fact": "Its Grass-type attacks grow stronger when its health is low.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "e6c544e08e7e64af51259fa72db60b6c",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Totodile first appeared in the generation of Pokémon Gold and Silver.",
+    "question": "In which region does the adventure in Gold and Silver begin?",
+    "answer": "Johto",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Croconaw.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "beb425587832a17021368e493a7c95e3",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Gold and Silver is classed as the Long Body Pokémon.",
+    "question": "Which evolution of Sentret fits that description?",
+    "answer": "Furret",
+    "aliases": [],
+    "fact": "Furret can have an ability called Run Away in the main series.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "71beb1f4b1671e2d66e2cabde94ace17",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Ledyba can evolve into another species.",
+    "question": "Which Pokémon does Ledyba turn into?",
+    "answer": "Ledian",
+    "aliases": [],
+    "fact": "Its usual form combines the Bug and Flying types.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "38ae602b4cb659f6edc4e764d01a483d",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Golbat can evolve into another species.",
+    "question": "Which Pokémon does Golbat turn into?",
+    "answer": "Crobat",
+    "aliases": [],
+    "fact": "Its usual form combines the Poison and Flying types.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "4fd2df5131ed7ae7f325c4fa4bee52a0",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Chinchou has two Pokémon types.",
+    "question": "Which type does Chinchou share with Jolteon, alongside its Water typing?",
+    "answer": "Electric",
+    "aliases": [
+      "Electric type"
+    ],
+    "fact": "Its evolutionary family also includes Lanturn.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "8eb39d5c0798b1ed2a5d6e2e24d48a08",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Gold and Silver is classed as the Light Pokémon.",
+    "question": "Which evolution of Chinchou fits that description?",
+    "answer": "Lanturn",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Electric types.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "cf8a14c7183c8392a25fea72bb93935e",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Igglybuff has two Pokémon types.",
+    "question": "Which type does Igglybuff share with Clefable, alongside its Normal typing?",
+    "answer": "Fairy",
+    "aliases": [
+      "Fairy type"
+    ],
+    "fact": "Its evolutionary family also includes Jigglypuff.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "517a00b21e7bdd07ebecfd76ec7fb4c8",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Gold and Silver is classed as the Happiness Pokémon.",
+    "question": "Which evolution of Togepi fits that description?",
+    "answer": "Togetic",
+    "aliases": [],
+    "fact": "Its usual form combines the Fairy and Flying types.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "bcab5d2edfef291eacd197fd792ba640",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Natu has two Pokémon types.",
+    "question": "Which type does Natu share with Kadabra, alongside its Flying typing?",
+    "answer": "Psychic",
+    "aliases": [
+      "Psychic type"
+    ],
+    "fact": "Its evolutionary family also includes Xatu.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "dc389c9659804043acae882a5ee9cdba",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Natu can evolve into another species.",
+    "question": "Which Pokémon does Natu turn into?",
+    "answer": "Xatu",
+    "aliases": [],
+    "fact": "Its usual form combines the Psychic and Flying types.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "5f334065f2bee11bf108f5704a929279",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Gloom evolves into Bellossom when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Gloom to Bellossom?",
+    "answer": "Sun Stone",
+    "aliases": [],
+    "fact": "Bellossom can have an ability called Chlorophyll in the main series.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "9842bc18ed05eb9c3aac6d1a9bb74c2c",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Gold and Silver is classed as the Aqua Mouse Pokémon.",
+    "question": "Which evolution of Azurill fits that description?",
+    "answer": "Marill",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Fairy types.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "e58d1920b1279958cfe76f7ed1e935a7",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Gold and Silver is classed as the Imitation Pokémon.",
+    "question": "Which evolution of Bonsly fits that description?",
+    "answer": "Sudowoodo",
+    "aliases": [],
+    "fact": "At full health, the modern Sturdy ability can let a Pokémon survive a hit that would otherwise knock it out.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "192a75c44c811b67873316b81163564a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Hoppip has two Pokémon types.",
+    "question": "Which type does Hoppip share with Tangela, alongside its Flying typing?",
+    "answer": "Grass",
+    "aliases": [
+      "Grass type"
+    ],
+    "fact": "Its evolutionary family also includes Skiploom.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "808b8bf22b72024bfd2f6554957ae75c",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Hoppip can evolve into another species.",
+    "question": "Which Pokémon does Hoppip turn into?",
+    "answer": "Skiploom",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Jumpluff.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "9a5fd774199921ed094d33a17dfacbad",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Jumpluff is known as the Cottonweed Pokémon.",
+    "question": "Which species evolves directly into Jumpluff?",
+    "answer": "Skiploom",
+    "aliases": [],
+    "fact": "Its usual form combines the Grass and Flying types.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "34c13ac3e0a46666ac6fd70ad814e2ff",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Sunkern evolves into Sunflora when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Sunkern to Sunflora?",
+    "answer": "Sun Stone",
+    "aliases": [],
+    "fact": "Sunflora can have an ability called Chlorophyll in the main series.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "a4b459b8a8e10a4cd1637c05eb6b558b",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Wooper can evolve into another species.",
+    "question": "Which Pokémon does Wooper turn into?",
+    "answer": "Quagsire",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Ground types.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "ef855aa83100f049c98bd4cfb979fc0b",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "An evolved species introduced in Pokémon Gold and Silver is classed as the Sun Pokémon.",
+    "question": "Which evolution of Eevee fits that description?",
+    "answer": "Espeon",
+    "aliases": [],
+    "fact": "Espeon can have an ability called Synchronize in the main series.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "7c75b0ea1fd2b84dabb4466ef0e3c7a4",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokédex, Wobbuffet is known as the Patient Pokémon.",
+    "question": "Which species evolves directly into Wobbuffet?",
+    "answer": "Wynaut",
+    "aliases": [],
+    "fact": "Wobbuffet can have an ability called Shadow Tag in the main series.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "64e2a0244e8dd86d4ce50a4928bdd699",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Girafarig has two Pokémon types.",
+    "question": "Which type does Girafarig share with Hypno, alongside its Normal typing?",
+    "answer": "Psychic",
+    "aliases": [
+      "Psychic type"
+    ],
+    "fact": "Girafarig can have an ability called Inner Focus in the main series.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "488fbf01349d284d3e38ac7c41a9450e",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Pineco can evolve into another species.",
+    "question": "Which Pokémon does Pineco turn into?",
+    "answer": "Forretress",
+    "aliases": [],
+    "fact": "Its usual form combines the Bug and Steel types.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "3faa676a05f933fa1d06c06b43057a33",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Trading Onix can cause it to evolve into Steelix.",
+    "question": "What item must Onix hold to trigger that evolution?",
+    "answer": "Metal Coat",
+    "aliases": [],
+    "fact": "Its usual form combines the Steel and Ground types.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "566457582ac2f97ecbab6c530c967110",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Heracross has two Pokémon types.",
+    "question": "Which type does Heracross share with Machamp, alongside its Bug typing?",
+    "answer": "Fighting",
+    "aliases": [
+      "Fighting type"
+    ],
+    "fact": "Heracross can have an ability called Swarm in the main series.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "2b65ba1a60bfc1f82757b5a80e8fe188",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In its standard form, Houndour has two Pokémon types.",
+    "question": "Which type does Houndour share with Charmeleon, alongside its Dark typing?",
+    "answer": "Fire",
+    "aliases": [
+      "Fire type"
+    ],
+    "fact": "Its evolutionary family also includes Houndoom.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "656d82ead6a08bfa0d6630016aceb8a5",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Trading Seadra can cause it to evolve into Kingdra.",
+    "question": "What item must Seadra hold to trigger that evolution?",
+    "answer": "Dragon Scale",
+    "aliases": [],
+    "fact": "Its usual form combines the Water and Dragon types.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "f9dcd2215ee7b16ea484097ccf57a2c3",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Trading Porygon can cause it to evolve into Porygon2.",
+    "question": "What item must Porygon hold to trigger that evolution?",
+    "answer": "Up Grade",
+    "aliases": [],
+    "fact": "Porygon2 can have an ability called Trace in the main series.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "e88911713afe8767005e0f0d8232554a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Torchic first appeared in the generation of Pokémon Ruby and Sapphire.",
+    "question": "In which region does the adventure in Ruby and Sapphire begin?",
+    "answer": "Hoenn",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Combusken.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "840ec250f2ffb78d7b3e7249a6533d8d",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Skitty evolves into Delcatty when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Skitty to Delcatty?",
+    "answer": "Moon Stone",
+    "aliases": [],
+    "fact": "Delcatty can have an ability called Cute Charm in the main series.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "586a447a0213eab3845e9f50c28dd5d9",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Trading Feebas can cause it to evolve into Milotic.",
+    "question": "What item must Feebas hold to trigger that evolution?",
+    "answer": "Prism Scale",
+    "aliases": [],
+    "fact": "Milotic can have an ability called Marvel Scale in the main series.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "fbd854be84d6cb7401cad26bc8a6b14b",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "Chimchar first appeared in the generation of Pokémon Diamond and Pearl.",
+    "question": "In which region does the adventure in Diamond and Pearl begin?",
+    "answer": "Sinnoh",
+    "aliases": [],
+    "fact": "Its evolutionary family also includes Monferno.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "0aec664b30648f9a4b970e22e551175a",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Murkrow evolves into Honchkrow when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Murkrow to Honchkrow?",
+    "answer": "Dusk Stone",
+    "aliases": [],
+    "fact": "Its usual form combines the Dark and Flying types.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "dac3b06a400d95fffc45b56c9ad255df",
+    "topic": "video-games",
+    "subtopic": "Pokemon games",
+    "context": "In the Pokémon games, Snorunt evolves into Froslass when its trainer uses a particular item.",
+    "question": "Which evolution item triggers the change from Snorunt to Froslass?",
+    "answer": "Dawn Stone",
+    "aliases": [],
+    "fact": "Its usual form combines the Ice and Ghost types.",
+    "difficulty": 0.72
   }
 ]

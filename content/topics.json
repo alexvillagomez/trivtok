@@ -108,6 +108,30 @@
       "label": "Cars",
       "sortOrder": 180,
       "subtopics": ["car brands and logos", "famous models", "car history", "engines and parts", "Formula 1, NASCAR and Le Mans", "cars in movies and TV", "electric vehicles", "where car brands come from", "supercars", "driving terms and road rules around the world"]
+    },
+    {
+      "id": "words",
+      "label": "Words & Languages",
+      "sortOrder": 190,
+      "subtopics": ["word origins", "everyday expressions", "sound and spelling", "writing systems", "world languages", "grammar and wordplay"]
+    },
+    {
+      "id": "tabletop",
+      "label": "Tabletop & Puzzles",
+      "sortOrder": 200,
+      "subtopics": ["board games", "card games", "word and number puzzles", "tabletop role-playing", "chess and abstract strategy games"]
+    },
+    {
+      "id": "stage",
+      "label": "Stage & Dance",
+      "sortOrder": 210,
+      "subtopics": ["musical theater", "dance", "stagecraft", "classical and contemporary plays", "theater traditions around the world"]
+    },
+    {
+      "id": "making",
+      "label": "Crafts & Hobbies",
+      "sortOrder": 220,
+      "subtopics": ["sewing and quilting", "knitting and crochet", "weaving", "ceramics", "woodworking", "paper crafts", "miniatures", "jewelry and leatherwork"]
     }
   ]
 }

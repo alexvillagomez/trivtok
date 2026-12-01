@@ -1,0 +1,2805 @@
+{
+  "title": "Country reference records used in Rusty Trivia",
+  "source": "mledoze/countries and contributors",
+  "sourceUrl": "https://github.com/mledoze/countries/blob/5d15c0ff8c87ef2f1f8e944093522d4b2de2dd5b/countries.json",
+  "license": "Open Data Commons Open Database License 1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "adaptation": "Selected country records, renamed fields and added links to the corresponding Rusty Trivia sourceKey. Flag illustrations and descriptions are outside this data extract.",
+  "capitalCards": [
+    {
+      "sourceKey": "atlas-capital-ee5fcda5e80e",
+      "cca2": "AF",
+      "country": "Afghanistan",
+      "capital": [
+        "Kabul"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-6e9b931fa3ad",
+      "cca2": "AL",
+      "country": "Albania",
+      "capital": [
+        "Tirana"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-a2f37f3826dd",
+      "cca2": "DZ",
+      "country": "Algeria",
+      "capital": [
+        "Algiers"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-445bf648ca91",
+      "cca2": "AD",
+      "country": "Andorra",
+      "capital": [
+        "Andorra la Vella"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-d0253c965207",
+      "cca2": "AO",
+      "country": "Angola",
+      "capital": [
+        "Luanda"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-713a62692f70",
+      "cca2": "AR",
+      "country": "Argentina",
+      "capital": [
+        "Buenos Aires"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-27ecc33fffcc",
+      "cca2": "AM",
+      "country": "Armenia",
+      "capital": [
+        "Yerevan"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-8b6cea61d247",
+      "cca2": "AT",
+      "country": "Austria",
+      "capital": [
+        "Vienna"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-2ae7a2e8077f",
+      "cca2": "AZ",
+      "country": "Azerbaijan",
+      "capital": [
+        "Baku"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-d8aa09af3003",
+      "cca2": "BS",
+      "country": "Bahamas",
+      "capital": [
+        "Nassau"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-5503fe27a330",
+      "cca2": "BH",
+      "country": "Bahrain",
+      "capital": [
+        "Manama"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-49df2925f353",
+      "cca2": "BD",
+      "country": "Bangladesh",
+      "capital": [
+        "Dhaka"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-42a762e29ef7",
+      "cca2": "BB",
+      "country": "Barbados",
+      "capital": [
+        "Bridgetown"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-33b70b3446ec",
+      "cca2": "BY",
+      "country": "Belarus",
+      "capital": [
+        "Minsk"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-2784e378f255",
+      "cca2": "BE",
+      "country": "Belgium",
+      "capital": [
+        "Brussels"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-ccfb82e3cfa3",
+      "cca2": "BZ",
+      "country": "Belize",
+      "capital": [
+        "Belmopan"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-087eec175027",
+      "cca2": "BJ",
+      "country": "Benin",
+      "capital": [
+        "Porto-Novo"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-4410d9d810bd",
+      "cca2": "BT",
+      "country": "Bhutan",
+      "capital": [
+        "Thimphu"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-1ef82e4693be",
+      "cca2": "BO",
+      "country": "Bolivia",
+      "capital": [
+        "Sucre"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-b515ee436b38",
+      "cca2": "BA",
+      "country": "Bosnia and Herzegovina",
+      "capital": [
+        "Sarajevo"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-f4d96d516c2a",
+      "cca2": "BW",
+      "country": "Botswana",
+      "capital": [
+        "Gaborone"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-f4f781a4c87b",
+      "cca2": "BN",
+      "country": "Brunei",
+      "capital": [
+        "Bandar Seri Begawan"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-dc81691d3f74",
+      "cca2": "BG",
+      "country": "Bulgaria",
+      "capital": [
+        "Sofia"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-87220b1242a3",
+      "cca2": "BI",
+      "country": "Burundi",
+      "capital": [
+        "Gitega"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-6d5070a655f3",
+      "cca2": "CV",
+      "country": "Cape Verde",
+      "capital": [
+        "Praia"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-4646600a00ff",
+      "cca2": "KH",
+      "country": "Cambodia",
+      "capital": [
+        "Phnom Penh"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-bc648410e56b",
+      "cca2": "CM",
+      "country": "Cameroon",
+      "capital": [
+        "Yaoundé"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-1755bbbf01a9",
+      "cca2": "CF",
+      "country": "Central African Republic",
+      "capital": [
+        "Bangui"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-a29000d00fff",
+      "cca2": "TD",
+      "country": "Chad",
+      "capital": [
+        "N'Djamena"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-5b3c1d33b548",
+      "cca2": "CL",
+      "country": "Chile",
+      "capital": [
+        "Santiago"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-7141d151711e",
+      "cca2": "CN",
+      "country": "China",
+      "capital": [
+        "Beijing"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-64e274196691",
+      "cca2": "CO",
+      "country": "Colombia",
+      "capital": [
+        "Bogotá"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-080baf9281a1",
+      "cca2": "KM",
+      "country": "Comoros",
+      "capital": [
+        "Moroni"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-de5346b5d2f8",
+      "cca2": "CG",
+      "country": "Congo",
+      "capital": [
+        "Brazzaville"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-7532d867c320",
+      "cca2": "CD",
+      "country": "DR Congo",
+      "capital": [
+        "Kinshasa"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-ffb3b81b1461",
+      "cca2": "CR",
+      "country": "Costa Rica",
+      "capital": [
+        "San José"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-49d86efc1e78",
+      "cca2": "CI",
+      "country": "Ivory Coast",
+      "capital": [
+        "Yamoussoukro"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-5bd9be779cab",
+      "cca2": "HR",
+      "country": "Croatia",
+      "capital": [
+        "Zagreb"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-f99c1caf79ba",
+      "cca2": "CU",
+      "country": "Cuba",
+      "capital": [
+        "Havana"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-4b30b6e83578",
+      "cca2": "CY",
+      "country": "Cyprus",
+      "capital": [
+        "Nicosia"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-f1ef175756e0",
+      "cca2": "CZ",
+      "country": "Czechia",
+      "capital": [
+        "Prague"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-3f7c839db34c",
+      "cca2": "DK",
+      "country": "Denmark",
+      "capital": [
+        "Copenhagen"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-5db64a3c5ba0",
+      "cca2": "DM",
+      "country": "Dominica",
+      "capital": [
+        "Roseau"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-c371157e97ce",
+      "cca2": "DO",
+      "country": "Dominican Republic",
+      "capital": [
+        "Santo Domingo"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-b6f5a2c5e387",
+      "cca2": "EC",
+      "country": "Ecuador",
+      "capital": [
+        "Quito"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-a27da92001e4",
+      "cca2": "SV",
+      "country": "El Salvador",
+      "capital": [
+        "San Salvador"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-d24c56669caa",
+      "cca2": "ER",
+      "country": "Eritrea",
+      "capital": [
+        "Asmara"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-eaaa98c29bbb",
+      "cca2": "EE",
+      "country": "Estonia",
+      "capital": [
+        "Tallinn"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-f49e5d90cf65",
+      "cca2": "ET",
+      "country": "Ethiopia",
+      "capital": [
+        "Addis Ababa"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-0aed25fda0d2",
+      "cca2": "FJ",
+      "country": "Fiji",
+      "capital": [
+        "Suva"
+      ],
+      "region": "Oceania"
+    },
+    {
+      "sourceKey": "atlas-capital-98dc71700228",
+      "cca2": "FI",
+      "country": "Finland",
+      "capital": [
+        "Helsinki"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-7208c907fdf7",
+      "cca2": "GA",
+      "country": "Gabon",
+      "capital": [
+        "Libreville"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-ed7ac33e6c6a",
+      "cca2": "GM",
+      "country": "Gambia",
+      "capital": [
+        "Banjul"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-3985a7ce26f3",
+      "cca2": "GE",
+      "country": "Georgia",
+      "capital": [
+        "Tbilisi"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-062b06ba8e75",
+      "cca2": "DE",
+      "country": "Germany",
+      "capital": [
+        "Berlin"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-e04c070ca6f9",
+      "cca2": "GH",
+      "country": "Ghana",
+      "capital": [
+        "Accra"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-b85c37fe604c",
+      "cca2": "GR",
+      "country": "Greece",
+      "capital": [
+        "Athens"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-7f7b29fed107",
+      "cca2": "GD",
+      "country": "Grenada",
+      "capital": [
+        "St. George's"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-a7086e625eb0",
+      "cca2": "GT",
+      "country": "Guatemala",
+      "capital": [
+        "Guatemala City"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-720f11a24485",
+      "cca2": "GN",
+      "country": "Guinea",
+      "capital": [
+        "Conakry"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-f1444dc924e8",
+      "cca2": "GY",
+      "country": "Guyana",
+      "capital": [
+        "Georgetown"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-ebd572155e79",
+      "cca2": "HT",
+      "country": "Haiti",
+      "capital": [
+        "Port-au-Prince"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-a44df64ccedc",
+      "cca2": "HN",
+      "country": "Honduras",
+      "capital": [
+        "Tegucigalpa"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-4b1167e976c7",
+      "cca2": "HU",
+      "country": "Hungary",
+      "capital": [
+        "Budapest"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-02085eedaf44",
+      "cca2": "IS",
+      "country": "Iceland",
+      "capital": [
+        "Reykjavik"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-65af62e74232",
+      "cca2": "IN",
+      "country": "India",
+      "capital": [
+        "New Delhi"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-594c616256dc",
+      "cca2": "IR",
+      "country": "Iran",
+      "capital": [
+        "Tehran"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-3d5e74238f68",
+      "cca2": "IQ",
+      "country": "Iraq",
+      "capital": [
+        "Baghdad"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-c4a265ca6dc3",
+      "cca2": "IE",
+      "country": "Ireland",
+      "capital": [
+        "Dublin"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-da7705caa156",
+      "cca2": "IT",
+      "country": "Italy",
+      "capital": [
+        "Rome"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-7e1938931764",
+      "cca2": "NF",
+      "country": "Norfolk Island",
+      "capital": [
+        "Kingston"
+      ],
+      "region": "Oceania"
+    },
+    {
+      "sourceKey": "atlas-capital-5d90ff016b12",
+      "cca2": "JO",
+      "country": "Jordan",
+      "capital": [
+        "Amman"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-4e8549b1c400",
+      "cca2": "KZ",
+      "country": "Kazakhstan",
+      "capital": [
+        "Astana"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-8c0c8385217a",
+      "cca2": "KE",
+      "country": "Kenya",
+      "capital": [
+        "Nairobi"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-511fa8740288",
+      "cca2": "LA",
+      "country": "Laos",
+      "capital": [
+        "Vientiane"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-e98260de43e8",
+      "cca2": "LV",
+      "country": "Latvia",
+      "capital": [
+        "Riga"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-b62e999a855e",
+      "cca2": "LB",
+      "country": "Lebanon",
+      "capital": [
+        "Beirut"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-cff8074a1d6e",
+      "cca2": "LS",
+      "country": "Lesotho",
+      "capital": [
+        "Maseru"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-60b8d8d38424",
+      "cca2": "LR",
+      "country": "Liberia",
+      "capital": [
+        "Monrovia"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-c583729c4bc1",
+      "cca2": "LY",
+      "country": "Libya",
+      "capital": [
+        "Tripoli"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-7c3fae1ca6f9",
+      "cca2": "LI",
+      "country": "Liechtenstein",
+      "capital": [
+        "Vaduz"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-b09b3806e506",
+      "cca2": "LT",
+      "country": "Lithuania",
+      "capital": [
+        "Vilnius"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-7eb134dfa0f1",
+      "cca2": "MG",
+      "country": "Madagascar",
+      "capital": [
+        "Antananarivo"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-19825e6d2f6c",
+      "cca2": "MW",
+      "country": "Malawi",
+      "capital": [
+        "Lilongwe"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-616f7c563611",
+      "cca2": "MY",
+      "country": "Malaysia",
+      "capital": [
+        "Kuala Lumpur"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-a816da78ae63",
+      "cca2": "MV",
+      "country": "Maldives",
+      "capital": [
+        "Malé"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-b179d0bdd222",
+      "cca2": "ML",
+      "country": "Mali",
+      "capital": [
+        "Bamako"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-d0af62d69a5f",
+      "cca2": "MT",
+      "country": "Malta",
+      "capital": [
+        "Valletta"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-d9c80cfb55e5",
+      "cca2": "MR",
+      "country": "Mauritania",
+      "capital": [
+        "Nouakchott"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-30eed6def704",
+      "cca2": "MU",
+      "country": "Mauritius",
+      "capital": [
+        "Port Louis"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-21334479ce4b",
+      "cca2": "MX",
+      "country": "Mexico",
+      "capital": [
+        "Mexico City"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-95a456f5f01f",
+      "cca2": "MD",
+      "country": "Moldova",
+      "capital": [
+        "Chișinău"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-796ef8b08243",
+      "cca2": "ME",
+      "country": "Montenegro",
+      "capital": [
+        "Podgorica"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-b24f57975c8b",
+      "cca2": "MA",
+      "country": "Morocco",
+      "capital": [
+        "Rabat"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-77960f96917f",
+      "cca2": "MZ",
+      "country": "Mozambique",
+      "capital": [
+        "Maputo"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-76cc28ac6263",
+      "cca2": "NA",
+      "country": "Namibia",
+      "capital": [
+        "Windhoek"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-4376f53fcb2b",
+      "cca2": "NP",
+      "country": "Nepal",
+      "capital": [
+        "Kathmandu"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-2dce283e0e26",
+      "cca2": "NL",
+      "country": "Netherlands",
+      "capital": [
+        "Amsterdam"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-7dedaf78fe27",
+      "cca2": "NI",
+      "country": "Nicaragua",
+      "capital": [
+        "Managua"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-1800f83567d2",
+      "cca2": "NE",
+      "country": "Niger",
+      "capital": [
+        "Niamey"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-10df5385dd6e",
+      "cca2": "KP",
+      "country": "North Korea",
+      "capital": [
+        "Pyongyang"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-168d5fba2bc6",
+      "cca2": "MK",
+      "country": "North Macedonia",
+      "capital": [
+        "Skopje"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-bcc48172e05c",
+      "cca2": "NO",
+      "country": "Norway",
+      "capital": [
+        "Oslo"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-801018f343d1",
+      "cca2": "OM",
+      "country": "Oman",
+      "capital": [
+        "Muscat"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-3536eada6ad9",
+      "cca2": "PK",
+      "country": "Pakistan",
+      "capital": [
+        "Islamabad"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-3020baf83818",
+      "cca2": "PA",
+      "country": "Panama",
+      "capital": [
+        "Panama City"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-9c3ecf236f35",
+      "cca2": "PG",
+      "country": "Papua New Guinea",
+      "capital": [
+        "Port Moresby"
+      ],
+      "region": "Oceania"
+    },
+    {
+      "sourceKey": "atlas-capital-52386d8fd54a",
+      "cca2": "PY",
+      "country": "Paraguay",
+      "capital": [
+        "Asunción"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-e263b90fdf4b",
+      "cca2": "PE",
+      "country": "Peru",
+      "capital": [
+        "Lima"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-9dbdcd77fca8",
+      "cca2": "PH",
+      "country": "Philippines",
+      "capital": [
+        "Manila"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-706f6339e835",
+      "cca2": "PL",
+      "country": "Poland",
+      "capital": [
+        "Warsaw"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-848652ee3980",
+      "cca2": "PT",
+      "country": "Portugal",
+      "capital": [
+        "Lisbon"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-a3f3b9397b62",
+      "cca2": "QA",
+      "country": "Qatar",
+      "capital": [
+        "Doha"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-6655fcfadca4",
+      "cca2": "RO",
+      "country": "Romania",
+      "capital": [
+        "Bucharest"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-d18a788a440a",
+      "cca2": "RU",
+      "country": "Russia",
+      "capital": [
+        "Moscow"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-bcd44d48c743",
+      "cca2": "RW",
+      "country": "Rwanda",
+      "capital": [
+        "Kigali"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-251478a5eeb2",
+      "cca2": "SN",
+      "country": "Senegal",
+      "capital": [
+        "Dakar"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-d26619e478c8",
+      "cca2": "RS",
+      "country": "Serbia",
+      "capital": [
+        "Belgrade"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-df8cd538ba12",
+      "cca2": "SC",
+      "country": "Seychelles",
+      "capital": [
+        "Victoria"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-b6926b13a7d7",
+      "cca2": "SL",
+      "country": "Sierra Leone",
+      "capital": [
+        "Freetown"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-9eddf74134fc",
+      "cca2": "SK",
+      "country": "Slovakia",
+      "capital": [
+        "Bratislava"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-be95acba75b6",
+      "cca2": "SI",
+      "country": "Slovenia",
+      "capital": [
+        "Ljubljana"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-6fcecd7eb4ab",
+      "cca2": "SO",
+      "country": "Somalia",
+      "capital": [
+        "Mogadishu"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-59f054fa5a21",
+      "cca2": "KR",
+      "country": "South Korea",
+      "capital": [
+        "Seoul"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-0d2cfc51b697",
+      "cca2": "SS",
+      "country": "South Sudan",
+      "capital": [
+        "Juba"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-7a2191964a3d",
+      "cca2": "ES",
+      "country": "Spain",
+      "capital": [
+        "Madrid"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-c62ff645db3e",
+      "cca2": "SE",
+      "country": "Sweden",
+      "capital": [
+        "Stockholm"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-c06efbdd82ea",
+      "cca2": "SY",
+      "country": "Syria",
+      "capital": [
+        "Damascus"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-096bbc75c769",
+      "cca2": "TJ",
+      "country": "Tajikistan",
+      "capital": [
+        "Dushanbe"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-418d4df841b0",
+      "cca2": "TZ",
+      "country": "Tanzania",
+      "capital": [
+        "Dodoma"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-5b7046f25511",
+      "cca2": "TH",
+      "country": "Thailand",
+      "capital": [
+        "Bangkok"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-57a92fa4cc8f",
+      "cca2": "TG",
+      "country": "Togo",
+      "capital": [
+        "Lomé"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-e58b2d54f674",
+      "cca2": "TN",
+      "country": "Tunisia",
+      "capital": [
+        "Tunis"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-d18bb5ef28bb",
+      "cca2": "TR",
+      "country": "Türkiye",
+      "capital": [
+        "Ankara"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-5cc8c22beeaa",
+      "cca2": "TM",
+      "country": "Turkmenistan",
+      "capital": [
+        "Ashgabat"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-4c237601584c",
+      "cca2": "UG",
+      "country": "Uganda",
+      "capital": [
+        "Kampala"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-da2e05414706",
+      "cca2": "UA",
+      "country": "Ukraine",
+      "capital": [
+        "Kyiv"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-7ce4be25a866",
+      "cca2": "AE",
+      "country": "United Arab Emirates",
+      "capital": [
+        "Abu Dhabi"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-4c57f0c88d98",
+      "cca2": "GB",
+      "country": "United Kingdom",
+      "capital": [
+        "London"
+      ],
+      "region": "Europe"
+    },
+    {
+      "sourceKey": "atlas-capital-4417c90fd3aa",
+      "cca2": "UY",
+      "country": "Uruguay",
+      "capital": [
+        "Montevideo"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-7b1113bcf9fa",
+      "cca2": "UZ",
+      "country": "Uzbekistan",
+      "capital": [
+        "Tashkent"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-945eedee2f0b",
+      "cca2": "VE",
+      "country": "Venezuela",
+      "capital": [
+        "Caracas"
+      ],
+      "region": "Americas"
+    },
+    {
+      "sourceKey": "atlas-capital-3ab7bfccf211",
+      "cca2": "VN",
+      "country": "Vietnam",
+      "capital": [
+        "Hanoi"
+      ],
+      "region": "Asia"
+    },
+    {
+      "sourceKey": "atlas-capital-a700049e53e6",
+      "cca2": "ZM",
+      "country": "Zambia",
+      "capital": [
+        "Lusaka"
+      ],
+      "region": "Africa"
+    },
+    {
+      "sourceKey": "atlas-capital-f0d262c4a9ac",
+      "cca2": "ZW",
+      "country": "Zimbabwe",
+      "capital": [
+        "Harare"
+      ],
+      "region": "Africa"
+    }
+  ],
+  "flagCards": [
+    {
+      "sourceKey": "atlas-flag-bd6acc8626d1",
+      "cca2": "DZ",
+      "country": "Algeria",
+      "capital": [
+        "Algiers"
+      ],
+      "region": "Africa",
+      "officialName": "People's Democratic Republic of Algeria",
+      "independent": true,
+      "subregion": "Northern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-180c89bf50c8",
+      "cca2": "BW",
+      "country": "Botswana",
+      "capital": [
+        "Gaborone"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Botswana",
+      "independent": true,
+      "subregion": "Southern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-6c6b1b2b3ecc",
+      "cca2": "TD",
+      "country": "Chad",
+      "capital": [
+        "N'Djamena"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Chad",
+      "independent": true,
+      "subregion": "Middle Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-77f256b43643",
+      "cca2": "CG",
+      "country": "Congo",
+      "capital": [
+        "Brazzaville"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of the Congo",
+      "independent": true,
+      "subregion": "Middle Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-73a7ddd505f2",
+      "cca2": "CM",
+      "country": "Cameroon",
+      "capital": [
+        "Yaoundé"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Cameroon",
+      "independent": true,
+      "subregion": "Middle Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-e5bb59a27319",
+      "cca2": "KM",
+      "country": "Comoros",
+      "capital": [
+        "Moroni"
+      ],
+      "region": "Africa",
+      "officialName": "Union of the Comoros",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-1c39abf68e93",
+      "cca2": "EG",
+      "country": "Egypt",
+      "capital": [
+        "Cairo"
+      ],
+      "region": "Africa",
+      "officialName": "Arab Republic of Egypt",
+      "independent": true,
+      "subregion": "Northern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-18740af5bcec",
+      "cca2": "ER",
+      "country": "Eritrea",
+      "capital": [
+        "Asmara"
+      ],
+      "region": "Africa",
+      "officialName": "State of Eritrea",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-3d91f7631ba8",
+      "cca2": "ET",
+      "country": "Ethiopia",
+      "capital": [
+        "Addis Ababa"
+      ],
+      "region": "Africa",
+      "officialName": "Federal Democratic Republic of Ethiopia",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-7c39974f44b2",
+      "cca2": "GM",
+      "country": "Gambia",
+      "capital": [
+        "Banjul"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of the Gambia",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-b47b54fd3a46",
+      "cca2": "GN",
+      "country": "Guinea",
+      "capital": [
+        "Conakry"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Guinea",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-ffb0eaf998e6",
+      "cca2": "CI",
+      "country": "Ivory Coast",
+      "capital": [
+        "Yamoussoukro"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Côte d'Ivoire",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-a84f56f2e6a7",
+      "cca2": "KE",
+      "country": "Kenya",
+      "capital": [
+        "Nairobi"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Kenya",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-1ed5dd9d833f",
+      "cca2": "LR",
+      "country": "Liberia",
+      "capital": [
+        "Monrovia"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Liberia",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-93b12bf57f18",
+      "cca2": "LS",
+      "country": "Lesotho",
+      "capital": [
+        "Maseru"
+      ],
+      "region": "Africa",
+      "officialName": "Kingdom of Lesotho",
+      "independent": true,
+      "subregion": "Southern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-f92bcb6a06d2",
+      "cca2": "MG",
+      "country": "Madagascar",
+      "capital": [
+        "Antananarivo"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Madagascar",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-0ce65b26dcd3",
+      "cca2": "MW",
+      "country": "Malawi",
+      "capital": [
+        "Lilongwe"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Malawi",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-32e087f099be",
+      "cca2": "MA",
+      "country": "Morocco",
+      "capital": [
+        "Rabat"
+      ],
+      "region": "Africa",
+      "officialName": "Kingdom of Morocco",
+      "independent": true,
+      "subregion": "Northern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-26160d23fb07",
+      "cca2": "MU",
+      "country": "Mauritius",
+      "capital": [
+        "Port Louis"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Mauritius",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-85fa355bdb4f",
+      "cca2": "MR",
+      "country": "Mauritania",
+      "capital": [
+        "Nouakchott"
+      ],
+      "region": "Africa",
+      "officialName": "Islamic Republic of Mauritania",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-a40a9be00a9a",
+      "cca2": "MZ",
+      "country": "Mozambique",
+      "capital": [
+        "Maputo"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Mozambique",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-9742d008c420",
+      "cca2": "NG",
+      "country": "Nigeria",
+      "capital": [
+        "Abuja"
+      ],
+      "region": "Africa",
+      "officialName": "Federal Republic of Nigeria",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-6981f4026cf8",
+      "cca2": "SS",
+      "country": "South Sudan",
+      "capital": [
+        "Juba"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of South Sudan",
+      "independent": true,
+      "subregion": "Middle Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-b07cb9a2b248",
+      "cca2": "GW",
+      "country": "Guinea-Bissau",
+      "capital": [
+        "Bissau"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Guinea-Bissau",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-3d2d7b1c3400",
+      "cca2": "SC",
+      "country": "Seychelles",
+      "capital": [
+        "Victoria"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Seychelles",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-d8973b8edfe5",
+      "cca2": "SN",
+      "country": "Senegal",
+      "capital": [
+        "Dakar"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Senegal",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-50df2d658581",
+      "cca2": "SL",
+      "country": "Sierra Leone",
+      "capital": [
+        "Freetown"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Sierra Leone",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-4dfdf195ecb7",
+      "cca2": "SO",
+      "country": "Somalia",
+      "capital": [
+        "Mogadishu"
+      ],
+      "region": "Africa",
+      "officialName": "Federal Republic of Somalia",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-1193ba31f109",
+      "cca2": "SD",
+      "country": "Sudan",
+      "capital": [
+        "Khartoum"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of the Sudan",
+      "independent": true,
+      "subregion": "Northern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-30949d5f4a69",
+      "cca2": "TG",
+      "country": "Togo",
+      "capital": [
+        "Lomé"
+      ],
+      "region": "Africa",
+      "officialName": "Togolese Republic",
+      "independent": true,
+      "subregion": "Western Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-edf404d0db32",
+      "cca2": "TN",
+      "country": "Tunisia",
+      "capital": [
+        "Tunis"
+      ],
+      "region": "Africa",
+      "officialName": "Tunisian Republic",
+      "independent": true,
+      "subregion": "Northern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-7e380be8dc28",
+      "cca2": "TZ",
+      "country": "Tanzania",
+      "capital": [
+        "Dodoma"
+      ],
+      "region": "Africa",
+      "officialName": "United Republic of Tanzania",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-e92904bce802",
+      "cca2": "UG",
+      "country": "Uganda",
+      "capital": [
+        "Kampala"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Uganda",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-bfe79debcedd",
+      "cca2": "NA",
+      "country": "Namibia",
+      "capital": [
+        "Windhoek"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Namibia",
+      "independent": true,
+      "subregion": "Southern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-dcf25ed56c95",
+      "cca2": "ZM",
+      "country": "Zambia",
+      "capital": [
+        "Lusaka"
+      ],
+      "region": "Africa",
+      "officialName": "Republic of Zambia",
+      "independent": true,
+      "subregion": "Eastern Africa"
+    },
+    {
+      "sourceKey": "atlas-flag-ecae78abec52",
+      "cca2": "SB",
+      "country": "Solomon Islands",
+      "capital": [
+        "Honiara"
+      ],
+      "region": "Oceania",
+      "officialName": "Solomon Islands",
+      "independent": true,
+      "subregion": "Melanesia"
+    },
+    {
+      "sourceKey": "atlas-flag-d16ad2dcc6af",
+      "cca2": "VU",
+      "country": "Vanuatu",
+      "capital": [
+        "Port Vila"
+      ],
+      "region": "Oceania",
+      "officialName": "Republic of Vanuatu",
+      "independent": true,
+      "subregion": "Melanesia"
+    },
+    {
+      "sourceKey": "atlas-flag-e5e0b68adfac",
+      "cca2": "PW",
+      "country": "Palau",
+      "capital": [
+        "Ngerulmud"
+      ],
+      "region": "Oceania",
+      "officialName": "Republic of Palau",
+      "independent": true,
+      "subregion": "Micronesia"
+    },
+    {
+      "sourceKey": "atlas-flag-bb130626b42c",
+      "cca2": "MH",
+      "country": "Marshall Islands",
+      "capital": [
+        "Majuro"
+      ],
+      "region": "Oceania",
+      "officialName": "Republic of the Marshall Islands",
+      "independent": true,
+      "subregion": "Micronesia"
+    },
+    {
+      "sourceKey": "atlas-flag-e8a1234b8442",
+      "cca2": "TO",
+      "country": "Tonga",
+      "capital": [
+        "Nuku'alofa"
+      ],
+      "region": "Oceania",
+      "officialName": "Kingdom of Tonga",
+      "independent": true,
+      "subregion": "Polynesia"
+    },
+    {
+      "sourceKey": "atlas-flag-9a2248f7c4de",
+      "cca2": "TV",
+      "country": "Tuvalu",
+      "capital": [
+        "Funafuti"
+      ],
+      "region": "Oceania",
+      "officialName": "Tuvalu",
+      "independent": true,
+      "subregion": "Polynesia"
+    },
+    {
+      "sourceKey": "atlas-flag-f5680604ea9e",
+      "cca2": "WS",
+      "country": "Samoa",
+      "capital": [
+        "Apia"
+      ],
+      "region": "Oceania",
+      "officialName": "Independent State of Samoa",
+      "independent": true,
+      "subregion": "Polynesia"
+    },
+    {
+      "sourceKey": "atlas-flag-530670dca740",
+      "cca2": "AG",
+      "country": "Antigua and Barbuda",
+      "capital": [
+        "Saint John's"
+      ],
+      "region": "Americas",
+      "officialName": "Antigua and Barbuda",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-1f797564f784",
+      "cca2": "BS",
+      "country": "Bahamas",
+      "capital": [
+        "Nassau"
+      ],
+      "region": "Americas",
+      "officialName": "Commonwealth of the Bahamas",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-42ab0c94a1e3",
+      "cca2": "BZ",
+      "country": "Belize",
+      "capital": [
+        "Belmopan"
+      ],
+      "region": "Americas",
+      "officialName": "Belize",
+      "independent": true,
+      "subregion": "Central America"
+    },
+    {
+      "sourceKey": "atlas-flag-c484b137e2d1",
+      "cca2": "CU",
+      "country": "Cuba",
+      "capital": [
+        "Havana"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Cuba",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-bc1cd4f07d82",
+      "cca2": "DM",
+      "country": "Dominica",
+      "capital": [
+        "Roseau"
+      ],
+      "region": "Americas",
+      "officialName": "Commonwealth of Dominica",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-5eedd6a16ab8",
+      "cca2": "JM",
+      "country": "Jamaica",
+      "capital": [
+        "Kingston"
+      ],
+      "region": "Americas",
+      "officialName": "Jamaica",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-1e36b31e7882",
+      "cca2": "PA",
+      "country": "Panama",
+      "capital": [
+        "Panama City"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Panama",
+      "independent": true,
+      "subregion": "Central America"
+    },
+    {
+      "sourceKey": "atlas-flag-3ad2dd829664",
+      "cca2": "KN",
+      "country": "Saint Kitts and Nevis",
+      "capital": [
+        "Basseterre"
+      ],
+      "region": "Americas",
+      "officialName": "Federation of Saint Christopher and Nevis",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-673b1cf863c8",
+      "cca2": "LC",
+      "country": "Saint Lucia",
+      "capital": [
+        "Castries"
+      ],
+      "region": "Americas",
+      "officialName": "Saint Lucia",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-4d206a8103d3",
+      "cca2": "TT",
+      "country": "Trinidad and Tobago",
+      "capital": [
+        "Port of Spain"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Trinidad and Tobago",
+      "independent": true,
+      "subregion": "Caribbean"
+    },
+    {
+      "sourceKey": "atlas-flag-213598a7e922",
+      "cca2": "AZ",
+      "country": "Azerbaijan",
+      "capital": [
+        "Baku"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Azerbaijan",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-5f4599daa341",
+      "cca2": "AM",
+      "country": "Armenia",
+      "capital": [
+        "Yerevan"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Armenia",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-9113c6c0c1f9",
+      "cca2": "GE",
+      "country": "Georgia",
+      "capital": [
+        "Tbilisi"
+      ],
+      "region": "Asia",
+      "officialName": "Georgia",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-2f36b6bb1852",
+      "cca2": "KZ",
+      "country": "Kazakhstan",
+      "capital": [
+        "Astana"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Kazakhstan",
+      "independent": true,
+      "subregion": "Central Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-6754fe3cd831",
+      "cca2": "RU",
+      "country": "Russia",
+      "capital": [
+        "Moscow"
+      ],
+      "region": "Europe",
+      "officialName": "Russian Federation",
+      "independent": true,
+      "subregion": "Eastern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-279c771ae60c",
+      "cca2": "TJ",
+      "country": "Tajikistan",
+      "capital": [
+        "Dushanbe"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Tajikistan",
+      "independent": true,
+      "subregion": "Central Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-1f8dc1a6076e",
+      "cca2": "TM",
+      "country": "Turkmenistan",
+      "capital": [
+        "Ashgabat"
+      ],
+      "region": "Asia",
+      "officialName": "Turkmenistan",
+      "independent": true,
+      "subregion": "Central Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-130e4a34f1b8",
+      "cca2": "BN",
+      "country": "Brunei",
+      "capital": [
+        "Bandar Seri Begawan"
+      ],
+      "region": "Asia",
+      "officialName": "Nation of Brunei, Abode of Peace",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-314ccd964ef6",
+      "cca2": "KH",
+      "country": "Cambodia",
+      "capital": [
+        "Phnom Penh"
+      ],
+      "region": "Asia",
+      "officialName": "Kingdom of Cambodia",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-d2eaf2aa1512",
+      "cca2": "CN",
+      "country": "China",
+      "capital": [
+        "Beijing"
+      ],
+      "region": "Asia",
+      "officialName": "People's Republic of China",
+      "independent": true,
+      "subregion": "Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-35536a41b209",
+      "cca2": "ID",
+      "country": "Indonesia",
+      "capital": [
+        "Jakarta"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Indonesia",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-765b46e79bef",
+      "cca2": "KP",
+      "country": "North Korea",
+      "capital": [
+        "Pyongyang"
+      ],
+      "region": "Asia",
+      "officialName": "Democratic People's Republic of Korea",
+      "independent": true,
+      "subregion": "Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-04653e650280",
+      "cca2": "KR",
+      "country": "South Korea",
+      "capital": [
+        "Seoul"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Korea",
+      "independent": true,
+      "subregion": "Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-7998be8d446d",
+      "cca2": "LA",
+      "country": "Laos",
+      "capital": [
+        "Vientiane"
+      ],
+      "region": "Asia",
+      "officialName": "Lao People's Democratic Republic",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-f54da380bade",
+      "cca2": "MN",
+      "country": "Mongolia",
+      "capital": [
+        "Ulan Bator"
+      ],
+      "region": "Asia",
+      "officialName": "Mongolia",
+      "independent": true,
+      "subregion": "Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-ff3ea3bec182",
+      "cca2": "MY",
+      "country": "Malaysia",
+      "capital": [
+        "Kuala Lumpur"
+      ],
+      "region": "Asia",
+      "officialName": "Malaysia",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-fbaa3c3e9e1b",
+      "cca2": "PG",
+      "country": "Papua New Guinea",
+      "capital": [
+        "Port Moresby"
+      ],
+      "region": "Oceania",
+      "officialName": "Independent State of Papua New Guinea",
+      "independent": true,
+      "subregion": "Melanesia"
+    },
+    {
+      "sourceKey": "atlas-flag-8067364d44f5",
+      "cca2": "PH",
+      "country": "Philippines",
+      "capital": [
+        "Manila"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of the Philippines",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-20c0b7bdab70",
+      "cca2": "SG",
+      "country": "Singapore",
+      "capital": [
+        "Singapore"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Singapore",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-a2b7c120c93a",
+      "cca2": "TH",
+      "country": "Thailand",
+      "capital": [
+        "Bangkok"
+      ],
+      "region": "Asia",
+      "officialName": "Kingdom of Thailand",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-681101d8f9fa",
+      "cca2": "VN",
+      "country": "Vietnam",
+      "capital": [
+        "Hanoi"
+      ],
+      "region": "Asia",
+      "officialName": "Socialist Republic of Vietnam",
+      "independent": true,
+      "subregion": "South-Eastern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-79b9d273ac6d",
+      "cca2": "AL",
+      "country": "Albania",
+      "capital": [
+        "Tirana"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Albania",
+      "independent": true,
+      "subregion": "Southeast Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-593905b31972",
+      "cca2": "AT",
+      "country": "Austria",
+      "capital": [
+        "Vienna"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Austria",
+      "independent": true,
+      "subregion": "Central Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-5cb4c9d82817",
+      "cca2": "BE",
+      "country": "Belgium",
+      "capital": [
+        "Brussels"
+      ],
+      "region": "Europe",
+      "officialName": "Kingdom of Belgium",
+      "independent": true,
+      "subregion": "Western Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-027a12c2fc85",
+      "cca2": "BY",
+      "country": "Belarus",
+      "capital": [
+        "Minsk"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Belarus",
+      "independent": true,
+      "subregion": "Eastern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-5c77726358c5",
+      "cca2": "BG",
+      "country": "Bulgaria",
+      "capital": [
+        "Sofia"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Bulgaria",
+      "independent": true,
+      "subregion": "Southeast Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-852addab901c",
+      "cca2": "CY",
+      "country": "Cyprus",
+      "capital": [
+        "Nicosia"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Cyprus",
+      "independent": true,
+      "subregion": "Southern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-89da124e04df",
+      "cca2": "DK",
+      "country": "Denmark",
+      "capital": [
+        "Copenhagen"
+      ],
+      "region": "Europe",
+      "officialName": "Kingdom of Denmark",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-f0a96da3f86a",
+      "cca2": "EE",
+      "country": "Estonia",
+      "capital": [
+        "Tallinn"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Estonia",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-c909b138eba8",
+      "cca2": "FI",
+      "country": "Finland",
+      "capital": [
+        "Helsinki"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Finland",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-e3772ac4b4db",
+      "cca2": "FR",
+      "country": "France",
+      "capital": [
+        "Paris"
+      ],
+      "region": "Europe",
+      "officialName": "French Republic",
+      "independent": true,
+      "subregion": "Western Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-4902a456caa9",
+      "cca2": "GR",
+      "country": "Greece",
+      "capital": [
+        "Athens"
+      ],
+      "region": "Europe",
+      "officialName": "Hellenic Republic",
+      "independent": true,
+      "subregion": "Southern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-f14e46ce7d09",
+      "cca2": "HU",
+      "country": "Hungary",
+      "capital": [
+        "Budapest"
+      ],
+      "region": "Europe",
+      "officialName": "Hungary",
+      "independent": true,
+      "subregion": "Central Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-b3c92eecf0aa",
+      "cca2": "IS",
+      "country": "Iceland",
+      "capital": [
+        "Reykjavik"
+      ],
+      "region": "Europe",
+      "officialName": "Iceland",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-c5f5bb3b3507",
+      "cca2": "LV",
+      "country": "Latvia",
+      "capital": [
+        "Riga"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Latvia",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-74a788cee27d",
+      "cca2": "LT",
+      "country": "Lithuania",
+      "capital": [
+        "Vilnius"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Lithuania",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-b6c149c3e004",
+      "cca2": "SK",
+      "country": "Slovakia",
+      "capital": [
+        "Bratislava"
+      ],
+      "region": "Europe",
+      "officialName": "Slovak Republic",
+      "independent": true,
+      "subregion": "Central Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-5076721c4060",
+      "cca2": "LU",
+      "country": "Luxembourg",
+      "capital": [
+        "Luxembourg"
+      ],
+      "region": "Europe",
+      "officialName": "Grand Duchy of Luxembourg",
+      "independent": true,
+      "subregion": "Western Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-9791bc4d7273",
+      "cca2": "MD",
+      "country": "Moldova",
+      "capital": [
+        "Chișinău"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Moldova",
+      "independent": true,
+      "subregion": "Eastern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-479fb34bdbf4",
+      "cca2": "ME",
+      "country": "Montenegro",
+      "capital": [
+        "Podgorica"
+      ],
+      "region": "Europe",
+      "officialName": "Montenegro",
+      "independent": true,
+      "subregion": "Southeast Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-e2ac50f5a2be",
+      "cca2": "MK",
+      "country": "North Macedonia",
+      "capital": [
+        "Skopje"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of North Macedonia",
+      "independent": true,
+      "subregion": "Southeast Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-35ab1c3de6da",
+      "cca2": "MC",
+      "country": "Monaco",
+      "capital": [
+        "Monaco"
+      ],
+      "region": "Europe",
+      "officialName": "Principality of Monaco",
+      "independent": true,
+      "subregion": "Western Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-1a591a3e91fc",
+      "cca2": "MT",
+      "country": "Malta",
+      "capital": [
+        "Valletta"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Malta",
+      "independent": true,
+      "subregion": "Southern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-fb61c8a8eba2",
+      "cca2": "NL",
+      "country": "Netherlands",
+      "capital": [
+        "Amsterdam"
+      ],
+      "region": "Europe",
+      "officialName": "Kingdom of the Netherlands",
+      "independent": true,
+      "subregion": "Western Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-988455e67df7",
+      "cca2": "NO",
+      "country": "Norway",
+      "capital": [
+        "Oslo"
+      ],
+      "region": "Europe",
+      "officialName": "Kingdom of Norway",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-6d31bf00d7ed",
+      "cca2": "RS",
+      "country": "Serbia",
+      "capital": [
+        "Belgrade"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Serbia",
+      "independent": true,
+      "subregion": "Southeast Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-d6b897fd145a",
+      "cca2": "RO",
+      "country": "Romania",
+      "capital": [
+        "Bucharest"
+      ],
+      "region": "Europe",
+      "officialName": "Romania",
+      "independent": true,
+      "subregion": "Southeast Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-d1aa0503612a",
+      "cca2": "SI",
+      "country": "Slovenia",
+      "capital": [
+        "Ljubljana"
+      ],
+      "region": "Europe",
+      "officialName": "Republic of Slovenia",
+      "independent": true,
+      "subregion": "Central Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-87fd3befcce6",
+      "cca2": "SM",
+      "country": "San Marino",
+      "capital": [
+        "City of San Marino"
+      ],
+      "region": "Europe",
+      "officialName": "Most Serene Republic of San Marino",
+      "independent": true,
+      "subregion": "Southern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-72ddd2b619af",
+      "cca2": "SE",
+      "country": "Sweden",
+      "capital": [
+        "Stockholm"
+      ],
+      "region": "Europe",
+      "officialName": "Kingdom of Sweden",
+      "independent": true,
+      "subregion": "Northern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-c951ec00f123",
+      "cca2": "UA",
+      "country": "Ukraine",
+      "capital": [
+        "Kyiv"
+      ],
+      "region": "Europe",
+      "officialName": "Ukraine",
+      "independent": true,
+      "subregion": "Eastern Europe"
+    },
+    {
+      "sourceKey": "atlas-flag-3ae11c725c30",
+      "cca2": "BH",
+      "country": "Bahrain",
+      "capital": [
+        "Manama"
+      ],
+      "region": "Asia",
+      "officialName": "Kingdom of Bahrain",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-889224e3fca2",
+      "cca2": "IR",
+      "country": "Iran",
+      "capital": [
+        "Tehran"
+      ],
+      "region": "Asia",
+      "officialName": "Islamic Republic of Iran",
+      "independent": true,
+      "subregion": "Southern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-1aed9ecc6e1b",
+      "cca2": "IQ",
+      "country": "Iraq",
+      "capital": [
+        "Baghdad"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Iraq",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-674027e17b0e",
+      "cca2": "JO",
+      "country": "Jordan",
+      "capital": [
+        "Amman"
+      ],
+      "region": "Asia",
+      "officialName": "Hashemite Kingdom of Jordan",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-c14c36dffca6",
+      "cca2": "OM",
+      "country": "Oman",
+      "capital": [
+        "Muscat"
+      ],
+      "region": "Asia",
+      "officialName": "Sultanate of Oman",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-83ef3e6cee83",
+      "cca2": "QA",
+      "country": "Qatar",
+      "capital": [
+        "Doha"
+      ],
+      "region": "Asia",
+      "officialName": "State of Qatar",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-ac33d641f4c9",
+      "cca2": "YE",
+      "country": "Yemen",
+      "capital": [
+        "Sana'a"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of Yemen",
+      "independent": true,
+      "subregion": "Western Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-354bf9892583",
+      "cca2": "AR",
+      "country": "Argentina",
+      "capital": [
+        "Buenos Aires"
+      ],
+      "region": "Americas",
+      "officialName": "Argentine Republic",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-a001af75ee89",
+      "cca2": "BO",
+      "country": "Bolivia",
+      "capital": [
+        "Sucre"
+      ],
+      "region": "Americas",
+      "officialName": "Plurinational State of Bolivia",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-37497aa5a227",
+      "cca2": "BR",
+      "country": "Brazil",
+      "capital": [
+        "Brasília"
+      ],
+      "region": "Americas",
+      "officialName": "Federative Republic of Brazil",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-349507e41dd8",
+      "cca2": "CL",
+      "country": "Chile",
+      "capital": [
+        "Santiago"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Chile",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-2f7373996064",
+      "cca2": "CO",
+      "country": "Colombia",
+      "capital": [
+        "Bogotá"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Colombia",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-09f199d25132",
+      "cca2": "EC",
+      "country": "Ecuador",
+      "capital": [
+        "Quito"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Ecuador",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-b17fc6f05c07",
+      "cca2": "SR",
+      "country": "Suriname",
+      "capital": [
+        "Paramaribo"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Suriname",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-71a45296474d",
+      "cca2": "PY",
+      "country": "Paraguay",
+      "capital": [
+        "Asunción"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Paraguay",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-36c57243155b",
+      "cca2": "PE",
+      "country": "Peru",
+      "capital": [
+        "Lima"
+      ],
+      "region": "Americas",
+      "officialName": "Republic of Peru",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-66b98924b384",
+      "cca2": "UY",
+      "country": "Uruguay",
+      "capital": [
+        "Montevideo"
+      ],
+      "region": "Americas",
+      "officialName": "Oriental Republic of Uruguay",
+      "independent": true,
+      "subregion": "South America"
+    },
+    {
+      "sourceKey": "atlas-flag-fa6c3752cd00",
+      "cca2": "BD",
+      "country": "Bangladesh",
+      "capital": [
+        "Dhaka"
+      ],
+      "region": "Asia",
+      "officialName": "People's Republic of Bangladesh",
+      "independent": true,
+      "subregion": "Southern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-197042c4de91",
+      "cca2": "LK",
+      "country": "Sri Lanka",
+      "capital": [
+        "Colombo"
+      ],
+      "region": "Asia",
+      "officialName": "Democratic Socialist Republic of Sri Lanka",
+      "independent": true,
+      "subregion": "Southern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-213cb2045092",
+      "cca2": "MV",
+      "country": "Maldives",
+      "capital": [
+        "Malé"
+      ],
+      "region": "Asia",
+      "officialName": "Republic of the Maldives",
+      "independent": true,
+      "subregion": "Southern Asia"
+    },
+    {
+      "sourceKey": "atlas-flag-82d220df17ce",
+      "cca2": "PK",
+      "country": "Pakistan",
+      "capital": [
+        "Islamabad"
+      ],
+      "region": "Asia",
+      "officialName": "Islamic Republic of Pakistan",
+      "independent": true,
+      "subregion": "Southern Asia"
+    }
+  ]
+}

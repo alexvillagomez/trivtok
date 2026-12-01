@@ -1569,5 +1569,4709 @@
     ],
     "fact": "The ideal low-speed layout lets the wheel paths share a turning center on the rear axle's extended line.",
     "difficulty": 0.88
+  },
+  {
+    "sourceKey": "a3dc58caf942b6ea9a09632882e2955c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a gasoline engine cylinder",
+    "question": "What small threaded part creates the electrical spark that ignites the air-fuel mixture?",
+    "answer": "Spark plug",
+    "aliases": [
+      "Sparkplug"
+    ],
+    "fact": "The gap between its electrodes affects the voltage needed to produce a spark.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "cefb01c718a079b648b9ea9542ecb59a",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Once a conventional car engine is running",
+    "question": "Which belt-driven generator supplies electricity and recharges the 12-volt battery?",
+    "answer": "Alternator",
+    "aliases": [],
+    "fact": "Inside the unit, a rectifier converts alternating current to direct current for the car's electrical system.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "3e58347548ce9d85cd1b94f168d7f2b9",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "When a driver turns the ignition key, the engine first has to be spun from rest.",
+    "question": "What electric motor turns the crankshaft to get the engine running?",
+    "answer": "Starter motor",
+    "aliases": [
+      "Starter"
+    ],
+    "fact": "A small gear engages teeth on the engine's flywheel or flexplate during starting.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "6d687bc65780ae068ae7bdcc8da9d6c0",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Inside a manual car, a heavy rotating disc is bolted to the engine's crankshaft.",
+    "question": "What disc helps smooth the pulses of power and provides a face for the clutch to grip?",
+    "answer": "Flywheel",
+    "aliases": [],
+    "fact": "Its outer edge commonly carries a toothed ring used by the starter motor.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "88daec0c81a47cb6a8ab5b5ba9b60193",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Inside a four-stroke engine, lobes rotate to operate the intake and exhaust valves.",
+    "question": "What shaft carries those lobes?",
+    "answer": "Camshaft",
+    "aliases": [],
+    "fact": "In a conventional four-stroke engine it turns once for every two turns of the crankshaft.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "120d021a7f78252c7c5f7173f51206d7",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Under the engine cover, a toothed belt keeps the valves and pistons moving in step.",
+    "question": "What belt synchronizes the camshaft with the crankshaft?",
+    "answer": "Timing belt",
+    "aliases": [
+      "Cambelt"
+    ],
+    "fact": "Some engines use a chain to perform the same job.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "04db71bdd3f5f7a55d6b1b3f89a203cd",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A single long belt snakes around pulleys on the outside of many engines.",
+    "question": "What belt drives accessories such as the alternator and air-conditioning compressor?",
+    "answer": "Serpentine belt",
+    "aliases": [
+      "Accessory drive belt",
+      "Accessory belt"
+    ],
+    "fact": "A spring-loaded tensioner can keep the belt tight as it wears.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "9d15deee7e4a476e65560ef225a2c663",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "An engine has just started on a cold morning.",
+    "question": "What temperature-sensitive valve controls coolant flow toward the radiator as the engine warms?",
+    "answer": "Thermostat",
+    "aliases": [
+      "Engine thermostat"
+    ],
+    "fact": "Many conventional designs use a wax element that expands as it heats.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "046f9bbfd6a2b6121a949d8deba0d8e0",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Under the hood, liquid circulates between the engine and the radiator.",
+    "question": "What heat-carrying fluid often contains a mixture of water and glycol?",
+    "answer": "Coolant",
+    "aliases": [
+      "Antifreeze",
+      "Engine coolant"
+    ],
+    "fact": "Its additives can help protect the cooling system against corrosion.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "3e69f4f9962edff3b33b05da451ce206",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a liquid-cooled engine",
+    "question": "Which pump moves coolant through the engine and radiator?",
+    "answer": "Water pump",
+    "aliases": [
+      "Coolant pump"
+    ],
+    "fact": "On some modern cars the pump is electric and can run independently of engine speed.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "6c85ad2baf444832cf32b4d48e6b0ea4",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A mechanic pulls a thin marked rod from the engine and wipes it before checking it again.",
+    "question": "What is the rod used to check the oil level called?",
+    "answer": "Dipstick",
+    "aliases": [
+      "Oil dipstick"
+    ],
+    "fact": "Many rods mark a minimum and maximum range near the lower end.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "7771576a7566e121fab957c9dc3808eb",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "As engine oil circulates, small particles of wear metal can travel with it.",
+    "question": "What replaceable part traps debris from the circulating oil?",
+    "answer": "Oil filter",
+    "aliases": [],
+    "fact": "Some filters contain a bypass valve to maintain oil flow when the filter offers too much resistance.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "c109352c6427bb0530aae58e228274e8",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Before air reaches an engine's intake",
+    "question": "What replaceable element catches dust and dirt from the incoming air?",
+    "answer": "Air filter",
+    "aliases": [
+      "Engine air filter"
+    ],
+    "fact": "Pleats increase the filtering surface area without requiring a much larger housing.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "bcb36ba69151e8ab155773ec8c4f62c9",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a modern gasoline engine, fuel must enter in controlled amounts.",
+    "question": "What electronically operated part sprays fuel into an intake port or directly into the cylinder?",
+    "answer": "Fuel injector",
+    "aliases": [
+      "Injector"
+    ],
+    "fact": "The engine computer can alter how long it opens to change the amount of fuel delivered.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "e0ec6c108240801d49e76f675b0bb032",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "On a classic gasoline car, a narrowing in the airflow helps draw fuel from a jet.",
+    "question": "What device mixes fuel and air before the mixture reaches the engine?",
+    "answer": "Carburetor",
+    "aliases": [
+      "Carburettor",
+      "Carb"
+    ],
+    "fact": "Its float bowl maintains a small reserve of fuel at a controlled level.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "1afbec9fda5d6d7b9743aada47e6804d",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "On a carbureted engine, cold starts call for a richer mixture.",
+    "question": "What flap can restrict incoming air to enrich the mixture?",
+    "answer": "Choke",
+    "aliases": [
+      "Choke valve"
+    ],
+    "fact": "Some older dashboards had a knob so the driver could release it gradually as the engine warmed.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "ee48fea90191d727fd633032d5309ea5",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In the intake tract of a typical gasoline car",
+    "question": "What assembly contains the butterfly valve that controls how much air enters the engine?",
+    "answer": "Throttle body",
+    "aliases": [
+      "Throttle"
+    ],
+    "fact": "An electronic throttle can use a motor controlled by a signal from the accelerator pedal.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "d751bced4e767577c553d4ac8a980bc8",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "As burned gases leave an engine, several short branches join together.",
+    "question": "What part collects exhaust from multiple cylinders into a common outlet?",
+    "answer": "Exhaust manifold",
+    "aliases": [
+      "Header",
+      "Headers"
+    ],
+    "fact": "A crack in the casting can produce a ticking sound as hot gas escapes.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "462b8485405596ee3df8592e2db45a94",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Near the tailpipe, exhaust gases pass through a canister of chambers or sound-absorbing material.",
+    "question": "Which component reduces the sound from the exhaust?",
+    "answer": "Muffler",
+    "aliases": [
+      "Silencer"
+    ],
+    "fact": "Some designs use reflected sound waves to cancel particular frequencies.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "01df08bc10b9e26a3f6ad63a428976e6",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In the exhaust stream of a gasoline car",
+    "question": "What sensor detects residual oxygen so the engine computer can adjust the fuel mixture?",
+    "answer": "Oxygen sensor",
+    "aliases": [
+      "O2 sensor",
+      "Lambda sensor"
+    ],
+    "fact": "A heated sensor reaches its working temperature more quickly after a cold start.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "ef06ec025916f7edce73c9041d5ec771",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A turbocharger heats air as it compresses it.",
+    "question": "What heat exchanger lowers the temperature of the compressed intake air before it reaches the engine?",
+    "answer": "Intercooler",
+    "aliases": [
+      "Charge air cooler"
+    ],
+    "fact": "Cooler intake air is denser at a given pressure.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "9d8b92a1e7df0591a5382199dc240bcf",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "An engine uses its own crankshaft to drive a compressor that raises intake pressure.",
+    "question": "What type of forced-induction device is driven mechanically rather than by exhaust flow?",
+    "answer": "Supercharger",
+    "aliases": [
+      "Blower"
+    ],
+    "fact": "Some versions use intermeshing lobes to move air into the intake.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "489de23be59cab73491b8ba85d10c4ff",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A turbocharged engine needs a way to limit turbine speed as boost rises.",
+    "question": "Which valve directs some exhaust around the turbocharger's turbine?",
+    "answer": "Wastegate",
+    "aliases": [],
+    "fact": "It can be built into the turbine housing or mounted as a separate unit.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "e660b9030015be0c0d26121fc9fb7e2c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Inside a cylinder, narrow metal bands sit in grooves around each piston.",
+    "question": "What parts help seal combustion pressure and control the oil film on the cylinder wall?",
+    "answer": "Piston rings",
+    "aliases": [
+      "Piston ring"
+    ],
+    "fact": "The bands have small gaps that accommodate thermal expansion.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "1a9a02543f3d3e0d47b92425cae89f4d",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a piston engine, the piston moves up and down while the crankshaft rotates.",
+    "question": "What rod connects the piston pin to the crankshaft?",
+    "answer": "Connecting rod",
+    "aliases": [
+      "Conrod",
+      "Con rod"
+    ],
+    "fact": "Its larger end surrounds a crankshaft journal and is often called the big end.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "a3d19ffe6ee5e9ceff63ecbfc5e494d5",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Where the cylinder head meets the engine block",
+    "question": "What gasket must seal combustion chambers while keeping oil and coolant passages separate?",
+    "answer": "Head gasket",
+    "aliases": [
+      "Cylinder head gasket"
+    ],
+    "fact": "A failure between two adjacent cylinders can let compression escape from one into the other.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "5505bedc1a434f0ed1050c4c090a2c3c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "An engine may be labeled 2.0 liters.",
+    "question": "What term describes the total volume swept by all of its pistons through one stroke?",
+    "answer": "Displacement",
+    "aliases": [
+      "Engine displacement",
+      "Swept volume"
+    ],
+    "fact": "A cylinder's bore and stroke determine its individual swept volume.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "fc011a48e346b92e6cbfb41bfc188b1a",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A machinist measures straight across the circular opening of an engine cylinder.",
+    "question": "What term names the cylinder's internal diameter?",
+    "answer": "Bore",
+    "aliases": [
+      "Cylinder bore"
+    ],
+    "fact": "An engine with a bore larger than its stroke is often called oversquare.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "bb8e1e05679db0a22360bd3553652c67",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A piston moves from top dead center to bottom dead center.",
+    "question": "What term describes the distance it travels between those positions?",
+    "answer": "Stroke",
+    "aliases": [
+      "Piston stroke"
+    ],
+    "fact": "The crankshaft's throw is half that distance.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "55ebd79260b46f59bdb908eda5ac6a5e",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "On an engine test stand, one reading measures twisting force at the shaft.",
+    "question": "What quantity is commonly reported in newton-metres or pound-feet?",
+    "answer": "Torque",
+    "aliases": [],
+    "fact": "Power depends on both this quantity and the rate at which the shaft turns.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "b0f35e0b710149dff59ce32769ec8143",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "The dial beside the speedometer is marked in thousands of rpm.",
+    "question": "What instrument shows how fast the engine itself is turning?",
+    "answer": "Tachometer",
+    "aliases": [
+      "Rev counter"
+    ],
+    "fact": "The red zone warns the driver of an engine-speed range to avoid.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "c67173a4b58c6e48f0e6fcd053b613f9",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Two V8 engines with similar layouts can make noticeably different exhaust sounds.",
+    "question": "What term describes the sequence in which the cylinders deliver their power strokes?",
+    "answer": "Firing order",
+    "aliases": [],
+    "fact": "Engine designers choose the sequence partly to manage vibration and loading on the crankshaft.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "56850213d6b3056a812b89234ef098f2",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Engine designers compare a cylinder's volume with its piston all the way down and all the way up.",
+    "question": "What ratio compares those largest and smallest volumes?",
+    "answer": "Compression ratio",
+    "aliases": [],
+    "fact": "A geometric ratio of ten to one means the larger volume is ten times the smaller one.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "bede1e2b873712612ef976bd9b221323",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A driver presses a clutch pedal and chooses each gear with a lever.",
+    "question": "What kind of transmission uses that arrangement?",
+    "answer": "Manual transmission",
+    "aliases": [
+      "Manual gearbox",
+      "Stick shift"
+    ],
+    "fact": "A neutral position lets the engine run while no forward or reverse gear is engaged.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "3cc42721c02cd7e5e16b3aa1e33afc7b",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a conventional automatic transmission, a fluid coupling sits between the engine and gearbox.",
+    "question": "What device uses an impeller, turbine, and stator to transmit and sometimes multiply torque?",
+    "answer": "Torque converter",
+    "aliases": [],
+    "fact": "A lock-up clutch can bypass much of the fluid slip once conditions allow.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "29980a9735d1388c032a115f3c6628a4",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Inside a manual gearbox, two parts must match speeds before their teeth can engage smoothly.",
+    "question": "What mechanism equalizes their speeds during a gear change?",
+    "answer": "Synchronizer",
+    "aliases": [
+      "Synchromesh",
+      "Synchroniser"
+    ],
+    "fact": "Its friction surfaces do their work before the locking teeth carry the drive load.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "96d81524454d62d727774894d95960af",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A driven front wheel has to steer and move with the suspension.",
+    "question": "What joint transmits rotation through a changing angle while keeping the output speed even?",
+    "answer": "CV joint",
+    "aliases": [
+      "Constant velocity joint"
+    ],
+    "fact": "A flexible rubber boot keeps grease in and grit out of the joint.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "4bff476547e717707773a5cdf0db5d33",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "On a conventional driveshaft, a cross-shaped piece connects two yokes.",
+    "question": "What joint lets the shaft transmit torque at an angle?",
+    "answer": "Universal joint",
+    "aliases": [
+      "U-joint",
+      "UJ"
+    ],
+    "fact": "A single joint working at an angle makes the output speed fluctuate twice per revolution.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "e066192d9ff74a625f1a1cbee17e8cc9",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In many front-wheel-drive cars, the transmission and final drive share a housing.",
+    "question": "What single term describes that combined unit?",
+    "answer": "Transaxle",
+    "aliases": [],
+    "fact": "The same arrangement also appears at the rear of some sports cars.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "3cf80723d6772eef1cbc781c02965a19",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "One driven wheel is on a slippery surface and the other has more grip.",
+    "question": "What differential design limits the difference in wheel speed to help send usable torque across the axle?",
+    "answer": "Limited-slip differential",
+    "aliases": [
+      "LSD"
+    ],
+    "fact": "Different designs use clutches, gears, or other mechanisms to create the limiting effect.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "11eb016644bfb6157daa986c35cacb9c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In many four-wheel-drive trucks, a unit sits behind the main transmission.",
+    "question": "What unit sends drive to both the front and rear axles?",
+    "answer": "Transfer case",
+    "aliases": [
+      "Transfer box"
+    ],
+    "fact": "Some versions also provide a low range for slow, high-torque driving.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "1256f940fe988c193033d8d97add7ff2",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a car's disc brakes",
+    "question": "What replaceable friction pieces press against the rotating disc?",
+    "answer": "Brake pads",
+    "aliases": [
+      "Brake pad",
+      "Pads"
+    ],
+    "fact": "Some include a small metal wear indicator that can squeal as the friction material thins.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "960abb4aca2b52be5e5acfc2a79859bd",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a drum brake, curved pieces press outward against the inside of a rotating drum.",
+    "question": "What are those curved friction pieces called?",
+    "answer": "Brake shoes",
+    "aliases": [
+      "Brake shoe",
+      "Shoes"
+    ],
+    "fact": "Springs pull the pieces back from the drum when the pedal is released.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "445602e797e93fcd36e9c88560efb08e",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Pressing the brake pedal must create pressure in the hydraulic brake lines.",
+    "question": "Which cylinder converts the pedal's force into hydraulic pressure?",
+    "answer": "Master cylinder",
+    "aliases": [
+      "Brake master cylinder"
+    ],
+    "fact": "Dual circuits allow a conventional braking system to retain partial braking after certain leaks.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "b35de1f8ada4930cc652c41b97f2e0ba",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a hydraulic braking system, pedal force travels through sealed lines.",
+    "question": "What liquid transmits the pressure to the wheel brakes?",
+    "answer": "Brake fluid",
+    "aliases": [],
+    "fact": "Many common formulations absorb moisture over time, which can lower their boiling point.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "7dd1bb67fdf40d8e9cc4e3161f3ff784",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "When a driver parks on an incline",
+    "question": "What brake is designed to hold the car in place after the driver leaves the seat?",
+    "answer": "Parking brake",
+    "aliases": [
+      "Handbrake",
+      "Emergency brake"
+    ],
+    "fact": "On many newer cars a small motor applies it in response to a switch.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "0c4620470075cd9eaa6ad55d8f0f7abe",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A wheel must rotate smoothly around its hub under load.",
+    "question": "What assembly uses balls or rollers to reduce friction at the hub?",
+    "answer": "Wheel bearing",
+    "aliases": [
+      "Bearing"
+    ],
+    "fact": "A failing one can make a humming noise that changes with road speed.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "03d1b2563ea8529f6ee0841c2917213c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "On a side-view drawing of a car",
+    "question": "What measurement runs between the centers of the front and rear axles?",
+    "answer": "Wheelbase",
+    "aliases": [],
+    "fact": "Two cars of similar overall length can have different amounts of space between their axles.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "8eebe1c08eae2d615dd8fb3417ea2c74",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "On a front-view drawing of a car",
+    "question": "What term describes the lateral distance between the centers of the two wheel contact patches on one axle?",
+    "answer": "Track width",
+    "aliases": [
+      "Track"
+    ],
+    "fact": "The front and rear measurements can differ on the same car.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "b8ce9de167b1e107100d54a68a4bc2dd",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A driver wants to know whether an obstacle will pass beneath the lowest part of a vehicle.",
+    "question": "What vertical measurement is the driver comparing with the obstacle's height?",
+    "answer": "Ground clearance",
+    "aliases": [
+      "Ride height"
+    ],
+    "fact": "The measurement can decrease when passengers and cargo load the suspension.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "54f970b20eb0c535310c1ad98351aa07",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "An alignment technician looks at the steering axis from the side of the car.",
+    "question": "What alignment angle describes the axis leaning forward or backward?",
+    "answer": "Caster",
+    "aliases": [
+      "Caster angle",
+      "Castor"
+    ],
+    "fact": "Positive values help the steering return toward center after a turn.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "183e500ea0bf64fcc2c9f85f5bc5d91c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Seen from the front, a wheel can lean in or out at the top.",
+    "question": "What alignment angle measures this sideways tilt?",
+    "answer": "Camber",
+    "aliases": [
+      "Camber angle"
+    ],
+    "fact": "A top edge leaning toward the center of the vehicle is described as negative.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "60a86fbc402f67a33993efe3126204d8",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Seen from above, the front edges of a pair of tires can point toward each other.",
+    "question": "What alignment term describes whether those edges point inward or outward?",
+    "answer": "Toe",
+    "aliases": [
+      "Toe angle"
+    ],
+    "fact": "A small error here can scrub tread away even when the wheels look straight.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "6b55d5f1754b1b2ce6dc0131f16740f4",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A suspension component looks like a heavy metal helix.",
+    "question": "Which spring stores energy as the wheel rises over a bump?",
+    "answer": "Coil spring",
+    "aliases": [
+      "Coil"
+    ],
+    "fact": "The spring supports weight while a separate damper controls its motion.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "2a1b67ced777eb6b3b0caa85cc8ca4c2",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A truck has several curved metal strips stacked beneath its rear frame.",
+    "question": "What type of spring is made from those stacked strips?",
+    "answer": "Leaf spring",
+    "aliases": [
+      "Leaf springs"
+    ],
+    "fact": "Traditional designs can both support the load and locate the axle.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "c54868eca10ca28cd9aa0e0f46a0cfef",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "When a car corners, the body tends to lean toward the outside of the turn.",
+    "question": "What torsion bar links the left and right suspension to resist body roll?",
+    "answer": "Anti-roll bar",
+    "aliases": [
+      "Sway bar",
+      "Stabilizer bar"
+    ],
+    "fact": "The bar twists most when the two wheels move by different amounts.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "28bd1b7714322f5d74c351c869d58505",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "The steering rack moves sideways when the driver turns the wheel.",
+    "question": "What rod carries that movement to the steering arm at a wheel?",
+    "answer": "Tie rod",
+    "aliases": [
+      "Track rod"
+    ],
+    "fact": "Changing its effective length is a common way to adjust front toe.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "deb90b111bd5192ca3ebbcec3440623a",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A small round gear moves a straight toothed bar from side to side.",
+    "question": "What steering arrangement uses those two meshing parts?",
+    "answer": "Rack and pinion",
+    "aliases": [
+      "Rack-and-pinion steering"
+    ],
+    "fact": "Power assistance can be added hydraulically or with an electric motor.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "0a2b04d502242261e75f6882a57ffe69",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Water on the road must escape from under a rolling tire.",
+    "question": "What patterned outer part of a tire uses grooves to help clear water?",
+    "answer": "Tread",
+    "aliases": [
+      "Tire tread"
+    ],
+    "fact": "Small raised wear bars can become level with the surrounding rubber as it wears down.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "29fa5751c0481ebe7837336ba0d61564",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A tire's size and load markings are molded into the flexible rubber between its tread and wheel.",
+    "question": "What is this side portion of the tire called?",
+    "answer": "Sidewall",
+    "aliases": [
+      "Tire sidewall"
+    ],
+    "fact": "The height of this section contributes to the tire's ride characteristics.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "5139039bb8ee5c9b283054ed2586298a",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Winter tires have many tiny slits cut or molded into their tread blocks.",
+    "question": "What are those narrow slits called?",
+    "answer": "Sipes",
+    "aliases": [
+      "Siping"
+    ],
+    "fact": "Their edges can help a tire grip surfaces covered with snow or ice.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "eaa6cf951bb34fc2480ef4e2d35a3038",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A car has suffered a puncture away from a repair shop.",
+    "question": "What extra wheel-and-tire assembly may be stored under the cargo floor?",
+    "answer": "Spare tire",
+    "aliases": [
+      "Spare wheel",
+      "Spare tyre"
+    ],
+    "fact": "Compact temporary versions can have different speed and distance limits from full-size road wheels.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "81eec4f91f71cf79112c7a05aa84092c",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A wheel fits over threaded studs on a hub.",
+    "question": "What fasteners tighten onto the studs to hold the wheel in place?",
+    "answer": "Lug nuts",
+    "aliases": [
+      "Wheel nuts",
+      "Lug nut"
+    ],
+    "fact": "Some cars instead use bolts that thread directly into the hub.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "0e9c0a9bc75a9c6c9a241f4749151d1d",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "When changing a wheel, a mechanic needs to lift one designated point on the car.",
+    "question": "What portable lifting device can have a screw-driven scissor mechanism?",
+    "answer": "Jack",
+    "aliases": [
+      "Car jack"
+    ],
+    "fact": "A jack is for lifting, while separate rated stands support a raised vehicle during service.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "ff87bb53ccfd8beeb853f9e1c1f2c1a9",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a rear-end collision, a seat component limits how far the occupant's head can move backward.",
+    "question": "What is the name of the padded restraint behind the head?",
+    "answer": "Headrest",
+    "aliases": [
+      "Head restraint"
+    ],
+    "fact": "Its position relative to the occupant's head affects how well it can do its job.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "585f7da4cd9e8ae58e44058ca868b680",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "During a collision, part of the vehicle body deforms in a controlled way.",
+    "question": "What safety-design term describes an area built to absorb energy by deforming?",
+    "answer": "Crumple zone",
+    "aliases": [
+      "Crumple zones"
+    ],
+    "fact": "The passenger compartment is engineered to remain comparatively rigid as these areas collapse.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "ad6938e8985df1600b8774c80ae0e393",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "During certain collisions, a folded cushion inflates rapidly in front of an occupant.",
+    "question": "What safety device is that cushion?",
+    "answer": "Airbag",
+    "aliases": [
+      "Air bag"
+    ],
+    "fact": "Sensors and a control unit determine whether a particular impact warrants deployment.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "0ca6970b7b62adf0c08eed51bfb0c130",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A modern three-point restraint runs both over the shoulder and across the hips.",
+    "question": "What is this everyday occupant restraint called?",
+    "answer": "Seat belt",
+    "aliases": [
+      "Seatbelt",
+      "Safety belt"
+    ],
+    "fact": "Volvo engineer Nils Bohlin developed the three-point layout introduced in production Volvos in 1959.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "be9e91c13ef932f3cb1d1d6f113c107d",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A retracting seat belt can have slack just before a crash.",
+    "question": "What device rapidly tightens the belt during certain impacts?",
+    "answer": "Pretensioner",
+    "aliases": [
+      "Seat belt pretensioner"
+    ],
+    "fact": "A separate load limiter can then allow controlled payout to manage forces on the occupant.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "1076eb08224cb9bd082c7084d9505cf7",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In many passenger cars, the body and its load-bearing structure are integrated.",
+    "question": "What construction style combines them instead of mounting the body on a separate ladder frame?",
+    "answer": "Unibody",
+    "aliases": [
+      "Monocoque",
+      "Unit body"
+    ],
+    "fact": "Structural panels and welded joints work together to carry loads.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "74104965bfeb58b322c79d5a0f347b36",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "On a car body, a curved opening surrounds each tire.",
+    "question": "What is the name for the body opening that leaves space for the wheel to turn and move?",
+    "answer": "Wheel arch",
+    "aliases": [
+      "Wheel well"
+    ],
+    "fact": "A liner inside the opening can protect metalwork from stones and road spray.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "89dd9b9b0354ce682952f15b332e0d43",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "A raised lip is fitted to a car's tail to change how air leaves the body.",
+    "question": "What aerodynamic feature disrupts airflow over the rear surface?",
+    "answer": "Spoiler",
+    "aliases": [],
+    "fact": "A rear wing instead uses a separate airfoil shape to generate aerodynamic force.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "ad4319b6bb10cdfa8bf5a0d85f131b80",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "Air passing under a performance car enters a widening passage near the rear.",
+    "question": "What is that expanding underbody section called?",
+    "answer": "Diffuser",
+    "aliases": [
+      "Rear diffuser"
+    ],
+    "fact": "Its shape helps slow the exiting air while recovering pressure.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "6ea363699a253f65cd7fc0656df03d18",
+    "topic": "cars",
+    "subtopic": "engines and parts",
+    "context": "In a wind tunnel, two different-sized cars are compared for aerodynamic shape.",
+    "question": "What dimensionless coefficient represents drag after accounting for speed, air density, and reference area?",
+    "answer": "Drag coefficient",
+    "aliases": [
+      "Cd"
+    ],
+    "fact": "A lower coefficient alone does not ensure less total drag if the frontal area is much larger.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "4a1ccdb4624aa20c8d913e92a8bc942d",
+    "topic": "cars",
+    "subtopic": "electric vehicles",
+    "context": "An electric-car driver opens a small exterior flap before connecting a charging cable.",
+    "question": "What socket behind the flap accepts the connector?",
+    "answer": "Charging port",
+    "aliases": [
+      "Charge port",
+      "Charging inlet"
+    ],
+    "fact": "The vehicle and charger can exchange information before electrical power flows.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "82ecc31ed4402a85d3391fd69b778097",
+    "topic": "cars",
+    "subtopic": "electric vehicles",
+    "context": "An electric car's traction battery stores direct current, but many motors use alternating current.",
+    "question": "What power-electronics unit converts the battery's DC to AC for the motor?",
+    "answer": "Inverter",
+    "aliases": [
+      "Power inverter"
+    ],
+    "fact": "The switching pattern helps control the motor's speed and torque.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "c4920553ae24999cd0177ca85ec4236c",
+    "topic": "cars",
+    "subtopic": "electric vehicles",
+    "context": "An EV is plugged into an AC charging point.",
+    "question": "What vehicle component converts incoming AC electricity into DC for the traction battery?",
+    "answer": "Onboard charger",
+    "aliases": [
+      "On-board charger"
+    ],
+    "fact": "During DC fast charging, much of the power conversion instead happens outside the car.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "9fab3da1b92cffa9eda15b7bd5d25f35",
+    "topic": "cars",
+    "subtopic": "electric vehicles",
+    "context": "A driver worries that an electric car will not reach the next charger.",
+    "question": "What two-word phrase describes that concern?",
+    "answer": "Range anxiety",
+    "aliases": [],
+    "fact": "Navigation systems can estimate arrival charge using distance, terrain, and energy consumption.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "1e625e942f707528203c815d5e88009f",
+    "topic": "cars",
+    "subtopic": "electric vehicles",
+    "context": "A traction battery contains many individual cells that must stay within safe operating limits.",
+    "question": "What electronic system monitors cell voltage and temperature and can balance their charge?",
+    "answer": "Battery management system",
+    "aliases": [
+      "BMS"
+    ],
+    "fact": "It can request reduced charging power when the battery is too cold or too hot.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "9c91817649afdba44d1fe00c27a1aeaa",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "At a road junction, traffic travels around a central island.",
+    "question": "What type of circular intersection lets drivers choose an exit while moving around the island?",
+    "answer": "Roundabout",
+    "aliases": [
+      "Traffic circle",
+      "Rotary"
+    ],
+    "fact": "A modern design often uses curved entries to encourage lower approach speeds.",
+    "difficulty": 0.28
+  },
+  {
+    "sourceKey": "3558ff11d70563418795410b5666af49",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "A driver adjusts the mirrors before changing lanes.",
+    "question": "What term describes an area beside the vehicle that the mirrors still fail to show?",
+    "answer": "Blind spot",
+    "aliases": [
+      "Blindspot"
+    ],
+    "fact": "Some mirror housings include a small convex section that shows a wider field.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "08c5a1917313e99dc5f413b86c76050c",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "In heavy rain, a tire rides up onto a layer of water and loses contact with the pavement.",
+    "question": "What is this loss of tire contact called?",
+    "answer": "Hydroplaning",
+    "aliases": [
+      "Aquaplaning"
+    ],
+    "fact": "Water depth, tire condition, and speed all influence when it can happen.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "b4a87403dc614b54d4589c2e56880d6a",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "A driver turns into a corner, but the car runs wider as the front tires lose grip first.",
+    "question": "What handling term describes this tendency to turn less sharply than intended?",
+    "answer": "Understeer",
+    "aliases": [],
+    "fact": "Vehicle dynamics diagrams often illustrate it by showing the nose pushing outside the intended path.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "280fa0c7510f13837d436591651d973e",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "On a bend, the rear tires lose grip before the fronts and the tail starts to swing outward.",
+    "question": "What handling term describes the resulting extra rotation?",
+    "answer": "Oversteer",
+    "aliases": [],
+    "fact": "It can develop under braking, acceleration, or a sudden change in available grip.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "982dd96857a5f138ba0819d8b4d33beb",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "On a downhill stretch, a driver lifts off the accelerator while staying in gear.",
+    "question": "What term describes slowing caused by the resistance of the engine itself?",
+    "answer": "Engine braking",
+    "aliases": [],
+    "fact": "The slowing effect is generally stronger in a lower gear at the same road speed.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "33cf18ff823456952d31b66619240288",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "A shop identifies a car using a unique standardized string molded or stamped into the vehicle.",
+    "question": "What three-letter abbreviation names this vehicle identifier?",
+    "answer": "VIN",
+    "aliases": [
+      "Vehicle identification number"
+    ],
+    "fact": "Modern standardized examples contain 17 characters and exclude letters easily confused with digits.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "c074f4ad8df567e4e3f0fdb2679ba04b",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "Several commuters take one car to the same destination instead of each driving alone.",
+    "question": "What is the common term for sharing the commute this way?",
+    "answer": "Carpool",
+    "aliases": [
+      "Ride share",
+      "Rideshare"
+    ],
+    "fact": "Some designated high-occupancy lanes use the number of occupants to decide eligibility.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "3b9352601af35a3427690ae2e78de00b",
+    "topic": "cars",
+    "subtopic": "driving terms and road rules around the world",
+    "context": "A buyer notices that the mileage reading on a used car has been reduced dishonestly.",
+    "question": "What term describes tampering to make a car appear to have traveled fewer miles?",
+    "answer": "Odometer rollback",
+    "aliases": [
+      "Clocking"
+    ],
+    "fact": "Service records sometimes reveal mileage readings that conflict with a later advertised figure.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "b8e03e4258d784152e72d41e0c2f90f6",
+    "topic": "cars",
+    "subtopic": "famous models",
+    "context": "On a vintage sports-car brochure",
+    "question": "What body style traditionally describes an open two-seater designed for sporty driving?",
+    "answer": "Roadster",
+    "aliases": [],
+    "fact": "The name outlasted the early cars that had little protection from the weather.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "aaca8e41377637d84e062217896e1757",
+    "topic": "cars",
+    "subtopic": "famous models",
+    "context": "A compact car's rear door lifts upward with the back window attached.",
+    "question": "What body style takes its name from that rear opening?",
+    "answer": "Hatchback",
+    "aliases": [
+      "Hatch"
+    ],
+    "fact": "Folding the rear seats can connect the passenger and cargo spaces.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "2f543e7595427db60e571ee3e01f1c34",
+    "topic": "cars",
+    "subtopic": "famous models",
+    "context": "A chauffeured car has been stretched to give the rear passengers extra room.",
+    "question": "What term is used for this type of long passenger car?",
+    "answer": "Limousine",
+    "aliases": [
+      "Limo"
+    ],
+    "fact": "Some versions include a partition separating the driver's compartment from the rear cabin.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "89855826e54258e4c6d42b4462216a6b",
+    "topic": "cars",
+    "subtopic": "famous models",
+    "context": "A vehicle carries its passengers in a cab and has an open cargo bed behind it.",
+    "question": "What type of vehicle is it?",
+    "answer": "Pickup truck",
+    "aliases": [
+      "Pickup",
+      "Pick-up"
+    ],
+    "fact": "The rear panel of the bed can drop down to make loading easier.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "57665f8a729116e54bc97541fa097373",
+    "topic": "cars",
+    "subtopic": "famous models",
+    "context": "In postwar Europe, tiny city vehicles sometimes had only three wheels.",
+    "question": "What general term describes ultra-small cars such as the BMW Isetta?",
+    "answer": "Microcar",
+    "aliases": [
+      "Bubble car"
+    ],
+    "fact": "The Isetta's door opened at the front, carrying the steering column with it.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "16f8af3b7d81ad149e43636025016e88",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "On a long straight, a racing car follows closely in the disturbed air behind another.",
+    "question": "What term describes the low-drag wake a pursuing driver can use to gain speed?",
+    "answer": "Slipstream",
+    "aliases": [
+      "Draft",
+      "Drafting"
+    ],
+    "fact": "Moving out of the wake just before a corner can set up an overtaking attempt.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "4bcfeba55f75d074f909551674fedf07",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "At a dry racing circuit, mechanics fit tires whose working surfaces have no grooves.",
+    "question": "What are those smooth racing tires called?",
+    "answer": "Slicks",
+    "aliases": [
+      "Slick tires",
+      "Racing slicks"
+    ],
+    "fact": "For a wet track, grooved compounds can clear water that a smooth surface cannot.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "b38569e3e8cb5c4c239d2f28b386f731",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "At a racetrack, an artificial left-right or right-left sequence interrupts a fast straight.",
+    "question": "What is that quick series of opposing bends called?",
+    "answer": "Chicane",
+    "aliases": [],
+    "fact": "The layout can slow cars before they reach a faster section or a restricted space.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "63e3f7de2c40aaa18b60d490bc492f13",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "On an oval racetrack, the outside edge of a turn sits higher than the inside edge.",
+    "question": "What is this deliberate sideways slope called?",
+    "answer": "Banking",
+    "aliases": [
+      "Banked turn"
+    ],
+    "fact": "The tilt helps direct part of the force from the track toward the center of the turn.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "e340ad2fc5551afd073ef91d3b52e188",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "After qualifying, Formula 1 cars come under restrictions on what teams can change.",
+    "question": "What French term, meaning closed park, names these conditions?",
+    "answer": "Parc fermé",
+    "aliases": [],
+    "fact": "An official can supervise a permitted replacement while the restrictions apply.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "98d553a7f52bbd49dcfddd036e8f8b22",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "Behind the team garages, race teams set up transporters, equipment, and working spaces.",
+    "question": "What term describes this support area at a circuit?",
+    "answer": "Paddock",
+    "aliases": [],
+    "fact": "Passes for the area are often separate from ordinary spectator tickets.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "6f52aadf27989f9573a012bda36b94aa",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "Just before the start of a circuit race, cars line up in marked positions.",
+    "question": "What term names that ordered starting formation?",
+    "answer": "Grid",
+    "aliases": [
+      "Starting grid"
+    ],
+    "fact": "A driver can qualify in one position and start elsewhere after a penalty.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "b4e56f1418eaaf3dd4784dde057841cb",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "At the 24 Hours of Le Mans",
+    "question": "What category of motor racing tests crews and cars over a long timed distance?",
+    "answer": "Endurance racing",
+    "aliases": [],
+    "fact": "Drivers share the car so teammates can rest during the race.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "40a1c79fa29cd643e2cd6bf7b1cfd0bc",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "Before a production-based car can compete, organizers approve that its model meets the class rules.",
+    "question": "What term describes this formal approval process?",
+    "answer": "Homologation",
+    "aliases": [],
+    "fact": "Some championships have required manufacturers to build road-going examples to qualify a design.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "4619633fa696fb3c421824ff7ebf1c7a",
+    "topic": "cars",
+    "subtopic": "Formula 1, NASCAR and Le Mans",
+    "context": "On the racing line through a bend",
+    "question": "What term describes the point where a driver's line comes closest to the inside of the corner?",
+    "answer": "Apex",
+    "aliases": [],
+    "fact": "A late version of this point can help a driver straighten the exit sooner.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "1fba509c4d200ab1cfc7fd85514315c9",
+    "topic": "cars",
+    "subtopic": "cars in movies and TV",
+    "context": "On the original television series Knight Rider",
+    "question": "What is the name of Michael Knight's talking black car?",
+    "answer": "KITT",
+    "aliases": [
+      "Knight Industries Two Thousand"
+    ],
+    "fact": "A red scanner sweeps back and forth across the nose of the car.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "6e8dce166a04297b9a865921d544e544",
+    "topic": "cars",
+    "subtopic": "cars in movies and TV",
+    "context": "In the 1969 film The Italian Job",
+    "question": "Which small British cars carry the thieves through Turin during the getaway?",
+    "answer": "Mini",
+    "aliases": [
+      "Mini Cooper"
+    ],
+    "fact": "The three main getaway cars are painted red, white, and blue.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "9c308928e591fd19114c63a7fa338c4f",
+    "topic": "cars",
+    "subtopic": "cars in movies and TV",
+    "context": "In James Bond's Goldfinger, a silver DB5 has an ejector seat.",
+    "question": "Which British company built Bond's DB5?",
+    "answer": "Aston Martin",
+    "aliases": [
+      "Aston Martin DB5"
+    ],
+    "fact": "The film also gives the gadget car a revolving number plate.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "f07cff4c7671da49f92ed9de5820365a",
+    "topic": "cars",
+    "subtopic": "cars in movies and TV",
+    "context": "In the musical Grease",
+    "question": "What nickname do the T-Birds give the car they intend to transform?",
+    "answer": "Greased Lightning",
+    "aliases": [
+      "Greased Lightnin'"
+    ],
+    "fact": "The garage song imagines the modest project car as a spectacular racing machine.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "d79bf6ce0e60673e1ed5a68d113a1b4b",
+    "topic": "cars",
+    "subtopic": "cars in movies and TV",
+    "context": "In a Stephen King novel and its film adaptation",
+    "question": "What is the name of the possessed red-and-white Plymouth Fury?",
+    "answer": "Christine",
+    "aliases": [],
+    "fact": "The story associates the car's radio with rock-and-roll recordings from an earlier era.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "fd5814e52e76c81c155e42903827d045",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In Germany in the 1880s, a three-wheeled gasoline vehicle was patented as the Patent-Motorwagen.",
+    "question": "Which inventor gave the vehicle its familiar surname?",
+    "answer": "Karl Benz",
+    "aliases": [
+      "Carl Benz",
+      "Benz"
+    ],
+    "fact": "His wife Bertha later made a long-distance journey in one of the cars.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "4430a96a086e23a7602c8cd16bd82a51",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In 1888, a pioneering motorist took her sons on a journey from Mannheim to Pforzheim.",
+    "question": "Who drove that early long-distance demonstration of a gasoline car?",
+    "answer": "Bertha Benz",
+    "aliases": [
+      "Bertha"
+    ],
+    "fact": "The journey helped demonstrate that an automobile could travel well beyond a short test circuit.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "e5001935b04843564f0567519c84d3ce",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "After the long production run of the Model T, Ford introduced a new mass-market car for 1928.",
+    "question": "What lettered model replaced the Tin Lizzie?",
+    "answer": "Model A",
+    "aliases": [
+      "Ford Model A"
+    ],
+    "fact": "Ford had also used the same model name for a much earlier automobile.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "c736f318c9d8ad5055206a6d977927c1",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Curved Dash Oldsmobile was an early American mass-produced car.",
+    "question": "Which founder gave Oldsmobile its name?",
+    "answer": "Ransom Olds",
+    "aliases": [
+      "Ransom E. Olds",
+      "Olds"
+    ],
+    "fact": "He later started another automobile company whose name, REO, came from his initials.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "1e231a54ced11621e19f3b2508c32fe1",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Instead of conventional pistons moving up and down, a roughly triangular rotor turns inside a shaped housing.",
+    "question": "What type of engine powered production cars such as the Mazda RX-7?",
+    "answer": "Rotary engine",
+    "aliases": [
+      "Wankel engine",
+      "Wankel"
+    ],
+    "fact": "Its rotor tips use apex seals to separate the working chambers.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "e3baf7f64e71280586aef1ba33e3f9c4",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "At Monaco's Grand Prix circuit, one very tight corner nearly sends cars back in the direction they came from.",
+    "question": "What kind of U-shaped corner is it?",
+    "answer": "Hairpin",
+    "aliases": [
+      "Hairpin turn"
+    ],
+    "fact": "Its slow speed requires more steering lock than most corners on the circuit.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "cf802086bf881a6ba936eb59460d2b50",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Before a standing race start, the field tours the circuit in grid order and returns to its assigned slots.",
+    "question": "What is this preparatory lap called?",
+    "answer": "Formation lap",
+    "aliases": [
+      "Parade lap",
+      "Warm-up lap"
+    ],
+    "fact": "Drivers may weave during the lap to help bring tires toward operating temperature.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "66326432cd7dcae73d1e8bcaa9bdf6c4",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A racing driver records the qualifying result that earns the first starting spot.",
+    "question": "What is this place at the front of the grid called?",
+    "answer": "Pole position",
+    "aliases": [
+      "Pole"
+    ],
+    "fact": "It gives the fastest qualifier a clear view into the opening corner.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "0beb3caf8d252bc821838c897da17214",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A racer crosses the timing line already at speed and completes a full timed circuit in qualifying.",
+    "question": "What is this fast timed lap called?",
+    "answer": "Flying lap",
+    "aliases": [
+      "Hot lap"
+    ],
+    "fact": "The lap spent leaving the pits and preparing tires is usually called the out-lap.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "1f9b33818632388a859e1ec0ae6c7969",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A Formula One driver leaves the pits in qualifying and prepares the brakes and tires for a fast attempt.",
+    "question": "What is the lap before the timed attempt called?",
+    "answer": "Out-lap",
+    "aliases": [],
+    "fact": "The driver's objective includes finding enough clear track ahead for the next lap.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "5990bf56c5693b07c5f95129d6ce75ec",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "After completing a qualifying run, a racing driver slows down and heads back toward the pit entry.",
+    "question": "What is this return lap called?",
+    "answer": "In-lap",
+    "aliases": [],
+    "fact": "It can also be a strategically important lap before a tire change during a race.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "c1378b84e81276e8ac265114a268a862",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "After an incident, an official vehicle leads the racing field around the circuit at a controlled pace.",
+    "question": "What is this vehicle called in Formula One?",
+    "answer": "Safety car",
+    "aliases": [
+      "Pace car"
+    ],
+    "fact": "When it returns to the pits, the field restarts under the series' prescribed procedure.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "783ac5b32e9aadc6aaafbef59f1840b1",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A flag marshal warns approaching racing drivers about a hazard near the track ahead.",
+    "question": "What color flag signals caution?",
+    "answer": "Yellow flag",
+    "aliases": [
+      "Yellow"
+    ],
+    "fact": "A double-waved signal indicates a more serious hazard and calls for greater readiness to slow or stop.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "52ee2997893bd7bb98a0a42244e722d2",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Race officials suspend a session because the track is unsafe to continue using.",
+    "question": "What color flag signals this stoppage?",
+    "answer": "Red flag",
+    "aliases": [
+      "Red"
+    ],
+    "fact": "A stopped session may later resume if conditions and the series rules permit.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "fdfe2dfc67ea83e9dd738bad31c1336e",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A Formula One driver is about to be lapped and sees a marshal's signal warning of the faster car behind.",
+    "question": "What color flag provides this signal?",
+    "answer": "Blue flag",
+    "aliases": [
+      "Blue"
+    ],
+    "fact": "The same color can be used during practice to alert a slower car to approaching traffic.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "0c7a1f43db58eabf2dfebdedc634f135",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A motorsport official displays a solid dark flag with a competitor's number, directing that driver to the pits.",
+    "question": "What color is the traditional exclusion flag?",
+    "answer": "Black flag",
+    "aliases": [
+      "Black"
+    ],
+    "fact": "The numbered sign distinguishes an individual direction from a signal for the whole field.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "1bf4e67a03a909e1d0d0e0f79ee9491f",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A driver links the entry, apex, and exit of a corner along the path chosen for the best lap time.",
+    "question": "What is this path called?",
+    "answer": "Racing line",
+    "aliases": [
+      "Ideal line"
+    ],
+    "fact": "It can change in rain because the most rubbered-in part of the surface may become slippery.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "27e7d9877aab5973a9f3b1140b3c8e48",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A driver repeatedly uses a board beside the track to decide where to begin slowing for a sharp bend.",
+    "question": "What reference point is the driver selecting?",
+    "answer": "Braking point",
+    "aliases": [
+      "Brake marker"
+    ],
+    "fact": "Fuel load, tire condition, and surface grip can change the best place to begin slowing.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "9bf9e23637464e213adc98dd50d2d52c",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A race driver gradually releases brake pressure while turning into a corner instead of completing all braking in a straight line.",
+    "question": "What is this corner-entry technique called?",
+    "answer": "Trail braking",
+    "aliases": [],
+    "fact": "As cornering force increases, the tires have less grip available for braking.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "b4d9b2d9f316d3b33bfed08e3a5d34d2",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A driver downshifting a manual car blips the throttle with one part of the right foot while another part presses the brake.",
+    "question": "What is this footwork called?",
+    "answer": "Heel-and-toe",
+    "aliases": [
+      "Heel toe"
+    ],
+    "fact": "Matching engine speed can make the lower-gear engagement smoother as the clutch comes back up.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "e059c963f9523028da9172c08b55ae0e",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "During a downshift in a manual car, the driver raises engine speed to match what the lower gear will require.",
+    "question": "What is this speed-matching technique called?",
+    "answer": "Rev matching",
+    "aliases": [],
+    "fact": "Some cars can perform the throttle blip automatically.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "b13c4ac88bafc39d25e546e376aedb88",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "During a Grand Prix, team engineers watch timing screens and communicate with the driver from a station beside the main straight.",
+    "question": "What is this team station called?",
+    "answer": "Pit wall",
+    "aliases": [],
+    "fact": "A car's mechanics usually wait elsewhere, near the garage and the team's pit box.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "7c5a9a3ef62fdc49b2d92182b5faebf3",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A race driver presses a steering-wheel control to keep the car within a low speed limit while passing the garages.",
+    "question": "What is this electronic control called?",
+    "answer": "Pit limiter",
+    "aliases": [
+      "Pit lane speed limiter"
+    ],
+    "fact": "The driver still needs to slow appropriately before activating it at pit entry.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "3b05fdc4c3d1ae966019909ac8c44344",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A trailing racer pits first for fresh tires and gains enough time to pass a rival when that rival stops later.",
+    "question": "What is this pit strategy called?",
+    "answer": "Undercut",
+    "aliases": [
+      "Undercutting"
+    ],
+    "fact": "It is most effective when fresh tires offer an immediate pace advantage.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "4db1af5e9f4d77e7af4dc5bd91f851b9",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A racing driver stays out longer than a rival, then returns ahead after making a later pit stop.",
+    "question": "What is this strategy called?",
+    "answer": "Overcut",
+    "aliases": [
+      "Overcutting"
+    ],
+    "fact": "It can work when old tires remain competitive or the rival's fresh tires take time to warm up.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "9edcc0f34df1833b84b9840a32210162",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Small clumps of rubber shed by race tires accumulate off the racing line.",
+    "question": "What nickname do drivers give these loose pieces?",
+    "answer": "Marbles",
+    "aliases": [
+      "Tire marbles",
+      "Rubber marbles"
+    ],
+    "fact": "Driving over them can leave debris stuck to the tires and reduce immediate grip.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "504f0473328743a09267516b560ce6ba",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A racing tire locks under braking and slides over one patch of tread long enough to wear it down locally.",
+    "question": "What is this uneven patch called?",
+    "answer": "Flat spot",
+    "aliases": [
+      "Flatspot"
+    ],
+    "fact": "The resulting vibration can make a driver pit even when the tire still holds air.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "c1c8e63a81b2942323c76ab79b80e2f5",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "In Formula One, a damp circuit has too much water for slicks but too little for full wet tires.",
+    "question": "Which grooved tire category falls between the two?",
+    "answer": "Intermediates",
+    "aliases": [
+      "Intermediate tires",
+      "Inters"
+    ],
+    "fact": "Its shallower tread can overheat when a drying track begins to favor slicks.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "71e340caeb438656868c8c80f75adcdc",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Small rolls of rubber form on the surface of a race tire as its top layer slides and tears.",
+    "question": "What is this tire condition called?",
+    "answer": "Graining",
+    "aliases": [],
+    "fact": "The effect can sometimes clear if the damaged surface wears away.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "c8acb753500acd19c43bfb517b963eab",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Heat below a racing tire's surface produces raised spots or chunks that break away.",
+    "question": "What is this heat-related tire damage called?",
+    "answer": "Blistering",
+    "aliases": [
+      "Tire blistering"
+    ],
+    "fact": "It originates deeper in the rubber than surface graining.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "4c9e0557db8efa5f5300ec339af297fb",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A race car's wings press it toward the track as speed increases, improving cornering grip.",
+    "question": "What is this aerodynamic force called?",
+    "answer": "Downforce",
+    "aliases": [],
+    "fact": "Generating more of it with wings usually also increases aerodynamic drag.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "5c67eb75a64466765d4df868014b2fb5",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A racing car shapes the air moving between its floor and the road to increase aerodynamic grip.",
+    "question": "What is this underbody aerodynamic effect called?",
+    "answer": "Ground effect",
+    "aliases": [
+      "Ground effects"
+    ],
+    "fact": "Ride-height changes can strongly alter how much force the floor produces.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "f7be0d9d204f95a8ff58c619f9413689",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A race car following closely behind another encounters disturbed airflow that makes its wings less effective.",
+    "question": "What do drivers call this disturbed air?",
+    "answer": "Dirty air",
+    "aliases": [
+      "Turbulent air"
+    ],
+    "fact": "A following car may gain speed on a straight yet lose front grip through a fast bend.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "ee9a7f76db6e629b814c68375e8b631e",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "On a special stage, one crew member reads pace notes aloud while the other steers.",
+    "question": "What is the note-reading member's role called?",
+    "answer": "Rally co-driver",
+    "aliases": [
+      "Co-driver",
+      "Navigator"
+    ],
+    "fact": "The notes describe upcoming corners, crests, and hazards before the driver can see them.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "044b1d7228094872ac5b816198822c85",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "A rally crew uses a compact system of numbers and words to describe the road ahead.",
+    "question": "What are these written stage descriptions called?",
+    "answer": "Pace notes",
+    "aliases": [
+      "Pacenotes"
+    ],
+    "fact": "The crew can refine them during reconnaissance before the competitive stage.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "17d002d6f1a117555dbad00454343f2c",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Two cars accelerate side by side along separate straight lanes while timing equipment measures the run.",
+    "question": "What form of motorsport is this?",
+    "answer": "Drag racing",
+    "aliases": [],
+    "fact": "Some categories race over a quarter-mile and others use shorter measured distances.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "6bb3618731622c808f70d67a603c32f1",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "At a drag strip, a tall array of staged amber and green lamps signals the start.",
+    "question": "What festive nickname do racers give the light array?",
+    "answer": "Christmas tree",
+    "aliases": [
+      "The tree"
+    ],
+    "fact": "A red light can indicate that a competitor left the start too soon.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "1312367f941f65fa8efe1f08507f9ecd",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Before a drag race, a driver spins the driven tires while the car moves little, producing smoke and heat.",
+    "question": "What is this maneuver called?",
+    "answer": "Burnout",
+    "aliases": [],
+    "fact": "With suitable racing tires, it can also clean debris from the tread before staging.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "16b2123918859b3d23730ab7494000ef",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "Individual cars race against a clock on a course that ascends from a lower start to a higher finish.",
+    "question": "What kind of motorsport includes the event at Pikes Peak?",
+    "answer": "Hillclimb",
+    "aliases": [
+      "Hill climb"
+    ],
+    "fact": "The competitors usually start separately, so finishing position is determined by time.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "51ea0a9d5a9fb3071602cf6d22bf0e08",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "In an American parking-lot motorsport event, a driver navigates a short timed course marked by cones.",
+    "question": "What is this discipline commonly called?",
+    "answer": "Autocross",
+    "aliases": [
+      "Solo"
+    ],
+    "fact": "Hitting or displacing a cone can add a time penalty to an otherwise fast run.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "a282067a7c998f5dfd80612fcd534bdc",
+    "topic": "cars",
+    "subtopic": "motorsport",
+    "context": "In a long sports-car race, a driver completes a continuous stretch of laps between pit visits or changes of driver.",
+    "question": "What is this stretch called?",
+    "answer": "Endurance stint",
+    "aliases": [
+      "Stint"
+    ],
+    "fact": "Double-stinting tires means keeping the same set for a second run.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "5f676ec2587587890ab66c059453cdc2",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A car's roof folds away so the cabin can be opened to the sky.",
+    "question": "What body style is this?",
+    "answer": "Convertible",
+    "aliases": [
+      "Cabriolet",
+      "Cabrio"
+    ],
+    "fact": "Some versions use fabric roofs, while others fold rigid roof panels into the body.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "9ea306ff7caa7d1468836f14385452dd",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A wagon's rear load area is accessed through a large hinged panel that includes the rear window.",
+    "question": "What is this rear opening panel called?",
+    "answer": "Tailgate",
+    "aliases": [
+      "Liftgate"
+    ],
+    "fact": "A split design can give separate upper and lower sections to the opening.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "e382face1971e869f3b9fb9698e50de0",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A passenger opens a movable panel set into the roof above the seats.",
+    "question": "What is this roof feature called?",
+    "answer": "Sunroof",
+    "aliases": [
+      "Moonroof"
+    ],
+    "fact": "Many glass versions include a separate interior shade.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "341e264f342afba5559eb5da694d2ae7",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A passenger opens the small dashboard storage compartment in front of the front seat.",
+    "question": "What is this compartment called?",
+    "answer": "Glove box",
+    "aliases": [
+      "Glove compartment"
+    ],
+    "fact": "The name reflects an era when driving gloves were common motoring accessories.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "e55a175ff23e71c8fc3c99d998dbdaec",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Cup holders, a gear selector, and a storage bin often occupy the raised section between a car's front seats.",
+    "question": "What is this interior section called?",
+    "answer": "Center console",
+    "aliases": [
+      "Centre console"
+    ],
+    "fact": "Some electric vehicles omit a traditional transmission tunnel and use the space differently.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "31b27ba02b0b06c8be304efbe0396f1c",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Looking up inside a car, a passenger sees fabric covering the underside of the roof.",
+    "question": "What is this interior trim called?",
+    "answer": "Headliner",
+    "aliases": [
+      "Roof lining"
+    ],
+    "fact": "It often consists of a fabric face bonded to foam and a shaped backing board.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "c9a6d210d120fc00cde8763e7cf4a78e",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A windshield is supported along its left and right sides by a pair of sloping body posts.",
+    "question": "What lettered name do designers give these front posts?",
+    "answer": "A-pillar",
+    "aliases": [],
+    "fact": "Later pillars are named in sequence moving toward the back of the vehicle.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "1a2d40ab2304e08c505a3c64ffb1e074",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "On a conventional four-door sedan, a vertical post divides the front and rear door openings.",
+    "question": "What is this middle body pillar called?",
+    "answer": "B-pillar",
+    "aliases": [],
+    "fact": "The front occupants' shoulder-belt upper mounts are often attached near it.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "944715377f4ebfe8baaa7b8efef16002",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Below the doors, a reinforced body section runs lengthwise along the lower side of a car.",
+    "question": "What is this panel commonly called in North America?",
+    "answer": "Rocker panel",
+    "aliases": [
+      "Sill",
+      "Side sill"
+    ],
+    "fact": "On unibody cars the area contributes to the structure around the door openings.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "f9b484f92af2ae527f9c865cd5132492",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A car has a body and trim area across the base of the windshield, near where the wiper pivots sit.",
+    "question": "What is this area commonly called in North America?",
+    "answer": "Cowl",
+    "aliases": [
+      "Scuttle"
+    ],
+    "fact": "Fresh air for the cabin often enters through openings near this area.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "d2e8e288d0ab1dd6d2de31cc6f688e42",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A curved exterior panel surrounds a car's wheel opening and helps keep debris from being thrown outward.",
+    "question": "What is this panel called in American English?",
+    "answer": "Fender",
+    "aliases": [
+      "Wing"
+    ],
+    "fact": "In British English, the corresponding front body panel is often called a wing.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "8c6338747270ffb2647e9994ebae7490",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A front-engined car has a large hinged cover that opens to expose the engine bay.",
+    "question": "What is the usual American name for this panel?",
+    "answer": "Hood",
+    "aliases": [
+      "Bonnet"
+    ],
+    "fact": "Different models hinge it at the windshield end or at the front end.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "67117d8e46cbf7d345b8d712ca97e5db",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Luggage in a conventional sedan goes into a separate rear storage compartment.",
+    "question": "What is the usual American term for this compartment?",
+    "answer": "Trunk",
+    "aliases": [
+      "Boot"
+    ],
+    "fact": "British drivers normally use the word “boot” for the same space.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "79cb4d35081bf461ba5b7503fe0bda1c",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "An electric car uses space under its hood for a second storage compartment.",
+    "question": "What nickname combines “front” and the American word for a luggage compartment?",
+    "answer": "Frunk",
+    "aliases": [
+      "Front trunk",
+      "Front boot"
+    ],
+    "fact": "Some rear-engined sports cars have long offered storage in the same location.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "20836f901ef8aecd4cd21aa9b7135484",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A car seat shaped to hold one person's hips and torso has raised bolsters on each side.",
+    "question": "What is this seat type called?",
+    "answer": "Bucket seat",
+    "aliases": [],
+    "fact": "Its contours can support the occupant against sideways movement in corners.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "9a9d22594ad5529a1e300a7c4d7e04c7",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "An older sedan uses one broad front seat cushion that can accommodate a middle passenger.",
+    "question": "What is this style of seating called?",
+    "answer": "Bench seat",
+    "aliases": [],
+    "fact": "A split version allows the driver and passenger sections to adjust independently.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "1f05064e0081edc0f5cf0dc7d1589c3c",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A rear door can be opened from the outside, but its inside handle has been deliberately disabled.",
+    "question": "Which family-oriented door feature is engaged?",
+    "answer": "Child lock",
+    "aliases": [
+      "Child safety lock"
+    ],
+    "fact": "The mechanism can be operated by a small latch at the edge of the door on many cars.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "8a7a912c170ca4ddb7a135ba06870e0d",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Parallel electrical lines on a rear window warm the glass to clear condensation or frost.",
+    "question": "What is this window-clearing system called?",
+    "answer": "Defroster",
+    "aliases": [
+      "Demister",
+      "Defogger"
+    ],
+    "fact": "A broken line can leave a narrow strip of glass uncleared while the rest warms normally.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "5c6c516b7c528f5cfec2d299604db59b",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "On a clear highway, a driver sets a target vehicle speed and can take their foot off the accelerator.",
+    "question": "What feature maintains the selected speed?",
+    "answer": "Cruise control",
+    "aliases": [],
+    "fact": "Adaptive versions can also adjust speed to maintain a gap behind another vehicle.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "d2ed2ca3af568da067c1002f82a74b22",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A car automatically reduces highway speed when it closes on a slower vehicle, then resumes its set speed when the way clears.",
+    "question": "What driver-assistance feature does this?",
+    "answer": "Adaptive cruise control",
+    "aliases": [
+      "ACC"
+    ],
+    "fact": "Many systems use forward-looking radar, sometimes combined with a camera.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "d93668ddb02f213911c73ec8f6894a17",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "As a car approaches a wall at low speed, a series of warning beeps becomes more frequent.",
+    "question": "What nearby-obstacle detectors often produce this warning?",
+    "answer": "Parking sensors",
+    "aliases": [
+      "Proximity sensors"
+    ],
+    "fact": "Many bumper-mounted versions measure the return time of ultrasonic pulses.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "56d840431f977fa31dbafb398f3fa7c2",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Selecting reverse brings up a live view of the area directly behind a car.",
+    "question": "What exterior camera provides this image?",
+    "answer": "Backup camera",
+    "aliases": [
+      "Reversing camera",
+      "Rearview camera"
+    ],
+    "fact": "The image can include guide lines that curve with steering-wheel position.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "0c30e18e5bb3068676183506a6a69daa",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A driver's speed appears to float near the base of the windshield without requiring a glance down at the instrument cluster.",
+    "question": "What is this projection system called?",
+    "answer": "Head-up display",
+    "aliases": [
+      "HUD",
+      "Heads-up display"
+    ],
+    "fact": "The display's apparent distance can be farther ahead than the glass or screen reflecting it.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "4b80ef77febdbc7418cc501081353d22",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A car recognizes a coded chip in its key before it permits the engine to start.",
+    "question": "What is this electronic anti-theft system commonly called?",
+    "answer": "Immobilizer",
+    "aliases": [
+      "Immobiliser"
+    ],
+    "fact": "It can prevent a start even when the key's physical blade fits the ignition lock.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "9263a0f2c4036abe15aaa569d250f711",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A driver presses a button on a small handheld transmitter to unlock the doors.",
+    "question": "What is this remote device commonly called?",
+    "answer": "Key fob",
+    "aliases": [
+      "Fob"
+    ],
+    "fact": "Proximity versions can communicate with the car while remaining in a pocket.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "fa642a605ac93344869b3b595bfb8e93",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Some cars come with a spare key intended to allow driving while restricting access to storage compartments.",
+    "question": "What is this limited-access key called?",
+    "answer": "Valet key",
+    "aliases": [],
+    "fact": "Electronic versions can apply additional restrictions through a dedicated vehicle mode.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "97cd79bac4f0478cb33554ea0c80e118",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A car uses hydraulic pressure or an electric motor to reduce the driver's effort at the steering wheel.",
+    "question": "What is this assistance system called?",
+    "answer": "Power steering",
+    "aliases": [],
+    "fact": "Electric versions can vary assistance without a belt-driven hydraulic pump.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "691ef6455a202cb7750e7fb65c1993f8",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A driver activates flashing amber or red lamps on one side before turning or changing lanes.",
+    "question": "What is this signaling device called?",
+    "answer": "Turn signal",
+    "aliases": [
+      "Indicator",
+      "Blinker"
+    ],
+    "fact": "A dashboard indicator lets the driver check that the signal is active.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "33c38529fa8c6ed77e1c78d148f1fe7d",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A driver presses a triangular dashboard button so the car's direction indicators blink together.",
+    "question": "What are these warning lights called?",
+    "answer": "Hazard lights",
+    "aliases": [
+      "Hazard warning lights",
+      "Flashers"
+    ],
+    "fact": "They are intended to make a stopped or unusually hazardous vehicle more conspicuous.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "79d7d302bd5483985b492790361fb936",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "Low-power lamps at the front of a car switch on during daytime driving to make it easier for others to see.",
+    "question": "What are these lamps called?",
+    "answer": "Daytime running lights",
+    "aliases": [
+      "DRL",
+      "DRLs"
+    ],
+    "fact": "They serve a visibility purpose and need not illuminate the road like nighttime headlights.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "37bf343fc7b76ebddc7f4958c0aa3511",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "A car uses low-mounted lamps with a wide, low beam to illuminate the road close to the ground in poor visibility.",
+    "question": "What are these lamps called?",
+    "answer": "Fog lights",
+    "aliases": [
+      "Fog lamps"
+    ],
+    "fact": "A broad beam with a sharp upper cutoff limits light thrown back toward the driver.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "1a7184fbb41bcdf30a9d8f1499d796ea",
+    "topic": "cars",
+    "subtopic": "car design and features",
+    "context": "At a North American junction, every approaching road displays a stop sign.",
+    "question": "What kind of intersection is this commonly called?",
+    "answer": "Four-way stop",
+    "aliases": [
+      "All-way stop"
+    ],
+    "fact": "Supplementary plaques under the signs can identify the all-way arrangement.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "cc70ca911bc8b943b4064f1ae1f988cb",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2022 Volkswagen Taos 4motion squeezed extra intake air into its 1.5-liter engine.",
+    "question": "Which boost device took power from the exhaust gases?",
+    "answer": "Turbocharger",
+    "aliases": [
+      "Turbo"
+    ],
+    "fact": "The US specification for the 2022 Taos 4motion lists a 7-speed automatic transmission.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "4c65312233f08910e3fdec19bd648781",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The Ferrari 296 GTB pairs a 2,992 cc V6 with an electric motor.",
+    "question": "Rounded to the nearest whole liter, what is the gasoline engine’s displacement?",
+    "answer": "3 liters",
+    "aliases": [
+      "3",
+      "3.0",
+      "three",
+      "3 L",
+      "three liters",
+      "3 litres",
+      "3.0 liters"
+    ],
+    "fact": "Ferrari’s 296 name combines a displacement figure with the engine’s cylinder count.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "d8c66613753d6b1bcc8b41550afeeea3",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 1989 Mitsubishi Wagon put a four-cylinder engine to work.",
+    "question": "Which pair of wheels received the engine’s power?",
+    "answer": "Rear-wheel drive",
+    "aliases": [
+      "RWD",
+      "rear wheels",
+      "rear"
+    ],
+    "fact": "The US specification for the 1989 Wagon lists a 4-speed automatic transmission.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "87cfb322dca3c2a812d176320fee472e",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2003 Porsche 911 Turbo made room for two banks of cylinders lying flat opposite each other.",
+    "question": "How many cylinders make up its boxer engine?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 cylinders",
+      "six cylinders"
+    ],
+    "fact": "The engine sits behind the rear axle, following a long-running 911 tradition.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "52de68f1fc81e8b94f5d6d89ad6ef189",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2003 Aston Martin DB-7 Vantage Coupe had a 5.9-liter engine and rear-wheel drive.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Twelve",
+    "aliases": [
+      "12",
+      "12 cylinders",
+      "twelve cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2003 DB-7 Vantage Coupe ranged from 12 to 13 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "95c9642f86e0712e9fb7662235604ffa",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 599 GTB Fiorano carried a V12 displacing 5,999 cubic centimeters.",
+    "question": "Rounded to the nearest whole liter, what size is that engine?",
+    "answer": "6 liters",
+    "aliases": [
+      "6",
+      "6.0",
+      "six",
+      "six liters",
+      "6 L",
+      "6 litres",
+      "6.0 liters"
+    ],
+    "fact": "The Fiorano in the model name refers to Ferrari’s test track.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "6a739031cecea31ce6bbff9de9bbe23a",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2020 Hyundai Venue had a 1.6-liter engine and front-wheel drive.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2020 Venue ranged from 30 to 32 mpg across listed configurations.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "116d6a1b1cccff959e0f285f99946143",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2006 Chrysler Pacifica 2WD used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 speeds",
+      "4 speed"
+    ],
+    "fact": "On the 2006 Pacifica 2WD, the front wheels receive the engine’s power.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "d0416be8e59d885b487171f94c4ca729",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2002 Mazda Millenia put a six-cylinder engine to work.",
+    "question": "Which pair of wheels received the engine’s power?",
+    "answer": "Front-wheel drive",
+    "aliases": [
+      "FWD",
+      "front wheels",
+      "front"
+    ],
+    "fact": "The US specification for the 2002 Millenia lists a 4-speed automatic transmission.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "41ffad1a1fb45bf5f34bbdde5cd3c0f0",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2013 Acura ILX Hybrid had a 1.5-liter engine and front-wheel drive.",
+    "question": "How many cylinders did the ILX Hybrid have?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "The 2013 ILX Hybrid used electric assistance as well as an internal-combustion engine.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "cb594c30748eb6d346c5f4ee27079bfe",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The first Bentley Continental Supersports used a 6.0-liter engine with two turbochargers.",
+    "question": "What letter describes the arrangement of its twelve cylinders?",
+    "answer": "W",
+    "aliases": [
+      "W12",
+      "double V",
+      "W engine"
+    ],
+    "fact": "Its cylinder groups form a more compact package than a traditional long V12.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "3997b9ea5385bf1dd033895a6c91f30e",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2004 Porsche Carrera 2 Coupe carried a six-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "3.6 liters",
+    "aliases": [
+      "3.6",
+      "3.6 L",
+      "3.6 litres"
+    ],
+    "fact": "On the 2004 Carrera 2 Coupe, power travels to the rear wheels.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "067ce39a265512aae42256e875bbba4f",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2008 Volkswagen R32 was a 3.2-liter engine.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 cylinders",
+      "six cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2008 R32 was 20 mpg.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "83773c10ba29b7d44444ef6259f3883b",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 1987 Plymouth Turismo had a 2.2-liter engine and front-wheel drive.",
+    "question": "How many cylinders did the Turismo have?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 1987 Turismo ranged from 22 to 26 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "7c1bbb189c51932d3c29be2838f56526",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2002 Dodge Ram Wagon 1500 2WD used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Three",
+    "aliases": [
+      "3",
+      "3 speeds",
+      "3 speed"
+    ],
+    "fact": "The EPA combined rating for the 2002 Ram Wagon 1500 2WD was 14 mpg.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "ecbcdd17faccc1ed1fb850c3dc867310",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2010 GMC Sierra 15 Hybrid 4WD carried an eight-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "6.0 liters",
+    "aliases": [
+      "6.0",
+      "6.0 L",
+      "6.0 litres",
+      "6"
+    ],
+    "fact": "On the 2010 Sierra 15 Hybrid 4WD, the drivetrain can send power to both axles.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "4d644012d254f62fa7369d9a87cfa8f3",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2008 BMW X6 xDrive35i was a 3.0-liter engine.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 cylinders",
+      "six cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2008 X6 xDrive35i was 17 mpg.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "e83fe3174b7886d2c813dd9e964ba1dd",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2010 Chevrolet Impala used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 speeds",
+      "4 speed"
+    ],
+    "fact": "On the 2010 Impala, the front wheels receive the engine’s power.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "15ce49e7270f6d8efb71053366fb3b5e",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2009 Nissan Pathfinder FE 2WD used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Five",
+    "aliases": [
+      "5",
+      "5 speeds",
+      "5 speed"
+    ],
+    "fact": "On the 2009 Pathfinder FE 2WD, power travels to the rear wheels.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "bf1520c6f31ef8d7f77f6aa3711823d3",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2010 GMC Terrain FWD used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 speeds",
+      "6 speed"
+    ],
+    "fact": "On the 2010 Terrain FWD, the front wheels receive the engine’s power.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "d161835cf944fffc33d603d5de543f86",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "In the EPA-listed 2001 Lotus Esprit V8, the driver used a clutch pedal to change gears.",
+    "question": "What kind of transmission did this version have?",
+    "answer": "Manual",
+    "aliases": [
+      "manual transmission",
+      "stick shift",
+      "standard"
+    ],
+    "fact": "On the 2001 Esprit V8, power travels to the rear wheels.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "1e3b32eec9941f3354a646d5fe3c0974",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2022 Subaru WRX had a 2.4-liter engine and all-wheel drive.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "A turbocharger helped the 2022 WRX get more air into its engine.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "2974868d4bf3ebf92295d3b044229d00",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2009 Nissan Armada 2WD carried an eight-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "5.6 liters",
+    "aliases": [
+      "5.6",
+      "5.6 L",
+      "5.6 litres"
+    ],
+    "fact": "The US specification for the 2009 Armada 2WD lists a 5-speed automatic transmission.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "bbb0dbc4fd8d80660315342622c8844a",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 1990 Nissan Axxess had a 2.4-liter engine and front-wheel drive.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 1990 Axxess ranged from 19 to 21 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "2169be813aa9562d903001ec14785220",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The open-top Ferrari 296 GTS pairs a turbocharged V6 with an electric motor.",
+    "question": "Which pair of wheels received the engine’s power?",
+    "answer": "Rear-wheel drive",
+    "aliases": [
+      "RWD",
+      "rear wheels",
+      "rear"
+    ],
+    "fact": "The GTS has a retractable hardtop that can close over the cockpit.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "7ddbc3c8a7c2aa788e197d1d74631a75",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 1987 Pontiac 1000 had a 1.6-liter engine and rear-wheel drive.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 1987 1000 ranged from 24 to 27 mpg across listed configurations.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "14298e92e4091103d23dc851e081f745",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2008 Toyota Land Cruiser Wagon 4WD was a 5.7-liter engine.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Eight",
+    "aliases": [
+      "8",
+      "8 cylinders",
+      "eight cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2008 Land Cruiser Wagon 4WD was 15 mpg.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "8eb67489eec7f75daec2e73d1616d60c",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "In Ferrari’s F50, the gear lever moves through exposed slots in a metal plate.",
+    "question": "What one-word term describes a shifter with these visible slots?",
+    "answer": "Gated",
+    "aliases": [
+      "gated shifter",
+      "gated manual",
+      "gated shift"
+    ],
+    "fact": "The plate gives the driver a physical guide between gear positions.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "b90ad9cfdeab2309a1b8c7a24956c1d9",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2002 Dodge Ram Van 2500 2WD CNG carried an eight-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "5.2 liters",
+    "aliases": [
+      "5.2",
+      "5.2 L",
+      "5.2 litres"
+    ],
+    "fact": "On the 2002 Ram Van 2500 2WD CNG, power travels to the rear wheels.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "da7c329d6f3978361f4b81768ed7a2a6",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2020 Cadillac XT6 FWD carried a six-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "3.6 liters",
+    "aliases": [
+      "3.6",
+      "3.6 L",
+      "3.6 litres"
+    ],
+    "fact": "The EPA combined rating for the 2020 XT6 FWD was 20 mpg.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "4205e90ad9212e8210a1db5b84723dc0",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1993 Cadillac Allante used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 speeds",
+      "4 speed"
+    ],
+    "fact": "On the 1993 Allante, the front wheels receive the engine’s power.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "7f655e901886ebd0fc6154fda76861ed",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2020 Audi TT RS had a 2.5-liter engine and all-wheel drive.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Five",
+    "aliases": [
+      "5",
+      "5 cylinders",
+      "five cylinders"
+    ],
+    "fact": "A turbocharger helped the 2020 TT RS get more air into its engine.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "620e1ead96c8060d6a325ad4ebdb8270",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1990 Pontiac Trans Sport 2WD used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Three",
+    "aliases": [
+      "3",
+      "3 speeds",
+      "3 speed"
+    ],
+    "fact": "On the 1990 Trans Sport 2WD, the front wheels receive the engine’s power.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "7addb526696386baa7dc3e213bd36e96",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Porsche introduced an open 911 with a fixed roll bar in the 1960s and called it the Targa.",
+    "question": "Which Sicilian road race inspired the model name?",
+    "answer": "Targa Florio",
+    "aliases": [
+      "the Targa Florio",
+      "Florio"
+    ],
+    "fact": "The original car had a removable center roof section and a folding rear window.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "f89020feb615c93ef0a7cebc55555c64",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1991 Chevrolet Caprice Wagon carried an eight-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "5.0 liters",
+    "aliases": [
+      "5.0",
+      "5.0 L",
+      "5.0 litres",
+      "5"
+    ],
+    "fact": "The US specification for the 1991 Caprice Wagon lists a 4-speed automatic transmission.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "231457ebb8f96b404c7aec3ca64e4fcb",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2004 Aston Martin V12 Vanquish put a twelve-cylinder engine to work.",
+    "question": "Which pair of wheels received the engine’s power?",
+    "answer": "Rear-wheel drive",
+    "aliases": [
+      "RWD",
+      "rear wheels",
+      "rear"
+    ],
+    "fact": "The EPA combined rating for the 2004 V12 Vanquish was 13 mpg.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "ccfb772c5f95efd00d3428ac2aca51e4",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2005 Chrysler Crossfire Roadster carried a six-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "3.2 liters",
+    "aliases": [
+      "3.2",
+      "3.2 L",
+      "3.2 litres"
+    ],
+    "fact": "On the 2005 Crossfire Roadster, power travels to the rear wheels.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "89e2d1b55e3709023b427bfc7de023a1",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2023 Toyota Prius Prime SE had a 2.0-liter engine and front-wheel drive.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2023 Prius Prime SE was 52 mpg.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "f8fc4c8fa17b8ad6278367a8ddc4afcc",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2001 GMC Sonoma 4WD carried a six-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "4.3 liters",
+    "aliases": [
+      "4.3",
+      "4.3 L",
+      "4.3 litres"
+    ],
+    "fact": "Combined EPA ratings for the 2001 Sonoma 4WD ranged from 14 to 15 mpg across listed configurations.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "74e1b9c75a044ec366ab1e371d7c7d09",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1993 Mazda Navajo 4x4 carried a six-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "4.0 liters",
+    "aliases": [
+      "4.0",
+      "4.0 L",
+      "4.0 litres",
+      "4"
+    ],
+    "fact": "Combined EPA ratings for the 1993 Navajo 4x4 ranged from 16 to 18 mpg across listed configurations.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "8c495c368dbf260f28252a03903ddecb",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2005 Mazda MPV used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Five",
+    "aliases": [
+      "5",
+      "5 speeds",
+      "5 speed"
+    ],
+    "fact": "On the 2005 MPV, the front wheels receive the engine’s power.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "cdce0cab28d079231ccc8cf404cb0671",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2019 Jaguar I-Pace runs on electricity, and its federal efficiency rating uses a gasoline-equivalent unit.",
+    "question": "What four-letter abbreviation appears on this part of the EPA label?",
+    "answer": "MPGe",
+    "aliases": [
+      "miles per gallon equivalent"
+    ],
+    "fact": "The EPA rated the 2019 I-Pace at 234 miles of driving range on a full charge.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "b25b34128fae7efd20a53d4c91d8420f",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2009 Audi S8 was a 5.2-liter engine.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Ten",
+    "aliases": [
+      "10",
+      "10 cylinders",
+      "ten cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2009 S8 was 15 mpg.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "f22959ffb10c94a65958ff11b2e3e893",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2014 Rolls-Royce Wraith had a 6.6-liter engine and rear-wheel drive.",
+    "question": "How many cylinders did the Wraith have?",
+    "answer": "Twelve",
+    "aliases": [
+      "12",
+      "12 cylinders",
+      "twelve cylinders"
+    ],
+    "fact": "A turbocharger helped the 2014 Wraith get more air into its engine.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "b1bb2e001af0c7fd807421066b184493",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The second-generation Bentley Azure used the long-running British V8 nicknamed the six-and-three-quarter.",
+    "question": "In liters, what displacement does that nickname give the engine?",
+    "answer": "6.75 liters",
+    "aliases": [
+      "6.75",
+      "6.75 L",
+      "6.75 litres",
+      "six and three quarters",
+      "six and three quarter liters"
+    ],
+    "fact": "The Azure paired this engine with a folding roof and four seats.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "56424fec17a6baef92de0b89a1825e1b",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2003 Porsche Carrera 4 S was a 3.6-liter engine.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 cylinders",
+      "six cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2003 Carrera 4 S ranged from 17 to 18 mpg across listed configurations.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "792d06f9220974daada8f8e0c5327e49",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2014 Jaguar XJL squeezed extra intake air into its 5.0-liter engine.",
+    "question": "What compressor took mechanical power directly from the engine?",
+    "answer": "Supercharger",
+    "aliases": [
+      "Blower"
+    ],
+    "fact": "On the 2014 XJL, power travels to the rear wheels.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "56ae3854e2c9ab81cd0b71c673578d8a",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Ferrari’s SF90 Stradale pairs a twin-turbo combustion engine with three electric motors.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Eight",
+    "aliases": [
+      "8",
+      "8 cylinders",
+      "eight cylinders"
+    ],
+    "fact": "A turbocharger helped the 2023 SF90 Stradale get more air into its engine.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "a35fb4a3c23400f64455d38cba0c6ed2",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2008 Chrysler PT Cruiser Convertible had a 2.4-liter engine and front-wheel drive.",
+    "question": "How many cylinders did the PT Cruiser Convertible have?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2008 PT Cruiser Convertible ranged from 21 to 23 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "22fdc8a6f504ccda2d9308c31e290dc5",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2023 Genesis G90 MHEV had a 3.5-liter engine and all-wheel drive.",
+    "question": "How many cylinders did the G90 MHEV have?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 cylinders",
+      "six cylinders"
+    ],
+    "fact": "The 2023 G90 MHEV used a mechanically driven supercharger for forced induction.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "98cbd25837e749faef6438af24fcaf35",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 1991 Mercedes-Benz 350SDL Turbo used compression ignition.",
+    "question": "Which fuel went into this model?",
+    "answer": "Diesel",
+    "aliases": [
+      "diesel fuel"
+    ],
+    "fact": "A turbocharger helped the 1991 350SDL Turbo get more air into its engine.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "099178dc799c368d27fac16111812e6c",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2008 Jeep Patriot 4WD was a 2.4-liter engine.",
+    "question": "How many cylinders did the Patriot 4WD have?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2008 Patriot 4WD ranged from 21 to 24 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "f5d8e95d205c6afd41fc403deeefb32d",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2009 Hyundai Veracruz 4WD used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 speeds",
+      "6 speed"
+    ],
+    "fact": "The EPA combined rating for the 2009 Veracruz 4WD was 18 mpg.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "c7b0d9d211625f710d04d0a25a5b89ff",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 1987 Chevrolet Chevette CS had a 1.6-liter engine and rear-wheel drive.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 1987 Chevette CS ranged from 24 to 27 mpg across listed configurations.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "adda2d99cbd6ff5de1cf1b6b9e0197a3",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2010 Chevrolet Aveo 5 had a 1.6-liter engine and front-wheel drive.",
+    "question": "How many cylinders did the Aveo 5 have?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2010 Aveo 5 ranged from 28 to 30 mpg across listed configurations.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "f4b61728a2f8250cd38e215d3aeb35c7",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1988 Audi 5000 CS quattro used a manual transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Five",
+    "aliases": [
+      "5",
+      "5 speeds",
+      "5 speed"
+    ],
+    "fact": "A turbocharger helped the 1988 5000 CS quattro get more air into its engine.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "f7ec34684f827c6886bd83531e74f591",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2016 Volkswagen Golf SportWagen had a 1.8-liter engine and front-wheel drive.",
+    "question": "How many cylinders did the Golf SportWagen have?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "A turbocharger helped the 2016 Golf SportWagen get more air into its engine.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "26a2b7410891d61bb6bafbedce610a07",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2014 Infiniti QX80 4WD carried an eight-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "5.6 liters",
+    "aliases": [
+      "5.6",
+      "5.6 L",
+      "5.6 litres"
+    ],
+    "fact": "On the 2014 QX80 4WD, the drivetrain can send power to both axles.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "2d665f050496586abaffd8ff8897846d",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Mitsubishi’s mid-1990s 3000GT Spyder had a retractable hardtop and a V6 under the hood.",
+    "question": "What was the V6’s nominal displacement in liters?",
+    "answer": "3.0 liters",
+    "aliases": [
+      "3",
+      "3.0",
+      "3 L",
+      "3 liters",
+      "3 litres",
+      "three liters"
+    ],
+    "fact": "The roof folded into the rear of the car under power.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "4dc74512d9e236ccb2cde8b841c93c98",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1999 Ferrari 550 Maranello used a manual transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 speeds",
+      "6 speed"
+    ],
+    "fact": "The 1999 550 Maranello paired a 5.5-liter displacement with twelve cylinders.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "2bdd64566c7ad11d72ac71e3929570f1",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2002 Lexus LX 470 used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 speeds",
+      "4 speed"
+    ],
+    "fact": "The 2002 LX 470 paired a 4.7-liter displacement with eight cylinders.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "aeb8fd60960610213baaa9d73c72f3e2",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2020 Ferrari F8 Tributo carried an eight-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "3.9 liters",
+    "aliases": [
+      "3.9",
+      "3.9 L",
+      "3.9 litres"
+    ],
+    "fact": "The EPA combined rating for the 2020 F8 Tributo was 16 mpg.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "0e5834fdafa9d116370d51bcc484d20e",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2001 Rolls-Royce Corniche used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 speeds",
+      "4 speed"
+    ],
+    "fact": "On the 2001 Corniche, power travels to the rear wheels.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "09c527eac24889c8cd6e99ab2b761baf",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2007 Audi RS4 was a 4.2-liter engine.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Eight",
+    "aliases": [
+      "8",
+      "8 cylinders",
+      "eight cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2007 RS4 was 15 mpg.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "8fdbb9bc770f1ca7f78cb4e05677c75d",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2006 Volvo XC90 FWD had a 2.5-liter engine and front-wheel drive.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Five",
+    "aliases": [
+      "5",
+      "5 cylinders",
+      "five cylinders"
+    ],
+    "fact": "A turbocharger helped the 2006 XC90 FWD get more air into its engine.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "b43e1c0bb62b1ed6516806793a5a1fef",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2013 Lamborghini Aventador Roadster had a 6.5-liter engine and all-wheel drive.",
+    "question": "How many cylinders did the Aventador Roadster have?",
+    "answer": "Twelve",
+    "aliases": [
+      "12",
+      "12 cylinders",
+      "twelve cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2013 Aventador Roadster was 12 mpg.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "5bb958c3f08a20fd52427b2e51531b47",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 2009 Volkswagen Tiguan 4motion was a 2.0-liter engine.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "A turbocharger helped the 2009 Tiguan 4motion get more air into its engine.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "b6cc9d4b72be6c6af3aac6c3c7b96632",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 1996 Nissan Truck 4WD was a 2.4-liter engine.",
+    "question": "How many cylinders did that engine use?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "The EPA combined rating for the 1996 Truck 4WD was 16 mpg.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "5974c3c03b7095393c9677e7d1b0850d",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1992 Acura Vigor carried a five-cylinder engine in its US configuration.",
+    "question": "What was its engine displacement in liters?",
+    "answer": "2.5 liters",
+    "aliases": [
+      "2.5",
+      "2.5 L",
+      "2.5 litres"
+    ],
+    "fact": "The EPA combined rating for the 1992 Vigor was 20 mpg.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "c0f27a509a7d1d0a922179fc85fe454b",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2005 Ford Freestyle FWD had a 3.0-liter engine and front-wheel drive.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 cylinders",
+      "six cylinders"
+    ],
+    "fact": "The EPA combined rating for the 2005 Freestyle FWD was 20 mpg.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "42b518dc6b678ba3211ade13f9543144",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 2023 Aston Martin DBX 707 used an automatic transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Nine",
+    "aliases": [
+      "9",
+      "9 speeds",
+      "9 speed"
+    ],
+    "fact": "On the 2023 DBX 707, the drivetrain can send power to both axles.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "26d980930d7f343724c1de634bd86243",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2005 Chevrolet Blazer 2WD had a 4.3-liter engine and rear-wheel drive.",
+    "question": "How many cylinders did the Blazer 2WD have?",
+    "answer": "Six",
+    "aliases": [
+      "6",
+      "6 cylinders",
+      "six cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2005 Blazer 2WD ranged from 16 to 17 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "0bfcb58851507f1c437b3cb60a8aecc6",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2010 Aston Martin DBS had a 5.9-liter engine and rear-wheel drive.",
+    "question": "How many cylinders did the DBS have?",
+    "answer": "Twelve",
+    "aliases": [
+      "12",
+      "12 cylinders",
+      "twelve cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 2010 DBS ranged from 13 to 14 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "9088c3e55a50093e3f2c58c2edd17c96",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The 1986 Subaru Brat 4WD used a manual transmission in the US market.",
+    "question": "How many forward speeds did this gearbox provide?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 speeds",
+      "4 speed"
+    ],
+    "fact": "The 1986 Brat 4WD paired a 1.8-liter displacement with four cylinders.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "077594119b107f93614619c8c4d7d9d5",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Under the hood of the US-spec 1993 Mitsubishi Expo was a 2.4-liter engine.",
+    "question": "How many cylinders shared that displacement?",
+    "answer": "Four",
+    "aliases": [
+      "4",
+      "4 cylinders",
+      "four cylinders"
+    ],
+    "fact": "Combined EPA ratings for the 1993 Expo ranged from 19 to 21 mpg across listed configurations.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "61f5c6d91aca49fa72127734fde4cba1",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The US-spec 2019 Hyundai Nexo used a fuel cell instead of a gasoline engine.",
+    "question": "Which fuel went into this model?",
+    "answer": "Hydrogen",
+    "aliases": [
+      "H2"
+    ],
+    "fact": "On the 2019 Nexo, the front wheels receive the engine’s power.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "69813f757af122fdec899a5149d03080",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Audi sold the A6 Avant with the quattro badge and a cargo area behind the rear seats.",
+    "question": "What body style does Audi usually identify with the Avant name?",
+    "answer": "Station wagon",
+    "aliases": [
+      "wagon",
+      "estate",
+      "estate car",
+      "stationwagon"
+    ],
+    "fact": "In several languages, brands use their own model names to distinguish wagons from sedans.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "b16824462a2f0e65c47ecc747ac89bc0",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Older Mercedes-Benz diesels sometimes carry a CDI badge, where the C and D refer to common-rail and direct.",
+    "question": "What does the final I stand for?",
+    "answer": "Injection",
+    "aliases": [
+      "fuel injection"
+    ],
+    "fact": "A shared high-pressure rail supplies the individual fuel injectors.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "17d05b588a3a302d3d65c4fc09e889bf",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "The C and K letters distinguished drivetrain layouts on Chevrolet’s classic C/K pickups.",
+    "question": "In this naming system, what drivetrain did the K designate?",
+    "answer": "Four-wheel drive",
+    "aliases": [
+      "4WD",
+      "4x4",
+      "four wheel drive",
+      "4-wheel drive"
+    ],
+    "fact": "The C designated the two-wheel-drive version of the pickup.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "01fbad4ff656ab60918979fc73313f0b",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "Mercedes sold a U.S. E320 under the BlueTEC name, a badge associated with cleaner exhaust treatment.",
+    "question": "What fuel did this version of the E-Class use?",
+    "answer": "Diesel",
+    "aliases": [
+      "diesel fuel"
+    ],
+    "fact": "The US specification for the 2008 E320 Bluetec lists a 7-speed automatic transmission.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "301d2d9a4c79708664a98ae6278a69f6",
+    "topic": "cars",
+    "subtopic": "engines and mechanics",
+    "context": "A BMW X3 carries the name xDrive alongside its model badge.",
+    "question": "What drivetrain layout does BMW identify with xDrive?",
+    "answer": "All-wheel drive",
+    "aliases": [
+      "AWD",
+      "all wheel drive",
+      "four wheel drive",
+      "4WD"
+    ],
+    "fact": "BMW also uses the xDrive name on sedans and wagons.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "a5be2c8dd18fc69508e7b07c1a139d86",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Volkswagen Beetle was a compact car.",
+    "question": "Which designer is credited with the shape of the Beetle?",
+    "answer": "Ferdinand Porsche",
+    "aliases": [
+      "Porsche"
+    ],
+    "fact": "The Beetle placed its air-cooled engine at the rear, above the driven wheels.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "af2e8b4d3b6ccb7f17157bed669d50e0",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Tesla Cybertruck was a pickup truck.",
+    "question": "Which designer is credited with the shape of the Cybertruck?",
+    "answer": "Franz von Holzhausen",
+    "aliases": [
+      "Holzhausen"
+    ],
+    "fact": "Gigafactory Texas was among the production locations for the Cybertruck.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "908cd2aad04fd934ff2bbfa9f8d5dd31",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the Lamborghini model line",
+    "question": "Which model did the Aventador replace in the Lamborghini range?",
+    "answer": "Murciélago",
+    "aliases": [
+      "Lamborghini Murciélago"
+    ],
+    "fact": "Sant'Agata Bolognese was among the production locations for the Aventador.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "22d38d62aadefd71eaa8722a2a2f591e",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Yaris shares its badge with the Corolla and Land Cruiser.",
+    "question": "Which automaker sold the Yaris?",
+    "answer": "Toyota",
+    "aliases": [],
+    "fact": "The Yaris was sold as a subcompact car by Toyota.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "0b26c404238e97bb8f4d5a9e82a804bb",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Tesla built the Model S and Model X.",
+    "question": "In which country did the Tesla marque originate?",
+    "answer": "United States",
+    "aliases": [
+      "USA",
+      "US",
+      "America"
+    ],
+    "fact": "The Model 3 was sold as a sedan by Tesla.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "424d43b1b98aceadd2b540b891019067",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Roadster shares its badge with the Model S and Model X.",
+    "question": "Which automaker sold the Roadster?",
+    "answer": "Tesla",
+    "aliases": [],
+    "fact": "Menlo Park was among the production locations for the Roadster.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "5acf0de06b509e7185e6957e1bc97ad3",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Supra shares its badge with the Corolla and Land Cruiser.",
+    "question": "Which automaker sold the Supra?",
+    "answer": "Toyota",
+    "aliases": [],
+    "fact": "Graz was among the production locations for the Supra.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "ec561ab49eac55f5a8ca563f643adef5",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Leaf shares its badge with the Skyline and Fairlady Z.",
+    "question": "Which automaker sold the Leaf?",
+    "answer": "Nissan",
+    "aliases": [],
+    "fact": "Yokosuka was among the production locations for the Leaf.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "ac8ebf3a92524d48fca97969d19e84cc",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Peugeot sold the 206 as a supermini.",
+    "question": "Which model did the 206 replace in the Peugeot range?",
+    "answer": "205",
+    "aliases": [
+      "Peugeot 205"
+    ],
+    "fact": "PSA Mulhouse Plant was among the production locations for the 206.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "a8d3a5c7bba8b1dd28dc1740088cdef9",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Fabia and Octavia belong to the same marque.",
+    "question": "Which automaker sold the Octavia?",
+    "answer": "Škoda",
+    "aliases": [
+      "Skoda Auto"
+    ],
+    "fact": "The Octavia was sold as a compact car by Škoda.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "ed9fdc85f167e48c8bdd74ec55ace539",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Peugeot built the 205 and 504.",
+    "question": "In which country did the Peugeot marque originate?",
+    "answer": "France",
+    "aliases": [],
+    "fact": "The 205 was sold as a supermini by Peugeot.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "3454ff5e42bb7abe4ddcbcf9cec73e84",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Audi built the Quattro and TT.",
+    "question": "In which country did the Audi marque originate?",
+    "answer": "Germany",
+    "aliases": [],
+    "fact": "The Q7 was sold as a luxury vehicle by Audi.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "0061003814d1abe0d3b28b3d3f072414",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Ferrari sold the F40 as a supercar.",
+    "question": "Which model did the F40 replace in the Ferrari range?",
+    "answer": "288 GTO",
+    "aliases": [
+      "Ferrari 288 GTO"
+    ],
+    "fact": "Ferrari gave the F40 a twin-turbocharged V8 and a tall fixed rear wing.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "46b9806eb653ab025be268cd5447840e",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Tesla Model X was an electric car.",
+    "question": "Which designer is credited with the shape of the Model X?",
+    "answer": "Franz von Holzhausen",
+    "aliases": [
+      "Holzhausen"
+    ],
+    "fact": "Tesla Fremont Factory was among the production locations for the Model X.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "221b66814ce57c959604d8fe79062b69",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The original rear-engined Fiat 500 arrived in 1957.",
+    "question": "Which designer is credited with the shape of the 500?",
+    "answer": "Dante Giacosa",
+    "aliases": [
+      "Giacosa"
+    ],
+    "fact": "The little car used an air-cooled two-cylinder engine.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "f4de5f71596ffa9b8d00b5da0b7bf43d",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Lamborghini Countach was a supercar.",
+    "question": "Which designer is credited with the shape of the Countach?",
+    "answer": "Marcello Gandini",
+    "aliases": [
+      "Gandini"
+    ],
+    "fact": "An early Countach prototype was shown at the 1971 Geneva motor show.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "0f1a23ca30d14d815c0063bd9c96301a",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The 308 shares its badge with the 205 and 504.",
+    "question": "Which automaker sold the 308?",
+    "answer": "Peugeot",
+    "aliases": [],
+    "fact": "The 308 was sold as a compact car by Peugeot.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "cdd594b57a168039313bd391e9673932",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Logan and Duster belong to the same marque.",
+    "question": "Which automaker sold the Logan?",
+    "answer": "Dacia",
+    "aliases": [],
+    "fact": "The Logan was sold as a supermini by Dacia.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "647c52b95e949f686e401f8b77abdbc3",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The i3 shares its badge with the Isetta and Z3.",
+    "question": "Which automaker sold the i3?",
+    "answer": "BMW",
+    "aliases": [
+      "Bayerische Motoren Werke"
+    ],
+    "fact": "Leipzig was among the production locations for the i3.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "7d95933510bbabcbc635be7d938d3761",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Toyota built the Corolla and Land Cruiser.",
+    "question": "In which country did the Toyota marque originate?",
+    "answer": "Japan",
+    "aliases": [],
+    "fact": "The Aygo was sold as a city car by Toyota.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "7318a390b773d24deb3b42fbcdfb42e4",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Up! shares its badge with the Golf and Beetle.",
+    "question": "Which automaker sold the Up!?",
+    "answer": "Volkswagen",
+    "aliases": [],
+    "fact": "Bratislava was among the production locations for the Up!",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "3b7396a4168752668345c07a6dea7676",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Renault sold both cars in the supermini segment.",
+    "question": "What was the successor to the Renault 5?",
+    "answer": "Clio",
+    "aliases": [
+      "Renault Clio"
+    ],
+    "fact": "Renault’s turbocharged competition versions of the 5 placed the engine behind the seats.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "17d2c3d8112cf0393c82cda80aae553d",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Cadillac built the Eldorado and Escalade.",
+    "question": "In which country did the Cadillac marque originate?",
+    "answer": "United States",
+    "aliases": [
+      "USA",
+      "US",
+      "America"
+    ],
+    "fact": "The Escalade was sold as a sport utility vehicle by Cadillac.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "273eb3e8e47f9023b52587ab8ecf8a66",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Hyundai sold the i10 as a city car.",
+    "question": "Which model did the i10 replace in the Hyundai range?",
+    "answer": "Atos",
+    "aliases": [
+      "Hyundai Atos"
+    ],
+    "fact": "Chennai was among the production locations for the i10.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "e9669b60f8745cbb8d90eb3848edb44c",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Porsche Carrera GT was a supercar.",
+    "question": "Which designer is credited with the shape of the Carrera GT?",
+    "answer": "Harm Lagaay",
+    "aliases": [
+      "Lagaay"
+    ],
+    "fact": "Porsche also put its name on the 911 and Boxster.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "16a98a5fba1ac7e1b43ea6e58c2361c4",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Adam was a small city car that Opel offered with many contrasting roof and body color combinations.",
+    "question": "Which designer is credited with the shape of the Adam?",
+    "answer": "Mark Adams",
+    "aliases": [
+      "Adams"
+    ],
+    "fact": "Opel Eisenach was among the production locations for the Adam.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "e4c19f3c42373a177ae28d255a1519c4",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Sportage and Sorento belong to the same marque.",
+    "question": "Which automaker sold the Sportage?",
+    "answer": "Kia",
+    "aliases": [],
+    "fact": "The Sportage was sold as a sport utility vehicle by Kia.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "6386b09b8aed37a42790349cb12286df",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Mercedes-Benz used internal chassis codes to distinguish successive generations of mid-size executive cars.",
+    "question": "Which model did the type 124 replace in the Mercedes-Benz range?",
+    "answer": "W123",
+    "aliases": [
+      "Mercedes-Benz W123"
+    ],
+    "fact": "Mercedes-Benz also put its name on the 300 SL and S-Class.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "08a7b7405094d8d66aa3df3210eec44e",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of Peugeot’s model range",
+    "question": "Which model followed the 407 in the Peugeot lineup?",
+    "answer": "508",
+    "aliases": [
+      "Peugeot 508"
+    ],
+    "fact": "Peugeot also put its name on the 205 and 504.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "59838d48ee0dd7e8b1a13c9cb0bef28e",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Santa Fe shares its badge with the Sonata and Elantra.",
+    "question": "Which automaker sold the Santa Fe?",
+    "answer": "Hyundai",
+    "aliases": [],
+    "fact": "Ulsan was among the production locations for the Santa Fe.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "8fca5cced7f6c08693cda74acd8ed6f6",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "BMW built the Isetta and Z3.",
+    "question": "In which country did the BMW marque originate?",
+    "answer": "Germany",
+    "aliases": [],
+    "fact": "The M5 was sold as a sports sedan by BMW.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "8c36634cf3016c8fc7d8dc071ae74a47",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The C5 shares its badge with the 2CV and Traction Avant.",
+    "question": "Which automaker sold the C5?",
+    "answer": "Citroën",
+    "aliases": [],
+    "fact": "The C5 was sold as a family car by Citroën.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "73f88c5a0254c57ed8aa4ab698a6f369",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of Alfa Romeo’s model range",
+    "question": "What was the successor to the Alfa Romeo 147?",
+    "answer": "Giulietta",
+    "aliases": [
+      "Alfa Romeo Giulietta"
+    ],
+    "fact": "Alfa Romeo also put its name on the Spider and Giulia.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "643b2fda3127e76122c04899cdd24057",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Cayman shares its badge with the 911 and Boxster.",
+    "question": "Which automaker sold the Cayman?",
+    "answer": "Porsche",
+    "aliases": [],
+    "fact": "The Cayman was sold as a sports car by Porsche.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "a2517acaacdd2fc05ba590e4b773b8ef",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Kia built the Sportage and Sorento.",
+    "question": "In which country did the Kia marque originate?",
+    "answer": "South Korea",
+    "aliases": [],
+    "fact": "The Carnival was sold as a family car by Kia.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "f3cc958a5c8d770b010ce83d35494716",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Aston Martin sold both cars in the grand tourer segment.",
+    "question": "What was the successor to the Aston Martin DB5?",
+    "answer": "DB6",
+    "aliases": [
+      "Aston Martin DB6"
+    ],
+    "fact": "A DB5 became closely associated with James Bond after appearing in Goldfinger.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "4a0ec9c48fdc31825a72c652b83c4b64",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Citroën built the 2CV and Traction Avant.",
+    "question": "In which country did the Citroën marque originate?",
+    "answer": "France",
+    "aliases": [],
+    "fact": "The Berlingo was sold as a utility vehicle by Citroën.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "3e17533da5002e2905abb4ebf5f8ff65",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Ka shares its badge with the Mustang and original Model T.",
+    "question": "Which automaker sold the Ka?",
+    "answer": "Ford",
+    "aliases": [],
+    "fact": "Valencia was among the production locations for the Ka.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "b0a29b13a9fb81de74e8e196d71c81f0",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Reventón shares its badge with the Countach and Diablo.",
+    "question": "Which automaker sold the Reventón?",
+    "answer": "Lamborghini",
+    "aliases": [],
+    "fact": "Sant'Agata Bolognese was among the production locations for the Reventón.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "5be319bf78db06bfe75ccc4e46278ca7",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The MiTo shares its badge with the Spider and Giulia.",
+    "question": "Which automaker sold the MiTo?",
+    "answer": "Alfa Romeo",
+    "aliases": [],
+    "fact": "Fiat Mirafiori was among the production locations for the MiTo.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "4267f28d2e9f2dc6999d62a12fe5c6be",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of Audi’s model range",
+    "question": "What was the successor to the Audi 80?",
+    "answer": "A4",
+    "aliases": [
+      "Audi A4"
+    ],
+    "fact": "Audi also put its name on the Quattro and TT.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "8e05e60884ab56ead0ec8a422291ac4b",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Porsche built the 911 and Boxster.",
+    "question": "In which country did the Porsche marque originate?",
+    "answer": "Germany",
+    "aliases": [],
+    "fact": "The 928 was sold as a sports car by Porsche.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "2be6b2abf8afd89c8d1abb60847cd7aa",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The W201 shares its badge with the 300 SL and S-Class.",
+    "question": "Which automaker sold the W201?",
+    "answer": "Mercedes-Benz",
+    "aliases": [
+      "Mercedes",
+      "Benz"
+    ],
+    "fact": "Bremen was among the production locations for the W201.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "1b52f10b2c4707accf556dde0b332377",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Honda built the Civic and Accord.",
+    "question": "In which country did the Honda marque originate?",
+    "answer": "Japan",
+    "aliases": [],
+    "fact": "The NSX was sold as a sports car by Honda.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "df4ee1c43d2434287a964e447a44efab",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The XC90 shares its badge with the Amazon and P1800.",
+    "question": "Which automaker sold the XC90?",
+    "answer": "Volvo",
+    "aliases": [],
+    "fact": "The XC90 was sold as a sport utility vehicle by Volvo.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "af84fa99be7ca8e80a21a19585a0e522",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The GranTurismo shares its badge with the Ghibli and Quattroporte.",
+    "question": "Which automaker sold the GranTurismo?",
+    "answer": "Maserati",
+    "aliases": [],
+    "fact": "Modena was among the production locations for the GranTurismo.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "332e75d35939ec285065cd7adda37de7",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Renault built the Clio and Mégane.",
+    "question": "In which country did the Renault marque originate?",
+    "answer": "France",
+    "aliases": [],
+    "fact": "An electric motor provides propulsion for the Zoe.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "101028bb2aace91dc393fd0e595f4402",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Malibu shares its badge with the Corvette and Camaro.",
+    "question": "Which automaker sold the Malibu?",
+    "answer": "Chevrolet",
+    "aliases": [],
+    "fact": "The Malibu was sold as a family car by Chevrolet.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "aa3c95dc1e75d4f454b505161eba42fa",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of Ford’s model range",
+    "question": "What was the successor to the Ford Sierra?",
+    "answer": "Mondeo",
+    "aliases": [
+      "Ford Mondeo"
+    ],
+    "fact": "Ford also put its name on the Mustang and original Model T.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "05196682fc11e1b238bc4787cc184dab",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The LS sedan and RX crossover belong to the same marque.",
+    "question": "Which automaker sold the RX?",
+    "answer": "Lexus",
+    "aliases": [],
+    "fact": "The RX was sold as a crossover by Lexus.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "70736eb0babf136df69cdf6f7bc4a05a",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Fiat sold the Tipo as a compact car.",
+    "question": "Which model did the Tipo replace in the Fiat range?",
+    "answer": "Ritmo",
+    "aliases": [
+      "Fiat Ritmo"
+    ],
+    "fact": "Stellantis Cassino Plant was among the production locations for the Tipo.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "abc6e1a28576cf126ce5ee25e3c2c027",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Prelude shares its badge with the Civic and Accord.",
+    "question": "Which automaker sold the Prelude?",
+    "answer": "Honda",
+    "aliases": [],
+    "fact": "Sayama was among the production locations for the Prelude.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "3c3102e52c37c60180762bbbff21151a",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Opel built the Kadett and Astra.",
+    "question": "In which country did the Opel marque originate?",
+    "answer": "Germany",
+    "aliases": [],
+    "fact": "The Combo was sold as a utility vehicle by Opel.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "2c254eb1919fad8c00cda656068eda7c",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Fiat built the Panda and Uno.",
+    "question": "In which country did the Fiat marque originate?",
+    "answer": "Italy",
+    "aliases": [],
+    "fact": "The Ducato was sold as a van by Fiat.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "1bafb7257202ad7774b5768376e9ed28",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Porsche Macan was a sport utility vehicle.",
+    "question": "Which designer is credited with the shape of the Macan?",
+    "answer": "Michael Mauer",
+    "aliases": [
+      "Mauer"
+    ],
+    "fact": "Leipzig was among the production locations for the Macan.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "bc2b4a86fe770498a96387d25e9a4717",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of Citroën’s model range",
+    "question": "Which model followed the GS in the Citroën lineup?",
+    "answer": "BX",
+    "aliases": [
+      "Citroën BX"
+    ],
+    "fact": "PSA Rennes Plant was among the production locations for the GS.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "a17ddb049f7654ddd2c68cd92e1fa2f3",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Pagani sold both cars in the supercar segment.",
+    "question": "Which model followed the Zonda in the Pagani lineup?",
+    "answer": "Huayra",
+    "aliases": [
+      "Pagani Huayra"
+    ],
+    "fact": "Modena was among the production locations for the Zonda.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "e6a02855ecd08db12ebeebdae2be9ad2",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Delta shares its badge with the Stratos and Fulvia.",
+    "question": "Which automaker sold the Delta?",
+    "answer": "Lancia",
+    "aliases": [],
+    "fact": "The Delta was sold as a compact car by Lancia.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "413abe5cfab684e0e992bb833cb0490d",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Citroën sold the C6 as an executive car.",
+    "question": "Which Citroën model directly preceded the C6?",
+    "answer": "XM",
+    "aliases": [
+      "Citroën XM"
+    ],
+    "fact": "Citroën also put its name on the 2CV and Traction Avant.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "9c6f1013f7b305400627f6ce6115601b",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Citroën sold both cars in the executive car segment.",
+    "question": "Which model followed the CX in the Citroën lineup?",
+    "answer": "XM",
+    "aliases": [
+      "Citroën XM"
+    ],
+    "fact": "PSA Aulnay-sous-Bois Plant was among the production locations for the CX.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "47602580a6ad44a7f819bf94db4ed261",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of McLaren’s model range",
+    "question": "Which model followed the MP4-12C in the McLaren lineup?",
+    "answer": "650S",
+    "aliases": [
+      "McLaren 650S"
+    ],
+    "fact": "Woking was among the production locations for the MP4-12C.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "84f01696d006d6fde2099493f8d606f1",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of Toyota’s model range",
+    "question": "What was the successor to the Toyota 86?",
+    "answer": "GR86",
+    "aliases": [
+      "Toyota GR86"
+    ],
+    "fact": "Gunma Prefecture was among the production locations for the 86.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "dde770d40f3bb97e16b33f918a47c464",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Spark shares its badge with the Corvette and Camaro.",
+    "question": "Which automaker sold the Spark?",
+    "answer": "Chevrolet",
+    "aliases": [],
+    "fact": "Changwon was among the production locations for the Spark.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "ea1171468a7821f73ea173b98eedfd4e",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Continental GT and Bentayga belong to the same marque.",
+    "question": "Which automaker sold the Bentayga?",
+    "answer": "Bentley",
+    "aliases": [],
+    "fact": "Crewe was among the production locations for the Bentayga.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "abe3c001bf466886a4e3b4824e1154bf",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The XC40 shares its badge with the Amazon and P1800.",
+    "question": "Which automaker sold the XC40?",
+    "answer": "Volvo",
+    "aliases": [],
+    "fact": "The Ghent factory in Belgium was among the production locations for the XC40.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "12b59dba6302f5de10a009c9803cb555",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Peugeot sold both cars in the executive car segment.",
+    "question": "Which model followed the 605 in the Peugeot lineup?",
+    "answer": "607",
+    "aliases": [
+      "Peugeot 607"
+    ],
+    "fact": "PSA Sochaux Plant was among the production locations for the 605.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "9a79c77fcdea08aec318e0eeea831bd5",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the Peugeot model line",
+    "question": "Which model did the 404 replace in the Peugeot range?",
+    "answer": "403",
+    "aliases": [
+      "Peugeot 403"
+    ],
+    "fact": "PSA Sochaux Plant was among the production locations for the 404.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "8eb6880ce583a1c0d4716bfd4ba6a7f9",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Land Rover Freelander was a sport utility vehicle.",
+    "question": "Which designer is credited with the shape of the Freelander?",
+    "answer": "Gerry McGovern",
+    "aliases": [
+      "McGovern"
+    ],
+    "fact": "Land Rover also put its name on the Defender and Discovery.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "394c7f10213e30f3c0b6f91298cdc428",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Ram shares its badge with the Challenger and Charger.",
+    "question": "Which automaker sold the Ram?",
+    "answer": "Dodge",
+    "aliases": [],
+    "fact": "The Ram was sold as a pickup truck by Dodge.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "27eba34bc11071317b7fbd0b0c10bafe",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Renault sold the Talisman as a mid-size car.",
+    "question": "Which Renault model directly preceded the Talisman?",
+    "answer": "Laguna",
+    "aliases": [
+      "Renault Laguna"
+    ],
+    "fact": "Douai Renault Factory was among the production locations for the Talisman.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "6a91551ef53989317bcdf31e5381ab0b",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Jaguar I-Pace was a sport utility vehicle.",
+    "question": "Which designer is credited with the shape of the I-Pace?",
+    "answer": "Ian Callum",
+    "aliases": [
+      "Callum"
+    ],
+    "fact": "An electric motor provides propulsion for the I-Pace.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "07a67199d07db3465b0fd01425f88635",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Jaguar XJ220 was a supercar.",
+    "question": "Which designer is credited with the shape of the XJ220?",
+    "answer": "Keith Helfet",
+    "aliases": [
+      "Helfet"
+    ],
+    "fact": "Jaguar also put its name on the E-Type and XJ.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "2c8f0852b0a1fa7f350b453ff0120102",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Stratos and Fulvia belong to the same marque.",
+    "question": "Which automaker sold the Stratos?",
+    "answer": "Lancia",
+    "aliases": [],
+    "fact": "The Stratos was sold as a sports car by Lancia.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "9b864950915bf6c6726bf9270d713a8f",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The W140 shares its badge with the 300 SL and S-Class.",
+    "question": "Which automaker sold the W140?",
+    "answer": "Mercedes-Benz",
+    "aliases": [
+      "Mercedes",
+      "Benz"
+    ],
+    "fact": "Stuttgart was among the production locations for the W140.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "da2528391d791584339cdbb30bc3b118",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The EV6 shares its badge with the Sportage and Sorento.",
+    "question": "Which automaker sold the EV6?",
+    "answer": "Kia",
+    "aliases": [],
+    "fact": "The EV6 was sold as a crossover by Kia.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "8ea68a289cc5b0c51b649ec836eb47e4",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the Peugeot model line",
+    "question": "Which model did the 203 replace in the Peugeot range?",
+    "answer": "202",
+    "aliases": [
+      "Peugeot 202"
+    ],
+    "fact": "PSA Sochaux Plant was among the production locations for the 203.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "a182e31d5b2396f65f57f9711c6c2bef",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Mazda built the RX-7 and MX-5.",
+    "question": "In which country did the Mazda marque originate?",
+    "answer": "Japan",
+    "aliases": [],
+    "fact": "The MX-5 was sold as a roadster by Mazda.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "b54c87602fabc6119dfd55a31183b850",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Forester and Impreza belong to the same marque.",
+    "question": "Which automaker sold the Forester?",
+    "answer": "Subaru",
+    "aliases": [],
+    "fact": "The Forester was sold as a sport utility vehicle by Subaru.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "d4d29e99f16d0d1f9c2c22d6d0b494de",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Lexus built the LS sedan and RX crossover.",
+    "question": "In which country did the Lexus marque originate?",
+    "answer": "Japan",
+    "aliases": [],
+    "fact": "The LFA used an engine from the Toyota LR family.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e8d13ca5f557943037dbd5594a32cb6b",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Land Rover built the Defender and Discovery.",
+    "question": "In which country did the Land Rover marque originate?",
+    "answer": "United Kingdom",
+    "aliases": [
+      "Britain",
+      "UK",
+      "Great Britain"
+    ],
+    "fact": "The Range Rover Velar was sold as a sport utility vehicle by Land Rover.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "7e040a2a98c11163f433ba4b45d180e0",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Lancia sold both cars in the executive car segment.",
+    "question": "What was the successor to the Lancia Thema?",
+    "answer": "Kappa",
+    "aliases": [
+      "Lancia Kappa"
+    ],
+    "fact": "Lancia also put its name on the Stratos and Fulvia.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "539d7a95f0e0f032fc56c9fe81e22055",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The 500 Topolino shares its badge with the Panda and Uno.",
+    "question": "Which automaker sold the 500 Topolino?",
+    "answer": "Fiat",
+    "aliases": [],
+    "fact": "The 500 Topolino was sold as a city car by Fiat.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "1fada6f875268acf991785097169862c",
+    "topic": "cars",
+    "subtopic": "where car brands come from",
+    "context": "Škoda built the Fabia and Octavia.",
+    "question": "In which country did the Škoda marque originate?",
+    "answer": "Czech Republic",
+    "aliases": [
+      "Czechia"
+    ],
+    "fact": "The Kodiaq was sold as a sport utility vehicle by Škoda.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "92c868f4ddb1294c3fb09707f4db26ab",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "In the history of Pagani’s model range",
+    "question": "What was the successor to the Pagani Huayra?",
+    "answer": "Utopia",
+    "aliases": [
+      "Pagani Utopia"
+    ],
+    "fact": "Pagani also put its name on the Zonda and Huayra.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "909e6fafa956e6be1f05fe7b82177e34",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Renault sold both cars in the crossover segment.",
+    "question": "What was the successor to the Renault Kadjar?",
+    "answer": "Austral",
+    "aliases": [
+      "Renault Austral"
+    ],
+    "fact": "Palencia was among the production locations for the Kadjar.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "e83a7b70b281273127f4a15653c96a59",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The F-Pace shares its badge with the E-Type and XJ.",
+    "question": "Which automaker sold the F-Pace?",
+    "answer": "Jaguar",
+    "aliases": [],
+    "fact": "Solihull was among the production locations for the F-Pace.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "06d6342ee5d2dca296b0de83e55b71b6",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Continental Flying Spur shares its badge with the Continental GT and Bentayga.",
+    "question": "Which automaker sold the Continental Flying Spur?",
+    "answer": "Bentley",
+    "aliases": [],
+    "fact": "Dresden was among the production locations for the Continental Flying Spur.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "4355784e5634bb433635d24d34f4ccc9",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Volvo sold both cars in the executive car segment.",
+    "question": "Which model followed the V70 in the Volvo lineup?",
+    "answer": "V90",
+    "aliases": [
+      "Volvo V90"
+    ],
+    "fact": "Volvo also put its name on the Amazon and P1800.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "a0d6d8d54efc8295be778d8ffd4feb44",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Exige shares its badge with the Elise and Esprit.",
+    "question": "Which automaker sold the Exige?",
+    "answer": "Lotus",
+    "aliases": [],
+    "fact": "The Exige was sold as a sports car by Lotus.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "33a3fe189400d8ae0f54df037345c6ad",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Alhambra shares its badge with the Ibiza and Leon.",
+    "question": "Which automaker sold the Alhambra?",
+    "answer": "SEAT",
+    "aliases": [],
+    "fact": "The Alhambra was sold as a minivan by SEAT.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "ff95af3dd3416636518108c1b39bbb39",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Renegade shares its badge with the Wrangler and Cherokee.",
+    "question": "Which automaker sold the Renegade?",
+    "answer": "Jeep",
+    "aliases": [],
+    "fact": "The Italian plant at Melfi was among the production locations for the Renegade.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "5015f66142ab2dfbaf27a275d8a215a5",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Compass shares its badge with the Wrangler and Cherokee.",
+    "question": "Which automaker sold the Compass?",
+    "answer": "Jeep",
+    "aliases": [],
+    "fact": "Belvidere was among the production locations for the Compass.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "f5afe4d6d31c4508f92842ea81d4d6d9",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "The Opel Karl was a city car.",
+    "question": "Which designer is credited with the shape of the Karl?",
+    "answer": "Mark Adams",
+    "aliases": [
+      "Adams"
+    ],
+    "fact": "Opel also put its name on the Kadett and Astra.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "6ea08653a43b21cdb80782657c32ac85",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Audi sold the RS4 as a sports car.",
+    "question": "Which Audi model directly preceded the RS4?",
+    "answer": "RS 2 Avant",
+    "aliases": [
+      "Audi RS 2 Avant"
+    ],
+    "fact": "Neckarsulm was among the production locations for the RS4.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "908378120a6d398a6363ab08e97b8000",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Mazda sold both cars in the sport utility vehicle segment.",
+    "question": "What was the successor to the Mazda CX-9?",
+    "answer": "CX-90",
+    "aliases": [
+      "Mazda CX-90"
+    ],
+    "fact": "Mazda also put its name on the RX-7 and MX-5.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "95ac023c79f4413ff1b945bd936b6e52",
+    "topic": "cars",
+    "subtopic": "car brands and logos",
+    "context": "The Barracuda and Road Runner belong to the same marque.",
+    "question": "Which automaker sold the Barracuda?",
+    "answer": "Plymouth",
+    "aliases": [],
+    "fact": "Fenton was among the production locations for the Barracuda.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "465a40e54828442a633c640a36f3ec96",
+    "topic": "cars",
+    "subtopic": "car history",
+    "context": "Volkswagen sold both cars in the mid-size car segment.",
+    "question": "Which model followed the Type 4 in the Volkswagen lineup?",
+    "answer": "Passat",
+    "aliases": [
+      "Volkswagen Passat"
+    ],
+    "fact": "Wolfsburg was among the production locations for the Type 4.",
+    "difficulty": 0.78
   }
 ]

@@ -280,6 +280,9 @@ export default function Profile({ entry, name, onClose, onNameChange, onAccountC
                 </button>
               ) : null}
             </section>
+            <a className="muted small" href="/question-credits" target="_blank" rel="noreferrer">
+              Question sources and credits
+            </a>
           </div>
         )}
       </section>
