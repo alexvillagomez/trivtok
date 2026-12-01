@@ -16,8 +16,7 @@
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 
-  /* Feed geometry (mobile first). The answer dock sits at a FIXED spot in the
-     top half, so the phone keyboard only ever covers the landscape below it. */
+  /* Default feed geometry with the keyboard closed. */
   --card-top: calc(var(--safe-top) + 60px);
   --card-h: clamp(176px, 34svh, 300px);
   --dock-top: calc(var(--card-top) + var(--card-h) + 12px);
@@ -61,6 +60,8 @@ button {
   position: fixed;
   inset: 0;
   overflow: hidden;
+  overflow: clip;
+  transform: var(--answer-pan, none);
 }
 
 /* ============================================================================
@@ -1819,4 +1820,65 @@ button {
     overflow-y: auto;
   }
   .under { flex-wrap: wrap; }
+}
+
+/* Only the feed needs to fit above the keyboard. The scene keeps its full height. */
+.feed[data-answer-viewport] {
+  bottom: auto;
+  height: var(--answer-height);
+  container: answer-space / size;
+}
+
+@container answer-space (min-height: 1px) {
+  .stage, .dock {
+    --card-top: var(--answer-card-top);
+    --fit-card: min(var(--card-h), max(0px, calc(100cqh - var(--card-top) - 104px)));
+  }
+  .stage { right: 0; height: var(--fit-card); padding-inline: 0; top: var(--card-top); }
+  .slide { padding-inline: 0; }
+  .dock {
+    --col: min(560px, calc(100vw - 24px));
+    position: absolute;
+    left: 0;
+    top: calc(var(--card-top) + var(--fit-card) + 8px);
+    max-height: calc(100cqh - var(--card-top) - var(--fit-card) - 8px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+  }
+  .card-body {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+    justify-content: safe center;
+  }
+}
+
+@container answer-space (max-height: 420px) {
+  .card { padding: 6px 12px 10px; }
+  .card-body { padding-top: 5px; gap: 5px; }
+  .timer { flex-shrink: 0; margin-top: 2px; height: 3px; }
+  .question-context { font-size: 14px; line-height: 1.22; }
+  .question, .card.dense .question { font-size: 18px; line-height: 1.22; }
+  .under > .hint { display: none; }
+}
+
+/* On the shortest keyboards put the actual question first. The introduction
+   stays in the same scrollable card, and the toolbar returns on dismissal. */
+@container answer-space (max-height: 300px) {
+  .card-top { display: none; }
+  .question { order: -1; }
+}
+
+@container answer-space (min-width: 550px) and (max-height: 450px) and (min-aspect-ratio: 6/5) {
+  .stage {
+    right: 40%;
+    height: min(var(--card-h), calc(100cqh - var(--card-top) - 6px));
+  }
+  .dock {
+    --col: 100%;
+    left: 60%;
+    top: var(--card-top);
+    max-height: calc(100cqh - var(--card-top));
+  }
 }

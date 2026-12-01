@@ -32,9 +32,9 @@ export const viewport: Viewport = {
   maximumScale: 1,
   userScalable: false,
   viewportFit: "cover",
-  // The on-screen keyboard overlays the page instead of resizing it, so nothing
-  // jumps when you start typing (the answer box already sits in the top half).
-  interactiveWidget: "overlays-content",
+  // Keep the landscape at layout size and expose the area above the keyboard
+  // through visualViewport so the feed can keep both the question and input in view.
+  interactiveWidget: "resizes-visual",
   themeColor: "#8fc9ef",
 };
 

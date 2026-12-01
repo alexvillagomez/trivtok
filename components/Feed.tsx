@@ -13,9 +13,7 @@ import QuestionCard from "./QuestionCard";
 // • Cards move under a press-drag (touch or mouse) and snap on release; swipe UP
 //   for the next card, DOWN to look back. Desktop: ↓/↑ (or PageDown/PageUp),
 //   Enter for "next" once a card is done, and the scroll wheel.
-// • The answer box lives in a FIXED dock in the top half of the screen — it never
-//   moves, so when the phone keyboard opens it simply covers the landscape below
-//   instead of shoving the page up.
+// • On phones the card and answer dock fit the area above the keyboard.
 // • 30 seconds per card, unlimited guesses inside that window, a "reveal answer"
 //   escape hatch. When a card is done the fact appears and the player scrolls on
 //   themselves — nothing auto-advances.
@@ -93,6 +91,7 @@ export default function Feed({ paused, onResult, onMove }: Props) {
   slotsRef.current = slots;
   indexRef.current = index;
 
+  const feedRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const elapsedRef = useRef<number[]>([]);
   const pointer = useRef<{ id: number; startY: number; lastY: number; lastT: number; v: number; dragging: boolean } | null>(null);
@@ -155,6 +154,73 @@ export default function Feed({ paused, onResult, onMove }: Props) {
       document.removeEventListener("visibilitychange", onVis);
     };
   }, []);
+
+  // Mobile keyboards can pan the visual viewport independently of the fixed page.
+  // Follow that offset through dismissal, including when a correct answer blurs the field.
+  useEffect(() => {
+    const feed = feedRef.current;
+    const app = feed?.closest<HTMLElement>(".app");
+    const stage = feed?.querySelector<HTMLElement>(".stage");
+    if (!feed || !app || !stage || paused || reportOpen || !window.matchMedia("(any-pointer: coarse)").matches) return;
+
+    const viewport = window.visualViewport;
+    let restingHeight = window.innerHeight;
+    let layoutWidth = window.innerWidth;
+    let cardTop = stage.offsetTop;
+    let fitting = false;
+    let frame = 0;
+
+    const reset = () => {
+      feed.removeAttribute("data-answer-viewport");
+      feed.style.removeProperty("--answer-height");
+      feed.style.removeProperty("--answer-card-top");
+      app.style.removeProperty("--answer-pan");
+      fitting = false;
+    };
+    const measure = () => {
+      const height = viewport?.height ?? window.innerHeight;
+      const top = Math.max(0, viewport?.offsetTop ?? 0);
+      if (layoutWidth !== window.innerWidth) {
+        reset();
+        cardTop = stage.offsetTop;
+        layoutWidth = window.innerWidth;
+        restingHeight = window.innerHeight;
+      }
+      const focused = inputRef.current !== null && document.activeElement === inputRef.current;
+      const occluded = Math.max(restingHeight, window.innerHeight) - height > 64 || top > 0;
+      if ((!focused && !fitting) || !occluded || (viewport && Math.abs(viewport.scale - 1) > 0.01)) {
+        if (fitting) reset();
+        if (!focused) {
+          cardTop = stage.offsetTop;
+          restingHeight = window.innerHeight;
+        }
+        return;
+      }
+      fitting = true;
+      feed.setAttribute("data-answer-viewport", "");
+      feed.style.setProperty("--answer-card-top", `${cardTop}px`);
+      feed.style.setProperty("--answer-height", `${height}px`);
+      app.style.setProperty("--answer-pan", `translateY(${top}px)`);
+    };
+    const schedule = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(measure);
+    };
+    feed.addEventListener("focusin", schedule);
+    feed.addEventListener("focusout", schedule);
+    viewport?.addEventListener("resize", schedule);
+    viewport?.addEventListener("scroll", schedule);
+    window.addEventListener("resize", schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      feed.removeEventListener("focusin", schedule);
+      feed.removeEventListener("focusout", schedule);
+      viewport?.removeEventListener("resize", schedule);
+      viewport?.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      reset();
+    };
+  }, [paused, reportOpen]);
 
   // --- per-card setup when the active card changes -------------------------------
   useEffect(() => {
@@ -368,6 +434,8 @@ export default function Feed({ paused, onResult, onMove }: Props) {
   function onPointerDown(e: React.PointerEvent) {
     if (paused || reportOpen || status !== "ready") return;
     if ((e.target as HTMLElement).closest("input, button, a, textarea, [data-nodrag]")) return;
+    const body = (e.target as HTMLElement).closest<HTMLElement>(".card-body");
+    if (feedRef.current?.hasAttribute("data-answer-viewport") && body && body.scrollHeight > body.clientHeight + 1) return;
     pointer.current = { id: e.pointerId, startY: e.clientY, lastY: e.clientY, lastT: performance.now(), v: 0, dragging: false };
   }
 
@@ -446,6 +514,7 @@ export default function Feed({ paused, onResult, onMove }: Props) {
 
   return (
     <div
+      ref={feedRef}
       className={`feed ${dragging ? "dragging" : ""}`}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
@@ -534,7 +603,16 @@ export default function Feed({ paused, onResult, onMove }: Props) {
                   maxLength={60}
                   disabled={paused}
                 />
-                <button type="submit" className="go" aria-label="Guess" disabled={!draft.trim() || paused}>
+                <button
+                  type="submit"
+                  className="go"
+                  aria-label="Guess"
+                  disabled={!draft.trim() || paused}
+                  onPointerDown={(e) => {
+                    // A tap on Guess should keep the keyboard available for a retry.
+                    if (document.activeElement === inputRef.current) e.preventDefault();
+                  }}
+                >
                   <ArrowIcon />
                 </button>
               </form>
