@@ -3,7 +3,7 @@ import { difficultyFactor, pCorrect, TARGET_P } from "./difficulty";
 import { sampleIndex, softmax } from "./math";
 import { globalLikeRate, likeRating } from "./rating";
 import { retrieveCandidates } from "./retrieve";
-import { starterDifficultyCeiling } from "./coldStart";
+import { starterDifficultyBand } from "./coldStart";
 
 // Step 5 — turn candidates into the next question. Three factors, combined as a
 // WEIGHTED GEOMETRIC MEAN (a weighted sum of logs), then softmax + sample:
@@ -65,19 +65,27 @@ export function selectNextQuestion(
   priority: Embedding,
   ability: Ability,
   questions: Question[],
-  opts: { params?: Partial<SelectionParams>; rand?: () => number; answeredCards?: number } = {},
+  opts: { params?: Partial<SelectionParams>; rand?: () => number; answeredCards?: number; recentCorrect?: number } = {},
 ): SelectionResult {
   const params = { ...DEFAULT_SELECTION, ...opts.params };
   const rand = opts.rand ?? Math.random;
-  const ceiling = opts.answeredCards === undefined ? 1 : starterDifficultyCeiling(opts.answeredCards);
-  const familiar = questions.filter((q) => (q.authoredDifficulty ?? q.difficulty) <= ceiling);
-  const candidates = retrieveCandidates(priority, familiar.length ? familiar : questions, params.k);
+  const band = opts.answeredCards === undefined
+    ? { minimum: 0, maximum: 1, targetP: params.targetP }
+    : starterDifficultyBand(opts.answeredCards, opts.recentCorrect ?? 0, params.targetP);
+  // If the bank has a gap, prefer the nearest available difficulty.
+  const distance = (q: Question) => {
+    const d = q.authoredDifficulty ?? q.difficulty;
+    return Math.max(0, band.minimum - d, d - band.maximum);
+  };
+  const nearest = questions.reduce((best, q) => Math.min(best, distance(q)), Infinity);
+  const eligible = questions.filter(q => distance(q) === nearest);
+  const candidates = retrieveCandidates(priority, eligible, params.k);
   const globalMean = globalLikeRate(candidates.map((c) => c.question));
 
   const partial = candidates.map((c) => {
     const p = pCorrect(ability, c.question.embedding, c.question.difficulty);
     const priorityFactor = Math.max(EPS, c.semantic);
-    const dFactor = difficultyFactor(p, params.targetP);
+    const dFactor = difficultyFactor(p, band.targetP);
     const rFactor = likeRating(c.question.likeCount, c.question.dislikeCount, globalMean);
     const score =
       params.wSemantic * Math.log(priorityFactor) +

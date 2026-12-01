@@ -6,6 +6,7 @@
 //
 // Run: npx tsx scripts/try-e2e.ts
 import { buildPriorityVector } from "../lib/rec/priority";
+import { STARTER_RECENT_ANSWERS } from "../lib/rec/coldStart";
 import { selectNextQuestion } from "../lib/rec/select";
 import { applyInteraction } from "../lib/rec/update";
 import { newAbility, pCorrect, PRIOR_VARIANCE, TARGET_P } from "../lib/rec/difficulty";
@@ -96,6 +97,7 @@ function reactionFor(q: Question) {
 let ability: Ability = newAbility();
 let interests: UserInterest[] = [];
 const seen = new Set<string>();
+const answers: boolean[] = [];
 const exploreDirections = CONCEPTS.map((c) => conceptAxis[c]);
 
 const STEPS = Number(process.env.STEPS ?? 120);
@@ -112,13 +114,18 @@ for (let step = 0; step < STEPS; step++) {
     pool = bank.slice();
   }
 
-  const selection = selectNextQuestion(priority.vector, ability, pool, { rand, answeredCards: step });
+  const selection = selectNextQuestion(priority.vector, ability, pool, {
+    rand,
+    answeredCards: answers.length,
+    recentCorrect: answers.slice(-STARTER_RECENT_ANSWERS).filter(Boolean).length,
+  });
   const q = selection.chosen;
   seen.add(q.id);
   const concept = questionConcept.get(q.id)!;
   servedConcept.push(concept);
 
   const reaction = reactionFor(q);
+  if (reaction.correct !== null) answers.push(reaction.correct);
   const result = applyInteraction({
     ability,
     interests,

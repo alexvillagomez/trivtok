@@ -9,7 +9,7 @@ import {
 } from "../lib/rec/difficulty";
 import { engagementSignal } from "../lib/rec/update";
 import { momentumDecay, momentumStep } from "../lib/rec/interest";
-import { effectiveTargetP, starterDifficultyCeiling } from "../lib/rec/coldStart";
+import { effectiveTargetP, starterDifficultyBand } from "../lib/rec/coldStart";
 import {
   likeAdjustment,
   interestActivation,
@@ -73,10 +73,10 @@ async function main() {
       )?.[0];
       if (!coldStartFunction) throw new Error("rec_effective_target_p not found in migration 0004");
       await tx.unsafe(coldStartFunction);
-      const migration6 = await readFile("supabase/migrations/0006_context_and_starter_pool.sql", "utf8");
-      const ceiling = migration6.match(/create or replace function rec_starter_ceiling[\s\S]*?\$\$;/)?.[0];
-      if (!ceiling) throw new Error("rec_starter_ceiling missing");
-      await tx.unsafe(ceiling);
+      const migration7 = await readFile("supabase/migrations/0007_responsive_starter_difficulty.sql", "utf8");
+      const band = migration7.match(/create or replace function rec_starter_band[\s\S]*?\$\$;/)?.[0];
+      if (!band) throw new Error("rec_starter_band missing");
+      await tx.unsafe(band);
       await run(tx);
       throw ROLLBACK; // never commit
     });
@@ -117,7 +117,8 @@ async function run(tx: any) {
     const likeRate = Math.random();
     const exploreLevel = Math.random(); // the user's exploration setting in [0,1]
     const targetP = 0.5 + Math.random() * 0.4; // the user's difficulty target
-    const answeredCards = Math.floor(Math.random() * 45);
+    const answeredCards = k < 26 ? k : Math.floor(Math.random() * 45);
+    const recentCorrect = Math.floor(Math.random() * (1 + Math.min(answeredCards, 4)));
 
     // momentum inputs
     const mom = rand(1); // decayed trace fed into the activation readout
@@ -129,7 +130,7 @@ async function run(tx: any) {
     const [row] = await tx<
       {
         p: number; f: number; g: number; nd: number; nm: number[]; nv: number[];
-        la: number; ac: number; ep: number; md: number; mu: number; et: number; ceiling: number;
+        la: number; ac: number; ep: number; md: number; mu: number; et: number; minimum: number; maximum: number; effective_target: number;
       }[]
     >`
       with a as (
@@ -151,8 +152,8 @@ async function run(tx: any) {
         rec_momentum_decay(${momPrev}::float8, ${momDt}::float8)                     as md,
         rec_momentum(${momPrev}::float8, ${momDt}::float8, ${momEng}::float8)        as mu,
         rec_effective_target_p(${targetP}::float8, ${answeredCards}::int)             as et,
-        rec_starter_ceiling(${answeredCards}::int) as ceiling
-      from a, u`;
+        band.minimum, band.maximum, band.effective_target
+      from a, u, rec_starter_band(${answeredCards}::int, ${recentCorrect}::int, ${targetP}::float8) band`;
 
     check(`pCorrect[${k}]`, pCorrect(ability, e, d), row.p);
     check(`difficultyFactor[${k}]`, difficultyFactor(pCorrect(ability, e, d), targetP), row.f);
@@ -167,7 +168,15 @@ async function run(tx: any) {
     );
     check(`momentumDecay[${k}]`, momentumDecay(momPrev, momDt), row.md);
     check(`momentumStep[${k}]`, momentumStep(momPrev, momDt, momEng), row.mu);
-    check(`starterDifficultyCeiling[${k}]`, starterDifficultyCeiling(answeredCards), row.ceiling);
+    const band = starterDifficultyBand(answeredCards, recentCorrect, targetP);
+    check(`starter minimum[${k}]`, band.minimum, row.minimum);
+    check(`starter maximum[${k}]`, band.maximum, row.maximum);
+    check(`starter target[${k}]`, band.targetP, row.effective_target);
+    if (answeredCards >= 25) {
+      check("full bank lower bound", 0, row.minimum);
+      check("full bank upper bound", 1, row.maximum);
+      check("full bank chosen target", targetP, row.effective_target);
+    }
     check(`effectiveTargetP[${k}]`, effectiveTargetP(targetP, answeredCards), row.et);
     const tsA = updateAbility(ability, e, d, correct);
     checkVec(`updateAbility.mean[${k}]`, tsA.mean, row.nm);

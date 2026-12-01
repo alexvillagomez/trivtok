@@ -16,10 +16,11 @@ TrivTrek learns two separate things:
 1. **Relevance** — semantic interests learned from likes, answers, and skips.
 2. **Difficulty** — Bayesian ability learned only from correctness.
 
-New players begin near an 85% target chance of success, easing toward their
-chosen difficulty over the first 25 answered cards. The eligible pool widens from familiar answers (difficulty 0.25 or below) to the full bank over that period. Keeping interest and
-ability independent prevents “I like this” from being confused with “I know
-this already.”
+The opening feed starts with familiar questions. At Balanced difficulty, getting
+the first three answers right moves the next selection into the 0.60–0.79 range.
+One card is preloaded, so this selection normally appears as the fifth card.
+Misses ease the pace and skips do not count. After 25 answered cards the
+ordinary ability model and the player's difficulty setting govern selection.
 
 ## Recommendation pipeline
 

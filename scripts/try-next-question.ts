@@ -7,7 +7,7 @@ import { normalize } from "../lib/vector";
 //
 // SAFETY: runs inside ONE transaction in a throwaway schema (rebuild_check) and
 // is ALWAYS rolled back — nothing is written to the real database. It applies
-// migrations 0001-0004 into that schema, loads a small fake bank (3 topics x 10
+// the feed migrations into that schema, loads a small fake bank (3 topics x 10
 // cards with clustered random embeddings), and checks:
 //   - guest path: mode 'guest' on every card
 //   - signed-in path (auth_id set + starting interests): never 'guest'; cold when no interests
@@ -45,7 +45,7 @@ function rng(seed: number) {
 
 async function run(tx: any) {
   await tx.unsafe("create schema rebuild_check; set local search_path = rebuild_check, public;");
-  for (const f of ["0001_schema", "0002_rec_math", "0003_next_question", "0004_question_format_and_cold_start", "0006_context_and_starter_pool"]) {
+  for (const f of ["0001_schema", "0002_rec_math", "0003_next_question", "0004_question_format_and_cold_start", "0006_context_and_starter_pool", "0007_responsive_starter_difficulty"]) {
     await tx.unsafe(await readFile(`supabase/migrations/${f}.sql`, "utf8"));
   }
 
@@ -57,9 +57,9 @@ async function run(tx: any) {
     for (let j = 0; j < 10; j++) {
       const e = Array.from({ length: 64 }, (_, d) => (d === ti * 4 ? 1 : 0) + (rand() - 0.5) * 0.3);
       await tx`
-        insert into questions (source_key, topic_id, context, question, answer, aliases, fact, difficulty, embedding)
+        insert into questions (source_key, topic_id, context, question, answer, aliases, fact, difficulty, authored_difficulty, embedding)
         values (${String(j)}, ${t}, ${`Exploring ${t}`}, ${`In ${t}, question ${j} is ___`}, ${`ans${j}`}, ${["alt"]}::text[],
-                ${`fact ${t} ${j}`}, ${0.1 + 0.08 * j}, ${vec(normalize(e))}::vector)`;
+                ${`fact ${t} ${j}`}, ${0.1 + 0.08 * j}, ${0.1 + 0.08 * j}, ${vec(normalize(e))}::vector)`;
     }
   }
   // topic centroids via the same SQL the app uses
@@ -147,7 +147,7 @@ async function run(tx: any) {
   await tx`insert into users (id, auth_id, ability_mean, ability_variance)
            values (${cold}, ${uuid()}, rec_arr_to_vec(array_fill(0.0, array[64])), rec_arr_to_vec(array_fill(5.0, array[64])))`;
   const coldCard = await next(cold, uuid());
-  ok(coldCard.difficulty <= 0.25, "first card comes from the familiar pool");
+
   ok(!!coldCard.prompt && coldCard.context.startsWith("Exploring"), "card carries its authored introduction and ask");
   ok(coldCard.mode === "cold" && coldCard.interest_count === 0, "signed-in, no interests: mode 'cold'");
 
@@ -177,6 +177,38 @@ async function run(tx: any) {
   ok(more.length === 13 && more.every((c) => !!c.question_id), "past the bank size: still serves cards (recycles)");
   const [seen] = await tx<any[]>`select count(distinct question_id)::int n from impressions where user_id = ${user}`;
   ok(seen.n === 30, `all 30 distinct cards were served before recycling (${seen.n})`);
+
+  // Match the feed's initial draw and one-card lookahead. Measure the authored
+  // ratings since learned difficulty changes after other players answer.
+  const ratings = new Map<string, number>(
+    (await tx`select id, authored_difficulty from questions`).map((r: any) => [r.id, r.authored_difficulty]),
+  );
+  function checkRange(card: Card, minimum: number, maximum: number, label: string) {
+    const rating = ratings.get(card.question_id)!;
+    ok(rating >= minimum - 1e-6 && rating <= maximum + 1e-6, `${label}: ${rating} within ${minimum}–${maximum}`);
+  }
+  for (const signedIn of [false, true]) {
+    const player = uuid(), opening = uuid();
+    if (signedIn) {
+      await tx`insert into users (id, auth_id, ability_mean, ability_variance)
+               values (${player}, ${uuid()}, rec_arr_to_vec(array_fill(0.0, array[64])), rec_arr_to_vec(array_fill(5.0, array[64])))`;
+    }
+    const first = await next(player, opening);
+    const second = await next(player, opening);
+    const finish = (card: Card, outcome: Outcome) =>
+      next(player, opening, { card, outcome, attempts: outcome === "correct" ? 1 : 0, liked: false, ms: 1200 });
+    checkRange(first, 0, 0.25, "opening card");
+    checkRange(second, 0, 0.25, "preloaded card");
+    const third = await finish(first, "correct");
+    checkRange(third, 0.20, 0.43, "one opening win");
+    const fourth = await finish(second, "correct");
+    checkRange(fourth, 0.40, 0.61, "two opening wins");
+    const fifth = await finish(third, "correct");
+    checkRange(fifth, 0.60, 0.79, "three opening wins");
+    checkRange(await finish(fourth, null), 0.60, 0.79, "skipping retains the current band");
+    checkRange(await finish(fifth, "revealed"), 0.40, 0.67, "a missed answer eases the next selection");
+    checkRange(await next(player, uuid()), 0.40, 0.67, "opening progress carries across sessions");
+  }
 
   // ---- (e) like counters ---------------------------------------------------------------------------
   const [lc] = await tx<any[]>`select coalesce(sum(like_count), 0)::int l, coalesce(sum(dislike_count), 0)::int d from questions`;
