@@ -13,7 +13,8 @@ type NextRow = {
   question_id: string;
   topic_id: string;
   topic_label: string;
-  question: string;
+  context: string;
+  prompt: string;
   answer: string;
   aliases: string[];
   fact: string;
@@ -29,7 +30,8 @@ function toCard(row: NextRow): FeedCard {
       id: row.question_id,
       topicId: row.topic_id,
       topicLabel: row.topic_label,
-      question: row.question,
+      context: row.context,
+      question: row.prompt,
       answer: row.answer,
       aliases: row.aliases,
       fact: row.fact,

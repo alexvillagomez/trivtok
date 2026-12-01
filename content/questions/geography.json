@@ -1,7 +1,9 @@
 [
   {
+    "sourceKey": "cb0b4aaf80c43c9973aefeda1bd72890",
     "topic": "geography",
     "subtopic": "capital cities",
+    "context": "On the banks of the Seine",
     "question": "What is the capital of France?",
     "answer": "Paris",
     "aliases": [],
@@ -9,97 +11,117 @@
     "difficulty": 0.08
   },
   {
+    "sourceKey": "94edbd95953e1f32b1914d34a2f9660d",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of Japan?",
+    "context": "Once known as Edo",
+    "question": "What city is now the capital of Japan?",
     "answer": "Tokyo",
     "aliases": [],
     "fact": "Tokyo was called Edo until 1868, when the emperor moved his court there from Kyoto and renamed the city.",
-    "difficulty": 0.18
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "0fc0618a13eac0d678f65f81d65cdbca",
     "topic": "geography",
     "subtopic": "capital cities",
+    "context": "Across the river from Gatineau, Quebec",
     "question": "What is the capital of Canada?",
     "answer": "Ottawa",
     "aliases": [],
     "fact": "Queen Victoria chose Ottawa in 1857 as a compromise on the border between English-speaking Ontario and French-speaking Quebec.",
-    "difficulty": 0.45
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "776650c17ab7397c09535d0fa10589b5",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of Nigeria?",
+    "context": "Nigeria moved its seat of government inland from Lagos in 1991.",
+    "question": "What is its present capital?",
     "answer": "Abuja",
     "aliases": [],
     "fact": "Abuja was chosen partly for its central location, and it officially replaced Lagos as Nigeria's capital in 1991.",
-    "difficulty": 0.5
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "63fec266df86d090d9ebe2aa4f77625a",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of New Zealand?",
+    "context": "At the southern tip of New Zealand's North Island",
+    "question": "Which city is the national capital?",
     "answer": "Wellington",
     "aliases": [],
     "fact": "Wellington is often called the windiest city in the world, because strong gusts funnel through its narrow harbor.",
-    "difficulty": 0.65
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "457707e2d2cb45c0944fa4abd0a7991e",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of Brazil?",
+    "context": "In 1960, Brazil moved its government inland from Rio de Janeiro.",
+    "question": "Which planned city became its capital?",
     "answer": "Brasília",
     "aliases": [
       "Brasilia"
     ],
     "fact": "Its master plan was sketched by Lúcio Costa and its key buildings were designed by Oscar Niemeyer, and the city is said to look like an airplane.",
-    "difficulty": 0.66
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "fc7add58fd15d9b29ffe67a2db51e891",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of Myanmar?",
+    "context": "Myanmar shifted its government away from Yangon in the 2000s.",
+    "question": "Which planned inland city is its capital?",
     "answer": "Naypyidaw",
     "aliases": [
       "Nay Pyi Taw",
       "Naypyitaw"
     ],
     "fact": "Naypyidaw's enormous highways are often almost empty, with some roads reported to have up to twenty lanes.",
-    "difficulty": 0.78
+    "difficulty": 0.91
   },
   {
+    "sourceKey": "7dc9849feb732c1b4bc652fa2e9e465f",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of Australia?",
+    "context": "Australia chose a site between Sydney and Melbourne for its government.",
+    "question": "What is the national capital?",
     "answer": "Canberra",
     "aliases": [],
     "fact": "Canberra was designed by American architects Walter Burley Griffin and Marion Mahony Griffin, who won a 1912 design contest.",
-    "difficulty": 0.4
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "665aebf8d53ab4445fd1a85279c4bda3",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of Kyrgyzstan?",
+    "context": "On the Silk Road in Central Asia",
+    "question": "Which capital of Kyrgyzstan was once called Frunze?",
     "answer": "Bishkek",
     "aliases": [],
     "fact": "For most of the Soviet era the city was named Frunze, after a Bolshevik military commander who was born there.",
-    "difficulty": 0.8
+    "difficulty": 0.91
   },
   {
+    "sourceKey": "a3116e476508cdbc80ededb6d480c488",
     "topic": "geography",
     "subtopic": "capital cities",
-    "question": "What is the capital of Burkina Faso?",
+    "context": "An inland country in West Africa was once called Upper Volta.",
+    "question": "What is the capital of modern Burkina Faso?",
     "answer": "Ouagadougou",
     "aliases": [
       "Ouaga"
     ],
     "fact": "The city hosts FESPACO, a biennial film festival that began in 1969 and is one of Africa's largest.",
-    "difficulty": 0.85
+    "difficulty": 0.92
   },
   {
+    "sourceKey": "9873adf5336af43667dec8e07870cfe5",
     "topic": "geography",
     "subtopic": "countries",
-    "question": "Which country's flag has thirteen red and white stripes and a blue field of white stars?",
+    "context": "The stripes stand for thirteen original colonies.",
+    "question": "Which country's flag has white stars on a blue field?",
     "answer": "United States",
     "aliases": [
       "USA",
@@ -108,12 +130,14 @@
       "United States of America"
     ],
     "fact": "The 50-star flag has been flown since 1960, after Hawaii became the fiftieth state in 1959.",
-    "difficulty": 0.07
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "52b72b410bfa7dfd71c9f61d1f635035",
     "topic": "geography",
     "subtopic": "countries",
-    "question": "Which country is made up of England, Scotland, Wales and Northern Ireland?",
+    "context": "Across the British Isles",
+    "question": "Which country consists of England, Scotland, Wales and Northern Ireland?",
     "answer": "United Kingdom",
     "aliases": [
       "UK",
@@ -122,65 +146,77 @@
       "Great Britain"
     ],
     "fact": "The UK's Parliament meets in Westminster, a palace where lawmakers have gathered for roughly 700 years.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "e24506c6bee224a3b2c2dd2fc082ebeb",
     "topic": "geography",
     "subtopic": "countries",
-    "question": "Which European country is famous for windmills, tulips, and wooden clogs?",
+    "context": "In the lowlands of northwestern Europe",
+    "question": "Which country is known for canals, windmills and tulip fields?",
     "answer": "Netherlands",
     "aliases": [
       "Holland",
       "Nederland"
     ],
     "fact": "Many Dutch polders, the flat farmlands, were once shallow lakes that engineers drained with windmills and pumps.",
-    "difficulty": 0.4
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "ca1d3eef2849f0ee972ee4d1fb99e260",
     "topic": "geography",
     "subtopic": "countries",
-    "question": "Which country is the largest in South America?",
+    "context": "Looking at a map of South America",
+    "question": "Which country takes up the largest area?",
     "answer": "Brazil",
     "aliases": [
       "Brasil",
       "Federative Republic of Brazil"
     ],
     "fact": "Brazil borders every other South American country except Chile and Ecuador.",
-    "difficulty": 0.25
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "ea38ac630b6b9cf72ebd4f3f4823ff15",
     "topic": "geography",
     "subtopic": "countries",
-    "question": "Which country is also a continent?",
+    "context": "In the common seven-continent model",
+    "question": "Which country shares its name with the smallest continent?",
     "answer": "Australia",
     "aliases": [
       "Oz",
       "Commonwealth of Australia"
     ],
     "fact": "The flattest inhabited continent's highest peak, Mount Kosciuszko, is only about 2,200 meters above sea level.",
-    "difficulty": 0.2
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "2f6dc65ee56d509612f616814fb68076",
     "topic": "geography",
     "subtopic": "countries",
-    "question": "Which landlocked Asian country has the capital Ulaanbaatar?",
+    "context": "On the landlocked steppe between Russia and China",
+    "question": "Which country's capital is Ulaanbaatar?",
     "answer": "Mongolia",
     "aliases": [],
     "fact": "Ulaanbaatar is often called the coldest national capital on Earth, where winter temperatures often drop below minus 30 degrees Celsius.",
-    "difficulty": 0.7
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "1ab12581ea33c2dbd2f8eb28237b9748",
     "topic": "geography",
     "subtopic": "countries",
-    "question": "Which Himalayan country's flag is made of two stacked triangles instead of a rectangle?",
+    "context": "In the Himalayas between India and China",
+    "question": "Which country's flag is shaped like two stacked pennants?",
     "answer": "Nepal",
     "aliases": [],
     "fact": "Nepal contains eight of the world's fourteen peaks above 8,000 meters, including Mount Everest on its northern border.",
-    "difficulty": 0.67
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "848fd61e2adea2d0b0ee7795b9f49876",
     "topic": "geography",
     "subtopic": "rivers and mountains",
+    "context": "Flowing north through Egypt",
     "question": "What is the longest river in Africa?",
     "answer": "Nile",
     "aliases": [
@@ -188,12 +224,14 @@
       "River Nile"
     ],
     "fact": "The Nile flows north into the Mediterranean, so ancient Egyptians could sail downstream to the sea with the current.",
-    "difficulty": 0.25
+    "difficulty": 0.27
   },
   {
+    "sourceKey": "de18728c55ef3bd94eaf9de31292e444",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "What is the tallest mountain above sea level?",
+    "context": "On the border of Nepal and China",
+    "question": "Which mountain has the highest summit above sea level?",
     "answer": "Everest",
     "aliases": [
       "Mount Everest",
@@ -204,138 +242,162 @@
     "difficulty": 0.15
   },
   {
+    "sourceKey": "66b6f6d9cbd517fa04450cc66afb1a8e",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "Which river carries more water than any other on Earth?",
+    "context": "From the Andes to the Atlantic",
+    "question": "Which South American river carries more water than any other on Earth?",
     "answer": "Amazon",
     "aliases": [
       "Amazon River",
       "Rio Amazonas"
     ],
     "fact": "Fresh water from the Amazon can be detected more than 100 miles out in the Atlantic, far beyond the river's mouth.",
-    "difficulty": 0.4
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "7084fb36af8c55647761c30bc14092f2",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "Which major US river flows past Memphis and New Orleans?",
+    "context": "Through the central United States to the Gulf Coast",
+    "question": "Which river flows past Memphis and New Orleans?",
     "answer": "Mississippi",
     "aliases": [
       "Mississippi River",
       "The Mississippi"
     ],
     "fact": "The name Mississippi comes from Ojibwe words meaning 'great river', a name that describes its size.",
-    "difficulty": 0.4
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "d561ea1bc0b6713b1e2b59fd48e550d6",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "Which mountain is the highest peak on the African continent?",
+    "context": "In northeastern Tanzania, near Kenya",
+    "question": "Which mountain is Africa's highest peak?",
     "answer": "Kilimanjaro",
     "aliases": [
       "Mount Kilimanjaro",
       "Kili"
     ],
     "fact": "Kilimanjaro is really three volcanic cones, and its tallest, Kibo, holds the glaciers that top the mountain.",
-    "difficulty": 0.42
+    "difficulty": 0.5
   },
   {
+    "sourceKey": "7ffc15245a11d3d5f178455e7ba75b0e",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "What sacred river flows through northern India and is holy to Hindus?",
+    "context": "In the holy city of Varanasi",
+    "question": "Which river do Hindu pilgrims come to bathe in?",
     "answer": "Ganges",
     "aliases": [
       "Ganga",
       "Ganges River"
     ],
     "fact": "The Ganges basin supports hundreds of millions of people, making it one of the most densely populated river systems in the world.",
-    "difficulty": 0.35
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "b68bc255278c92f38c2631de5d1514a2",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "What is the name of that tallest peak in the Andes?",
+    "context": "In Argentina, near the border with Chile",
+    "question": "Which mountain is the highest peak in the Andes?",
     "answer": "Aconcagua",
     "aliases": [
       "Cerro Aconcagua"
     ],
     "fact": "Aconcagua's summit stands about 2,100 meters higher than Mont Blanc, the highest peak in the Alps.",
-    "difficulty": 0.7
+    "difficulty": 0.82
   },
   {
+    "sourceKey": "a7f6e40094d3a1229ca9110911d15241",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "Which river is the longest in Europe?",
+    "context": "One Russian river drains into the Caspian Sea after passing Volgograd.",
+    "question": "What is the longest river in Europe?",
     "answer": "Volga",
     "aliases": [
       "Volga River"
     ],
     "fact": "The Volga empties into the Caspian Sea, the world's largest inland body of water, which is technically classified as a lake.",
-    "difficulty": 0.66
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "17e7d929adf413e367acd59fdbc4ffe0",
     "topic": "geography",
     "subtopic": "rivers and mountains",
-    "question": "Which mountain range is the traditional boundary between Europe and Asia?",
+    "context": "Running roughly north to south through western Russia",
+    "question": "Which mountain range marks a traditional boundary between Europe and Asia?",
     "answer": "Urals",
     "aliases": [
       "Ural",
       "Ural Mountains"
     ],
     "fact": "Mount Narodnaya, the Urals' highest peak, rises only about 1,900 meters, yet the range splits two continents.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "a292faf10256c1a6490fa63819cae2d9",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "What Paris landmark is named after the engineer who designed it?",
+    "context": "At the Paris world's fair of 1889",
+    "question": "Which iron tower rose over the Champ de Mars?",
     "answer": "Eiffel Tower",
     "aliases": [
       "Tour Eiffel",
       "Eiffel"
     ],
     "fact": "The tower was saved from demolition largely because its height made it useful for radio antennas.",
-    "difficulty": 0.15
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "99ba077f490553c8dd3de5b575f8954c",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "Which massive China-spanning fortification guarded the northern border against invaders?",
+    "context": "Across ridges and desert in northern China",
+    "question": "What fortification was built up by successive Chinese dynasties?",
     "answer": "Great Wall",
     "aliases": [
       "Great Wall of China",
       "The Great Wall"
     ],
     "fact": "Most of the wall visitors see today was built during the Ming dynasty, roughly 500 years ago.",
-    "difficulty": 0.1
+    "difficulty": 0.11
   },
   {
+    "sourceKey": "5b1a782b1f09c1acc6146eed420ec15c",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "What Incan mountaintop citadel in Peru was rediscovered by outsiders in 1911?",
+    "context": "High in the Andes above Peru's Urubamba River",
+    "question": "What Inca citadel is famous for its terraces and precisely fitted stonework?",
     "answer": "Machu Picchu",
     "aliases": [
       "Machu Pichu",
       "Machupicchu"
     ],
     "fact": "Many walls here were cut so precisely that the stones fit together tightly without mortar.",
-    "difficulty": 0.5
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "0a6fe4de9b8c06752bc05829ab93d201",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "What white marble tomb in Agra did Emperor Shah Jahan build for his wife?",
+    "context": "Beside the Yamuna River in Agra",
+    "question": "Which white marble mausoleum did Shah Jahan build for his wife?",
     "answer": "Taj Mahal",
     "aliases": [
       "Taj"
     ],
     "fact": "Shah Jahan was later imprisoned by his own son, and from his cell he could see the tomb across the river.",
-    "difficulty": 0.35
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "e62eb69da69309f46304a75ef8413c9b",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "What giant oval arena in Rome hosted gladiator fights?",
+    "context": "In the heart of ancient Rome",
+    "question": "Which vast oval amphitheater hosted gladiator fights?",
     "answer": "Colosseum",
     "aliases": [
       "Coliseum",
@@ -343,266 +405,316 @@
       "Colosseo"
     ],
     "fact": "Beneath the arena floor was a network of tunnels and lifts that raised animals and gladiators into the fight.",
-    "difficulty": 0.2
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "15d4e93b633d3342732005b1b289bb0f",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "What prehistoric monument in southern England lines up with the midsummer sunrise?",
+    "context": "On England's Salisbury Plain",
+    "question": "Which prehistoric stone circle aligns with the midsummer sunrise?",
     "answer": "Stonehenge",
     "aliases": [
       "Stone Henge"
     ],
     "fact": "Some of the bluestones at Stonehenge were hauled roughly 240 kilometers from the Preseli Hills in Wales.",
-    "difficulty": 0.4
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "25caf44ae0b617cfc48f905fda044d84",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "What rock-cut Nabataean city in Jordan was once a major caravan trade hub?",
+    "context": "In southern Jordan, a narrow canyon opens onto a carved sandstone facade.",
+    "question": "What ancient Nabataean city lies beyond the canyon?",
     "answer": "Petra",
     "aliases": [],
     "fact": "Petra stayed mostly unknown to the outside world until 1812, when a Swiss explorer reached it disguised as a local.",
-    "difficulty": 0.65
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "60e1bd2bd4c8acf5badd2ceda12e5512",
     "topic": "geography",
     "subtopic": "famous landmarks",
-    "question": "What is the world's tallest uninterrupted waterfall?",
+    "context": "In Venezuela, water plunges from a flat-topped mountain called Auyán-tepui.",
+    "question": "What is the English name of the famous waterfall?",
     "answer": "Angel Falls",
     "aliases": [
       "Salto Angel",
       "Angel"
     ],
     "fact": "Angel Falls drops about 979 meters, more than twice the height of the Empire State Building.",
-    "difficulty": 0.66
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "a3874c3879510c01322f594d2c0525d4",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which US state is nicknamed the Lone Star State?",
+    "context": "On a US state flag, a single star sits on a blue field.",
+    "question": "Which state is nicknamed the Lone Star State?",
     "answer": "Texas",
     "aliases": [],
     "fact": "Texas is bigger than every European country except Russia, if you measure by area.",
-    "difficulty": 0.2
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "5c9b0c50f1017f7b0c08aca0c28badcf",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which is the largest US state by total area?",
+    "context": "Northwest of Canada",
+    "question": "Which US state has the largest total area?",
     "answer": "Alaska",
     "aliases": [],
     "fact": "Alaska has more coastline than all the other US states combined, thanks to its countless islands and inlets.",
     "difficulty": 0.2
   },
   {
+    "sourceKey": "71788a7bda1ceaff307aa63f7edf0f7d",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which US state is made up entirely of islands, none on the mainland?",
+    "context": "In the middle of the Pacific",
+    "question": "Which US state is made up entirely of islands?",
     "answer": "Hawaii",
     "aliases": [
       "Hawai'i",
       "Hawai"
     ],
     "fact": "Lava from Kīlauea volcano keeps adding new land to the Big Island's southern coast, so the island is still growing.",
-    "difficulty": 0.2
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "c590fd7bdbd26510d6b30f0c73db3b30",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which US state has the capital city Tallahassee?",
+    "context": "On the Gulf Coast and the Atlantic",
+    "question": "Which US state has its capital at Tallahassee?",
     "answer": "Florida",
     "aliases": [],
     "fact": "The Everglades in southern Florida is a slow river of grass, dozens of miles wide, flowing toward the sea.",
-    "difficulty": 0.45
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "b3527b7d1d633de870d953f6e927b3b4",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which New England state's name comes from French words meaning green mountain?",
+    "context": "In northern New England",
+    "question": "Which state's name comes from French words meaning green mountain?",
     "answer": "Vermont",
     "aliases": [],
     "fact": "Vermont was the first state admitted to the union after the original thirteen colonies, joining in 1791.",
-    "difficulty": 0.66
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "8e0765252c366299e7ce9ae4700dfc72",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which US state contains Crater Lake, the deepest lake in the country?",
+    "context": "In the Pacific Northwest, a lake fills the caldera of Mount Mazama.",
+    "question": "Which US state contains Crater Lake?",
     "answer": "Oregon",
     "aliases": [],
     "fact": "Crater Lake has no streams flowing into it, so its water comes almost entirely from snow and rain falling directly on it.",
-    "difficulty": 0.5
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "096cc7f5856c42be7abf6926235d08fd",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which US state is the easternmost of the contiguous 48?",
+    "context": "Looking for sunrise in the contiguous United States",
+    "question": "Which state extends farthest east?",
     "answer": "Maine",
     "aliases": [],
     "fact": "Maine's tidal shoreline measures roughly 3,400 miles because its bays, inlets, and islands twist endlessly.",
     "difficulty": 0.48
   },
   {
+    "sourceKey": "5eb5859f23c5bd8e9465d1d672b0e4ad",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which US state has Baton Rouge as its capital?",
+    "context": "Up the Mississippi River from New Orleans",
+    "question": "Baton Rouge is the capital of which state?",
     "answer": "Louisiana",
     "aliases": [
       "LA"
     ],
     "fact": "Louisiana is the only US state that divides its local government into parishes instead of counties.",
-    "difficulty": 0.5
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "28a163585da4e6b6018054ad5f20a25a",
     "topic": "geography",
     "subtopic": "US states",
-    "question": "Which southwestern US state contains most of the Grand Canyon?",
+    "context": "On the Colorado Plateau in the US Southwest",
+    "question": "Which state contains Grand Canyon National Park?",
     "answer": "Arizona",
     "aliases": [
       "AZ"
     ],
     "fact": "The Grand Canyon stretches about 277 miles along the Colorado River, and its deepest parts are over a mile down.",
-    "difficulty": 0.2
+    "difficulty": 0.27
   },
   {
+    "sourceKey": "5a66a16af7444c70b9a4964ba387dd0f",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "Which body of water is the largest and deepest on Earth?",
+    "context": "Between Asia and the Americas",
+    "question": "Which ocean is the largest and deepest on Earth?",
     "answer": "Pacific",
     "aliases": [
       "Pacific Ocean",
       "The Pacific"
     ],
     "fact": "Its Challenger Deep plunges nearly 11 kilometers, deeper than Mount Everest is tall.",
-    "difficulty": 0.15
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "be0a8f19ab81480cced546ae41c5530e",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "What body of water between Israel and Jordan is the lowest point on dry land?",
+    "context": "On a salt lake bordering Jordan, swimmers float unusually high.",
+    "question": "What lake is famous for its very salty water and low-lying shores?",
     "answer": "Dead Sea",
     "aliases": [
       "Dead"
     ],
     "fact": "The Dead Sea's surface lies about 430 meters below sea level, the lowest exposed land elevation on Earth.",
-    "difficulty": 0.4
+    "difficulty": 0.44
   },
   {
+    "sourceKey": "f53a962c4a3fbc49523c5b57b8571f68",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "What sea separates Europe from Africa, and whose name means 'in the middle of the land'?",
+    "context": "Between southern Europe and northern Africa",
+    "question": "Which sea connects to the Atlantic at Gibraltar?",
     "answer": "Mediterranean",
     "aliases": [
       "Med",
       "Mediterranean Sea"
     ],
     "fact": "The Mediterranean nearly dried up about six million years ago, leaving thick layers of salt on its floor.",
-    "difficulty": 0.35
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "c42ac47a83d028ff634151c45e7a0880",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "What sea takes its name from an indigenous people of the Lesser Antilles?",
+    "context": "South of Cuba and west of the Lesser Antilles",
+    "question": "Which tropical sea washes the coasts of Jamaica and Colombia?",
     "answer": "Caribbean Sea",
     "aliases": [
       "Caribbean"
     ],
     "fact": "The Cayman Trench under this sea reaches roughly 7,000 meters, making it one of the deepest parts of the Atlantic region.",
-    "difficulty": 0.65
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "504391a670fde80f74711f23b2938d9d",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "What is the smallest and shallowest of Earth's five major oceans?",
+    "context": "Around the North Pole",
+    "question": "What is the smallest and shallowest of the five named oceans?",
     "answer": "Arctic",
     "aliases": [
       "Arctic Ocean",
       "The Arctic"
     ],
     "fact": "The Arctic Ocean is almost completely surrounded by land, with its waters reaching deep into Eurasia and North America.",
-    "difficulty": 0.45
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "772a7bb938d81eb06ae1317122f9f3b1",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "Which large body of water separates the Americas from Europe and Africa?",
+    "context": "Sailing west from Portugal to Brazil",
+    "question": "Which ocean would you cross?",
     "answer": "Atlantic",
     "aliases": [
       "Atlantic Ocean",
       "The Atlantic"
     ],
     "fact": "The Atlantic is slowly widening by a few centimeters a year as the seafloor spreads apart along the Mid-Atlantic Ridge.",
-    "difficulty": 0.38
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "b03ace414e3201366611c31f61b19d58",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "Which northern European sea is bordered by Sweden, Finland, Poland, and Germany?",
+    "context": "Along the shores of Stockholm and Helsinki",
+    "question": "Which northern European sea also borders Poland and Germany?",
     "answer": "Baltic",
     "aliases": [
       "Baltic Sea",
       "The Baltic"
     ],
     "fact": "The northern Baltic freezes over in many winters, and icebreaker ships keep shipping lanes open in cold seasons.",
-    "difficulty": 0.5
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "91b9ce44896b2925eae9fbc97af09e31",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "What landlocked body of water borders Russia, Iran, and Kazakhstan?",
+    "context": "Along the coasts of Azerbaijan and Turkmenistan",
+    "question": "Which landlocked body of water also borders Russia, Iran and Kazakhstan?",
     "answer": "Caspian Sea",
     "aliases": [
       "Caspian"
     ],
     "fact": "Its sturgeon once supplied most of the world's caviar, though overfishing has sharply reduced their numbers.",
-    "difficulty": 0.7
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "079da2c72a59b9ed3ae8050b09be647d",
     "topic": "geography",
     "subtopic": "oceans and seas",
-    "question": "What narrow strait runs through Istanbul, separating Europe from Asia?",
+    "context": "Ferries cross between Istanbul's European and Asian shores.",
+    "question": "What strait links the Black Sea and the Sea of Marmara?",
     "answer": "Bosphorus",
     "aliases": [
       "Bosporus",
       "Bosphorus Strait"
     ],
     "fact": "The Bosphorus is only about 30 kilometers long, yet it is one of the busiest shipping straits in the world.",
-    "difficulty": 0.65
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "0830fd4b0a17e3ee485d9b91346d1926",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "Which large island off Africa's southeast coast is famous for its lemurs?",
+    "context": "Off the southeastern coast of Africa",
+    "question": "Which large island is famous for its native lemurs?",
     "answer": "Madagascar",
     "aliases": [],
     "fact": "About 90 percent of the island's wildlife, including its lemurs, exists nowhere else on Earth.",
-    "difficulty": 0.25
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "ad0a1d420630ef53aa123b99cd87bf88",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "What Caribbean island nation has the capital Havana?",
+    "context": "Across the Straits of Florida from Key West",
+    "question": "Which island country has its capital in Havana?",
     "answer": "Cuba",
     "aliases": [],
     "fact": "Cuba lies only about 90 miles from Key West, Florida, across the Straits of Florida.",
     "difficulty": 0.25
   },
   {
+    "sourceKey": "f7ea716511ac54c73c0325ec6f52ae23",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "What is the largest island in the Mediterranean Sea, part of Italy?",
+    "context": "Just off the toe of Italy's boot",
+    "question": "What is the largest island in the Mediterranean?",
     "answer": "Sicily",
     "aliases": [
       "Sicilia"
     ],
     "fact": "Mount Etna has erupted for more than 2,500 years, and its ash sometimes disrupts flights across Europe.",
-    "difficulty": 0.45
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "cf4ba0f6396292c375a6a5686db3692f",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "What island state lies across the Bass Strait from mainland Australia?",
+    "context": "South of mainland Australia",
+    "question": "Which island state lies across Bass Strait from Victoria?",
     "answer": "Tasmania",
     "aliases": [
       "Tassie"
@@ -611,137 +723,163 @@
     "difficulty": 0.5
   },
   {
+    "sourceKey": "c780de0a220853b2ad8708744ac553b0",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "Which island nation has Reykjavik as its capital?",
+    "context": "On a volcanic island in the North Atlantic",
+    "question": "Reykjavík is the capital of which country?",
     "answer": "Iceland",
     "aliases": [],
     "fact": "Iceland's parliament, the Althing, has met since around 930 AD, making it one of the oldest legislatures in the world.",
     "difficulty": 0.4
   },
   {
+    "sourceKey": "5db208e26c4b11dc9e13ea2c2c6326c1",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "What South Pacific island nation has the capital Suva?",
+    "context": "In the South Pacific, Viti Levu is the country's largest island.",
+    "question": "Suva is the capital of which island nation?",
     "answer": "Fiji",
     "aliases": [
       "Republic of Fiji"
     ],
     "fact": "Fiji has more than 300 islands, but only about a third of them are inhabited.",
-    "difficulty": 0.65
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "d6d7fc8b8d4a88b223352ef83b06ad5e",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "What is the third-largest island in the world, shared by Indonesia, Malaysia, and Brunei?",
+    "context": "In Southeast Asia, the tiny country of Brunei sits on a much larger island.",
+    "question": "Which island does it share with Indonesia and Malaysia?",
     "answer": "Borneo",
     "aliases": [],
     "fact": "Mount Kinabalu, on this island, rises about 4,095 meters and is the highest peak on the island.",
-    "difficulty": 0.7
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "e62d2925a88d2e5114ea8e4377d247f1",
     "topic": "geography",
     "subtopic": "islands",
-    "question": "What small island nation south of Sicily has the capital Valletta?",
+    "context": "Between Sicily and the North African coast",
+    "question": "Which island nation's capital is Valletta?",
     "answer": "Malta",
     "aliases": [
       "Republic of Malta"
     ],
     "fact": "The Knights of St John ruled the Maltese islands for 268 years, from 1530 until Napoleon's forces arrived in 1798.",
-    "difficulty": 0.65
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "7d99e17fec56fc3577ce506c2f2b16a9",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "Which Bolivian salt flat becomes a vast natural mirror after rain?",
+    "context": "In Bolivia's high Andes, shallow water can turn a salt crust into a mirror.",
+    "question": "What is the name of that enormous salt flat?",
     "answer": "Salar de Uyuni",
     "aliases": [
       "Uyuni Salt Flat",
       "Salar Uyuni"
     ],
     "fact": "Salar de Uyuni holds much of the world's lithium beneath a salt crust spanning more than 10,000 square kilometers.",
-    "difficulty": 0.15
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "30f44f45266ac4abb3a53b6e13f6c764",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "Which continent is the coldest and driest on Earth?",
+    "context": "A desert can be made of ice.",
+    "question": "Which continent around the South Pole is the coldest and driest?",
     "answer": "Antarctica",
     "aliases": [
       "Antarctic"
     ],
     "fact": "Antarctica is technically a desert, since it gets so little precipitation, yet it holds most of Earth's fresh water.",
-    "difficulty": 0.15
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "129f27b20dafd47664e519be336f73e3",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "What Chilean desert is called the driest non-polar desert on Earth?",
+    "context": "In northern Chile, observatories benefit from exceptionally dry air.",
+    "question": "Which coastal desert are they looking out over?",
     "answer": "Atacama",
     "aliases": [
       "Atacama Desert"
     ],
     "fact": "NASA engineers have tested Mars rovers in the Atacama, because its dry, rocky terrain looks so much like the red planet.",
-    "difficulty": 0.68
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "01e7f8eac13a57734970a06674d1ef38",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "Death Valley lies within which large desert of the American Southwest?",
+    "context": "East of Los Angeles, Joshua trees dot a desert landscape.",
+    "question": "Which desert includes Death Valley?",
     "answer": "Mojave",
     "aliases": [
       "Mojave Desert"
     ],
     "fact": "Death Valley recorded 134 degrees Fahrenheit in 1913, the highest air temperature ever officially measured.",
-    "difficulty": 0.5
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "7c216ec897827d8d18de0f720249f2e6",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "What seasonal wind system brings heavy rains to South Asia each summer?",
+    "context": "Over India and neighboring countries, winds reverse with the seasons.",
+    "question": "What is the name for the wind system behind the summer rains?",
     "answer": "Monsoon",
     "aliases": [
       "Monsoons",
       "The Monsoon"
     ],
     "fact": "The word monsoon comes from the Arabic word for season, 'mawsim', which Arab sailors used for these winds.",
-    "difficulty": 0.2
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "d3a6a451155167790d1aefccbce1324b",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "What term names the permanently frozen layer of soil found across the Arctic?",
+    "context": "Beneath Arctic tundra, the ground can stay frozen for years.",
+    "question": "What is the term for ground that stays at or below freezing for at least two consecutive years?",
     "answer": "Permafrost",
     "aliases": [],
     "fact": "Scientists have revived bacteria that were trapped in Siberian permafrost for tens of thousands of years.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "89f3a98ed6ab468f9b5118e055f8e9d1",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "What large Asian desert spreads across Mongolia and northern China?",
+    "context": "Between Mongolia's grasslands and northern China",
+    "question": "What vast cold desert occupies much of that region?",
     "answer": "Gobi",
     "aliases": [
       "Gobi Desert"
     ],
     "fact": "The Gobi's Flaming Cliffs are red sandstone ridges that still yield new fossils to researchers today.",
-    "difficulty": 0.65
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "971fbe9460c0fd7ae243d2236bdae1b9",
     "topic": "geography",
     "subtopic": "deserts and climates",
-    "question": "What coastal desert in southwestern Africa is considered one of the oldest on Earth?",
+    "context": "Along Namibia's Atlantic coast, dunes meet cold ocean fog.",
+    "question": "Which desert gives the country its name?",
     "answer": "Namib",
     "aliases": [
       "Namib Desert"
     ],
     "fact": "The dunes at Sossusvlei include some of the tallest sand dunes on Earth, with Big Daddy rising over 300 meters.",
-    "difficulty": 0.75
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "99eb0d62b27785cfd0a0c4bdda3a8fd1",
     "topic": "geography",
     "subtopic": "big cities",
-    "question": "Which US city is home to Times Square and the Statue of Liberty?",
+    "context": "Times Square lights up its theater district.",
+    "question": "Which US city is home to both Broadway's theaters and the Statue of Liberty?",
     "answer": "New York City",
     "aliases": [
       "NYC",
@@ -750,74 +888,88 @@
       "The Big Apple"
     ],
     "fact": "The Statue of Liberty is covered in copper sheets only about 2.4 millimeters thick, the gift of France.",
-    "difficulty": 0.15
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "8426c8e3325b235f7f2edce0c723ab41",
     "topic": "geography",
     "subtopic": "big cities",
-    "question": "Which Brazilian city has the famous statue Christ the Redeemer?",
+    "context": "From the summit of Corcovado, Christ the Redeemer overlooks a harbor.",
+    "question": "In which Brazilian city does the statue stand?",
     "answer": "Rio de Janeiro",
     "aliases": [
       "Rio"
     ],
     "fact": "The Christ the Redeemer statue stands about 30 meters tall, not counting its pedestal, and is built of reinforced concrete and soapstone.",
-    "difficulty": 0.55
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "b5aeac2abba58518ed7e0f54ec38a016",
     "topic": "geography",
     "subtopic": "big cities",
-    "question": "Which Australian city is home to a famous opera house?",
+    "context": "On Australia's east coast",
+    "question": "Which city has a harborfront opera house with a roof shaped like sails?",
     "answer": "Sydney",
     "aliases": [],
     "fact": "The Sydney Opera House took 14 years to build, and its architect Jørn Utzon quit the project before it was finished.",
-    "difficulty": 0.36
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "4eabfa946ecfbbadad98cdd6867bcc01",
     "topic": "geography",
     "subtopic": "big cities",
-    "question": "Which Indian city is the home of the Bollywood film industry?",
+    "context": "In the Hindi-language film industry known as Bollywood",
+    "question": "Which Indian city is its historic center?",
     "answer": "Mumbai",
     "aliases": [
       "Bombay"
     ],
     "fact": "The name Bollywood blends Bombay and Hollywood, and the city was officially renamed Mumbai in 1995.",
-    "difficulty": 0.4
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "09c6a4ee65cd968f512547516e9dcafb",
     "topic": "geography",
     "subtopic": "big cities",
-    "question": "Which famous Italian city is built on islands with no roads for cars?",
+    "context": "In a lagoon in northeastern Italy",
+    "question": "Which city's historic center is famous for canals and gondolas?",
     "answer": "Venice",
     "aliases": [
       "Venezia"
     ],
     "fact": "Venice is built on about 118 small islands connected by roughly 400 bridges.",
-    "difficulty": 0.36
+    "difficulty": 0.27
   },
   {
+    "sourceKey": "b1b5b87637465f304470e5503e6333e8",
     "topic": "geography",
     "subtopic": "big cities",
-    "question": "Which Midwestern US city is nicknamed the Windy City?",
+    "context": "On the Illinois shore of Lake Michigan",
+    "question": "Which city is nicknamed the Windy City?",
     "answer": "Chicago",
     "aliases": [],
     "fact": "Chicago's Willis Tower, then called the Sears Tower, held the title of world's tallest building for about 25 years.",
-    "difficulty": 0.38
+    "difficulty": 0.31
   },
   {
+    "sourceKey": "093654090a74b4db4799fde29cf62e17",
     "topic": "geography",
     "subtopic": "big cities",
-    "question": "Which South African city sits at the foot of Table Mountain?",
+    "context": "Where Table Mountain rises above a South African harbor",
+    "question": "What city lies at the foot of the mountain?",
     "answer": "Cape Town",
     "aliases": [
       "Kaapstad"
     ],
     "fact": "When clouds pour over Table Mountain's flat top, locals call the cloud layer the tablecloth.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "4e39d7184a63be1077c4bcf725603dc5",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "What standard spoken form of Chinese is based on the Beijing dialect?",
+    "context": "In China, several regional varieties of speech share a written tradition.",
+    "question": "What is the common English name for the standard spoken variety based on Beijing pronunciation?",
     "answer": "Mandarin",
     "aliases": [
       "Mandarin Chinese",
@@ -825,101 +977,121 @@
       "Putonghua"
     ],
     "fact": "In Mandarin, the syllable 'ma' can mean mother, horse, hemp, or scold, depending only on its tone.",
-    "difficulty": 0.45
+    "difficulty": 0.5
   },
   {
+    "sourceKey": "830e019d1d67e63c3342e194bdcaf07f",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "Which language is the main trade lingua franca of East Africa?",
+    "context": "Along the coast of Kenya and Tanzania",
+    "question": "Which widely spoken East African language supplied English with the word safari?",
     "answer": "Swahili",
     "aliases": [
       "Kiswahili"
     ],
     "fact": "Swahili is written in the Latin alphabet, and 'kitabu', its word for book, comes from the Arabic word kitab.",
-    "difficulty": 0.45
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "8cfc7247010fd037e848f8d96ccc544f",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "Which ancient language is the ancestor of French, Spanish, and Italian?",
+    "context": "French, Spanish and Italian are called Romance languages.",
+    "question": "From which ancient language do they descend?",
     "answer": "Latin",
     "aliases": [],
     "fact": "Latin is still the official language of Vatican City, the smallest country in the world.",
-    "difficulty": 0.2
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "19912dd870f128d229730786b35db553",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "What is the official language of Ethiopia, written in the Ge'ez script?",
+    "context": "Around Addis Ababa, many signs use Ethiopia's distinctive Ge'ez-derived script.",
+    "question": "Which widely spoken federal working language is native to the Amhara people?",
     "answer": "Amharic",
     "aliases": [],
     "fact": "Amharic is written with more than 200 characters, each one a consonant combined with a vowel.",
-    "difficulty": 0.8
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "30d973f9260d74dae9024b666be92edd",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "What language spoken in northern Spain and southwestern France is unrelated to its neighbors?",
+    "context": "On both sides of the western Pyrenees",
+    "question": "Which language in the borderlands of Spain and France has no known living relatives?",
     "answer": "Basque",
     "aliases": [
       "Euskara",
       "Euskera"
     ],
     "fact": "Basque survived for thousands of years alongside Latin and its descendants, and is still spoken by hundreds of thousands.",
-    "difficulty": 0.75
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "ac29bcdb5b0e0429967e7124f72d86db",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "What invented international language, published in 1887, was meant to promote peace?",
+    "context": "In 1887, L. L. Zamenhof published a guide to a new shared language.",
+    "question": "What constructed international language did he introduce?",
     "answer": "Esperanto",
     "aliases": [],
     "fact": "Its creator, Ludwik Zamenhof, first published it under the pen name Doktoro Esperanto, meaning 'one who hopes'.",
-    "difficulty": 0.55
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "4c34a94100191a14d71ba997d898bed6",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "Which language, written right to left, is spoken across North Africa and the Middle East?",
+    "context": "From Cairo to Casablanca",
+    "question": "Which widely used language is written in a right-to-left script and has many regional varieties?",
     "answer": "Arabic",
     "aliases": [],
     "fact": "Arabic letters change shape depending on where they sit in a word, so one letter can have up to four forms.",
-    "difficulty": 0.2
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "3f70e5f3a2324af4609b2dbbb05806f6",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "Which language combines kanji, hiragana, and katakana in its writing?",
+    "context": "One writing system combines Chinese-derived characters with two syllabaries.",
+    "question": "Which language uses kanji, hiragana and katakana together?",
     "answer": "Japanese",
     "aliases": [],
     "fact": "Japanese students must master 2,136 official kanji, the characters listed for use by the end of high school.",
-    "difficulty": 0.66
+    "difficulty": 0.44
   },
   {
+    "sourceKey": "c85fdad2816d4ba94d0135c807d735cf",
     "topic": "geography",
     "subtopic": "languages of the world",
-    "question": "Which language, written in the Cyrillic alphabet, is the main tongue of Moscow?",
+    "context": "On the streets of Moscow",
+    "question": "Which main local language uses the Cyrillic alphabet?",
     "answer": "Russian",
     "aliases": [],
     "fact": "Russian nouns take six grammatical cases, which is a big reason learners find its endings challenging.",
-    "difficulty": 0.2
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "fa1bba2db343f578ca28492ea7cd8470",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the official currency of Japan?",
+    "context": "At a shop in Tokyo",
+    "question": "What is the name of Japan's currency?",
     "answer": "Yen",
     "aliases": [
       "Japanese Yen",
       "JPY"
     ],
     "fact": "The yen's name comes from a Chinese character meaning 'round', a nod to the round coins that first carried it.",
-    "difficulty": 0.15
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "9ce0a3033b219678d7e899c07e5613a6",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the official currency of the United Kingdom?",
+    "context": "On a price tag in London",
+    "question": "What is the usual one-word name for Britain's currency?",
     "answer": "Pound",
     "aliases": [
       "Pound Sterling",
@@ -927,106 +1099,123 @@
       "GBP"
     ],
     "fact": "The British pound dates back more than 1,000 years, making it one of the oldest currencies still in use.",
-    "difficulty": 0.15
+    "difficulty": 0.29
   },
   {
+    "sourceKey": "7f780c0f59a165be7bd686bb708d0f86",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the official currency of India?",
+    "context": "In a market in New Delhi",
+    "question": "What currency is divided into one hundred paise?",
     "answer": "Rupee",
     "aliases": [
       "Indian Rupee",
       "INR"
     ],
     "fact": "The word rupee comes from the Sanskrit rupya, meaning a piece of wrought silver.",
-    "difficulty": 0.25
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "d8448be0f20cf1ec693c13dca85d7132",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the official currency of Switzerland?",
+    "context": "At a café in Zurich, euros are a foreign currency.",
+    "question": "What is the name of Switzerland's currency?",
     "answer": "Franc",
     "aliases": [
       "Swiss Franc",
       "CHF"
     ],
     "fact": "The Swiss franc is often considered a safe-haven currency, which investors buy when markets are shaky.",
-    "difficulty": 0.45
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "adf079cc173417d15ceef8a93f8d2877",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the main currency used in mainland China?",
+    "context": "When paying for something in Beijing",
+    "question": "What is the main unit of Chinese money, divided into ten jiao?",
     "answer": "Yuan",
     "aliases": [
-      "Renminbi",
-      "RMB",
-      "CNY"
+      "CNY",
+      "Chinese yuan"
     ],
     "fact": "Renminbi translates to 'people's currency', and one yuan is traditionally divided into ten jiao.",
-    "difficulty": 0.35
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "ad71eb39db0e8e1fb9f727cff43309bc",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the official currency of Mexico?",
+    "context": "In Mexico City",
+    "question": "What currency is divided into one hundred centavos?",
     "answer": "Peso",
     "aliases": [
       "Mexican Peso",
       "MXN"
     ],
     "fact": "Spanish silver pieces of eight, the coins that inspired the peso, circulated widely across the Americas and Asia.",
-    "difficulty": 0.5
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "13afb4787715489556d1ee35f597e16d",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the official currency of Thailand?",
+    "context": "In Bangkok, prices are written with the ฿ symbol.",
+    "question": "What is Thailand's currency called?",
     "answer": "Baht",
     "aliases": [
       "Thai Baht",
       "THB"
     ],
     "fact": "The baht is named after an old unit of weight, used for gold and silver, that is roughly 15 grams.",
-    "difficulty": 0.66
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "0288353b60155bf1eac17b5149d81fa8",
     "topic": "geography",
     "subtopic": "currencies",
-    "question": "What is the official currency of South Africa?",
+    "context": "In Johannesburg, a price might be marked R50.",
+    "question": "What is the currency of South Africa?",
     "answer": "Rand",
     "aliases": [
       "South African Rand",
       "ZAR"
     ],
     "fact": "The rand is named after the Witwatersrand ridge, where gold was discovered in 1886.",
-    "difficulty": 0.55
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "af1c9960bf4006e4413607aca96f3746",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which country's flag is a red circle on a plain white background?",
+    "context": "The design represents the sun.",
+    "question": "Which country's national flag shows a red disc on a white field?",
     "answer": "Japan",
     "aliases": [
       "Nippon",
       "Nihon"
     ],
     "fact": "Japan's flag, called the Hinomaru, was made the official national flag by law in 1999.",
-    "difficulty": 0.12
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "c37ac4b23c5bd0e467e880e1428ec9e1",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which country's flag shows a red maple leaf?",
+    "context": "The leaf on the flag has eleven points.",
+    "question": "Which country flies a red-and-white maple leaf flag?",
     "answer": "Canada",
     "aliases": [],
     "fact": "Canada's red-and-white maple leaf flag was adopted in 1965, replacing one that featured the British Union Jack.",
-    "difficulty": 0.15
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "b04510051e3054d494245fec3560f6fe",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which landlocked European country has a red flag with a white cross?",
+    "context": "Among European national flags, this one is usually square.",
+    "question": "Which Alpine country uses a white cross on a red field?",
     "answer": "Switzerland",
     "aliases": [
       "Swiss",
@@ -1034,60 +1223,70 @@
       "Suisse"
     ],
     "fact": "The Red Cross emblem reverses the colors of the Swiss flag, which is why its symbol is a red cross on white.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "627f1b5f8907479bd888bc62715c4a20",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which European country's flag has green, white, and red vertical stripes?",
+    "context": "On a European tricolor, green is nearest the flagpole.",
+    "question": "Which country's flag has green, white and red vertical bands in that order?",
     "answer": "Italy",
     "aliases": [
       "Italian Republic",
       "Italia"
     ],
     "fact": "Italy's tricolor was inspired by a 1797 republic, the Cispadane Republic, which used the same green, white and red.",
-    "difficulty": 0.4
+    "difficulty": 0.35
   },
   {
+    "sourceKey": "8a28fae5f5f9bb0ab66ca2e316314d76",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which country's flag shows an eagle with a snake atop a cactus?",
+    "context": "A founding legend of Tenochtitlan appears on a national flag.",
+    "question": "Which country's flag shows an eagle holding a snake on a cactus?",
     "answer": "Mexico",
     "aliases": [],
     "fact": "The eagle-and-cactus emblem on Mexico's flag comes from an Aztec legend about where to found their capital, Tenochtitlan.",
-    "difficulty": 0.4
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "10e855960edb3787a637eaea29cd5b9c",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which Himalayan kingdom's flag shows a white dragon holding jewels?",
+    "context": "East of Nepal, a Himalayan kingdom is known as the Land of the Thunder Dragon.",
+    "question": "Which country's flag shows a white dragon over yellow and orange?",
     "answer": "Bhutan",
     "aliases": [
       "Kingdom of Bhutan",
       "Druk Yul"
     ],
     "fact": "Bhutan's flag is split diagonally into yellow and orange, and its dragon, called Druk, symbolizes thunder.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "402e93dc2578c636720bf108f99bf2ca",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which West African country's flag has a black star on red, yellow, and green stripes?",
+    "context": "On the Gulf of Guinea, Accra is the national capital.",
+    "question": "Which West African country's flag has a black star on red, yellow and green bands?",
     "answer": "Ghana",
     "aliases": [],
     "fact": "Ghana's national football team is nicknamed the Black Stars, after the black star at the center of its flag.",
-    "difficulty": 0.66
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "0af727ae8df0bd85b3749e684cfdec02",
     "topic": "geography",
     "subtopic": "flags",
-    "question": "Which Pacific island nation's flag shows a Union Jack and four red stars?",
+    "context": "Four stars represent the Southern Cross on a blue field.",
+    "question": "Which Pacific nation's flag pairs a Union Jack with four red stars edged in white?",
     "answer": "New Zealand",
     "aliases": [
       "NZ",
       "Aotearoa"
     ],
     "fact": "The four red stars on New Zealand's flag represent the Southern Cross, a constellation visible mainly from the southern hemisphere.",
-    "difficulty": 0.5
+    "difficulty": 0.61
   }
 ]

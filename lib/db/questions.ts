@@ -1,52 +1,63 @@
+import { createHash } from "node:crypto";
+import type { AuthoredQuestion } from "../questions/validate";
 import { sql } from "./client";
 
-// Question bank writes (the importer's insert). pgvector takes the text form
-// "[0.1,0.2,...]", which is exactly JSON — so we JSON.stringify on the way in.
-// Nothing here reads rows back out: retrieval happens inside next_question().
-// No `server-only`: scripts import this.
+// The author key stays with a question through edits to either visible line.
+// The revision describes the authored content, independently of its learned rating.
+export function sourceKey(q: AuthoredQuestion): string {
+  return (
+    q.sourceKey ??
+    createHash("md5")
+      .update(q.context + "\n" + q.question)
+      .digest("hex")
+  );
+}
 
-export type QuestionSeed = {
-  topicId: string;
-  subtopic: string | null;
-  question: string;
-  answer: string;
-  aliases: string[];
-  fact: string;
-  difficulty: number;
-  embedding: number[]; // 64-D rec vector
-  embedding256: number[]; // 256-D near-dup vector
-};
+export function revision(q: AuthoredQuestion): string {
+  const fields = [q.subtopic ?? null, q.context, q.question, q.answer, q.aliases, q.fact, q.difficulty];
+  return createHash("sha256").update(JSON.stringify(fields)).digest("hex");
+}
 
-/** Keys (topic|question) of cards already stored, to skip re-imports. */
-export async function existingCardKeys(topicId: string): Promise<Set<string>> {
-  const rows = await sql<{ question: string }[]>`
-    select question from questions where topic_id = ${topicId}
+export async function existingRevisions(topicId: string): Promise<Map<string, string | null>> {
+  const rows = await sql<{ source_key: string; source_revision: string | null }[]>`
+    select source_key, source_revision from questions where topic_id = ${topicId}
   `;
-  return new Set(rows.map((r) => cardKey(topicId, r.question)));
+  return new Map(rows.map((r) => [r.source_key, r.source_revision]));
 }
 
-export function cardKey(topicId: string, question: string): string {
-  return `${topicId}|${question}`;
-}
+export type QuestionSeed = { card: AuthoredQuestion; embedding: number[]; embedding256: number[] };
 
-/** Insert a batch in one transaction; the unique card index makes repeats a no-op. Returns rows inserted. */
-export async function insertQuestions(seeds: QuestionSeed[]): Promise<number> {
-  if (seeds.length === 0) return 0;
-  return sql.begin(async (tx) => {
-    let n = 0;
-    for (const q of seeds) {
-      const rows = await tx`
-        insert into questions
-          (topic_id, subtopic, question, answer, aliases, fact, difficulty, embedding, embedding_256)
-        values (
-          ${q.topicId}, ${q.subtopic}, ${q.question}, ${q.answer}, ${q.aliases}::text[],
-          ${q.fact}, ${q.difficulty}, ${JSON.stringify(q.embedding)}::vector, ${JSON.stringify(q.embedding256)}::vector
-        )
-        on conflict do nothing
-        returning id
-      `;
-      n += rows.length;
-    }
-    return n;
-  });
+/** One atomic upsert per topic. Keep the UUID, feedback, and learned difficulty across copy edits. */
+export async function saveQuestions(seeds: QuestionSeed[]): Promise<void> {
+  if (!seeds.length) return;
+  const rows = seeds.map(({ card: q, embedding, embedding256 }) => ({
+    source_key: sourceKey(q),
+    source_revision: revision(q),
+    topic_id: q.topic,
+    subtopic: q.subtopic ?? null,
+    context: q.context,
+    question: q.question,
+    answer: q.answer,
+    aliases: q.aliases,
+    fact: q.fact,
+    difficulty: q.difficulty,
+    embedding: JSON.stringify(embedding),
+    embedding_256: JSON.stringify(embedding256),
+  }));
+  await sql`
+    insert into questions (source_key, source_revision, topic_id, subtopic, context, question, answer, aliases, fact,
+                           difficulty, authored_difficulty, embedding, embedding_256)
+    select source_key, source_revision, topic_id, subtopic, context, question, answer, aliases, fact,
+           difficulty, difficulty, embedding::vector, embedding_256::vector
+    from jsonb_to_recordset(${sql.json(rows)}::jsonb) as src (
+      source_key text, source_revision text, topic_id text, subtopic text, context text, question text,
+      answer text, aliases text[], fact text, difficulty real, embedding text, embedding_256 text)
+    on conflict (topic_id, source_key) do update set
+      source_revision = excluded.source_revision, subtopic = excluded.subtopic, context = excluded.context,
+      question = excluded.question, answer = excluded.answer, aliases = excluded.aliases, fact = excluded.fact,
+      difficulty = case when questions.authored_difficulty is distinct from excluded.authored_difficulty
+                        then excluded.difficulty else questions.difficulty end,
+      authored_difficulty = excluded.authored_difficulty, embedding = excluded.embedding, embedding_256 = excluded.embedding_256
+    where questions.source_revision is distinct from excluded.source_revision
+  `;
 }

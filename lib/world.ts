@@ -22,8 +22,11 @@ export type Biome = (typeof BIOMES)[number];
 export function biomeForProgress(progress: number, streak = 0): Biome {
   if (streak >= 5) return "space";
   const stop = Math.floor(Math.max(0, progress) / 4);
-  return BIOMES[stop % BIOMES.length];
+  return ROUTE[stop % ROUTE.length];
 }
+
+// Pass through the clouds on the way home from orbit and surface after a dive.
+const ROUTE: Biome[] = ["meadow", "snow", "sky", "space", "sky", "ocean", "underwater", "ocean", "jungle", "desert", "city"];
 
 export function isBiome(value: string | null): value is Biome {
   return BIOMES.includes(value as Biome);

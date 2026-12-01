@@ -1,7 +1,9 @@
 [
   {
+    "sourceKey": "a7a47d3b75f50b4e9a2af30d1db66802",
     "topic": "mythology",
     "subtopic": "Greek gods",
+    "context": "In Greek myth, a thunderbolt is the sign of the ruler of Olympus.",
     "question": "Who rules as the king of the Olympian gods?",
     "answer": "Zeus",
     "aliases": [],
@@ -9,66 +11,80 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "de5ec21ac797d2938b7186065a626916",
     "topic": "mythology",
     "subtopic": "Greek gods",
+    "context": "In ancient Athens, an owl was a goddess's emblem.",
     "question": "Who is the Greek goddess of wisdom?",
     "answer": "Athena",
     "aliases": [
       "Athene"
     ],
     "fact": "Athens is named after Athena, who won the city in a contest by offering its people an olive tree instead of Poseidon's spring.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "244138ca538980a321e90366a8a3207c",
     "topic": "mythology",
     "subtopic": "Greek gods",
-    "question": "Who is the Greek god of the sea?",
+    "context": "In Greek mythology",
+    "question": "Which god ruled the seas and wielded a trident?",
     "answer": "Poseidon",
     "aliases": [],
     "fact": "The ancient Greeks called Poseidon the Earth-Shaker and blamed him for earthquakes that rocked the land.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "d5f04b922cb78cf7a0841cd0e860834d",
     "topic": "mythology",
     "subtopic": "Greek gods",
-    "question": "Which brother ruled the underworld?",
+    "context": "In Greek myth, Zeus and Poseidon divided the cosmos with a third brother.",
+    "question": "Which of the three ruled the realm of the dead?",
     "answer": "Hades",
     "aliases": [
       "Haides"
     ],
     "fact": "Hades is also the name of the underworld itself, so the god and his kingdom share one name.",
-    "difficulty": 0.25
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "a602891fe5ef25d977433e58a05cd262",
     "topic": "mythology",
     "subtopic": "Greek gods",
+    "context": "Hesiod tells of a goddess arriving on the shore of Cyprus.",
     "question": "Which Greek goddess rules love and beauty and was born from sea foam?",
     "answer": "Aphrodite",
     "aliases": [],
     "fact": "Aphrodite's name may come from the Greek word aphros, meaning foam, which fits the myth of her sea birth.",
-    "difficulty": 0.3
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "b3cf7545c8d7593d83bc49b297d1fd49",
     "topic": "mythology",
     "subtopic": "Greek gods",
-    "question": "Which goddess is the wife of the king of gods?",
+    "context": "In Greek myth, marriage had a divine protector on Olympus.",
+    "question": "Which goddess was married to Zeus?",
     "answer": "Hera",
     "aliases": [],
     "fact": "Hera's sacred bird was the peacock, and Greek myth says she placed the hundred eyes of the giant Argus on its tail.",
-    "difficulty": 0.33
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "9009b41790ba6a00381c8a2f025b3ac8",
     "topic": "mythology",
     "subtopic": "Greek gods",
-    "question": "Which Greek god rules music, prophecy, healing, and the sun?",
+    "context": "At Delphi, people consulted an oracle in a god's sanctuary.",
+    "question": "Which Greek god of prophecy is often pictured with a lyre?",
     "answer": "Apollo",
     "aliases": [],
     "fact": "Apollo's oracle at Delphi was so respected that Greeks traveled from across the Mediterranean to ask it for advice.",
-    "difficulty": 0.34
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "3848743554339f8ca05bb7033031e170",
     "topic": "mythology",
     "subtopic": "Greek gods",
+    "context": "In Greek stories, even the gods need someone to make their armor.",
     "question": "Which Greek god works as a divine smith?",
     "answer": "Hephaestus",
     "aliases": [
@@ -76,199 +92,239 @@
       "Hephaestos"
     ],
     "fact": "In Homer's Iliad, Hephaestus crafted golden handmaidens that could move and speak, helping him work at his forge.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "6cfedd25a786480cdb62ae4264c5af3d",
     "topic": "mythology",
     "subtopic": "Greek gods",
+    "context": "The Greek story of Persephone's return links a mother's grief with the seasons.",
     "question": "Who is the Greek goddess of the harvest?",
     "answer": "Demeter",
     "aliases": [],
     "fact": "The Eleusinian Mysteries, secret rites honoring Demeter, were held for nearly two thousand years in ancient Greece.",
-    "difficulty": 0.6
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "72a6f01d052f2e80077221e28c149aec",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
-    "question": "Who performed twelve legendary labors?",
+    "context": "In the Greek myth of the twelve labors",
+    "question": "Which hero defeated the Nemean lion and captured the three-headed hound Cerberus?",
     "answer": "Heracles",
     "aliases": [
       "Herakles",
       "Hercules"
     ],
     "fact": "One of Heracles' labors was cleaning the Augean stables, which he finished by diverting two rivers straight through them.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "3477cbb407609edafb0a22333a58a961",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
-    "question": "What is the name of the snake-haired monster?",
+    "context": "In the Greek story of Perseus",
+    "question": "Which Gorgon had snakes for hair and a petrifying gaze?",
     "answer": "Medusa",
     "aliases": [],
     "fact": "Perseus beheaded Medusa while looking only at her reflection in his polished shield, so he would not turn to stone.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "94dce78a6ab5e8f4ed35b5ca0990ddf6",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
+    "context": "In Homer's Odyssey, the hero sails past the Sirens on his way home.",
     "question": "Who tried to return to Ithaca after the Trojan War?",
     "answer": "Odysseus",
     "aliases": [
       "Ulysses"
     ],
     "fact": "Odysseus had his crew plug their ears with wax and tie him to the mast, so he could hear the Sirens' song safely.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "8361bcbaab9d246ab533dcac6cea27ab",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
-    "question": "Which warrior's anger drives the story?",
+    "context": "Homer's Iliad begins with a quarrel in the Greek camp.",
+    "question": "Which warrior withdraws from the fighting after a dispute with Agamemnon?",
     "answer": "Achilles",
     "aliases": [
       "Akhilles",
       "Achilleus"
     ],
     "fact": "According to later legend, Achilles was dipped in the River Styx as a baby, which made him invulnerable everywhere except the heel.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "48418d0f8bdf336046d26119e6f36373",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
+    "context": "In Greek myth, Ariadne gave a hero thread to find his way through the Labyrinth.",
     "question": "Which hero killed the Minotaur?",
     "answer": "Theseus",
     "aliases": [],
     "fact": "Theseus's ship was preserved in Athens for centuries, and philosophers debated whether it was still the same ship after every plank was replaced.",
-    "difficulty": 0.7
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "7c8ff52d6e9809e13492c9abb3b25535",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
+    "context": "The Greek ship Argo carried a band of heroes to Colchis.",
     "question": "Which hero went on a quest for the Golden Fleece?",
     "answer": "Jason",
     "aliases": [],
     "fact": "The Argo's prow was said to be carved from a talking oak from Zeus's sacred grove at Dodona.",
-    "difficulty": 0.6
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "428013d9af54672f1d722e4b8fbc21d5",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
+    "context": "In Greek myth, a rider fought the fire-breathing Chimera from the air.",
     "question": "Which hero rode Pegasus into battle?",
     "answer": "Bellerophon",
     "aliases": [
       "Bellerophontes"
     ],
     "fact": "Pegasus was said to have sprung from the neck of Medusa when Perseus beheaded her, as Hesiod told it.",
-    "difficulty": 0.8
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "3e21fa40ee3a0b62bfea9354c8b644e4",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
-    "question": "Which giant wrestler drew his strength from his mother, Gaia, the earth, so each time he fell his power was renewed?",
+    "context": "Heracles finally beat his opponent by lifting him off the ground.",
+    "question": "Which giant grew stronger whenever he touched his mother, the earth?",
     "answer": "Antaeus",
     "aliases": [
       "Antaios"
     ],
     "fact": "Antaeus drew his strength from his mother, Gaia, the earth, so each time he fell his power was renewed.",
-    "difficulty": 0.85
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "1ce7cea0d988bfeff4daf58f37dd2305",
     "topic": "mythology",
     "subtopic": "Greek heroes and monsters",
-    "question": "Which huntress was abandoned as a baby on a mountain in Arcadia and was said to have been raised by a she-bear?",
+    "context": "In Greek myth, one speedy runner lost a footrace after pausing for golden apples.",
+    "question": "Which huntress raced her would-be husbands?",
     "answer": "Atalanta",
     "aliases": [
       "Atalante"
     ],
     "fact": "Atalanta was abandoned as a baby on a mountain in Arcadia and was said to have been raised by a she-bear.",
-    "difficulty": 0.9
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "c328256729fbf40b4fa601bbbb5c6c7d",
     "topic": "mythology",
     "subtopic": "Roman gods",
-    "question": "What is the Roman name for Zeus?",
+    "context": "In Roman mythology",
+    "question": "Which Roman god corresponds to Zeus, the thunderbolt-wielding king of the Greek gods?",
     "answer": "Jupiter",
     "aliases": [
       "Jove",
       "Iuppiter"
     ],
     "fact": "Roman generals celebrating a great victory climbed the Capitoline Hill to Jupiter's temple, the climax of their triumphal parade.",
-    "difficulty": 0.1
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "4e99ac24d44582e2ad4797f228bd5bf1",
     "topic": "mythology",
     "subtopic": "Roman gods",
+    "context": "The Romans connected their goddess of love with the Greek Aphrodite.",
     "question": "Which Roman goddess of love shares her name with a planet?",
     "answer": "Venus",
     "aliases": [],
     "fact": "Venus is the only planet named after a goddess, and it is also the hottest planet in our solar system.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "4f8d7cf0b4593b7d49257da9aed8677b",
     "topic": "mythology",
     "subtopic": "Roman gods",
+    "context": "In ancient Roman religion",
     "question": "Which Roman god of war shares his name with the Red Planet?",
     "answer": "Mars",
     "aliases": [],
     "fact": "The month of March is named after Mars, and it was the first month of the early Roman calendar for centuries.",
-    "difficulty": 0.4
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "496d0e58aa13f3ad68d0c5928423a493",
     "topic": "mythology",
     "subtopic": "Roman gods",
-    "question": "Which planet is closest to the Sun?",
+    "context": "In Roman art, the fleet-footed messenger wears winged sandals.",
+    "question": "Which Roman god gave his name to the planet nearest the Sun?",
     "answer": "Mercury",
     "aliases": [],
     "fact": "The planet Mercury orbits the Sun in only about 88 days, living up to its name as the fastest planet.",
-    "difficulty": 0.5
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "a0e4f1c9c2588270aa8b849a1cf21611",
     "topic": "mythology",
     "subtopic": "Roman gods",
-    "question": "Which god was the blacksmith of the gods?",
+    "context": "The Romans imagined a divine craftsman's forge under a volcano.",
+    "question": "Which Roman god of fire made weapons and armor for the gods?",
     "answer": "Vulcan",
     "aliases": [],
     "fact": "The word volcano comes from Vulcano, a Mediterranean island the Romans believed was the site of this god's forge.",
-    "difficulty": 0.55
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "382cf556b7337691c3220878c4b97770",
     "topic": "mythology",
     "subtopic": "Roman gods",
+    "context": "In Roman myth, owls are associated with a goddess of wisdom and crafts.",
     "question": "Which Roman goddess of wisdom corresponds to the Greek goddess Athena?",
     "answer": "Minerva",
     "aliases": [],
     "fact": "Minerva was worshipped alongside Jupiter and Juno in the Capitoline Triad, the three chief gods of Rome's most sacred temple.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "7d42a435120c9c17e5d2cc361b6144df",
     "topic": "mythology",
     "subtopic": "Roman gods",
+    "context": "Romans gave the first month of the year a name linked to new beginnings.",
     "question": "Which two-faced Roman god watches over doorways and beginnings?",
     "answer": "Janus",
     "aliases": [],
     "fact": "January is named after Janus, and his temple gates in Rome were closed only in times of peace.",
-    "difficulty": 0.72
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "fc3f7bce7c11a9d00e71c69c2002730e",
     "topic": "mythology",
     "subtopic": "Roman gods",
-    "question": "Which goddess's flame was tended by the Vestal Virgins?",
+    "context": "In ancient Rome, priestesses kept a sacred fire burning in a round temple.",
+    "question": "Which Roman goddess of the hearth did the priestesses serve?",
     "answer": "Vesta",
     "aliases": [],
     "fact": "A Vestal Virgin who let the sacred flame go out could be whipped by the chief priest, the Pontifex Maximus.",
-    "difficulty": 0.8
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "be4c64cab0b68b16ce3db7634f436ce2",
     "topic": "mythology",
     "subtopic": "Roman gods",
-    "question": "What is the name of the god of boundaries?",
+    "context": "Romans placed stones under a god's protection to mark the edges of property.",
+    "question": "Which Roman god protected boundary markers?",
     "answer": "Terminus",
     "aliases": [],
     "fact": "Legend says the stone of Terminus refused to move for Jupiter's temple, so builders left it inside, open to the sky.",
-    "difficulty": 0.88
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "89cff3fa39161dc2beae821d03a6cbcd",
     "topic": "mythology",
     "subtopic": "Norse mythology",
+    "context": "In Norse myth, a wolf demanded a god's hand as a pledge.",
     "question": "Which Norse god lost his hand while the gods bound the wolf Fenrir?",
     "answer": "Tyr",
     "aliases": [
@@ -276,20 +332,24 @@
       "Tiw"
     ],
     "fact": "Tuesday takes its English name from Tiw, the Old English counterpart of the Norse god Tyr.",
-    "difficulty": 0.15
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "be1308ffa9054bb4254bca23689c607c",
     "topic": "mythology",
     "subtopic": "Norse mythology",
-    "question": "Who is the Norse trickster figure?",
+    "context": "In Norse mythology",
+    "question": "Which trickster is the father of the wolf Fenrir and the serpent Jörmungandr?",
     "answer": "Loki",
     "aliases": [],
     "fact": "The chain that bound Fenrir was made from impossible things, including the sound of a cat's footfall and a fish's breath.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "4ac18af83f3f11517a90ed632bbe0d48",
     "topic": "mythology",
     "subtopic": "Norse mythology",
+    "context": "In Norse myth, two ravens bring the ruler of Asgard news of the world.",
     "question": "Which one-eyed Norse god traded an eye for wisdom?",
     "answer": "Odin",
     "aliases": [
@@ -298,22 +358,26 @@
       "Odinn"
     ],
     "fact": "Wednesday is named for him, and in Old English it was called Woden's day, the same god under another name.",
-    "difficulty": 0.4
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "da527e0ce996508288b7f256a507f199",
     "topic": "mythology",
     "subtopic": "Norse mythology",
-    "question": "Where do honored dead warriors go in Norse tradition?",
+    "context": "In Norse myth, Valkyries choose some of the battle-slain for Odin.",
+    "question": "What is the name of Odin's great hall for fallen warriors?",
     "answer": "Valhalla",
     "aliases": [
       "Valhall"
     ],
     "fact": "Valhalla is said to have 540 doors, and each was wide enough for 800 warriors to march through side by side.",
-    "difficulty": 0.5
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "a330bf8ffda3a96c137820438d12c958",
     "topic": "mythology",
     "subtopic": "Norse mythology",
+    "context": "In Norse cosmology, a vast ash tree shelters gods and creatures among its branches.",
     "question": "What is the great world tree connecting the realms in Norse mythology called?",
     "answer": "Yggdrasil",
     "aliases": [
@@ -321,11 +385,13 @@
       "Ygdrasil"
     ],
     "fact": "A stag nibbles the tree's leaves while a serpent named Nidhogg gnaws at its roots, according to the Poetic Edda.",
-    "difficulty": 0.55
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "69725f65285638cf005ddc4653e2ab27",
     "topic": "mythology",
     "subtopic": "Norse mythology",
+    "context": "Norse stories tell of a final clash in which Thor faces the world serpent.",
     "question": "What is the Norse doomsday battle that ends the gods' old world called?",
     "answer": "Ragnarok",
     "aliases": [
@@ -333,116 +399,138 @@
       "Ragnarokk"
     ],
     "fact": "Ragnarok is often translated as twilight of the gods, and later Norse sources say the world rises again afterward.",
-    "difficulty": 0.6
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "ea0258b4a8505610a6965b7a1bcdac15",
     "topic": "mythology",
     "subtopic": "Norse mythology",
-    "question": "What mythological creature carries Odin on his back across the sky?",
+    "context": "In Norse myth, Odin rides a gray horse with eight legs.",
+    "question": "What is the name of Odin's eight-legged horse?",
     "answer": "Sleipnir",
     "aliases": [
       "Sleipner"
     ],
     "fact": "Sleipnir once carried Hermod on a daring ride to the underworld to plead for the return of the god Baldur.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "5205cf0b9d3d6d99b9efa4d82f84e124",
     "topic": "mythology",
     "subtopic": "Norse mythology",
-    "question": "Which creature guards the rainbow bridge Bifrost?",
+    "context": "In Norse myth, a watchman sounds a horn to warn the gods of danger.",
+    "question": "Which god guards Bifrost, the rainbow bridge?",
     "answer": "Heimdall",
     "aliases": [
       "Heimdallr",
       "Heimdal"
     ],
     "fact": "Heimdall is said to have nine mothers, and he will blow his horn Gjallarhorn to warn the gods at Ragnarok.",
-    "difficulty": 0.8
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "6516390a269b22d045e6dcc6543cf613",
     "topic": "mythology",
     "subtopic": "Norse mythology",
-    "question": "What is the name of the raven that stands for thought?",
+    "context": "In Norse poetry, two ravens named for thought and memory fly out from Odin.",
+    "question": "What is the name of the raven associated with thought?",
     "answer": "Huginn",
     "aliases": [
       "Hugin"
     ],
     "fact": "Huginn's name means thought in Old Norse, while his companion Muninn's name means memory.",
-    "difficulty": 0.85
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "305f810528cfb9f57aacb18bfd09ee2b",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
-    "question": "Which deity is the principal sun god in Egyptian mythology?",
+    "context": "In ancient Egyptian art, a falcon-headed figure wears a sun disk.",
+    "question": "Which Egyptian sun god was said to travel across the sky in a boat?",
     "answer": "Ra",
     "aliases": [
       "Re"
     ],
     "fact": "Egyptian kings took the title Son of Ra, claiming the sun god as their divine father.",
-    "difficulty": 0.12
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "9bed8463cb620b9f13f5e4a470cb027a",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
+    "context": "In ancient Egypt, embalmers prepared bodies for burial in painted coffins.",
     "question": "What are the wrapped, preserved bodies of ancient Egypt called?",
     "answer": "Mummies",
     "aliases": [
       "Mummy"
     ],
     "fact": "The Egyptian mummification process could take about 70 days, with the organs stored separately in special jars.",
-    "difficulty": 0.18
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "c85d832c4b9c12e4ae1d589dbae6d0a1",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
+    "context": "An Egyptian myth tells of a goddess searching for the scattered pieces of her husband.",
     "question": "Which Egyptian goddess restored her murdered husband Osiris to life?",
     "answer": "Isis",
     "aliases": [],
     "fact": "Isis is said to have gathered the scattered pieces of her murdered husband and brought him back to life for a time.",
-    "difficulty": 0.25
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "c560e477adb01a149b02a55e800e3c48",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
+    "context": "Ancient Egyptians often depicted the protector of embalmers with a long dark muzzle.",
     "question": "Which jackal-headed Egyptian god guarded tombs and guided the dead?",
     "answer": "Anubis",
     "aliases": [],
     "fact": "Jackals prowled the edges of Egyptian desert cemeteries, which may explain why the god of the dead took a jackal's head.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "408494e26d204b47a787007cfa9641d5",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
+    "context": "In Egyptian myth, Isis searched for her murdered husband and Horus avenged him.",
     "question": "Which god of the afterlife was killed by his brother Set?",
     "answer": "Osiris",
     "aliases": [],
     "fact": "Osiris is often shown with green or black skin, colors that stood for rebirth and the rich soil of the Nile.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "f98d1c91a61301f5ca1005df34415b30",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
+    "context": "In Egyptian accounts of the afterlife, a heart is weighed against her feather.",
     "question": "Which Egyptian goddess personified truth, justice, and cosmic order?",
     "answer": "Ma'at",
     "aliases": [
       "Maat"
     ],
     "fact": "Ma'at's feather was the counterweight on the scales of judgment, against which the dead person's heart was measured.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "cc27ff4819a15cce6307a904182b27c7",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
-    "question": "Who is the falcon-headed god of the sky and son of Osiris?",
+    "context": "In Egyptian myth, a sky god fights Set to avenge his father.",
+    "question": "Which falcon-headed god was the son of Isis and Osiris?",
     "answer": "Horus",
     "aliases": [
       "Heru"
     ],
     "fact": "Every Egyptian pharaoh had a Horus name, the first of the five titles that made up a full royal name.",
-    "difficulty": 0.55
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "f2b3fec4a12b4ca4b45afaf028b64eb4",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
+    "context": "In Egyptian art, a scribe with a bird's head records the weighing of the heart.",
     "question": "Which Egyptian god is linked with writing and the ibis?",
     "answer": "Thoth",
     "aliases": [
@@ -450,22 +538,26 @@
       "Tehuti"
     ],
     "fact": "The Greeks identified Thoth with Hermes, and their combined name Hermes Trismegistus inspired later alchemy writings.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "4c94e2ad2cf3a6520b6736698e553588",
     "topic": "mythology",
     "subtopic": "Egyptian mythology",
-    "question": "Which Egyptian goddess has a lioness form?",
+    "context": "In Egyptian art, the fierce daughter of the sun god wears a solar disk.",
+    "question": "Which lioness-headed goddess was associated with both war and healing?",
     "answer": "Sekhmet",
     "aliases": [
       "Sakhmet"
     ],
     "fact": "Sekhmet was believed to bring plague and also to heal it, so priests calmed her with festivals and offerings.",
-    "difficulty": 0.85
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "e8f4f0356ecb2955bc157e68aa3d6f86",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
+    "context": "An elephant head and one broken tusk identify a familiar Hindu deity.",
     "question": "In Hindu mythology, who is the god of new beginnings and remover of obstacles?",
     "answer": "Ganesha",
     "aliases": [
@@ -473,44 +565,52 @@
       "Ganapati"
     ],
     "fact": "Ganesha is said to have broken off one of his tusks to use as a pen while writing down the Mahabharata.",
-    "difficulty": 0.1
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "71790a135aa15b1cf586adbbac023b1f",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
-    "question": "Which god is Arjuna's charioteer?",
+    "context": "In the Bhagavad Gita, a warrior receives counsel before battle.",
+    "question": "Which Hindu deity serves as Arjuna's charioteer?",
     "answer": "Krishna",
     "aliases": [
       "Krsna"
     ],
     "fact": "Krishna is often shown playing a flute, and Hindus celebrate his birth each year with the festival of Janmashtami.",
-    "difficulty": 0.15
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "d129193fe715e50f23b8da97218d25ec",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
+    "context": "In the Ramayana, Rama's devoted ally searches for Sita across the sea.",
     "question": "Which monkey god made the great leap to Lanka?",
     "answer": "Hanuman",
     "aliases": [
       "Hanumant"
     ],
     "fact": "Hanuman is said to have carried a whole mountain of healing herbs back from the Himalayas to save a wounded warrior.",
-    "difficulty": 0.25
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "cc87c60f8ad0bb268b817e442473c7aa",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
+    "context": "At Diwali, many Hindu families light lamps and welcome prosperity into their homes.",
     "question": "Who is the goddess of wealth, fortune, and prosperity in Hinduism?",
     "answer": "Lakshmi",
     "aliases": [
       "Laxmi"
     ],
     "fact": "Diwali, the festival of lights, sees millions of clay oil lamps lit across India to welcome her into homes.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "fb8852af1614a984e114869bf0848b7d",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
+    "context": "Hindu art sometimes shows a deity dancing within a ring of fire.",
     "question": "Which Hindu god is known as the destroyer within the Trimurti?",
     "answer": "Shiva",
     "aliases": [
@@ -518,116 +618,138 @@
       "Shiv"
     ],
     "fact": "Hindus say Shiva's dance creates and destroys the universe in endless cycles, and his form Nataraja appears in many sculptures.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "29d84ab61e1c4dd536edd97e38e1dc9b",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
-    "question": "Which god is said to have created the universe?",
+    "context": "In the Hindu Trimurti, Vishnu preserves and Shiva destroys.",
+    "question": "Which deity takes the role of creator?",
     "answer": "Brahma",
     "aliases": [
       "Brahmā"
     ],
     "fact": "Hindu tradition says Brahma's four heads each produced one of the four Vedas, the oldest sacred texts of Hinduism.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "72c774546f947cea1b8bb6c01933d80f",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
-    "question": "In the Ramayana, who is the demon king that abducts Sita?",
+    "context": "In the Ramayana, Rama travels to Lanka to rescue his wife.",
+    "question": "Which ten-headed king holds Sita captive?",
     "answer": "Ravana",
     "aliases": [
       "Ravan"
     ],
     "fact": "Ravana was a devoted worshipper of Shiva, and legend says he offered his own heads to win the god's favor.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "a6df95af808641942a8edec517723b6f",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
+    "context": "Hindu art often shows Vishnu flying on an eagle-like mount.",
     "question": "Which great bird carries the Hindu god Vishnu?",
     "answer": "Garuda",
     "aliases": [],
     "fact": "Garuda is the national emblem of Indonesia, where a version of him appears on the national coat of arms.",
-    "difficulty": 0.75
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "b3394a54aceef3d5ab6441382e2428a8",
     "topic": "mythology",
     "subtopic": "Hindu mythology",
-    "question": "What is the name of the fierce form of Durga?",
+    "context": "In Hindu art, the fierce goddess is often shown dark-skinned with her tongue extended.",
+    "question": "Which goddess is often depicted wearing a garland of severed heads?",
     "answer": "Kali",
     "aliases": [
       "Kālī"
     ],
     "fact": "Legend says Kali stuck out her tongue in shame after realizing she had stepped on her husband, Shiva.",
-    "difficulty": 0.88
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "67b568923564357852f086c38fc9905a",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
-    "question": "Journey to the West features which mythical creature as the main protagonist?",
+    "context": "In the Chinese novel Journey to the West, a magical staff changes size.",
+    "question": "What is the name of the monkey warrior who wields the staff?",
     "answer": "Sun Wukong",
     "aliases": [
       "Wukong",
       "Monkey King"
     ],
     "fact": "Sun Wukong learned his magic from a Taoist master and could somersault 108,000 li in a single leap.",
-    "difficulty": 0.2
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "76cecf488a5a0bed8e332c4eee89a5cf",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
-    "question": "What is the Japanese name for the fox spirits?",
+    "context": "In Japanese folklore, some shape-shifters are said to grow several tails.",
+    "question": "What Japanese word names the magical foxes of folklore?",
     "answer": "Kitsune",
     "aliases": [
       "Kitsunes"
     ],
     "fact": "A kitsune gains tails as it ages, and a fox with nine tails is considered the wisest and most powerful of all.",
-    "difficulty": 0.25
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "80ffb5a35398eb5c563ea3495d18e272",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
-    "question": "Which Japanese shape-shifting animal spirit is often shown with a sake bottle?",
+    "context": "Statues outside Japanese shops often show a round-bellied raccoon dog.",
+    "question": "What Japanese name is given to the raccoon dog of shape-shifting tales?",
     "answer": "Tanuki",
     "aliases": [],
     "fact": "Tanuki statues often show a big belly and a sake bottle, and they are said to bring good luck to businesses.",
-    "difficulty": 0.4
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "737696aba2c5a94a4d38752be92b39cb",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
+    "context": "In Japanese folklore, a river creature's strength depends on water held on its head.",
     "question": "Which water imp in Japanese folklore has a bowl-like hollow on its head?",
     "answer": "Kappa",
     "aliases": [],
     "fact": "Kappa are said to be so polite that if you bow to one, it bows back and spills the water from its head.",
-    "difficulty": 0.45
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "29d61f00514ee2c49bce06cc483b7cae",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
+    "context": "In Japanese tales, a long-nosed mountain being sometimes teaches swordsmanship.",
     "question": "Which Japanese mountain trickster is often depicted with wings or a long nose?",
     "answer": "Tengu",
     "aliases": [],
     "fact": "Legend says the warrior Minamoto no Yoshitsune learned swordsmanship from the tengu king Sojobo on Mount Kurama.",
-    "difficulty": 0.5
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "efc2199318ebe25624cc81d6b5ed1fb6",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
-    "question": "Which Peach Boy hero tale has been retold in countless Japanese picture books, and it was used in wartime propaganda?",
+    "context": "In a Japanese tale, an elderly couple finds a child inside a peach.",
+    "question": "What is the Japanese name of the hero known in English as Peach Boy?",
     "answer": "Momotaro",
     "aliases": [
       "Momotarō",
       "Momotarou"
     ],
     "fact": "The Momotaro tale has been retold in countless Japanese picture books, and it was used in wartime propaganda.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "2f49d4e0eb2abd7898da7c210868660b",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
-    "question": "The rabbit in the moon is associated with which goddess?",
+    "context": "At China's Mid-Autumn Festival, stories tell of a woman who drank an elixir of immortality.",
+    "question": "Which Chinese moon goddess shares the moon with the Jade Rabbit?",
     "answer": "Chang'e",
     "aliases": [
       "Chang E",
@@ -635,11 +757,13 @@
       "Chang O"
     ],
     "fact": "China's lunar exploration missions are named after Chang'e, and one of its lunar rovers was called Jade Rabbit.",
-    "difficulty": 0.75
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "8355fbf425293afae35f6a2be75aea74",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
+    "context": "In a Chinese creation story, colored stones are melted to mend the heavens.",
     "question": "Which goddess repaired the sky in Chinese myth?",
     "answer": "Nüwa",
     "aliases": [
@@ -650,8 +774,10 @@
     "difficulty": 0.8
   },
   {
+    "sourceKey": "567b866e598d3a8db993c76d94f7b5ff",
     "topic": "mythology",
     "subtopic": "Japanese and Chinese folklore",
+    "context": "In Japanese myth, Amaterasu's younger brother fights a serpent in Izumo.",
     "question": "Which kami is known as the storm deity and slayer of the eight-headed serpent Yamata no Orochi?",
     "answer": "Susanoo",
     "aliases": [
@@ -660,31 +786,37 @@
       "Susanoo-no-Mikoto"
     ],
     "fact": "Susanoo found the sword Kusanagi in the serpent's tail, and that sword is still part of Japan's imperial regalia.",
-    "difficulty": 0.85
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "ea850345047770b6e4984e0b07bbd69d",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
+    "context": "In medieval European legends",
     "question": "Which mythical horse-like creature has a single horn?",
     "answer": "Unicorn",
     "aliases": [
       "Unicorns"
     ],
     "fact": "Medieval Europeans believed narwhal tusks were unicorn horns, and wealthy buyers paid huge sums for them.",
-    "difficulty": 0.08
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "282b9df205f8b2c1ce7c07569de45b5a",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
+    "context": "In ancient Mediterranean legend",
     "question": "Which legendary bird burns and rises again from its ashes?",
     "answer": "Phoenix",
     "aliases": [],
     "fact": "The Greek historian Herodotus described the phoenix as a bird from Arabia and claimed to have seen only a painting of it.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "59169f97c3669d82ea9fca7a45217742",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
+    "context": "In heraldry, this creature joins a king of birds to a king of beasts.",
     "question": "Which legendary beast combines an eagle's head and wings with a lion's body?",
     "answer": "Griffin",
     "aliases": [
@@ -692,86 +824,102 @@
       "Griffon"
     ],
     "fact": "Herodotus wrote that one-eyed Arimaspians stole gold from the griffins that guarded it in the far north.",
-    "difficulty": 0.3
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "94cc1c489fbeeb3477c00878af85100c",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
+    "context": "Medieval bestiaries warned of a small serpent with a deadly stare.",
     "question": "Which reptilian monster was called the king of serpents and killed with its gaze?",
     "answer": "Basilisk",
     "aliases": [],
     "fact": "Pliny claimed a weasel could defeat a basilisk, because the weasel was thought immune to its deadly gaze.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "d023dfb893cceff44484f00761d11573",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
-    "question": "What is the name of the giant sea monster?",
+    "context": "In Scandinavian sailors' tales, enormous tentacles reach up from the sea.",
+    "question": "What legendary sea monster could supposedly pull ships underwater?",
     "answer": "Kraken",
     "aliases": [],
     "fact": "An 18th-century Norwegian bishop described the kraken as so vast that sailors mistook its back for a small island.",
-    "difficulty": 0.45
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "eb0bf692a5a4350e7d3cac694e82a634",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
+    "context": "In the Greek story of Oedipus, travelers must answer a question to enter Thebes.",
     "question": "Which monster challenged travelers with a riddle that Oedipus solved?",
     "answer": "Sphinx",
     "aliases": [
       "Sphynx"
     ],
     "fact": "Oedipus answered the riddle with man, who crawls as a baby, walks upright as an adult, and uses a cane in old age.",
-    "difficulty": 0.55
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f028349ba1e704aa03ab79198879643c",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
-    "question": "What guards the Greek underworld?",
+    "context": "In Greek myth, Heracles brought a watchdog up from the land of the dead.",
+    "question": "What was the name of Hades' three-headed hound?",
     "answer": "Cerberus",
     "aliases": [
       "Kerberos"
     ],
     "fact": "Heracles' twelfth labor was to bring Cerberus up from the underworld, and he did it without killing the beast.",
-    "difficulty": 0.6
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "bea207f59cd486851fdd04e287113630",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
+    "context": "In a Greek hero's labor at Lerna, cutting off one head could make more grow.",
     "question": "Which many-headed serpent did Heracles defeat as one of his labors?",
     "answer": "Hydra",
     "aliases": [
       "Lernaean Hydra"
     ],
     "fact": "Heracles' nephew Iolaus seared each neck stump with fire as it was cut, so the heads could not regrow.",
-    "difficulty": 0.7
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "d5477609eee964cb6f152149bcde8de1",
     "topic": "mythology",
     "subtopic": "Mythical creatures",
-    "question": "Which enormous Persian bird appears in the epic Shahnameh?",
+    "context": "In Persian epic, an enormous bird raises the abandoned child Zal.",
+    "question": "What is the name of Zal's feathered guardian in the Shahnameh?",
     "answer": "Simurgh",
     "aliases": [
       "Simorgh",
       "Simurg"
     ],
     "fact": "Attar's poem The Conference of the Birds plays on the name, since the Persian words si morgh mean thirty birds.",
-    "difficulty": 0.85
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "ff158da6d4ec303b78a1af07c6300001",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
-    "question": "Which legendary figure is said to have drawn Excalibur from the stone?",
+    "context": "In British legend, drawing a sword proves a boy's right to the throne.",
+    "question": "Which future king pulled the sword from the stone?",
     "answer": "Arthur",
     "aliases": [
       "King Arthur",
       "Arthur Pendragon"
     ],
     "fact": "In Arthurian stories the Round Table has no head, so no knight could claim a seat of honor above the others.",
-    "difficulty": 0.12
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "b3acae59a0111ba8e97c932a33f8822d",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
+    "context": "In the stories of Camelot",
     "question": "Which wizard serves as King Arthur's legendary adviser?",
     "answer": "Merlin",
     "aliases": [
@@ -779,23 +927,27 @@
       "Myrddin"
     ],
     "fact": "In some medieval tellings, the enchantress Nimue traps Merlin forever in a stone or tower by her magic.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "8948d5f5f21e16ddc13894a6341dcc6c",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
+    "context": "In the legend of the Lady of the Lake",
     "question": "What is the name of King Arthur's famous sword?",
     "answer": "Excalibur",
     "aliases": [
       "Caliburn"
     ],
     "fact": "Older Latin texts call Arthur's sword Caliburn, and the name Excalibur appears in later French romances.",
-    "difficulty": 0.28
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "95526b497f7acd2592ecba51f4a50b57",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
-    "question": "Which knight had the affair with Guinevere?",
+    "context": "In the tales of Camelot, a knight falls in love with the king's wife.",
+    "question": "Which Knight of the Round Table loved Queen Guinevere?",
     "answer": "Lancelot",
     "aliases": [
       "Sir Lancelot",
@@ -803,11 +955,13 @@
       "Lancelot du Lac"
     ],
     "fact": "In French romances, Lancelot was raised by the Lady of the Lake, the same enchantress who gave Arthur his sword.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "78a1221aeedc890fc4a24858fd598ba1",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
+    "context": "In a medieval English poem, a knight agrees to exchange blows with a green stranger.",
     "question": "Which knight accepted the Green Knight's challenge?",
     "answer": "Gawain",
     "aliases": [
@@ -816,11 +970,13 @@
       "Sir Gawain"
     ],
     "fact": "In the Middle English poem, Gawain confesses his hidden sash to Arthur's court, and the knights adopt a green band in his honor.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "0652b29378362cbc2ddf26ae1617247f",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
+    "context": "In the stories of Camelot, Lancelot falls in love with the queen.",
     "question": "What was the name of Arthur's queen?",
     "answer": "Guinevere",
     "aliases": [
@@ -829,12 +985,14 @@
       "Gwenhwyfar"
     ],
     "fact": "Sir Thomas Malory's 15th-century Le Morte d'Arthur made the love affair between Lancelot and the queen central to the tragedy.",
-    "difficulty": 0.55
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "2835297d2f3f3a4627026b3a94b31ceb",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
-    "question": "Who was Mordred's mother in Arthurian legend?",
+    "context": "In Arthurian romance, a powerful enchantress is often the king's half-sister.",
+    "question": "Which enchantress is known by a name meaning “the fairy”?",
     "answer": "Morgan le Fay",
     "aliases": [
       "Morgan",
@@ -842,23 +1000,27 @@
       "Morgan la Fay",
       "Morgan le Faye"
     ],
-    "fact": "In some medieval versions, Morgan le Fay is the mother of Mordred, the traitor knight whose treason led to Arthur's final battle.",
-    "difficulty": 0.7
+    "fact": "In medieval Arthurian romances, Morgan is associated with Avalon, the island to which the wounded king is taken.",
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "bb4ca2d2376b7864c5b004f66ae4e3bc",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
+    "context": "In Arthurian romance, only a knight of exceptional purity can complete the quest.",
     "question": "Which knight, Lancelot's son, is said to have achieved the Grail quest?",
     "answer": "Galahad",
     "aliases": [
       "Sir Galahad"
     ],
     "fact": "In Malory's telling, Galahad alone was pure enough to sit safely in the Siege Perilous, a deadly empty seat at the Round Table.",
-    "difficulty": 0.8
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "c1602df9cd1999b6ebcdd1a51676a670",
     "topic": "mythology",
     "subtopic": "Arthurian legend",
+    "context": "A love potion binds an Irish princess to the knight escorting her to Cornwall.",
     "question": "Which knight's secret love for Isolde ended in tragedy?",
     "answer": "Tristan",
     "aliases": [
@@ -866,90 +1028,106 @@
       "Tristran"
     ],
     "fact": "Tristan was said to be a skilled harpist, and Wagner's opera Tristan und Isolde is based on this medieval legend.",
-    "difficulty": 0.9
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "c1d136a33b0c419f88d8f30b7cb71fdc",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
-    "question": "Which reptile famously sheds its entire skin periodically?",
+    "context": "The emblem at the center of Mexico's flag recalls the founding of Tenochtitlan.",
+    "question": "What animal does the eagle hold as it perches on a cactus?",
     "answer": "Snake",
     "aliases": [
       "Serpent"
     ],
     "fact": "That sign appears on Mexico's flag and coat of arms, so the eagle, cactus, and snake still represent the founding legend.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "a846281214bbfa768e59d1a8a2d5a97b",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
-    "question": "Which sacred Maya text survives in a copy made by a Dominican friar in the 1700s, who preserved the K'iche' original with a Spanish translation?",
+    "context": "A K'iche' Maya creation narrative tells how the Hero Twins faced the lords of the underworld.",
+    "question": "What is the name of the book that preserves the story?",
     "answer": "Popol Vuh",
     "aliases": [
       "Popol Vu"
     ],
     "fact": "The Popol Vuh survives in a copy made by a Dominican friar in the 1700s, who preserved the K'iche' original with a Spanish translation.",
-    "difficulty": 0.5
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "cde5ff8da2574abaa3450fb312792523",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
-    "question": "What was the Aztec underworld called?",
+    "context": "In Mexica belief, many of the dead made a long journey through nine levels.",
+    "question": "What was the Nahuatl name for the underworld they traveled through?",
     "answer": "Mictlan",
     "aliases": [
       "Mictlán"
     ],
     "fact": "Aztecs sometimes buried a small dog with the dead, believing it would help its owner cross a river on the journey.",
-    "difficulty": 0.45
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "2607b2abbd40b1205ee286e00923424e",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
+    "context": "In Aztec art, the deity's name means Smoking Mirror.",
     "question": "Which obsidian mirror god represented both creation and destruction for the Aztecs?",
     "answer": "Tezcatlipoca",
     "aliases": [
       "Tezcatlipoka"
     ],
     "fact": "The Aztec obsidian mirror was a symbol of divine power, and the name Tezcatlipoca is often translated as smoking mirror.",
-    "difficulty": 0.55
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "afde72068ddd3cda8c2239cee840de88",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
-    "question": "Which god of war and the sun was the patron deity of the Aztecs?",
+    "context": "A hummingbird is one of the war god's traditional emblems.",
+    "question": "Which Aztec warrior god shared the main temple with Tlaloc?",
     "answer": "Huitzilopochtli",
     "aliases": [
       "Huitzilopochli",
       "Huitzilopotchli"
     ],
     "fact": "The Templo Mayor in Tenochtitlan had twin shrines on its summit, one for Huitzilopochtli and one for the rain god Tlaloc.",
-    "difficulty": 0.75
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "5ec65e5541129762ab84e6d2e4d08bc8",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
-    "question": "What is the name of the Aztec earth mother goddess?",
+    "context": "In Mexica sculpture, the mother's skirt is made of intertwined snakes.",
+    "question": "Which Aztec mother goddess has a name meaning Serpent Skirt?",
     "answer": "Coatlicue",
     "aliases": [
       "Coatlique",
       "Coatlicué"
     ],
     "fact": "The huge Coyolxauhqui stone, found in Mexico City in 1978, shows her daughter dismembered by her newborn brother.",
-    "difficulty": 0.85
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "47a95f52855a4f370c15d932dc8e10df",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
-    "question": "In Maya belief, what was the underworld called where humans went after death?",
+    "context": "In the K'iche' Maya Hero Twins story, the brothers face deadly trials below ground.",
+    "question": "What is the name of the underworld in the Popol Vuh?",
     "answer": "Xibalba",
     "aliases": [
       "Xibalbá"
     ],
     "fact": "The Hero Twins outwitted Xibalba's lords with tricks, including a fake death and a magical resurrection.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "df2fad8511a245d9730c333a6f06215d",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
+    "context": "In Maya art, a long-nosed deity splits the clouds with a lightning axe.",
     "question": "What is the name of the Maya rain god?",
     "answer": "Chaac",
     "aliases": [
@@ -957,24 +1135,28 @@
       "Chaak"
     ],
     "fact": "Uxmal's Governor's Palace is covered with carved stone masks of Chaac arranged in intricate mosaic patterns.",
-    "difficulty": 0.9
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "0ac71220f8011839859de35a5f92fbff",
     "topic": "mythology",
     "subtopic": "Aztec and Maya myths",
-    "question": "Which feathered serpent deity was central to Aztec cosmology and prophecy?",
+    "context": "In the Nahuatl name of an Aztec deity, quetzal feathers meet a serpent.",
+    "question": "Which Aztec god is depicted as a feathered serpent?",
     "answer": "Quetzalcoatl",
     "aliases": [
       "Kukulkan",
       "Kukulcan"
     ],
     "fact": "The Maya called this deity Kukulkan, and at Chichen Itza the equinox sun casts a serpent shadow down the pyramid stairs.",
-    "difficulty": 0.6
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "2ea2b13032f7ff05d5a276bb7801a05f",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
-    "question": "Which Celtic hero fathered a son with the fairy woman Aoife?",
+    "context": "In Ireland's Ulster Cycle, a young warrior earns the name Hound of Culann.",
+    "question": "Which hero defends Ulster during the Cattle Raid of Cooley?",
     "answer": "Cu Chulainn",
     "aliases": [
       "Cuchulainn",
@@ -982,22 +1164,26 @@
       "Cú Chulainn"
     ],
     "fact": "Cú Chulainn means hound of Culann, and the boy offered to serve as the smith's guard dog until a replacement was found.",
-    "difficulty": 0.35
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "f1bf58f875b8ad8b6a4463489dce4663",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
-    "question": "What is the name of the shoemaking fairy?",
+    "context": "In Irish folklore",
+    "question": "Which small shoemaking fairy is said to guard a hidden pot of gold?",
     "answer": "Leprechaun",
     "aliases": [
       "Leprechauns"
     ],
     "fact": "The name leprechaun may come from an Irish phrase meaning one shoemaker, which fits its folklore trade.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "c4e58bdfc8d25ba203951a7f714376f7",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
+    "context": "In Irish tradition, a family might hear a piercing cry before a loss.",
     "question": "Which wailing female spirit in Irish folklore foretells a family death?",
     "answer": "Banshee",
     "aliases": [
@@ -1005,22 +1191,26 @@
       "Ben Sidhe"
     ],
     "fact": "Some old Irish families were said to have their own banshee, who followed the family line and mourned its members.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "dce6dfb5270ef2976a3b9d4fea4b3c39",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
+    "context": "On the northern coasts of Scotland, tales tell of seals who come ashore as humans.",
     "question": "What are the seal-folk of Scottish and Irish folklore who shed their skins called?",
     "answer": "Selkie",
     "aliases": [
       "Selkies"
     ],
     "fact": "A selkie wife who finds her hidden sealskin often returns to the sea, leaving her human family behind.",
-    "difficulty": 0.45
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "6c68945431a96655fba575519de13375",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
+    "context": "The Irish festival falls at the beginning of February, as spring approaches.",
     "question": "Which Irish goddess is linked to the festival of Imbolc?",
     "answer": "Brigid",
     "aliases": [
@@ -1029,11 +1219,13 @@
       "Brighid"
     ],
     "fact": "Saint Brigid's crosses, woven from rushes, are still hung in Irish homes to protect them from harm.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "592873801f146010506791b365980bc6",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
+    "context": "In Irish legend, the battle of Mag Tuired pits the gods against a rival people.",
     "question": "Which monstrous sea-raider race fought the Tuatha Dé Danann in Irish myth?",
     "answer": "Fomorians",
     "aliases": [
@@ -1041,12 +1233,14 @@
       "Formorians"
     ],
     "fact": "The Fomorians are often shown as one-handed, one-footed giants, and they were defeated at the Battle of Mag Tuired.",
-    "difficulty": 0.6
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "47600959313cbeb1d2a28c1b5e1295b2",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
-    "question": "In Celtic mythology, which goddess was associated with war and sovereignty?",
+    "context": "In Irish stories, a goddess associated with battle sometimes appears as a crow.",
+    "question": "Which Irish war goddess is linked to the fate of Cú Chulainn?",
     "answer": "Morrigan",
     "aliases": [
       "The Morrigan",
@@ -1054,11 +1248,13 @@
       "Morrigu"
     ],
     "fact": "The Morrigan's name is often translated as great queen or phantom queen, and crows were her sacred birds.",
-    "difficulty": 0.55
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "2c766d3e76a17e192bfe9c7f45a7f8cd",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
+    "context": "In an Irish legend, a giant lays a stone crossing toward Scotland.",
     "question": "Which giant hero is said to have built the Giant's Causeway?",
     "answer": "Finn McCool",
     "aliases": [
@@ -1069,30 +1265,34 @@
       "Fin McCool"
     ],
     "fact": "In one legend, Finn built the causeway to reach his Scottish rival Benandonner, a giant who had challenged him to a fight.",
-    "difficulty": 0.6
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "fc0e35d98356239610162e570b898bfc",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
-    "question": "What is the name of the Welsh giant king?",
+    "context": "In the Welsh Mabinogi, a giant king crosses the sea to help his sister Branwen.",
+    "question": "Which king is also known by the epithet “the Blessed”?",
     "answer": "Bran",
     "aliases": [
       "Bendigeidfran",
       "Bran the Blessed"
     ],
     "fact": "Legend says Bran's head was buried facing France, on the White Mount in London, to protect Britain from invasion.",
-    "difficulty": 0.75
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "e3fc8aa56b69ef89e03754d9d7d23b5e",
     "topic": "mythology",
     "subtopic": "Celtic and other folklore",
-    "question": "What is the name of the Welsh sorceress?",
+    "context": "In Welsh legend, Gwion Bach accidentally tastes three drops from a cauldron of inspiration.",
+    "question": "Which enchantress was brewing the potion in the cauldron?",
     "answer": "Cerridwen",
     "aliases": [
       "Ceridwen",
       "Cerridwin"
     ],
     "fact": "The boy, Gwion Bach, shape-shifted to escape her and was eventually reborn as the poet Taliesin.",
-    "difficulty": 0.85
+    "difficulty": 0.9
   }
 ]

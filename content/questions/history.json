@@ -1,7 +1,9 @@
 [
   {
+    "sourceKey": "048d20bea227423f956df1c0da44e9b8",
     "topic": "history",
     "subtopic": "ancient Egypt",
+    "context": "At Giza in ancient Egypt",
     "question": "The Great ___ at Giza was built as Khufu's tomb.",
     "answer": "Pyramid",
     "aliases": [
@@ -13,9 +15,11 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "5f19125f58be02a9e8d316839a9f0aff",
     "topic": "history",
     "subtopic": "ancient Egypt",
-    "question": "Carter discovered the nearly intact tomb of the boy king ___.",
+    "context": "In 1922, Howard Carter uncovered a royal tomb in Egypt's Valley of the Kings.",
+    "question": "Which young pharaoh was buried in the tomb Carter uncovered?",
     "answer": "Tutankhamun",
     "aliases": [
       "Tutankhamen",
@@ -24,11 +28,13 @@
       "King Tutankhamun"
     ],
     "fact": "Tutankhamun's tomb held more than 5,000 objects, including three nested coffins, one made of solid gold.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "60a27a9af316e96dcca844c44d321c6f",
     "topic": "history",
     "subtopic": "ancient Egypt",
+    "context": "Ancient Egyptian scribes carved birds, reeds, and other signs into temple walls.",
     "question": "Egypt's picture writing system is called ___.",
     "answer": "Hieroglyphs",
     "aliases": [
@@ -37,84 +43,100 @@
       "Hieroglyphic"
     ],
     "fact": "Egyptian writing stayed unreadable for more than 1,400 years, until Champollion used the Rosetta Stone in 1822.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "cfdcc6a4379d4f6b3ba9ef64b3e9dc3c",
     "topic": "history",
     "subtopic": "ancient Egypt",
-    "question": "The mineral salt used to dry the bodies is called ___.",
+    "context": "Ancient Egyptian embalmers dried the body before wrapping it in linen.",
+    "question": "What natural salt mixture did Egyptian embalmers use for drying?",
     "answer": "Natron",
     "aliases": [
       "Natrum"
     ],
     "fact": "Ancient glassmakers in Egypt also used this mineral salt, which was harvested from dry lake beds in the Wadi El Natrun.",
-    "difficulty": 0.5
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "8b9700561fdd2672b5fad9ecb4675808",
     "topic": "history",
     "subtopic": "ancient Egypt",
+    "context": "In ancient Egypt, a queen allied herself with Julius Caesar and Mark Antony.",
     "question": "Which queen, the last ruler of Ptolemaic Egypt, died in 30 BC?",
     "answer": "Cleopatra",
     "aliases": [
       "Cleopatra VII"
     ],
     "fact": "This last Egyptian ruler lived closer in time to the 1969 Moon landing than to the building of the Great Pyramid.",
-    "difficulty": 0.4
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "18b89b63cfb67e412287563bc972760c",
     "topic": "history",
     "subtopic": "ancient Egypt",
+    "context": "The Rosetta Stone records the same decree using three scripts.",
     "question": "Besides hieroglyphic and Demotic, the Rosetta Stone's third script is ___.",
     "answer": "Greek",
     "aliases": [
       "Ancient Greek"
     ],
     "fact": "The stone repeats the same decree in all three scripts, so scholars could match the familiar text against the unknown ones.",
-    "difficulty": 0.6
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "f58386ffea51fec5b5255689fb782c18",
     "topic": "history",
     "subtopic": "ancient Egypt",
+    "context": "In ancient Egypt, Akhenaten tried to center religious life on a single deity.",
     "question": "The sun disk Akhenaten worshipped alone was called the ___.",
     "answer": "Aten",
     "aliases": [
       "Aton"
     ],
     "fact": "Akhenaten moved the capital to a new city, Akhetaten, and his name was chiselled out of many monuments after his death.",
-    "difficulty": 0.8
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "a670870b308f71e5e3fb62c1e1cf97ce",
     "topic": "history",
     "subtopic": "ancient Egypt",
+    "context": "Green powder for Egyptian eye paint came from grinding a copper mineral.",
     "question": "The copper ore Egyptians used for eye makeup was ___.",
     "answer": "Malachite",
     "aliases": [],
     "fact": "Malachite is a bright green copper carbonate mineral whose banded stone was also prized for jewelry and decorative inlays.",
-    "difficulty": 0.85
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "d8f253cfd245aafdd77c811578514659",
     "topic": "history",
     "subtopic": "ancient Greece",
-    "question": "The Olympics at Olympia honored which god, ruler of Mount Olympus?",
+    "context": "At the original Olympic Games in ancient Greece",
+    "question": "Which god of thunder did the ancient athletes honor at Olympia?",
     "answer": "Zeus",
     "aliases": [],
     "fact": "The ancient Olympic Games ran for over a thousand years, from 776 BC until Emperor Theodosius banned them in AD 393.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "98c66585841116a46f8f582edba5d7ca",
     "topic": "history",
     "subtopic": "ancient Greece",
+    "context": "In Athens, one philosopher founded the Academy and taught Aristotle.",
     "question": "Socrates's most famous student, who wrote dialogues about him, was ___.",
     "answer": "Plato",
     "aliases": [
       "Platon"
     ],
     "fact": "Socrates never wrote anything down, so most of what we know about him comes from the writings of his students.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "a2e9373fe2781d85d52bf10766629c2d",
     "topic": "history",
     "subtopic": "ancient Greece",
+    "context": "On the Acropolis above Athens",
     "question": "The Parthenon was dedicated to the goddess ___.",
     "answer": "Athena",
     "aliases": [
@@ -122,11 +144,13 @@
       "Pallas Athena"
     ],
     "fact": "Lord Elgin removed many of the Parthenon's marble sculptures in the early 1800s, and they now sit in the British Museum.",
-    "difficulty": 0.4
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "9d420b6d33cb29706aabfd79d89fab57",
     "topic": "history",
     "subtopic": "ancient Greece",
+    "context": "Ancient geometry students learned proofs from a book called the Elements.",
     "question": "The Elements was written around 300 BC by the mathematician ___.",
     "answer": "Euclid",
     "aliases": [
@@ -134,54 +158,64 @@
       "Eukleides"
     ],
     "fact": "The Elements was so widely taught that it stayed the standard geometry textbook for roughly two thousand years.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "65c8cd71220401454bdf7fe0ff6c2c1b",
     "topic": "history",
     "subtopic": "ancient Greece",
-    "question": "That famous 490 BC victory took place at ___.",
+    "context": "In 490 BC, an Athenian army defeated a Persian force northeast of Athens.",
+    "question": "Which ancient battlefield gave its name to a long-distance running event?",
     "answer": "Marathon",
     "aliases": [
       "Battle of Marathon"
     ],
     "fact": "A legend says a runner carried news of the victory to Athens and collapsed, inspiring the modern long-distance race.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "e72b51a6f494128e3fcadca4c10c0007",
     "topic": "history",
     "subtopic": "ancient Greece",
+    "context": "Ancient Athenians scratched a citizen's name onto pieces of broken pottery.",
     "question": "What was the Athenian practice of voting to temporarily banish an unpopular leader called?",
     "answer": "Ostracism",
     "aliases": [],
     "fact": "Thousands of these inscribed shards survive today, including some that name famous Athenian politicians.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "1cd1f83b8e7c8ebf0970a9c7a0fa838e",
     "topic": "history",
     "subtopic": "ancient Greece",
+    "context": "Alexander inherited the throne from Philip II in a kingdom north of the Greek city-states.",
     "question": "The prince, Alexander the Great, was born in the kingdom of ___.",
     "answer": "Macedon",
     "aliases": [
       "Macedonia"
     ],
     "fact": "Alexander founded many cities named after himself, and the one in Egypt became a major center of learning.",
-    "difficulty": 0.65
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "882fdfc89ed174d76a94770e4db0ce3e",
     "topic": "history",
     "subtopic": "ancient Greece",
-    "question": "That scholar, Eratosthenes, worked at the great library of ___.",
+    "context": "Eratosthenes estimated the size of the Earth while working in Egypt.",
+    "question": "In which Egyptian port city did Eratosthenes direct the famous ancient library?",
     "answer": "Alexandria",
     "aliases": [
       "Alexandria, Egypt"
     ],
     "fact": "Eratosthenes estimated Earth's circumference within a few percent of the modern value around 240 BC.",
-    "difficulty": 0.8
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "cef11d064a1e6c0dcf29615b59de2879",
     "topic": "history",
     "subtopic": "ancient Rome",
-    "question": "Caesar's adopted heir, who became Rome's first emperor, was named ___.",
+    "context": "Julius Caesar's adopted heir defeated Antony and Cleopatra.",
+    "question": "What imperial title became the name of Rome's first emperor?",
     "answer": "Augustus",
     "aliases": [
       "Octavian",
@@ -189,149 +223,177 @@
       "Gaius Octavius"
     ],
     "fact": "The month of August is named after him, and the story goes that it was lengthened to match July.",
-    "difficulty": 0.15
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f93195dcd76db4a13e47ef6469b4932c",
     "topic": "history",
     "subtopic": "ancient Rome",
-    "question": "The famous Roman amphitheater in the center of the city is the ___.",
+    "context": "In the heart of ancient Rome",
+    "question": "Which enormous amphitheater hosted gladiator fights?",
     "answer": "Colosseum",
     "aliases": [
       "Coliseum",
       "Flavian Amphitheatre"
     ],
     "fact": "The Colosseum held roughly 50,000 spectators, and it still stands today, nearly two thousand years after it opened.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "87b85ba6eba1e4b89cda1f86eb861afb",
     "topic": "history",
     "subtopic": "ancient Rome",
+    "context": "Ancient Roman road builders laid stone routes that armies could use for centuries.",
     "question": "The road from Rome to Brindisi, one of the earliest, is called the ___ Way.",
     "answer": "Appian",
     "aliases": [
       "Via Appia"
     ],
     "fact": "The Appian Way was begun in 312 BC, and parts of its ancient paving stones are still walkable today.",
-    "difficulty": 0.45
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "188b21327cc315f633ff47557e7b7e57",
     "topic": "history",
     "subtopic": "ancient Rome",
+    "context": "The western imperial court moved to a city near the Adriatic protected by marshes.",
     "question": "Which city became the Western Roman Empire's capital in 402?",
     "answer": "Ravenna",
     "aliases": [],
     "fact": "Ravenna preserves dazzling fifth- and sixth-century mosaics from its years as an imperial and Byzantine capital.",
-    "difficulty": 0.4
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "0d296ea86af5d8ea5d079637d83987d9",
     "topic": "history",
     "subtopic": "ancient Rome",
+    "context": "In the Punic Wars, one commander crossed the Alps with war elephants.",
     "question": "Hannibal's home city, a North African power that fought Rome, was ___.",
     "answer": "Carthage",
     "aliases": [
       "Carthago"
     ],
     "fact": "Hannibal won major battles in Italy for over a decade, yet Rome won the war by invading his homeland in North Africa.",
-    "difficulty": 0.65
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "c0be728e7b16dfe40c1fe226cf95ca39",
     "topic": "history",
     "subtopic": "ancient Rome",
+    "context": "Today visitors can walk through the ruins of a vast bath complex south of central Rome.",
     "question": "Rome's huge public baths, completed in AD 216, are named after Emperor ___.",
     "answer": "Caracalla",
     "aliases": [],
     "fact": "The Baths of Caracalla could hold around 1,600 bathers at once, and their ruins still host summer opera performances.",
-    "difficulty": 0.6
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "7b247a9eb0bb2f5b726780df164050a3",
     "topic": "history",
     "subtopic": "ancient Rome",
+    "context": "On the Bosporus, the same city has served Byzantine and Ottoman emperors.",
     "question": "Constantinople, the eastern Roman capital, is today the Turkish city of ___.",
     "answer": "Istanbul",
     "aliases": [
       "Istanbul, Turkey"
     ],
     "fact": "Constantinople's Hagia Sophia served as a church for nearly 900 years, then a mosque, a museum, and a mosque again.",
-    "difficulty": 0.7
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "faf2470d14a83769a4ec8592d0406506",
     "topic": "history",
     "subtopic": "ancient Rome",
-    "question": "The small river Caesar crossed that night, the ___, was a point of no return.",
+    "context": "In 49 BC, Caesar led his army across a river into Italy.",
+    "question": "Which river gave its name to an expression for passing a point of no return?",
     "answer": "Rubicon",
     "aliases": [
       "Rubicon River"
     ],
     "fact": "Today, people still describe an irreversible decision as 'crossing the Rubicon,' a phrase from Caesar's 49 BC march.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "09da21ad1747b1b99f7f455019aadcd0",
     "topic": "history",
     "subtopic": "medieval Europe",
+    "context": "William sailed from Normandy and defeated Harold Godwinson in southern England.",
     "question": "The Battle of Hastings, which made William the Conqueror king of England, was fought in the year ___.",
     "answer": "1066",
     "aliases": [
       "AD 1066"
     ],
     "fact": "The Bayeux Tapestry that depicts the conquest is really an embroidery, about 70 meters long, stitched with wool on linen.",
-    "difficulty": 0.2
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "ed6c678158772ee09eb8b033c43cd9d5",
     "topic": "history",
     "subtopic": "medieval Europe",
-    "question": "The water-filled barrier around a castle is called a ___.",
+    "context": "Outside a medieval castle",
+    "question": "What water-filled barrier might a knight cross on a drawbridge?",
     "answer": "Moat",
     "aliases": [
       "Moats"
     ],
     "fact": "Many castles had a drawbridge over their moat, which could be raised at night to block the only entrance.",
-    "difficulty": 0.2
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "955a00e4794ff24134f44bdc33b9b867",
     "topic": "history",
     "subtopic": "medieval Europe",
-    "question": "The pope's official residence, a tiny independent state inside Rome, is the ___.",
+    "context": "In Rome, St. Peter's Basilica stands inside a tiny independent country.",
+    "question": "What city-state is the seat of the papacy?",
     "answer": "Vatican",
     "aliases": [
       "Vatican City"
     ],
     "fact": "This is the world's smallest independent country by both area and population, covering about 0.44 square kilometers.",
-    "difficulty": 0.3
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "4e2d0dbfd52028b1b0ee72174d483073",
     "topic": "history",
     "subtopic": "medieval Europe",
+    "context": "English barons confronted King John at Runnymede in 1215.",
     "question": "King John's 1215 charter of liberties is known as the ___.",
     "answer": "Magna Carta",
     "aliases": [
       "Magna Charta"
     ],
     "fact": "Only four original copies of the 1215 charter survive, and one of them is held by the British Library.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "cd0d556972a21073bac3b9100fd92bbc",
     "topic": "history",
     "subtopic": "medieval Europe",
+    "context": "The medieval plague takes its scientific name from the bacterium that causes it.",
     "question": "The Black Death was caused by the bacterium Yersinia ___.",
     "answer": "Pestis",
     "aliases": [],
     "fact": "Historians estimate the Black Death killed roughly a third to half of Europe's population in about five years.",
-    "difficulty": 0.5
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "e8e5eafe917cf97c16f9cd47ef07cd80",
     "topic": "history",
     "subtopic": "medieval Europe",
+    "context": "A printer can rearrange individual characters to print a new page.",
     "question": "Gutenberg's invention of reusable metal letters is called movable ___.",
     "answer": "Type",
     "aliases": [
       "Types"
     ],
     "fact": "Gutenberg's Bible, printed around 1455, was one of the first major books produced with his new printing press.",
-    "difficulty": 0.5
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f9c4455495f3ba108b849bccb689cb00",
     "topic": "history",
     "subtopic": "medieval Europe",
+    "context": "Before soaring Gothic cathedrals, European builders favored thick stone walls.",
     "question": "Which medieval architectural style uses round arches and massive walls?",
     "answer": "Romanesque",
     "aliases": [
@@ -339,11 +401,13 @@
       "Romanesque style"
     ],
     "fact": "Romanesque churches often used barrel vaults and thick stone supports to carry their heavy roofs.",
-    "difficulty": 0.4
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "6d169fcc940ff26d855c50ce2e89d4c0",
     "topic": "history",
     "subtopic": "medieval Europe",
+    "context": "An Italian poet imagined a journey through Hell, Purgatory, and Paradise.",
     "question": "Who wrote The Divine Comedy?",
     "answer": "Dante",
     "aliases": [
@@ -351,137 +415,163 @@
       "Alighieri"
     ],
     "fact": "Dante's Inferno places traitors in the ninth and deepest circle of hell, frozen solid in a vast lake of ice.",
-    "difficulty": 0.65
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "83086005e660abdf80ca39254d56d20f",
     "topic": "history",
     "subtopic": "the age of exploration",
-    "question": "Columbus sailed under the flag of which European kingdom that funded his voyage?",
+    "context": "Ferdinand and Isabella sponsored a voyage across the Atlantic in 1492.",
+    "question": "What modern country is associated with the monarchs who sponsored Columbus?",
     "answer": "Spain",
     "aliases": [
       "Spanish",
       "Kingdom of Spain"
     ],
     "fact": "Columbus died believing he had reached Asia, and the continents were named after Amerigo Vespucci instead of him.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "8c96f9ee8a6753e42687ee52c91d2db9",
     "topic": "history",
     "subtopic": "the age of exploration",
-    "question": "Bartolomeu Dias rounded Africa's southern tip, the Cape of ___.",
+    "context": "Portuguese sailors searched for a sea route around Africa to Asia.",
+    "question": "Dias rounded the South African headland now known as the Cape of ___.",
     "answer": "Good Hope",
     "aliases": [
       "Good hope"
     ],
     "fact": "Da Gama's arrival in India opened a sea route that Portugal dominated for much of the next century.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "30dbeadad807aba61a108ae818ea58d2",
     "topic": "history",
     "subtopic": "the age of exploration",
-    "question": "Magellan died during the trip, but his crew completed the first circumnavigation of the ___.",
+    "context": "On Magellan's westward expedition",
+    "question": "Magellan's expedition was the first to sail all the way around the ___.",
     "answer": "Globe",
     "aliases": [
       "World",
       "Earth"
     ],
     "fact": "Magellan died in the Philippines in 1521, and only one of the five ships made it home, with fewer than twenty survivors.",
-    "difficulty": 0.3
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "655a112527e5bfb0fd0a1241b51e2461",
     "topic": "history",
     "subtopic": "the age of exploration",
-    "question": "Cortes's conquest toppled the Aztec Empire, in the land now called ___.",
+    "context": "Tenochtitlan once stood on an island in Lake Texcoco.",
+    "question": "In which present-day country did the Aztecs build their capital?",
     "answer": "Mexico",
     "aliases": [],
     "fact": "Tenochtitlan sat on an island in Lake Texcoco and was linked to the shore by causeways and canals.",
-    "difficulty": 0.45
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "4c58db757586d7d242bbeb48002f11dc",
     "topic": "history",
     "subtopic": "the age of exploration",
-    "question": "Cabral's landfall in 1500 is now the South American country of ___.",
+    "context": "Portuguese sailors under Pedro Álvares Cabral reached South America in 1500.",
+    "question": "Which country grew from Portugal's largest South American colony?",
     "answer": "Brazil",
     "aliases": [],
     "fact": "The country is named after brazilwood, a tree whose red dye was prized in Europe and harvested heavily by Portuguese traders.",
-    "difficulty": 0.5
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "dd7f03d5066d047b1feefa12fbb039bc",
     "topic": "history",
     "subtopic": "the age of exploration",
-    "question": "Zheng He's fleets sailed as far as the East African coast, to the port of ___.",
+    "context": "In the Ming period, China's treasure fleets reached ports on the Indian Ocean.",
+    "question": "Which Kenyan port north of Mombasa received an expedition led by Zheng He?",
     "answer": "Malindi",
     "aliases": [
       "Malindi, Kenya"
     ],
     "fact": "Zheng He made seven major voyages between 1405 and 1433, decades before Columbus sailed the Atlantic.",
-    "difficulty": 0.7
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "9f1c0fa861cf60db15cdfd6664e6c4be",
     "topic": "history",
     "subtopic": "the age of exploration",
+    "context": "In Peru, the Incas ruled from a city high in the Andes.",
     "question": "The Inca capital, the great highland city of the empire, was located at ___.",
     "answer": "Cusco",
     "aliases": [
       "Cuzco"
     ],
     "fact": "Inca masons cut stones so precisely that many of their walls stand without mortar, surviving centuries of earthquakes.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "b68a432d0477095437adc97bf4278f70",
     "topic": "history",
     "subtopic": "the age of exploration",
-    "question": "Tasman's discovery is now the Pacific island nation of ___.",
+    "context": "Māori had settled the islands long before Abel Tasman's expedition reached them in 1642.",
+    "question": "Which present-day island country southeast of Australia did Tasman visit?",
     "answer": "New Zealand",
     "aliases": [
       "Aotearoa",
       "NZ"
     ],
     "fact": "Tasman first named this land Staten Landt, after the Dutch parliament, before mapmakers gave it a different name.",
-    "difficulty": 0.8
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "a03d248e677eb6855e697a5c6b259efb",
     "topic": "history",
     "subtopic": "American history",
-    "question": "That document was the Declaration of ___.",
+    "context": "In Philadelphia in 1776, delegates announced a break with Britain.",
+    "question": "What word completes the title Declaration of ___?",
     "answer": "Independence",
     "aliases": [],
     "fact": "John Adams predicted Americans would celebrate July 2, the day Congress voted for independence, not the day the declaration was adopted.",
     "difficulty": 0.1
   },
   {
+    "sourceKey": "1b2f2daa69c4b7dd1f18d60990077a55",
     "topic": "history",
     "subtopic": "American history",
-    "question": "Washington's estate, Mount Vernon, sits on the Potomac River in the state of ___.",
+    "context": "At George Washington's Mount Vernon estate",
+    "question": "Which U.S. state is home to Washington's plantation along the Potomac River?",
     "answer": "Virginia",
     "aliases": [
       "VA"
     ],
     "fact": "Washington never lived in the White House, which was not finished until after his presidency ended.",
-    "difficulty": 0.15
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "962644b53a27e2113b9571d25f8bb243",
     "topic": "history",
     "subtopic": "American history",
-    "question": "Lincoln's short speech at that battlefield is called the Gettysburg ___.",
+    "context": "In 1863, Abraham Lincoln spoke at the dedication of a Civil War cemetery.",
+    "question": "What word completes the title of Lincoln's Gettysburg ___?",
     "answer": "Address",
     "aliases": [],
     "fact": "The Gettysburg Address was only about 270 words long, yet it became one of the most quoted speeches in American history.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "eced35a1fd75c416d75ce644602e3786",
     "topic": "history",
     "subtopic": "American history",
-    "question": "That 1803 land deal with France is called the Louisiana ___.",
+    "context": "In 1803, the United States bought land west of the Mississippi from France.",
+    "question": "What word completes the name Louisiana ___?",
     "answer": "Purchase",
     "aliases": [],
     "fact": "The 1803 territory deal cost about 15 million dollars, which works out to roughly three cents an acre.",
-    "difficulty": 0.4
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "6efabd10b775f55a6cd39666d18e0834",
     "topic": "history",
     "subtopic": "American history",
-    "question": "That first coast-to-coast line was called the transcontinental ___.",
+    "context": "In 1869, workers joined two sets of tracks at Promontory Summit, Utah.",
+    "question": "What mode of transportation did the first American transcontinental line use?",
     "answer": "Railroad",
     "aliases": [
       "Railway",
@@ -489,46 +579,54 @@
       "Railroad line"
     ],
     "fact": "Chinese laborers did much of the dangerous work of blasting tunnels through the Sierra Nevada for this line.",
-    "difficulty": 0.4
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "31989c97d827fc5c6cb71eb5b72d3db4",
     "topic": "history",
     "subtopic": "American history",
-    "question": "Guiding them through the mountains partly was a Shoshone woman named ___.",
+    "context": "In the early 1800s, Lewis and Clark traveled overland to the Pacific.",
+    "question": "Which Shoshone woman served as an interpreter on the expedition?",
     "answer": "Sacagawea",
     "aliases": [
       "Sacajawea",
       "Sakakawea"
     ],
     "fact": "A US gold dollar coin issued in 2000 features this young Shoshone guide, one of the few women shown on American currency.",
-    "difficulty": 0.55
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "7ee034d3beed295c064994d2212504ce",
     "topic": "history",
     "subtopic": "American history",
-    "question": "Abraham Lincoln lost that Illinois Senate race to Stephen ___.",
+    "context": "In 1858, Abraham Lincoln debated his opponent in seven Illinois towns.",
+    "question": "What was the surname of Lincoln's Senate opponent, Stephen ___?",
     "answer": "Douglas",
     "aliases": [
       "Stephen Douglas",
       "Stephen A. Douglas"
     ],
     "fact": "Lincoln lost the Senate race, but the debates made him a national figure and helped win him the presidency in 1860.",
-    "difficulty": 0.66
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "a09eac64efa231e68cb1ea3a913a284d",
     "topic": "history",
     "subtopic": "American history",
-    "question": "That president, named Andrew ___, survived the Senate trial by a single vote.",
+    "context": "In 1868, the House impeached the president who had succeeded Abraham Lincoln.",
+    "question": "What was the surname of President Andrew ___, acquitted by one Senate vote?",
     "answer": "Johnson",
     "aliases": [
       "Andrew Johnson"
     ],
     "fact": "Johnson survived his Senate trial by just one vote, one of the closest margins in American impeachment history.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "90b7951911ef0b1b274d34e48b988574",
     "topic": "history",
     "subtopic": "World War I and II",
+    "context": "A Dutch dancer was put on trial in France in 1917.",
     "question": "Mata Hari was executed for espionage during which conflict?",
     "answer": "World War I",
     "aliases": [
@@ -539,86 +637,102 @@
       "Great War"
     ],
     "fact": "More than 15 million people died in that global conflict, and the armistice took effect at the eleventh hour of November 11, 1918.",
-    "difficulty": 0.2
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "6eff4bfc31eba899ac8264b763a70bc6",
     "topic": "history",
     "subtopic": "World War I and II",
-    "question": "The surprise attack struck the naval base at ___.",
+    "context": "On December 7, 1941, Japanese aircraft attacked the U.S. Pacific Fleet.",
+    "question": "What naval base in Hawaii was the target of the attack?",
     "answer": "Pearl Harbor",
     "aliases": [
       "Pearl Harbour"
     ],
     "fact": "The attack killed about 2,400 Americans, and Congress declared war on Japan the very next day.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "682b45e5b1ac1e70009f3d43681dc444",
     "topic": "history",
     "subtopic": "World War I and II",
-    "question": "That D-Day invasion was part of an Allied operation code-named ___.",
+    "context": "Allied troops landed in Normandy on June 6, 1944.",
+    "question": "The wider Allied campaign to invade Normandy was code-named Operation ___.",
     "answer": "Overlord",
     "aliases": [],
     "fact": "About 156,000 Allied troops crossed the Channel or landed by air on the first day, a huge logistical feat.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "05d956799be771c22d37f6bfcfad5303",
     "topic": "history",
     "subtopic": "World War I and II",
+    "context": "In 1940, RAF pilots defended their country against the Luftwaffe.",
     "question": "The 1940 air battle defending the skies over the UK, won by the RAF, is called the Battle of ___.",
     "answer": "Britain",
     "aliases": [
       "Great Britain"
     ],
     "fact": "Churchill praised the RAF pilots by saying that never was so much owed by so many to so few.",
-    "difficulty": 0.5
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "869617154ce374f6958d72be3c0651ed",
     "topic": "history",
     "subtopic": "World War I and II",
-    "question": "The brutal defense of the city of ___ in 1942 and 1943 turned the tide against Germany.",
+    "context": "On the Volga, an encircled German army surrendered in February 1943.",
+    "question": "What was the city's wartime name during the famous battle?",
     "answer": "Stalingrad",
     "aliases": [
-      "Volgograd"
+      "Battle of Stalingrad"
     ],
     "fact": "The city was renamed Volgograd in 1961, and the battle caused more than a million casualties on both sides.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "ad189d56056227b0ee167327a1291e8c",
     "topic": "history",
     "subtopic": "World War I and II",
-    "question": "That decisive June 1942 battle was the Battle of ___.",
+    "context": "In June 1942, the U.S. Navy defeated a Japanese carrier force in the Pacific.",
+    "question": "Which atoll gave the naval battle its name?",
     "answer": "Midway",
     "aliases": [
       "Midway Atoll"
     ],
     "fact": "Japan lost four large aircraft carriers in that battle, a blow that ended its naval advantage in the Pacific.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "69b2ae06b1d5d943a7b6236b634ee376",
     "topic": "history",
     "subtopic": "World War I and II",
-    "question": "Which scientist proposed the concept of a universal computing machine in his 1936 paper?",
+    "context": "During World War II, a British mathematician worked at Bletchley Park.",
+    "question": "Which computing pioneer helped design a machine to decipher Enigma messages?",
     "answer": "Turing",
     "aliases": [
       "Alan Turing"
     ],
     "fact": "Turing's bombe machines tested Enigma settings at high speed, and the team read German messages daily for the Allies.",
-    "difficulty": 0.68
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "b6475a1e868e3d548dff947748916963",
     "topic": "history",
     "subtopic": "World War I and II",
+    "context": "After World War II, Allied judges tried leading Nazi officials in a German city.",
     "question": "The major war crimes trials of 1945 and 1946 took place in the city of ___.",
     "answer": "Nuremberg",
     "aliases": [
       "Nurnberg"
     ],
     "fact": "Defendants at these trials were charged with crimes against peace, a charge never before used in an international court.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "3df73266af034c6a08e0307b74a07a93",
     "topic": "history",
     "subtopic": "the Cold War",
+    "context": "After World War II, the United States and the USSR competed for global influence.",
     "question": "The decades-long U.S.–Soviet rivalry fought through proxies was the ___ War.",
     "answer": "Cold",
     "aliases": [
@@ -628,41 +742,49 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "8193f5e473a91f37a788709b6fa3ddae",
     "topic": "history",
     "subtopic": "the Cold War",
-    "question": "The barrier dividing East and West Berlin was called the Berlin ___.",
+    "context": "In Berlin during the Cold War",
+    "question": "What word completes the name of the concrete barrier called the Berlin ___?",
     "answer": "Wall",
     "aliases": [
       "Berlin Wall"
     ],
     "fact": "More than 100 people died trying to cross this barrier, which fell in November 1989.",
-    "difficulty": 0.25
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "cfca4908e5db450f068edd0dd12bef5c",
     "topic": "history",
     "subtopic": "the Cold War",
-    "question": "That 13-day standoff is known as the ___ Missile Crisis.",
+    "context": "In 1962, Kennedy and Khrushchev faced off over missiles in the Caribbean.",
+    "question": "What adjective completes the name of the ___ Missile Crisis?",
     "answer": "Cuban",
     "aliases": [
       "Cuba"
     ],
     "fact": "The crisis ended after the US secretly agreed to remove its own missiles from Turkey, a deal kept hidden for decades.",
-    "difficulty": 0.35
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "2841c35f8d9481255f90713bb3aeeeaa",
     "topic": "history",
     "subtopic": "the Cold War",
+    "context": "Radio listeners could hear beeps from the first artificial satellite in 1957.",
     "question": "The Soviet satellite that beat America into orbit was named ___.",
     "answer": "Sputnik",
     "aliases": [
       "Sputnik 1"
     ],
     "fact": "Sputnik weighed about 184 pounds and sent a simple beeping radio signal that amateur radio operators could hear.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "4f33720ebf5c934cf89ca66cb5dedacd",
     "topic": "history",
     "subtopic": "the Cold War",
+    "context": "In the 1980s, reforms called glasnost and perestroika changed life in the USSR.",
     "question": "The last leader of the Soviet Union, who introduced glasnost, was Mikhail ___.",
     "answer": "Gorbachev",
     "aliases": [
@@ -670,33 +792,39 @@
       "Mikhail Gorbachev"
     ],
     "fact": "Glasnost is a Russian word meaning 'openness' or 'publicity,' and it became a famous Soviet-era policy.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "401884748d7ca173c928c627accb621c",
     "topic": "history",
     "subtopic": "the Cold War",
-    "question": "That brief reform era of 1968 is called the Prague ___.",
+    "context": "In 1968, Alexander Dubček introduced reforms in Czechoslovakia.",
+    "question": "What season gives its name to the Prague ___ of 1968?",
     "answer": "Spring",
     "aliases": [
       "Prague Spring"
     ],
     "fact": "Reform leader Alexander Dubcek was removed from power, and Czechoslovakia stayed tightly controlled until 1989.",
-    "difficulty": 0.65
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "caa2cb2e316ed40b5fe2d634762abfcf",
     "topic": "history",
     "subtopic": "the Cold War",
+    "context": "During the Cold War, superpowers tested devices in remote parts of the Arctic.",
     "question": "The largest nuclear bomb ever tested, detonated in 1961, was nicknamed Tsar ___.",
     "answer": "Bomba",
     "aliases": [
       "Tsar Bomba"
     ],
     "fact": "The bomb yielded about 50 megatons, and designers reportedly halved its planned size to limit fallout.",
-    "difficulty": 0.8
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "884dcf59dccb6895a273ace2fb49481f",
     "topic": "history",
     "subtopic": "the Cold War",
+    "context": "Kim Philby held a senior job in British intelligence while passing secrets to Moscow.",
     "question": "The Cambridge spy Kim Philby secretly worked for ___ intelligence.",
     "answer": "Soviet",
     "aliases": [
@@ -705,33 +833,39 @@
       "Soviets"
     ],
     "fact": "Philby was one of the Cambridge Five, and he fled to Moscow in 1963 after his double-agent cover was blown.",
-    "difficulty": 0.8
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "b17a955959e14e0eac362af5fd1b07db",
     "topic": "history",
     "subtopic": "revolutions",
-    "question": "The 1789 uprising in France began when crowds stormed the ___ prison.",
+    "context": "In Paris on July 14, 1789",
+    "question": "Which fortress-prison did crowds storm early in the French Revolution?",
     "answer": "Bastille",
     "aliases": [
       "La Bastille"
     ],
     "fact": "The stormed fortress held just seven prisoners that day, yet its fall became a powerful symbol of royal tyranny.",
-    "difficulty": 0.15
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "69057cb94fc2e9ef8556a3f11bc09ab5",
     "topic": "history",
     "subtopic": "revolutions",
-    "question": "Lenin's Bolsheviks seized power in the 1917 ___ Revolution.",
+    "context": "The Bolshevik uprising falls in November on the modern calendar.",
+    "question": "Which month names the 1917 Bolshevik revolution under Russia's old calendar?",
     "answer": "October",
     "aliases": [
       "October Revolution"
     ],
     "fact": "The revolution's date looks like November on today's calendar, because Russia still used the older Julian calendar then.",
-    "difficulty": 0.25
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "9e1e8408b8d12ba20fb30a4a36f96b75",
     "topic": "history",
     "subtopic": "revolutions",
+    "context": "In the late 1700s, thirteen North American colonies fought to leave British rule.",
     "question": "The American fight for independence is called the ___ War.",
     "answer": "Revolutionary",
     "aliases": [
@@ -739,31 +873,37 @@
       "Revolution"
     ],
     "fact": "John Adams later claimed the real revolution happened in people's minds before a single battle was fought.",
-    "difficulty": 0.45
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "51c7ecc618ef396065d87338aa90e537",
     "topic": "history",
     "subtopic": "revolutions",
-    "question": "That 1789 document is called the Declaration of the Rights of ___ and of the Citizen.",
+    "context": "French revolutionaries proclaimed universal rights in the summer of 1789.",
+    "question": "What word completes the title Declaration of the Rights of ___ and of the Citizen?",
     "answer": "Man",
     "aliases": [],
     "fact": "One of its main drafters, the Marquis de Lafayette, had fought alongside George Washington in the American Revolutionary War.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "d978583606b622eaa65cf29c5afd3868",
     "topic": "history",
     "subtopic": "revolutions",
+    "context": "A revolt by enslaved people ended French rule in the western part of Hispaniola.",
     "question": "The independent nation born from Saint-Domingue in 1804 was named ___.",
     "answer": "Haiti",
     "aliases": [
       "Hayti"
     ],
     "fact": "It was the first state founded by a successful revolt of enslaved people, a rare event in world history.",
-    "difficulty": 0.55
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "09272ab8def22306a201efe07d396792",
     "topic": "history",
     "subtopic": "revolutions",
+    "context": "After the Qing dynasty fell, China became a republic in 1912.",
     "question": "The revolutionary leader who became the first provisional president of the new republic was Sun ___.",
     "answer": "Yat-sen",
     "aliases": [
@@ -772,22 +912,26 @@
       "Sun Yat-sen"
     ],
     "fact": "Sun was living in exile in the United States when the uprising began, and he took months to get back to China.",
-    "difficulty": 0.65
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "8c55ad331b04f89ea70245e7d8b5b597",
     "topic": "history",
     "subtopic": "revolutions",
-    "question": "That revolution in Cuba was led by Fidel ___.",
+    "context": "In 1959, revolutionaries entered Havana after Fulgencio Batista fled.",
+    "question": "Which leader of the Cuban Revolution was named Fidel ___?",
     "answer": "Castro",
     "aliases": [
       "Fidel Castro"
     ],
     "fact": "Castro's rebels had fought from the Sierra Maestra mountains before they entered Havana in January 1959.",
-    "difficulty": 0.75
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "7b0bdd1947224820d2590999c2a80a07",
     "topic": "history",
     "subtopic": "revolutions",
+    "context": "In 1956, demonstrators in Budapest demanded freedom from Moscow's control.",
     "question": "The reform prime minister who led Hungary's 1956 uprising was Imre ___.",
     "answer": "Nagy",
     "aliases": [
@@ -797,19 +941,23 @@
     "difficulty": 0.8
   },
   {
+    "sourceKey": "06a23ef2a2c39a0a061d5f7edbcc0d3e",
     "topic": "history",
     "subtopic": "inventors and inventions",
-    "question": "The inventor of the telephone was Alexander Graham ___.",
+    "context": "In 1876, a U.S. inventor received a landmark patent for transmitting speech.",
+    "question": "What surname completes the telephone inventor's name, Alexander Graham ___?",
     "answer": "Bell",
     "aliases": [
       "Alexander Graham Bell"
     ],
     "fact": "Bell's first famous call over his new device was to his assistant, with the words 'Mr. Watson, come here.'",
-    "difficulty": 0.1
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "df3a9c39bc58d13ba19cd96f417febb3",
     "topic": "history",
     "subtopic": "inventors and inventions",
+    "context": "At Menlo Park, Edison's team made an electric lamp practical for everyday use.",
     "question": "Edison is famous for inventing the practical electric ___.",
     "answer": "Light Bulb",
     "aliases": [
@@ -818,67 +966,79 @@
       "Incandescent bulb"
     ],
     "fact": "Edison's team tested thousands of materials for the glowing filament before settling on carbonized bamboo.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "3b3d5e3858d26a5edf4bd66037b98a11",
     "topic": "history",
     "subtopic": "inventors and inventions",
-    "question": "That mold became penicillin, a wonder drug discovered by Alexander ___.",
+    "context": "In a London laboratory, mold stopped bacteria growing on a culture plate.",
+    "question": "What was the surname of Alexander ___, who discovered penicillin in 1928?",
     "answer": "Fleming",
     "aliases": [
       "Alexander Fleming"
     ],
     "fact": "Penicillin later saved countless lives in World War II, and its discovery is often called a happy accident.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "c5230865468c224315b04fa80c270533",
     "topic": "history",
     "subtopic": "inventors and inventions",
-    "question": "The Wright brothers made their first powered flight at Kitty ___, North Carolina.",
+    "context": "In 1903, Orville and Wilbur tested their aircraft on North Carolina's Outer Banks.",
+    "question": "Near which North Carolina town, Kitty ___, did the Wright brothers make their first powered flight?",
     "answer": "Hawk",
     "aliases": [
       "Kitty Hawk"
     ],
     "fact": "That first flight lasted only 12 seconds and covered about 120 feet, shorter than a modern jumbo jet's wingspan.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "4e54ce4a28fc6d6e0f5194530ae47856",
     "topic": "history",
     "subtopic": "inventors and inventions",
-    "question": "Which historical answer was a successful portrait painter before telegraphy, and his first famous message was 'What hath God wrought.'?",
+    "context": "In early telegraphy, operators tapped out letters as dots and dashes.",
+    "question": "Which American inventor gave his surname to the telegraph code?",
     "answer": "Morse",
     "aliases": [
       "Samuel Morse",
       "Samuel F. B. Morse"
     ],
     "fact": "Morse was a successful portrait painter before telegraphy, and his first famous message was 'What hath God wrought.'",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "0490ed2348756ec367db87403b506135",
     "topic": "history",
     "subtopic": "inventors and inventions",
+    "context": "Ada Lovelace wrote notes describing a programmable mechanical computer.",
     "question": "Lovelace worked with Charles ___ on his Analytical Engine design.",
     "answer": "Babbage",
     "aliases": [
       "Charles Babbage"
     ],
     "fact": "Lovelace's notes on the engine included an algorithm for computing Bernoulli numbers, a very early piece of software.",
-    "difficulty": 0.55
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "7108051e3399afd28541faa07acf285d",
     "topic": "history",
     "subtopic": "inventors and inventions",
-    "question": "Which unit measures magnetic flux?",
+    "context": "In the age of Edison, one inventor championed alternating current.",
+    "question": "Which inventor named Nikola helped develop the AC induction motor?",
     "answer": "Tesla",
     "aliases": [
       "Nikola Tesla"
     ],
     "fact": "A unit of magnetic flux density was named in his honor, and it is still used by physicists and engineers today.",
-    "difficulty": 0.65
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "78e692be2d9b013de0ab70cb208111df",
     "topic": "history",
     "subtopic": "inventors and inventions",
+    "context": "A Dutch lens maker used tiny single-lens microscopes to observe pond water.",
     "question": "The microscopist who first described bacteria was Antonie van ___.",
     "answer": "Leeuwenhoek",
     "aliases": [
@@ -887,11 +1047,13 @@
       "Anton van Leeuwenhoek"
     ],
     "fact": "He ground his own tiny glass lenses, some magnifying roughly 270 times, and he kept his methods largely secret.",
-    "difficulty": 0.85
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "05084c7758630a66752aa7fe6e0b4cb1",
     "topic": "history",
     "subtopic": "famous leaders",
+    "context": "In 1994, the country held its first national election open to voters of all races.",
     "question": "Mandela led the fight against apartheid in the country of ___.",
     "answer": "South Africa",
     "aliases": [
@@ -899,12 +1061,14 @@
       "RSA"
     ],
     "fact": "Mandela's prison cell on Robben Island is preserved, and the island is now a UNESCO World Heritage site.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "c74032a7d68305cf9d86bb9618d3dd35",
     "topic": "history",
     "subtopic": "famous leaders",
-    "question": "Which ruler created a vast empire across Asia and Europe?",
+    "context": "In 1206, Temüjin united tribes on the Mongolian steppe.",
+    "question": "What title completes the name Genghis ___?",
     "answer": "Khan",
     "aliases": [
       "Chinggis Khan",
@@ -912,11 +1076,13 @@
       "Genghis Khan"
     ],
     "fact": "At its height, Genghis Khan's empire stretched from the Pacific coast of China to Eastern Europe.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "8ed7d672ce9c8cc0729b5a51cd8c5b87",
     "topic": "history",
     "subtopic": "famous leaders",
+    "context": "In English history, Elizabeth I was the daughter of Henry VIII.",
     "question": "Elizabeth I was the last monarch of the House of ___.",
     "answer": "Tudor",
     "aliases": [
@@ -924,46 +1090,54 @@
       "House of Tudor"
     ],
     "fact": "Elizabeth I was known as the Virgin Queen, and she spent much of her reign famously avoiding marriage.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "8f80dbf787e7aec56c2c6a4490032b33",
     "topic": "history",
     "subtopic": "famous leaders",
+    "context": "Before Japan's imperial capital moved, Tokyo was a shogun's seat of power.",
     "question": "The Tokugawa shogunate ruled Japan from the city then called ___, now Tokyo.",
     "answer": "Edo",
     "aliases": [
       "Yedo"
     ],
     "fact": "Under this shogunate, Japan largely closed its borders to foreigners, a policy known as sakoku, or 'closed country.'",
-    "difficulty": 0.45
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "029aa74246eefdc92263363386e67113",
     "topic": "history",
     "subtopic": "famous leaders",
-    "question": "What did Pompey's famous cognomen Magnus mean?",
+    "context": "In sixteenth-century India, Emperor Akbar expanded the Mughal Empire.",
+    "question": "Which epithet completes the familiar name Akbar the ___?",
     "answer": "Great",
     "aliases": [
       "the Great"
     ],
     "fact": "Akbar reportedly could not read, yet he gathered a large library and hosted debates among scholars of many faiths.",
-    "difficulty": 0.5
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "ac2a138f27bcece57b723556cdc483d8",
     "topic": "history",
     "subtopic": "famous leaders",
-    "question": "That emperor, who beat the Italians at Adwa, was named ___ II.",
+    "context": "At Adwa in 1896, an Ethiopian army defeated an invading Italian force.",
+    "question": "Which Ethiopian emperor led the victory at Adwa?",
     "answer": "Menelik",
     "aliases": [
       "Menelik II",
       "Menilek"
     ],
     "fact": "The victory at Adwa was among the first times an African army defeated a European colonial power in modern times.",
-    "difficulty": 0.55
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "837752fecddd4004e1bc983b0667ab8e",
     "topic": "history",
     "subtopic": "famous leaders",
-    "question": "Shaka's warriors fought with a short stabbing weapon, the ___.",
+    "context": "In southern Africa, Shaka's Zulu regiments became known for close combat.",
+    "question": "What name is given to the short stabbing spear used by Shaka's warriors?",
     "answer": "Assegai",
     "aliases": [
       "Assagai",
@@ -971,56 +1145,66 @@
       "Iklwa"
     ],
     "fact": "Shaka reportedly drilled his regiments relentlessly, turning a small clan into one of the most powerful states in the region.",
-    "difficulty": 0.75
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "2b968ea5a7f975766090d9bb0f1970cd",
     "topic": "history",
     "subtopic": "famous leaders",
-    "question": "Which historical answer has about 980 buildings and was off-limits to ordinary people for nearly five centuries?",
+    "context": "In Beijing, ordinary people once needed permission to enter the imperial palace complex.",
+    "question": "What word completes its English name, the Forbidden ___?",
     "answer": "City",
     "aliases": [
       "Forbidden City"
     ],
     "fact": "The Forbidden City has about 980 buildings and was off-limits to ordinary people for nearly five centuries.",
-    "difficulty": 0.7
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "146aee01a13a55af6d39a47222587b19",
     "topic": "history",
     "subtopic": "Asian history",
-    "question": "Many sections of the wall were built to keep out northern nomadic invaders like the ___.",
+    "context": "In the Ming dynasty, emperors fortified China's northern frontier.",
+    "question": "Which steppe people, once led by Genghis Khan, threatened the Ming frontier?",
     "answer": "Mongols",
     "aliases": [
       "Mongol"
     ],
     "fact": "Counting all the old, separate wall sections, the total length is often estimated at more than 20,000 kilometers.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "da8def5a6339dd4b30a62e56a4d19baf",
     "topic": "history",
     "subtopic": "Asian history",
+    "context": "Gandhi used a Sanskrit term meaning “holding firmly to truth.”",
     "question": "Gandhi's philosophy of nonviolent resistance is called ___.",
     "answer": "Satyagraha",
     "aliases": [
       "Satyagrah"
     ],
     "fact": "The term combines Sanskrit words for truth and firmness, and Gandhi coined it while living in South Africa.",
-    "difficulty": 0.45
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "0f25a571b5c8b637d0844173c0b8f5a0",
     "topic": "history",
     "subtopic": "Asian history",
-    "question": "In 1905, Japan's navy defeated the Russian fleet at the Battle of ___.",
+    "context": "In the Russo-Japanese War, Russia's Baltic Fleet sailed halfway around the world.",
+    "question": "Which 1905 naval battle was fought in the strait between Korea and Japan?",
     "answer": "Tsushima",
     "aliases": [
       "Tsushima Strait"
     ],
     "fact": "Tsushima is widely seen as the first modern victory of an Asian power over a European one.",
-    "difficulty": 0.75
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "3d945867d80b147dcd82c4a6336cee06",
     "topic": "history",
     "subtopic": "Asian history",
-    "question": "Qin Shi Huang's tomb is guarded by thousands of life-size clay ___.",
+    "context": "Near Xi'an, archaeologists unearthed rows of life-size terracotta figures.",
+    "question": "What do the armed clay figures guarding China's first emperor represent?",
     "answer": "Warriors",
     "aliases": [
       "Soldiers",
@@ -1028,86 +1212,1510 @@
       "Terracotta Soldiers"
     ],
     "fact": "The Terracotta Army was discovered in 1974 by farmers digging a well, and it includes thousands of unique figures.",
-    "difficulty": 0.8
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "27617bd205487916204016ec9a251c6b",
     "topic": "history",
     "subtopic": "African history",
-    "question": "1960 is remembered as the Year of ___.",
+    "context": "In 1960, seventeen countries on one continent gained independence.",
+    "question": "Decolonization made 1960 known as the Year of ___.",
     "answer": "Africa",
     "aliases": [],
     "fact": "Around seventeen countries gained independence that year, one of the largest single-year waves of decolonization.",
-    "difficulty": 0.25
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "841c26aba0739de22d964b09b6e23e76",
     "topic": "history",
     "subtopic": "African history",
+    "context": "Mansa Musa ruled a West African trading empire that included Timbuktu.",
     "question": "Which empire is most famous for Mansa Musa's legendary pilgrimage to Mecca in 1324?",
     "answer": "Mali",
     "aliases": [
       "Mali Empire"
     ],
     "fact": "Mansa Musa handed out so much gold in Cairo that gold's value reportedly dropped there for years.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "33be03c2f88a8cac056f6d957ef9fab6",
     "topic": "history",
     "subtopic": "African history",
-    "question": "Its granite blocks were stacked without any ___ holding them together.",
+    "context": "At Great Zimbabwe, stone walls still stand high above the surrounding plain.",
+    "question": "What binding material did Great Zimbabwe's builders leave out between the stones?",
     "answer": "Mortar",
     "aliases": [
       "Cement"
     ],
     "fact": "The name Zimbabwe comes from a Shona phrase thought to mean 'house of stone,' a fitting name for the ruins.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "411e0c024044949892caeb734159a609",
     "topic": "history",
     "subtopic": "African history",
+    "context": "Traders crossed the Sahara to exchange salt for a precious metal.",
     "question": "The medieval West African kingdom of Ghana became rich from the trade in ___.",
     "answer": "Gold",
     "aliases": [],
-    "fact": "Modern Ghana took its name in 1957 from the ancient kingdom, even though the two lands were far apart.",
-    "difficulty": 0.8
+    "fact": "Caravans carried salt south from the Sahara and returned north with gold from West African trading networks.",
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "dd6ecd1ee1d316daab2037169dca6ee6",
     "topic": "history",
     "subtopic": "Latin American history",
+    "context": "High in Peru's Andes",
     "question": "The Incas built the famous mountain city of Machu ___ in Peru.",
     "answer": "Picchu",
     "aliases": [
       "Machu Picchu"
     ],
     "fact": "The Inca site was brought to wide attention in 1911 by American explorer Hiram Bingham, though local farmers already knew of it.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "9802c86c7bb856860fac7b7b8ce7b43f",
     "topic": "history",
     "subtopic": "Latin American history",
+    "context": "Simón Bolívar helped lead several South American territories to independence.",
     "question": "The country named after Bolivar, which he helped free, is ___.",
     "answer": "Bolivia",
     "aliases": [],
     "fact": "Bolivia has two capitals: La Paz is the seat of government, and Sucre is the constitutional capital.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "6284d15ce7afbd2a9df46003d4d168c0",
     "topic": "history",
     "subtopic": "Latin American history",
-    "question": "The 1888 abolition came through the Golden ___, signed by Princess Isabel.",
+    "context": "Brazil ended slavery in 1888, while the country still had a monarchy.",
+    "question": "What word completes the English name of Brazil's Golden ___?",
     "answer": "Law",
     "aliases": [
       "Lei Aurea"
     ],
     "fact": "Princess Isabel signed it as regent while her father, Emperor Pedro II, was abroad in Europe.",
-    "difficulty": 0.55
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "8dbf98e1d350ed642becc3718c998b60",
     "topic": "history",
     "subtopic": "Latin American history",
+    "context": "In Guatemala's northern rainforest, Temple I rises above a Maya city's Great Plaza.",
     "question": "The Maya city of ___, in Guatemala's Peten region, had some of the tallest temples.",
     "answer": "Tikal",
     "aliases": [],
     "fact": "Tikal's Temple IV rises about 70 meters above the jungle floor, among the tallest ancient structures in the Americas.",
-    "difficulty": 0.7
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "7ea9553eb282f802b94006ed356f6e8b",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "A huge limestone face looks east across Egypt's Giza Plateau.",
+    "question": "Which lion-bodied monument guards the pyramids at Giza?",
+    "answer": "Sphinx",
+    "aliases": [
+      "Great Sphinx",
+      "Great Sphinx of Giza"
+    ],
+    "fact": "Its enormous paws were buried under drifting sand for much of recorded history.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "dbbc607ac0b4e2761f4ffac623a07daa",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "A decree appears in three scripts on a black stone found near the Nile.",
+    "question": "Which inscribed artifact helped scholars decipher Egyptian hieroglyphs?",
+    "answer": "Rosetta Stone",
+    "aliases": [
+      "the Rosetta Stone"
+    ],
+    "fact": "French soldiers found the slab in 1799 while rebuilding a fort near the Nile Delta town of Rashid.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "129baca6bd6bc2c34d28a8fa01583b41",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "In ancient Egypt, one of the few women to rule as pharaoh commissioned a terraced temple.",
+    "question": "Which female pharaoh built the temple at Deir el-Bahri?",
+    "answer": "Hatshepsut",
+    "aliases": [
+      "Queen Hatshepsut",
+      "Pharaoh Hatshepsut"
+    ],
+    "fact": "Official statues sometimes depicted her with the traditional false beard worn by male pharaohs.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "71beab2955d8121553fc8d77099b53e2",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "At Saqqara, an early royal tomb rose in a series of stone steps.",
+    "question": "Which architect is credited with designing Djoser's Step Pyramid?",
+    "answer": "Imhotep",
+    "aliases": [],
+    "fact": "Long after his death, Egyptians revered the multitalented official as a god of medicine and healing.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "1e9158ee38bd81096d3df9aa0a582cff",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "In ancient Egypt, scribes wrote on sheets made from a marsh plant's pith.",
+    "question": "Ancient Egyptians made writing sheets from which Nile plant?",
+    "answer": "Papyrus",
+    "aliases": [
+      "papyrus plant"
+    ],
+    "fact": "Workers layered wet strips from the stalk crosswise, pressed them, and polished the dried surface smooth.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e950745c19f2c8781436bba2c8a89d4d",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "Ancient Egyptian embalmers stored organs separately from the wrapped body.",
+    "question": "What containers held a mummy's preserved internal organs?",
+    "answer": "Canopic jars",
+    "aliases": [
+      "canopic jar",
+      "canopics"
+    ],
+    "fact": "Their lids often represented four protective sons of Horus, including a baboon and a jackal.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "bfe31b88830006343e398da1e0da001c",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "The Old Kingdom's royal center lay near modern Cairo, across the Nile from the pyramids.",
+    "question": "Which city served as Egypt's capital during much of the Old Kingdom?",
+    "answer": "Memphis",
+    "aliases": [
+      "Memphis, Egypt"
+    ],
+    "fact": "The ancient city's ruins lie near modern Cairo and the pyramid complex at Saqqara.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "04b414b75fd9cc820a3e2aa176b6542e",
+    "topic": "history",
+    "subtopic": "ancient Egypt",
+    "context": "Pairs of these narrow stone pillars once stood at Egyptian temple entrances.",
+    "question": "What tall four-sided stone monument tapered to a pyramid-shaped tip in ancient Egypt?",
+    "answer": "Obelisk",
+    "aliases": [
+      "obelisk monument",
+      "tekhen"
+    ],
+    "fact": "Many surviving examples now stand far from Egypt, including famous ones in Rome, Paris, London, and New York.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "932ced93a4a3f5107fe42f95bce78587",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "A student of Plato became a private teacher at the Macedonian court.",
+    "question": "Which philosopher tutored the young Alexander the Great?",
+    "answer": "Aristotle",
+    "aliases": [
+      "Aristotle of Stagira"
+    ],
+    "fact": "He later founded the Lyceum in Athens, where teaching became associated with walking and discussion.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "2cd4e768b06991bfd02343e1790060bc",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "In ancient Greece, boys in one city-state trained in a system called the agoge.",
+    "question": "Which Greek city-state was famous for its highly trained warriors?",
+    "answer": "Sparta",
+    "aliases": [
+      "Spartan state",
+      "Lacedaemon"
+    ],
+    "fact": "Spartan citizens used heavy iron bars as money according to tradition, making pocket change hilariously inconvenient.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "9ca1ac5fd16cd1f0c3cbfc3f1150b973",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "On Mount Parnassus, a priestess delivered prophecies in Apollo's name.",
+    "question": "At which sanctuary did Greeks consult Apollo's famous oracle?",
+    "answer": "Delphi",
+    "aliases": [
+      "Oracle of Delphi",
+      "Delphic Oracle"
+    ],
+    "fact": "The priestess delivering prophecies was known as the Pythia and sat on a three-legged seat.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "23261c4d7c3dab37f901eefdc140c98d",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "In ancient Greece, soldiers fought in close ranks called a phalanx.",
+    "question": "What was a heavily armed Greek foot soldier called?",
+    "answer": "Hoplite",
+    "aliases": [
+      "hoplites"
+    ],
+    "fact": "Their round shields overlapped in a phalanx, so each fighter partly protected the neighbor beside him.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "d7676004cee9151e14a09a2228fa40df",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "In geometry, the squares on two shorter sides add up to the square on the hypotenuse.",
+    "question": "Which Greek thinker gave his name to a famous right-triangle theorem?",
+    "answer": "Pythagoras",
+    "aliases": [
+      "Pythagoras of Samos"
+    ],
+    "fact": "His followers formed a community with unusual rules that reportedly included a taboo against eating beans.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "5ce40b9ab9897da00fa35cc030d9eff5",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "Greek oarsmen sat at three different levels inside a narrow hull.",
+    "question": "What type of oared warship dominated classical Greek naval battles?",
+    "answer": "Trireme",
+    "aliases": [
+      "triremes"
+    ],
+    "fact": "About 170 rowers sat on three levels, turning human muscle into a formidable bronze-ram delivery system.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "8db2c621f147dee7266b3fb9e46fab36",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "Divers found fragments of an ancient calculating device in a Greek shipwreck.",
+    "question": "Which ancient geared device modeled astronomical cycles?",
+    "answer": "Antikythera mechanism",
+    "aliases": [
+      "Antikythera device",
+      "the Antikythera mechanism"
+    ],
+    "fact": "Sponge divers recovered its corroded fragments from a shipwreck in 1901, astonishing later historians of technology.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "3731c47e8edb16bc67ee786a63d9f5c3",
+    "topic": "history",
+    "subtopic": "ancient Greece",
+    "context": "In fifth-century BC Athens, a statesman backed construction of the Parthenon.",
+    "question": "Which Athenian statesman inspired the city's monumental Acropolis building program?",
+    "answer": "Pericles",
+    "aliases": [
+      "Perikles"
+    ],
+    "fact": "His helmeted portraits may have conveniently concealed an unusually shaped head mocked by contemporary comedians.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "66a2d2c8dbf5a40a06abc16254460ddb",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "In 44 BC, a group of Roman senators attacked their country's dictator.",
+    "question": "Which Roman general was assassinated on the Ides of March?",
+    "answer": "Julius Caesar",
+    "aliases": [
+      "Caesar",
+      "Gaius Julius Caesar"
+    ],
+    "fact": "Ancient accounts say he received 23 stab wounds, though only one may have been fatal.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "c02dd5d9213e480cec4d410121ebdded",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "Vesuvius covered a Roman town whose frescoed houses are now open to visitors.",
+    "question": "Which buried Roman city is known for the House of the Faun?",
+    "answer": "Pompeii",
+    "aliases": [],
+    "fact": "Graffiti preserved on its walls ranges from political endorsements to jokes, insults, and enthusiastic restaurant reviews.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "fe73e6f49888b9d1ad257df19828a8ed",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "In ancient Roman cities",
+    "question": "What Roman structure carried water across valleys into cities?",
+    "answer": "Aqueduct",
+    "aliases": [
+      "aqueducts",
+      "Roman aqueduct"
+    ],
+    "fact": "Most channels ran underground; the dramatic rows of arches were used only where terrain demanded them.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "447ab4b211d39cdc3d4b24b35b5847db",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "The letters SPQR appeared on Roman standards and public monuments.",
+    "question": "What Roman council did the S in SPQR stand for?",
+    "answer": "Senate",
+    "aliases": [
+      "Roman Senate",
+      "Senatus"
+    ],
+    "fact": "Its name came from a Latin word for old man, making it literally an assembly of elders.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e054f95ba2441de2d85874bfbaeaf810",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "In the Colosseum, spectators watched trained fighters face off in the arena.",
+    "question": "What arena fighter entertained Roman crowds in armed combat?",
+    "answer": "Gladiator",
+    "aliases": [
+      "gladiators"
+    ],
+    "fact": "Some became celebrities whose names appeared in graffiti, and fans even collected vials of their sweat.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "acd46e90beb72ff8596f869fc3b16cea",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "Sunlight enters an ancient temple in Rome through an opening called an oculus.",
+    "question": "Which domed Roman temple has a famous circular opening in its roof?",
+    "answer": "Pantheon",
+    "aliases": [
+      "the Pantheon",
+      "Roman Pantheon"
+    ],
+    "fact": "Rain falls through the oculus, then drains away through subtly sloped marble flooring and hidden holes.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "ccafb10252af6bd9e5e1bc12213ccb83",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "The eruption buried Pompeii and Herculaneum beneath volcanic material.",
+    "question": "Which volcano erupted catastrophically beside the Bay of Naples in AD 79?",
+    "answer": "Vesuvius",
+    "aliases": [
+      "Mount Vesuvius",
+      "Mt Vesuvius"
+    ],
+    "fact": "Pliny the Younger described the eruption's cloud as resembling an umbrella pine tree.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "a60d847fe1d84db691bc829570177cb7",
+    "topic": "history",
+    "subtopic": "ancient Rome",
+    "context": "Roman workers and soldiers could receive their wages in small silver coins.",
+    "question": "What silver coin was a standard unit of Roman currency?",
+    "answer": "Denarius",
+    "aliases": [
+      "denarii"
+    ],
+    "fact": "The coin's name survives in words for money, including Spanish dinero and Italian denaro.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "6ec5bdbf9f3df5cf6fa64054a4289697",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "Pope Leo III placed a crown on a Frankish king in Rome.",
+    "question": "Which Frankish ruler was crowned emperor on Christmas Day in 800?",
+    "answer": "Charlemagne",
+    "aliases": [
+      "Charles the Great",
+      "Charles I"
+    ],
+    "fact": "He promoted schools and handwriting reform, helping produce the clearer lowercase script behind many modern letterforms.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "d87807374ae0c9b2296aad8c53ab2eac",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "In the mid-1300s, plague spread rapidly between ports and inland towns.",
+    "question": "What name is commonly given to Europe's devastating fourteenth-century plague pandemic?",
+    "answer": "Black Death",
+    "aliases": [
+      "the Black Death",
+      "Great Pestilence",
+      "Great Mortality"
+    ],
+    "fact": "The nursery rhyme Ring Around the Rosie probably has no historical connection to the pandemic, despite a popular myth.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "e9ce8536bc34c5b3d23e329809c007f3",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "During the Hundred Years' War, a young Frenchwoman claimed divine guidance.",
+    "question": "Which teenage French heroine helped lift the siege of Orleans?",
+    "answer": "Joan of Arc",
+    "aliases": [
+      "Jeanne d'Arc",
+      "Saint Joan",
+      "Joan"
+    ],
+    "fact": "Her rehabilitation trial overturned her conviction in 1456, twenty-five years after her execution.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "d8429db087cce3c68e44af252b7800de",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "A medieval vassal promised service in return for the use of land.",
+    "question": "What traditional term describes the medieval system of lords, vassals, and fiefs?",
+    "answer": "Feudalism",
+    "aliases": [
+      "feudal system"
+    ],
+    "fact": "Modern historians debate how neatly the single label describes the varied arrangements found across medieval societies.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "4b63e220cc0db693d0a67a80be2b8f18",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "A long strip of embroidered linen shows ships, horses, and the Battle of Hastings.",
+    "question": "Which embroidered artwork narrates the Norman conquest of England?",
+    "answer": "Bayeux Tapestry",
+    "aliases": [
+      "the Bayeux Tapestry",
+      "Bayeux embroidery"
+    ],
+    "fact": "Despite its usual name, it is embroidery rather than true tapestry and stretches nearly 70 meters.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "b4216e980d8cd1a957fa06f75c8c7ebb",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "Medieval apprentices worked under masters in a particular trade.",
+    "question": "What association regulated craftspeople and merchants in a medieval town?",
+    "answer": "Guild",
+    "aliases": [
+      "guilds",
+      "craft guild",
+      "merchant guild"
+    ],
+    "fact": "Members often progressed through apprentice and journeyman stages before attempting a masterpiece to qualify as a master.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "b64689e1d02f66691578e42f8ab494ed",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "In the Hundred Years' War, English archers played a decisive role at Agincourt.",
+    "question": "Which powerful bow helped English armies at Crecy and Agincourt?",
+    "answer": "Longbow",
+    "aliases": [
+      "English longbow",
+      "Welsh longbow"
+    ],
+    "fact": "Skeletons of experienced archers reveal enlarged left arms and bone changes caused by years of intense practice.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "a242e8673b28710a5113c4cd3dfe8b9b",
+    "topic": "history",
+    "subtopic": "medieval Europe",
+    "context": "William the Conqueror ordered officials to record who owned land in his kingdom.",
+    "question": "What 1086 survey cataloged land and wealth across Norman England?",
+    "answer": "Domesday Book",
+    "aliases": [
+      "the Domesday Book",
+      "Great Survey"
+    ],
+    "fact": "Its nickname suggested a final judgment whose recorded decisions, like Judgment Day, allowed no appeal.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "8f1b2cf9d20c796777ea96215c9fde0a",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "A Portuguese fleet crossed the Indian Ocean and arrived at Calicut.",
+    "question": "Which Portuguese explorer reached India by sailing around Africa in 1498?",
+    "answer": "Vasco da Gama",
+    "aliases": [
+      "da Gama",
+      "Vasco de Gama"
+    ],
+    "fact": "His fleet arrived near Calicut after a voyage of more than ten months from Lisbon.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "cb3249fc1406cde3e632f19febc5f478",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "In 1519, five ships sailed west from Spain in search of a route to the Spice Islands.",
+    "question": "Which explorer led the expedition at its departure?",
+    "answer": "Ferdinand Magellan",
+    "aliases": [
+      "Magellan",
+      "Fernao de Magalhaes",
+      "Fernando de Magallanes"
+    ],
+    "fact": "He died in the Philippines, so Juan Sebastian Elcano led the battered expedition home.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "05ab8c0fdfa50e08b454773a42e96906",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "A mapmaker in 1507 based the name of a new continent on a navigator's first name.",
+    "question": "Which Italian navigator gave the Americas their name?",
+    "answer": "Amerigo Vespucci",
+    "aliases": [
+      "Vespucci",
+      "Americus Vesputius"
+    ],
+    "fact": "A German mapmaker used the feminine Latin form America on a world map published in 1507.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "20684342ab494aa6cbbbd3c09e2e8665",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "Unlike the smaller Niña and Pinta, the expedition's largest ship ran aground in the Caribbean.",
+    "question": "What was the name of Columbus's flagship?",
+    "answer": "Santa Maria",
+    "aliases": [
+      "La Santa Maria",
+      "the Santa Maria"
+    ],
+    "fact": "It ran aground on Christmas Eve 1492, and its timbers helped build a settlement called La Navidad.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "857351df4c4ac66680b7423ba59965e2",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "Caravans carried textiles, spices, and ideas along routes through Central Asia.",
+    "question": "Which trade network linked China with the Mediterranean across Eurasia?",
+    "answer": "Silk Road",
+    "aliases": [
+      "the Silk Road",
+      "Silk Routes",
+      "Silk Route"
+    ],
+    "fact": "It was a web of shifting routes rather than one highway, and travelers rarely crossed its entire length.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "a9a10c2e5fa88e771cb70a07b938a058",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "Before satellite navigation, sailors watched a magnetized needle turn north.",
+    "question": "Which instrument showed sailors direction using Earth's magnetic field?",
+    "answer": "Compass",
+    "aliases": [
+      "magnetic compass",
+      "mariner's compass"
+    ],
+    "fact": "Early Chinese versions used magnetized needles and supported navigation centuries before widespread European adoption.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "a64c1cb4ac51fe81eace1a29f29b5ffb",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "HMS Endeavour took a British expedition to the South Pacific in the 1700s.",
+    "question": "Which British captain charted New Zealand and Australia's eastern coast?",
+    "answer": "James Cook",
+    "aliases": [
+      "Captain Cook",
+      "Captain James Cook",
+      "Cook"
+    ],
+    "fact": "His first Pacific voyage also carried scientists to Tahiti to observe the 1769 transit of Venus.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "65db45ddd16c7a6266f50076af5e7d01",
+    "topic": "history",
+    "subtopic": "the age of exploration",
+    "context": "On maps, a line west of Cape Verde separated two kingdoms' overseas claims.",
+    "question": "Which 1494 agreement divided overseas claims between Spain and Portugal?",
+    "answer": "Treaty of Tordesillas",
+    "aliases": [
+      "Tordesillas Treaty",
+      "Tordesillas"
+    ],
+    "fact": "Its imaginary dividing line helped explain why Portuguese became Brazil's dominant language.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "b0b37860400287f2f10275b12810cb63",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "The former commander of the Continental Army took the oath of office in 1789.",
+    "question": "Who served as the first president of the United States?",
+    "answer": "George Washington",
+    "aliases": [
+      "Washington",
+      "President Washington"
+    ],
+    "fact": "He remains the only president unanimously elected by the Electoral College, achieving the feat twice.",
+    "difficulty": 0.1
+  },
+  {
+    "sourceKey": "98af4022eae3ba036380af4100b1d538",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "Colonial protesters boarded merchant ships to oppose Britain's tax policy.",
+    "question": "What protest dumped British tea into Boston Harbor in 1773?",
+    "answer": "Boston Tea Party",
+    "aliases": [
+      "the Boston Tea Party",
+      "Tea Party"
+    ],
+    "fact": "Participants targeted tea but reportedly avoided damaging the ships, even replacing a broken padlock afterward.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "7f10e8d94d250cdf592fd3bddc8cb0f3",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "Thomas Jefferson commissioned a journey from the Missouri River to the Pacific.",
+    "question": "Which duo led the expedition exploring the Louisiana Purchase?",
+    "answer": "Lewis and Clark",
+    "aliases": [
+      "Meriwether Lewis and William Clark",
+      "Lewis & Clark",
+      "Lewis and Clark Expedition"
+    ],
+    "fact": "Their traveling party called itself the Corps of Discovery and included a Newfoundland dog named Seaman.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "311d43198c6b0219b8065e58016182b0",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "After escaping slavery in Maryland, she repeatedly returned to guide others north.",
+    "question": "Which abolitionist guided enslaved people to freedom through the Underground Railroad?",
+    "answer": "Harriet Tubman",
+    "aliases": [
+      "Tubman",
+      "Araminta Ross",
+      "Minty Ross"
+    ],
+    "fact": "During the Civil War, she led an armed raid that freed more than 700 enslaved people.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "6d08a646f67836f7714dac0c3a6a05c4",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "During the U.S. Civil War, Lincoln issued an order on January 1, 1863.",
+    "question": "Which presidential order declared enslaved people free in rebellious states?",
+    "answer": "Emancipation Proclamation",
+    "aliases": [
+      "the Emancipation Proclamation",
+      "Proclamation 95"
+    ],
+    "fact": "It also authorized the enlistment of Black soldiers, nearly 200,000 of whom served the Union.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "bb63452c5f78de775a171b99d0df23b2",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "In the 1920s, speakeasies served drinks behind closed doors.",
+    "question": "What nationwide alcohol ban lasted in the United States from 1920 to 1933?",
+    "answer": "Prohibition",
+    "aliases": [
+      "American Prohibition",
+      "the Prohibition era"
+    ],
+    "fact": "Some pharmacies legally sold medicinal whiskey, and doctors wrote millions of prescriptions for it.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "b8efd7299997a7b5ed66610c8690d65a",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "A break-in at the Democratic National Committee's offices triggered a White House investigation.",
+    "question": "Which scandal led President Richard Nixon to resign in 1974?",
+    "answer": "Watergate",
+    "aliases": [
+      "Watergate scandal",
+      "the Watergate scandal"
+    ],
+    "fact": "The name came from the office complex where burglars were caught, then became a suffix for later scandals.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "816be164e7efc585384c7e49820dce15",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "In American wartime imagery, a factory worker rolls up her sleeve to show her strength.",
+    "question": "Which bandanna-wearing character symbolized women working in American wartime factories?",
+    "answer": "Rosie the Riveter",
+    "aliases": [
+      "Rosie",
+      "the Riveter"
+    ],
+    "fact": "Norman Rockwell's famous version posed with a sandwich while resting one foot on a copy of Mein Kampf.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "0e8a693a825f2dc9be20bf9d62afe67f",
+    "topic": "history",
+    "subtopic": "American history",
+    "context": "An American recruiting poster shows a bearded figure pointing directly at the viewer.",
+    "question": "Which top-hatted figure became a personification of the United States government?",
+    "answer": "Uncle Sam",
+    "aliases": [
+      "Samuel Wilson"
+    ],
+    "fact": "Tradition connects the nickname to meat packer Samuel Wilson, whose wartime barrels bore the initials U.S.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "e7fe3a74d95fd9dd9e11c72153ca0800",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "In 1914, the heir to Austria-Hungary's throne visited Bosnia with his wife.",
+    "question": "Whose assassination in Sarajevo triggered the crisis leading to World War I?",
+    "answer": "Franz Ferdinand",
+    "aliases": [
+      "Archduke Franz Ferdinand",
+      "Franz Ferdinand of Austria",
+      "Archduke Ferdinand"
+    ],
+    "fact": "His car took a wrong turn and stopped near Gavrilo Princip after an earlier assassination attempt had failed.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "ca83e99c12f66be704a1ccb7f4f79f62",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "On the Western Front, soldiers spent long periods below ground level in muddy lines.",
+    "question": "What defensive ditches became symbols of fighting on World War I's Western Front?",
+    "answer": "Trenches",
+    "aliases": [
+      "trench",
+      "trench warfare"
+    ],
+    "fact": "Entire systems included front, support, and reserve lines linked by zigzagging communication passages.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "0ec123be6f596eb6fafbd4a7b29b7d66",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "During World War I, a British ocean liner went down off the coast of Ireland.",
+    "question": "Which passenger liner was sunk by a German submarine in 1915?",
+    "answer": "Lusitania",
+    "aliases": [
+      "RMS Lusitania",
+      "the Lusitania"
+    ],
+    "fact": "The ship sank in about eighteen minutes, leaving little time to launch its lifeboats safely.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "16a103d1a76fc823967d83cf7347c2dc",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "The poem In Flanders Fields helped turn a flower into a remembrance emblem.",
+    "question": "Which red flower became a symbol of remembrance after World War I?",
+    "answer": "Poppy",
+    "aliases": [
+      "red poppy",
+      "remembrance poppy",
+      "Flanders poppy"
+    ],
+    "fact": "Its association grew from the poem In Flanders Fields and fundraising by veterans' organizations.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "5149cd083a342c0437e870802f0b5a04",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "At Bletchley Park, codebreakers worked on ciphers produced by rotating wheels.",
+    "question": "What cipher machine encrypted many German military messages during World War II?",
+    "answer": "Enigma",
+    "aliases": [
+      "Enigma machine",
+      "the Enigma machine"
+    ],
+    "fact": "Its rotating wheels changed electrical paths with every keystroke, creating an enormous number of settings.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "171cbc37cf57fa690815a793e06d4e2b",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "In June 1944, Allied forces came ashore at Omaha, Utah, and neighboring beaches.",
+    "question": "Which French region was the main landing area for the D-Day invasion?",
+    "answer": "Normandy",
+    "aliases": [
+      "Normandie"
+    ],
+    "fact": "Allied planners used fanciful names such as Utah, Omaha, Gold, Juno, and Sword for the five beaches.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "2ed98344133a6ba52a9a8efedddc072e",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "During World War II, scientists gathered at the secret Los Alamos laboratory.",
+    "question": "What was the name of the wartime research program that employed them?",
+    "answer": "Manhattan Project",
+    "aliases": [
+      "the Manhattan Project",
+      "Manhattan Engineering District"
+    ],
+    "fact": "Despite its urban name, much of the scientific work occurred in remote locations such as Los Alamos.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "6bca26e4fae6ead3f80ca345fd5503b7",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "A hidden annex above her father's business became a young writer's home.",
+    "question": "Which teenage diarist hid with her family in occupied Amsterdam?",
+    "answer": "Anne Frank",
+    "aliases": [
+      "Annelies Frank",
+      "Annelies Marie Frank"
+    ],
+    "fact": "She revised parts of her diary after hearing a radio appeal to preserve wartime documents for future publication.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "8858e42ce02696914fc26f8318251938",
+    "topic": "history",
+    "subtopic": "World War I and II",
+    "context": "Rationing led people to plant vegetables in their own yards and public parks.",
+    "question": "What home plots encouraged civilians to grow food during both world wars?",
+    "answer": "Victory gardens",
+    "aliases": [
+      "victory garden",
+      "war gardens",
+      "food gardens for defense"
+    ],
+    "fact": "American gardeners produced an estimated eight million tons of food in 1944, giving backyard tomatoes strategic importance.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "ce10a74161cc4f9f61b0fdd54ad581e3",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "The Soviets had closed the land routes into the western half of the German capital.",
+    "question": "What operation supplied blockaded West Berlin by air in 1948 and 1949?",
+    "answer": "Berlin Airlift",
+    "aliases": [
+      "the Berlin Airlift",
+      "Operation Vittles",
+      "Operation Plainfare"
+    ],
+    "fact": "Pilot Gail Halvorsen became famous for dropping candy to children using tiny handkerchief parachutes.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "364cc7e96c4dbab137d5d3dabfddd42f",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "Winston Churchill described a barrier descending across Europe in a 1946 speech.",
+    "question": "What metaphor described the political division separating Soviet-controlled Europe from the West?",
+    "answer": "Iron Curtain",
+    "aliases": [
+      "the Iron Curtain"
+    ],
+    "fact": "Winston Churchill popularized the phrase in a 1946 speech delivered in Fulton, Missouri.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "0025afa2c7395e38fc92f2bc44d51ed2",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "In 1969, Neil Armstrong and Buzz Aldrin stepped onto the lunar surface.",
+    "question": "Which Moon mission became a major American victory in the Space Race?",
+    "answer": "Apollo 11",
+    "aliases": [
+      "Apollo Eleven",
+      "Apollo 11 mission"
+    ],
+    "fact": "Its guidance computer had less processing power than an ordinary modern calculator but successfully handled the landing.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "218a199a22de0b8ac21b746ea2d41cf3",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "Cuban exiles landed on the island's southern coast early in Kennedy's presidency.",
+    "question": "What failed 1961 invasion attempted to overthrow Cuba's government?",
+    "answer": "Bay of Pigs",
+    "aliases": [
+      "Bay of Pigs invasion",
+      "the Bay of Pigs",
+      "Playa Giron invasion"
+    ],
+    "fact": "The operation collapsed within three days, leaving more than a thousand members of the exile force captured.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "cbb8bc28f30031d1d71ea876ac7af96c",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "After the 1962 missile standoff, leaders wanted to be able to exchange messages quickly.",
+    "question": "What direct communications link connected Washington and Moscow after the Cuban Missile Crisis?",
+    "answer": "Hotline",
+    "aliases": [
+      "Moscow-Washington hotline",
+      "Washington-Moscow hotline",
+      "red telephone"
+    ],
+    "fact": "Contrary to movie imagery, the original link transmitted written messages rather than dramatic calls on a red phone.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "fbab7f09a3d9ee7e54035a2551ed77c7",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "In the late Soviet Union, glasnost opened up public debate and a second policy changed the economy.",
+    "question": "What Russian word named Gorbachev's policy of remaking the Soviet economy?",
+    "answer": "Perestroika",
+    "aliases": [
+      "restructuring"
+    ],
+    "fact": "The policy's name literally means restructuring, while glasnost referred to openness in public life.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "03b9a27fee24b5c988a20a135817cbdc",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "A U.S. Army booth stood on Friedrichstrasse during the Cold War.",
+    "question": "Which famous crossing point connected the American and Soviet sectors of divided Berlin?",
+    "answer": "Checkpoint Charlie",
+    "aliases": [
+      "Checkpoint C",
+      "Charlie checkpoint"
+    ],
+    "fact": "Its name came from the NATO phonetic alphabet, following crossings called Alpha and Bravo.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "98ef5a618b3ad5297b91fababee026b2",
+    "topic": "history",
+    "subtopic": "the Cold War",
+    "context": "Communist governments in Eastern Europe joined the alliance with Moscow.",
+    "question": "Which Soviet-led military alliance formed in 1955 as NATO's counterpart?",
+    "answer": "Warsaw Pact",
+    "aliases": [
+      "the Warsaw Pact",
+      "Warsaw Treaty Organization",
+      "Treaty of Warsaw"
+    ],
+    "fact": "Albania stopped participating in 1968 and formally withdrew after the invasion of Czechoslovakia.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "fed084c3175ddfbd4cad76ca4d9c55a7",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "During the French Revolution, crowds gathered at public executions in Paris.",
+    "question": "Which execution device became an infamous symbol of the French Revolution?",
+    "answer": "Guillotine",
+    "aliases": [
+      "the guillotine",
+      "guillotin"
+    ],
+    "fact": "Its supporters originally promoted it as a quicker and more equal method of execution.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "7aaa8a07b1d65b3fabd4e48a35b0d6b5",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "Louis XVI's Austrian-born wife was put on trial in 1793.",
+    "question": "Which French queen was executed during the Reign of Terror?",
+    "answer": "Marie Antoinette",
+    "aliases": [
+      "Maria Antonia",
+      "Queen Marie Antoinette"
+    ],
+    "fact": "No reliable evidence shows she ever said the famous line about letting hungry people eat cake.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "8b96f0c30228b6a1955b1c7337f0c7ce",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "In 1776, a short pamphlet argued that the colonies should break away from Britain.",
+    "question": "Who wrote the influential American Revolution pamphlet Common Sense?",
+    "answer": "Thomas Paine",
+    "aliases": [
+      "Paine",
+      "Tom Paine"
+    ],
+    "fact": "Published anonymously in 1776, the pamphlet sold at an astonishing rate relative to the colonial population.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "ae2c206162d735df5361eef8667fbe1b",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "The rebellion in the French colony of Saint-Domingue eventually produced an independent Haiti.",
+    "question": "Which formerly enslaved general became the leading figure of the Haitian Revolution?",
+    "answer": "Toussaint Louverture",
+    "aliases": [
+      "Toussaint L'Ouverture",
+      "Toussaint Breda",
+      "Louverture"
+    ],
+    "fact": "He began life enslaved, gained freedom before the uprising, and later governed most of Saint-Domingue.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "6977aaa8a04f16054e5c990e9f250ae2",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "In revolutionary France, a lawyer nicknamed the Incorruptible rose to power.",
+    "question": "Which radical leader dominated France's Committee of Public Safety during the Reign of Terror?",
+    "answer": "Robespierre",
+    "aliases": [
+      "Maximilien Robespierre",
+      "Maximilien de Robespierre"
+    ],
+    "fact": "He once opposed capital punishment, yet later became inseparably associated with revolutionary executions.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "5446cc17c1398e682b85d6efa31ae456",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "The Russian Provisional Government met in the tsars' former residence.",
+    "question": "Which Petrograd palace was seized by Bolshevik forces in October 1917?",
+    "answer": "Winter Palace",
+    "aliases": [
+      "the Winter Palace"
+    ],
+    "fact": "Later Soviet spectacles made the takeover appear far more dramatic and crowded than contemporary evidence suggests.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "112abac7112374710fcf8cd2207ad1d1",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "In Beijing in 1949, the victorious Communist Party announced a new government.",
+    "question": "Which communist leader proclaimed the People's Republic of China in 1949?",
+    "answer": "Mao Zedong",
+    "aliases": [
+      "Mao",
+      "Mao Tse-tung",
+      "Chairman Mao"
+    ],
+    "fact": "His portrait still overlooks Beijing's Tiananmen Gate, where the proclamation was made.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "cfc5b842633782557484ad8b32c1c401",
+    "topic": "history",
+    "subtopic": "revolutions",
+    "context": "A confrontation between colonists and British soldiers turned deadly in Massachusetts.",
+    "question": "What 1770 clash left five colonists dead and fueled anti-British propaganda?",
+    "answer": "Boston Massacre",
+    "aliases": [
+      "the Boston Massacre",
+      "Incident on King Street"
+    ],
+    "fact": "Future president John Adams defended the accused British soldiers and won acquittals for most of them.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "2e14570246bb3a29afcf6d3fdb83be3a",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "In fifteenth-century Mainz, a workshop produced a Bible in hundreds of copies.",
+    "question": "Which invention is Johannes Gutenberg famous for improving in Europe?",
+    "answer": "Printing press",
+    "aliases": [
+      "movable-type printing press",
+      "Gutenberg press",
+      "printing machine"
+    ],
+    "fact": "His workshop combined movable metal type, oil-based ink, and a modified screw press into an efficient system.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "bbcdf19a693d87f8d8f94e35cd3e3246",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "Early factories used machines powered by hot vapor under pressure.",
+    "question": "Which machine did James Watt famously improve during the Industrial Revolution?",
+    "answer": "Steam engine",
+    "aliases": [
+      "steam-powered engine",
+      "Watt steam engine"
+    ],
+    "fact": "Watt did not invent it from scratch; his separate condenser made existing designs dramatically more efficient.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "29da5495db7f6ed742cb5daddaa9d261",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "A needle and shuttle helped mechanize a task once done by hand.",
+    "question": "Which garment-making machine did Elias Howe patent in 1846?",
+    "answer": "Sewing machine",
+    "aliases": [
+      "lockstitch sewing machine"
+    ],
+    "fact": "Howe later earned royalties after winning a long patent battle against rival manufacturer Isaac Singer.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "ff3187007f85767c0e792c7be68a48c4",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "The Swedish inventor later used his fortune to establish international prizes.",
+    "question": "What explosive did Alfred Nobel patent in 1867?",
+    "answer": "Dynamite",
+    "aliases": [],
+    "fact": "Nobel's fortune from explosives later funded prizes honoring achievements in science, literature, and peace.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "ed808047cee9a87e8ff41f563682dfd9",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "A visitor could speak into Edison's machine and hear the words played back.",
+    "question": "What sound-recording device did Thomas Edison introduce in 1877?",
+    "answer": "Phonograph",
+    "aliases": [
+      "Edison phonograph",
+      "talking machine"
+    ],
+    "fact": "Its first cylinders used tinfoil, which wore out quickly and was notoriously difficult to remove intact.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "63cdea95fb6ca6a4ff80922140728216",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "Early motorists sometimes had to stop to clear rain or snow from the glass.",
+    "question": "Which car-safety invention did Mary Anderson patent after watching a driver clear snow manually?",
+    "answer": "Windshield wiper",
+    "aliases": [
+      "windshield wipers",
+      "windscreen wiper",
+      "windscreen wipers"
+    ],
+    "fact": "Her 1903 design could be operated from inside the vehicle, but manufacturers initially saw little commercial value.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "1e0c7dad8c86691b640750bd43ef647f",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "Under a microscope, burrs showed tiny hooks that caught in loops of fabric.",
+    "question": "Which fastener was inspired by burrs sticking to George de Mestral's clothes?",
+    "answer": "Velcro",
+    "aliases": [
+      "hook-and-loop fastener",
+      "hook and loop",
+      "hook-and-loop tape"
+    ],
+    "fact": "The brand name blends the French words velours and crochet, meaning velvet and hook.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "7e924e890ffdc1b0ba8f3f6e5ae92a59",
+    "topic": "history",
+    "subtopic": "inventors and inventions",
+    "context": "On an exhibition platform, the inventor proved a lift could stop itself from falling.",
+    "question": "Which inventor demonstrated a safety elevator by dramatically cutting its hoisting rope?",
+    "answer": "Elisha Otis",
+    "aliases": [
+      "Otis",
+      "Elisha Graves Otis"
+    ],
+    "fact": "At the 1854 demonstration, his platform dropped only inches before the safety mechanism caught it.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "6f5b616c6e3b3821fc75717fb58c9ce3",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "In 1815, a French ruler returned from exile on Elba and raised another army.",
+    "question": "Which French emperor was defeated for the final time at Waterloo?",
+    "answer": "Napoleon Bonaparte",
+    "aliases": [
+      "Napoleon",
+      "Napoleon I",
+      "Emperor Napoleon"
+    ],
+    "fact": "He was roughly average height for his era; hostile cartoons helped create the enduring shortness myth.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "5347ec5384b134af61250e0a57a1f0a1",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "From 1837 to 1901, a single monarch ruled Britain through vast industrial change.",
+    "question": "Which British queen gave her name to a nineteenth-century era?",
+    "answer": "Queen Victoria",
+    "aliases": [
+      "Victoria",
+      "Victoria I"
+    ],
+    "fact": "After her husband Albert died, she wore black mourning clothes for the remaining forty years of her life.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "e904ac5b8139bf6e505f468c5bde39bb",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "In eighteenth-century Russia, a German-born ruler collected art for the Hermitage.",
+    "question": "Which Russian empress corresponded with Voltaire and expanded her empire westward?",
+    "answer": "Catherine the Great",
+    "aliases": [
+      "Catherine II",
+      "Catherine II of Russia",
+      "Empress Catherine"
+    ],
+    "fact": "She commissioned an enormous collection of art that helped form the core of the Hermitage Museum.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "5eebc5e2dd720d25abbdd7de1549f32a",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "In ancient India, an emperor had moral teachings carved on rocks and pillars.",
+    "question": "Which Mauryan emperor embraced Buddhist principles after the bloody Kalinga War?",
+    "answer": "Ashoka",
+    "aliases": [
+      "Ashoka the Great",
+      "Emperor Ashoka",
+      "Asoka"
+    ],
+    "fact": "His edicts were carved on rocks and pillars across South Asia, functioning like ancient public-service announcements.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "2caa59548b3ea0e449d93429469355c5",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "During the Crusades, Richard the Lionheart faced a powerful rival in the Holy Land.",
+    "question": "Which Muslim ruler recaptured Jerusalem from Crusader forces in 1187?",
+    "answer": "Saladin",
+    "aliases": [
+      "Salah ad-Din",
+      "Salah al-Din",
+      "Yusuf ibn Ayyub"
+    ],
+    "fact": "European romances transformed him into a model of chivalry, even while he remained a military opponent.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "23a54772994571650b0569a6c41a272b",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "In the sixteenth century, the Ottoman Empire reached from Baghdad into central Europe.",
+    "question": "Which Ottoman sultan was known in Europe as the Magnificent?",
+    "answer": "Suleiman",
+    "aliases": [
+      "Suleiman the Magnificent",
+      "Suleiman I",
+      "Suleyman",
+      "Kanuni Sultan Suleyman"
+    ],
+    "fact": "Within his empire, he was also called the Lawgiver for organizing and harmonizing the legal system.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "f3d38e2eb3f0f4394e5060d2792a913c",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "Statues in Hawaii honor the ruler who brought the islands together in 1810.",
+    "question": "Which Hawaiian ruler united the major islands into one kingdom?",
+    "answer": "Kamehameha I",
+    "aliases": [
+      "Kamehameha the Great",
+      "King Kamehameha",
+      "Kamehameha"
+    ],
+    "fact": "A prophecy associated his rise with lifting the Naha Stone, said to weigh several thousand pounds.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "d816872ed3981ee06c4c6b0879a0aea6",
+    "topic": "history",
+    "subtopic": "famous leaders",
+    "context": "In Geneva, an Ethiopian ruler appealed for international help against Mussolini.",
+    "question": "Which Ethiopian emperor addressed the League of Nations after Italy invaded in 1935?",
+    "answer": "Haile Selassie",
+    "aliases": [
+      "Ras Tafari",
+      "Ras Tafari Makonnen",
+      "Tafari Makonnen"
+    ],
+    "fact": "Rastafari takes its name from his pre-coronation title and regards him with profound spiritual significance.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "4e4824a58e417f88670aafb7e82adfa2",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "Medieval Japanese warriors served powerful lords called daimyō.",
+    "question": "What were the hereditary warriors of feudal Japan called?",
+    "answer": "Samurai",
+    "aliases": [
+      "bushi",
+      "samurais"
+    ],
+    "fact": "They were not always sword-swinging men; some women of warrior families trained with bladed polearms.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "f172cf12cc6d3e921af04769adfb6ede",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "For much of Japan's history, an emperor reigned alongside a military government.",
+    "question": "What title did Japan's military rulers use for centuries?",
+    "answer": "Shogun",
+    "aliases": [
+      "shoguns",
+      "Seii Taishogun",
+      "sei-i taishogun"
+    ],
+    "fact": "The emperor remained a revered sovereign while military governments exercised practical national authority.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "34b9b5e2bea5d0e74ebe35bbd2886578",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "In 1930, Britain taxed salt in colonial India.",
+    "question": "Who led the Salt March to protest that tax?",
+    "answer": "Mahatma Gandhi",
+    "aliases": [
+      "Gandhi",
+      "Mohandas Gandhi",
+      "Mohandas Karamchand Gandhi"
+    ],
+    "fact": "Before returning to India, he spent years organizing campaigns against discrimination in South Africa.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "89e2d44a43e6389b6560be7f236f9ee1",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "Near Siem Reap, Khmer builders surrounded a temple with a vast moat.",
+    "question": "Which vast temple complex appears on Cambodia's national flag?",
+    "answer": "Angkor Wat",
+    "aliases": [
+      "Angkor Vat"
+    ],
+    "fact": "Originally dedicated to Vishnu, it gradually became a Buddhist site and remains an active place of worship.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "8c8a9c2e7349053ca3034f772ddbcc39",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "Caravan routes across the Sahara once met near the Niger River.",
+    "question": "Which West African city became famous for trade and Islamic scholarship?",
+    "answer": "Timbuktu",
+    "aliases": [
+      "Tombouctou",
+      "Timbuctoo"
+    ],
+    "fact": "Its historic manuscript collections cover subjects ranging from astronomy and law to poetry and medicine.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "914da8097457db5dd062f10fd2e7ec68",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "In the early nineteenth century, Shaka brought chiefdoms together in southern Africa.",
+    "question": "Which southern African people built a powerful kingdom under Shaka?",
+    "answer": "Zulu",
+    "aliases": [
+      "Zulu people",
+      "amaZulu",
+      "Zulu Kingdom"
+    ],
+    "fact": "The name amaZulu can be translated as people of heaven, a grand label for a formidable kingdom.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "f6f65e92cfba7be8718d71fa9991e50d",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "In the Andes, officials used patterns of colored cords to keep accounts.",
+    "question": "What knotted-cord record system was used by the Inca?",
+    "answer": "Quipu",
+    "aliases": [
+      "khipu",
+      "quipu cords",
+      "talking knots"
+    ],
+    "fact": "Cord colors, knot types, and positions encoded numerical information in a portable accounting system.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "7e50047f0c479672b674e54e030368e0",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "Before the Spanish conquest, causeways linked an island city to the shores of Lake Texcoco.",
+    "question": "Which Mesoamerican people founded the island capital Tenochtitlan?",
+    "answer": "Aztec",
+    "aliases": [
+      "Aztecs",
+      "Mexica",
+      "Aztec people"
+    ],
+    "fact": "Its busy markets impressed Spanish observers, and raised-field farms called chinampas helped feed the metropolis.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "72229013e48af66cba2e2a934d0366fa",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "On Rapa Nui, immense carved figures stand on ceremonial platforms.",
+    "question": "What name is given to Easter Island's monumental stone figures?",
+    "answer": "Moai",
+    "aliases": [
+      "mo'ai",
+      "Easter Island statues",
+      "Rapa Nui statues"
+    ],
+    "fact": "Most have full torsos hidden below ground level, not merely the giant heads seen in many photographs.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "0fe227270d06288ab3e8b2e7a06275d1",
+    "topic": "history",
+    "subtopic": "Asian, African and Latin American history",
+    "context": "In ancient Nubia, a queen of Kush fought Rome's forces along the Nile.",
+    "question": "Which Kushite queen led the resistance to Roman expansion in the late first century BC?",
+    "answer": "Amanirenas",
+    "aliases": [
+      "Queen Amanirenas",
+      "Kandake Amanirenas",
+      "Candace Amanirenas"
+    ],
+    "fact": "A bronze head of Emperor Augustus was found buried beneath a temple stairway in her capital.",
+    "difficulty": 0.9
   }
 ]

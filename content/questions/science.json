@@ -1,188 +1,224 @@
 [
   {
+    "sourceKey": "072cd038c74ee7cf4a462f6e389bf339",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which organ pumps blood throughout the human body?",
+    "context": "In the human circulatory system",
+    "question": "Which organ pumps blood around the body?",
     "answer": "Heart",
     "aliases": [],
     "fact": "Your heart beats roughly 100,000 times a day, pushing blood through about 60,000 miles of vessels.",
-    "difficulty": 0.08
+    "difficulty": 0.06
   },
   {
+    "sourceKey": "7dfa989230b55071c743f0ecc53e09be",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "What is the largest bone in the human body?",
+    "context": "Between your hip and knee",
+    "question": "What is the name of the longest bone in the human body?",
     "answer": "Femur",
     "aliases": [
       "Thighbone",
       "Thigh bone"
     ],
     "fact": "The femur is also one of the strongest bones in the body, and it takes a serious impact to break it.",
-    "difficulty": 0.2
+    "difficulty": 0.44
   },
   {
+    "sourceKey": "195e140074cfd2884e5cbbb40f83cfe0",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which tube carries inhaled air from the larynx toward the lungs?",
+    "context": "On the way from your throat to your lungs",
+    "question": "What is the name of the tube between your larynx and your bronchi?",
     "answer": "Trachea",
     "aliases": [
       "Windpipe"
     ],
     "fact": "The trachea is lined with tiny hair-like cilia that sweep dust and germs up and out of your airways.",
-    "difficulty": 0.3
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "dc0f37c01a06c71f997271446bc08697",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which retinal cells detect color and fine detail?",
+    "context": "The retina contains rods and another class of light-sensitive cells.",
+    "question": "Which cells help you see color and fine detail in bright light?",
     "answer": "Cones",
     "aliases": [
       "Cone",
       "Cone cells"
     ],
     "fact": "Humans typically have three types of cone cells, so color vision works by comparing how strongly each type responds.",
-    "difficulty": 0.55
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "f978ed97a76bcd243e947dfacef78c38",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which specialized cells carry electrical signals through the brain and nerves?",
+    "context": "Signals travel from your fingertips to your brain.",
+    "question": "What are the specialized signaling cells of the nervous system called?",
     "answer": "Neurons",
     "aliases": [
       "Neuron",
       "Nerve cells"
     ],
     "fact": "A single neuron can connect to thousands of others, and the human brain holds roughly 86 billion of them.",
-    "difficulty": 0.42
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "ee88a75d077a38b46d424a2542f66311",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which snail-shaped inner-ear organ converts vibrations into nerve signals?",
+    "context": "In the inner ear, incoming sound sets fluid in motion.",
+    "question": "Which spiral-shaped organ converts those vibrations into nerve signals?",
     "answer": "Cochlea",
     "aliases": [],
     "fact": "The cochlea is lined with roughly 15,000 hair cells, and loud noise can permanently damage them so they never regrow.",
-    "difficulty": 0.6
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "be65af872ca6643c81e2836861ec2412",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which rapid, involuntary muscle contractions can multiply your body's heat production several times over, which makes it a very effective way to warm up?",
+    "context": "When you step outside on a cold morning",
+    "question": "What involuntary shaking of your muscles helps generate body heat?",
     "answer": "Shivering",
     "aliases": [
       "Shiver"
     ],
     "fact": "Shivering can multiply your body's heat production several times over, which makes it a very effective way to warm up.",
-    "difficulty": 0.34
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "7dfa51ff12a324f2fb8b8a2de75d9710",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which three fluid-filled inner-ear loops help sense head rotation?",
+    "context": "Your inner ear has structures for balance as well as hearing.",
+    "question": "What three fluid-filled loops help you sense head rotation?",
     "answer": "Semicircular canals",
     "aliases": [
       "Semicircular canal"
     ],
     "fact": "The fluid in these loops keeps sloshing for a moment after you stop spinning, which is why you feel dizzy.",
-    "difficulty": 0.75
+    "difficulty": 0.84
   },
   {
+    "sourceKey": "7301f487633d9d8663080d2d9d6de9d3",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "Which U-shaped neck bone anchors the tongue without touching another bone?",
+    "context": "Most human bones form a joint with another bone.",
+    "question": "Which U-shaped neck bone supports the tongue without directly joining another bone?",
     "answer": "Hyoid",
     "aliases": [
       "Hyoid bone"
     ],
     "fact": "The hyoid is the only bone in the human body that does not connect directly to any other bone.",
-    "difficulty": 0.85
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "222f8e71272f08a9047efe0f60e18c3e",
     "topic": "science",
     "subtopic": "the human body",
-    "question": "What are the tiny lung air sacs where oxygen enters the blood called?",
+    "context": "At the ends of the smallest airways in your lungs",
+    "question": "What tiny air sacs exchange oxygen and carbon dioxide with the blood?",
     "answer": "Alveoli",
     "aliases": [
       "Alveolus"
     ],
     "fact": "The alveoli in an adult's lungs together cover about 70 square meters, roughly the floor area of a small apartment.",
-    "difficulty": 0.8
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "e22405c9f16a278326c202f6a5c3d52e",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "What is the other element in water?",
+    "context": "A water molecule contains two atoms of hydrogen.",
+    "question": "Which other element completes the molecule?",
     "answer": "Oxygen",
     "aliases": [],
-    "fact": "Hydrogen is the lightest and most abundant element in the universe, and it makes up most of the Sun.",
-    "difficulty": 0.1
+    "fact": "Water molecules are bent, with both hydrogen atoms attached to the same oxygen atom.",
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "2ca6fb561fb419d67c21ef0bf1aef171",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "Which metal is Au?",
+    "context": "A metal used in jewelry appears as Au on the periodic table.",
+    "question": "Which precious metal has that symbol?",
     "answer": "Gold",
     "aliases": [
       "Aurum"
     ],
     "fact": "All the gold ever mined would fit inside a cube only about 22 meters on each side.",
-    "difficulty": 0.25
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "a4e85673871c7f62f8fe3d54f321af67",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "Which gas makes up roughly 78 percent of Earth's air?",
+    "context": "Oxygen makes up about one-fifth of our atmosphere.",
+    "question": "Which gas accounts for nearly four-fifths of dry air?",
     "answer": "Nitrogen",
     "aliases": [],
     "fact": "Nitrogen is so unreactive that food companies fill bags of potato chips with it to keep them from getting crushed.",
-    "difficulty": 0.34
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "e70612e0c7fa7c420ab19f0972718ad1",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "What is the atomic number of carbon?",
+    "context": "On the periodic table, carbon sits between boron and nitrogen.",
+    "question": "On the periodic table, what is carbon's atomic number?",
     "answer": "6",
     "aliases": [
       "Six"
     ],
     "fact": "Carbon can bond with four other atoms at once, which is a big reason it forms the backbone of every living thing.",
-    "difficulty": 0.4
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "2952b0c692409ce461f3e14e7302ea5c",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "Which light gas was discovered in the Sun before it was found on Earth?",
+    "context": "Astronomers spotted a telltale yellow line while studying sunlight.",
+    "question": "Which light gas, familiar from party balloons, did they identify before finding it on Earth?",
     "answer": "Helium",
     "aliases": [],
     "fact": "Helium was spotted in the Sun's light in 1868, decades before anyone found it on Earth.",
-    "difficulty": 0.33
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "fb4cd675a15847df040e0988fe4d3500",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "Which reactive nonmetal group includes fluorine, chlorine, bromine, and iodine?",
+    "context": "Chlorine and iodine sit in the same periodic-table column as fluorine.",
+    "question": "What is the collective name for that reactive group?",
     "answer": "Halogens",
     "aliases": [
       "Halogen"
     ],
     "fact": "The name halogen means salt-former in Greek, because these elements readily combine with metals to form salts.",
-    "difficulty": 0.6
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "e4e857c3a577bc371eb8c5456cd07d7f",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "Which oxide often makes glass green?",
+    "context": "An unpainted iron gate stands out in the rain.",
+    "question": "What is the common name for the reddish-brown coating that forms?",
     "answer": "Rust",
     "aliases": [
       "Iron oxide"
     ],
     "fact": "Rust takes up more space than the iron it came from, which is why rusting metal can bulge and crack paint.",
-    "difficulty": 0.4
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "f25fb829461782ace5e512f585e5d787",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "What family do helium, neon, and argon belong to?",
+    "context": "In the far-right column of the periodic table",
+    "question": "What family of elements includes helium, neon and argon?",
     "answer": "Noble gases",
     "aliases": [
       "Noble gas",
@@ -190,23 +226,27 @@
       "Inert gas"
     ],
     "fact": "Neon lights glow in signs, and argon fills many light bulbs because it protects the hot filament from burning away.",
-    "difficulty": 0.5
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "9a0a4daed2df935dbdcfec5397122571",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "Which metal has the chemical symbol W and the highest melting point of any element?",
+    "context": "Incandescent light bulbs use a metal filament that stays solid at very high temperatures.",
+    "question": "Which metal has the chemical symbol W?",
     "answer": "Tungsten",
     "aliases": [
       "Wolfram"
     ],
     "fact": "Tungsten melts at about 3,422 degrees Celsius, which is why it is used for light bulb filaments.",
-    "difficulty": 0.8
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "3c78b128ed4baa53e6b96eac9fb21543",
     "topic": "science",
     "subtopic": "chemistry and the elements",
-    "question": "What is the surname of the chemist whose table left gaps for new elements?",
+    "context": "In 1869 a Russian chemist arranged elements and predicted some still undiscovered.",
+    "question": "What was the chemist's surname?",
     "answer": "Mendeleev",
     "aliases": [
       "Mendeleyev",
@@ -216,158 +256,187 @@
     "difficulty": 0.75
   },
   {
+    "sourceKey": "632fe3333eb34a78739b5a7f427660c6",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "Which force pulls falling objects toward Earth and keeps planets in orbit?",
+    "context": "An apple dropping and the Moon orbiting involve the same attraction.",
+    "question": "Which force pulls objects toward Earth?",
     "answer": "Gravity",
     "aliases": [
       "Gravitational force"
     ],
     "fact": "In 1971 on the Moon, Apollo 15's David Scott dropped a hammer and a feather, and they landed at the same moment.",
-    "difficulty": 0.1
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "4cbcf201be2cbf0398c27388d3601604",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "What is the SI unit of force?",
+    "context": "A push and a pull are both forces.",
+    "question": "Which SI unit of force is named after the scientist who described the laws of motion?",
     "answer": "Newton",
     "aliases": [
       "Newtons"
     ],
     "fact": "One newton is roughly the weight of a small apple, about 100 grams, so forces are easy to picture.",
-    "difficulty": 0.25
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "65cbae751ab0ab024338ad11ad8792c3",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "What is the name for light bending as it passes from air into water?",
+    "context": "A straw in a water glass can look bent.",
+    "question": "What is the bending of light as it passes between different materials called?",
     "answer": "Refraction",
     "aliases": [],
     "fact": "Rainbows are full circles, but from the ground you usually only see the upper half of the arc.",
-    "difficulty": 0.3
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "4be17eb1501b7d3cec09f658101ee52d",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "What do we call materials that let electricity flow easily?",
+    "context": "Copper inside a cable carries electric current easily.",
+    "question": "What general term describes materials that readily carry electricity?",
     "answer": "Conductors",
     "aliases": [
       "Conductor"
     ],
     "fact": "Silver is the best electrical conductor of all the elements, but copper gets used far more because it is much cheaper.",
-    "difficulty": 0.34
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "4b534ab9cc5ffa12908857b89d0f68ca",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "What do scientists call the energy an object has because it is moving?",
+    "context": "A ball rolling downhill gains energy as it picks up speed.",
+    "question": "What kind of energy does an object have because it is moving?",
     "answer": "Kinetic",
     "aliases": [
       "Kinetic energy"
     ],
     "fact": "Doubling a car's speed quadruples its kinetic energy, which is why high-speed crashes do so much more damage.",
-    "difficulty": 0.5
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "d94c1cf2befddce343ba67a32a22c6b5",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "What is the SI unit of pressure?",
+    "context": "Air pressure is a force spread over an area.",
+    "question": "What SI unit of pressure is named for a French mathematician?",
     "answer": "Pascal",
     "aliases": [
       "Pascals"
     ],
-    "fact": "One pascal is roughly the pressure from a single sheet of paper spread evenly over a square meter.",
-    "difficulty": 0.6
+    "fact": "Weather reports often use hectopascals because a single pascal is such a small unit of pressure.",
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "77b744f048f4fde2060920ef39f91538",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "What force normally slows sliding objects, and is much weaker on ice?",
+    "context": "A sliding puck slows down faster on pavement than on ice.",
+    "question": "What contact force resists its sliding motion?",
     "answer": "Friction",
     "aliases": [],
     "fact": "Striking a match works because friction heats the match head enough to start a chemical reaction.",
-    "difficulty": 0.34
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "c0b792ddde8c3d8d19a053dd5ab846fb",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "What is the SI unit of electric charge?",
+    "context": "Electric current is the flow of charge.",
+    "question": "What SI unit measures the charge carried by a one-ampere current in one second?",
     "answer": "Coulomb",
     "aliases": [
       "Coulombs"
     ],
     "fact": "One coulomb is the charge carried by roughly six quintillion electrons, a number far too large to picture.",
-    "difficulty": 0.7
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "284b9f1e9bf2a24dd5d9f5456344bdc6",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "At 20 degrees Celsius, about how many meters per second does sound travel through dry air?",
+    "context": "A flash of lightning reaches you before the thunder.",
+    "question": "About how many meters does sound travel in one second in dry air at 20 °C?",
     "answer": "343",
     "aliases": [
       "Three hundred forty three"
     ],
     "fact": "Sound travels about 1,480 meters per second through water, more than four times faster than it moves through air.",
-    "difficulty": 0.8
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "14d7ff3efbe699b796f719dbf6ccf84e",
     "topic": "science",
     "subtopic": "physics and forces",
-    "question": "Which elementary particle carries the electromagnetic force?",
+    "context": "Light arrives in individual packets of energy.",
+    "question": "What is one such particle of light called?",
     "answer": "Photon",
     "aliases": [
       "Photons"
     ],
     "fact": "A photon born in the Sun's core can take tens of thousands of years to escape, though sunlight reaches us in about eight minutes.",
-    "difficulty": 0.85
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "0bb9d103aa58b22d7801bc7cbc7f7c62",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "What is the basic structural and functional unit of life?",
+    "context": "Seen under a microscope, a leaf contains many tiny compartments.",
+    "question": "What is the basic structural unit of living organisms?",
     "answer": "Cell",
     "aliases": [
       "Cells"
     ],
     "fact": "Your body contains roughly 30 to 40 trillion cells, and each red blood cell lives only about four months.",
-    "difficulty": 0.08
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "155e6ee5c6d5a6518f9fa1afd9a88469",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "Which membrane-wrapped cell structure contains most of the DNA?",
+    "context": "In a typical plant or animal cell",
+    "question": "Which membrane-bound compartment contains most of the DNA?",
     "answer": "Nucleus",
     "aliases": [],
     "fact": "If you stretched out all the DNA from one of your cells, the strand would measure about two meters long.",
-    "difficulty": 0.25
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "efa4093e168a9a8cf4a306e21e6a3581",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "How many chromosomes does a typical human cell have in total?",
+    "context": "Most human body cells carry 23 pairs of chromosomes.",
+    "question": "How many chromosomes does that make altogether?",
     "answer": "46",
     "aliases": [
       "Forty six"
     ],
     "fact": "Human chromosome 2 is thought to have formed when two ancestral ape chromosomes fused, one reason we have fewer than chimpanzees.",
-    "difficulty": 0.45
+    "difficulty": 0.5
   },
   {
+    "sourceKey": "7c6d14e7647d79deb87684a814fa6991",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "What is the scientific name for the study of how traits are inherited?",
+    "context": "A child can inherit traits from both biological parents.",
+    "question": "What field of biology studies heredity?",
     "answer": "Genetics",
     "aliases": [
-      "Genetic",
-      "Heredity"
+      "Genetic science"
     ],
     "fact": "Mendel's pea experiments were published in 1866, but his work was largely ignored until about 1900.",
     "difficulty": 0.45
   },
   {
+    "sourceKey": "fc99d055c6ca954bc839b41edd031a59",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "Which single-stranded molecule is a close chemical cousin of DNA?",
+    "context": "Some molecules carry working copies of the instructions in DNA.",
+    "question": "Which related nucleic acid is usually single-stranded?",
     "answer": "RNA",
     "aliases": [
       "Ribonucleic acid"
@@ -376,141 +445,167 @@
     "difficulty": 0.55
   },
   {
+    "sourceKey": "eda0f0f9d7863105710a25aa638be79f",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "Which green plant-cell structure converts sunlight into chemical energy?",
+    "context": "In a leaf cell, photosynthesis takes place in a specialized compartment.",
+    "question": "What green organelle contains the light-absorbing pigment?",
     "answer": "Chloroplast",
     "aliases": [
       "Chloroplasts"
     ],
     "fact": "Chloroplasts are thought to descend from ancient bacteria that were swallowed by a larger cell over a billion years ago.",
-    "difficulty": 0.5
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "50030dfaa7c34ad3ae41864563d849d3",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "Along with James Watson, which British scientist worked out the double helix of DNA?",
+    "context": "In 1953 James Watson and a British colleague proposed a double-helix model for DNA.",
+    "question": "What was the British colleague's surname?",
     "answer": "Crick",
     "aliases": [
       "Francis Crick"
     ],
     "fact": "Rosalind Franklin's X-ray photograph 51 was key evidence, yet the 1962 Nobel Prize went to Watson, Crick, and Wilkins.",
-    "difficulty": 0.7
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "e27b3fe58159329b19796074f1481e89",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "Which cell structures generate energy and carry a small loop of their own DNA?",
+    "context": "In most human cells, organelles use oxygen to help make ATP.",
+    "question": "Which organelles are often called the powerhouses of the cell?",
     "answer": "Mitochondria",
     "aliases": [
       "Mitochondrion"
     ],
     "fact": "Mitochondria are thought to be descended from free-living bacteria that were swallowed by an ancestral cell long ago.",
-    "difficulty": 0.8
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "f482f1098923e7382b5a45535bca4c1c",
     "topic": "science",
     "subtopic": "cells and genetics",
-    "question": "Which sheep became famous as the first mammal cloned from an adult cell?",
+    "context": "A sheep born in Scotland in 1996 drew worldwide attention.",
+    "question": "What was the name of the first mammal cloned from an adult body cell?",
     "answer": "Dolly",
     "aliases": [],
     "fact": "Dolly was named after singer Dolly Parton, because the cell that was cloned came from a mammary gland.",
-    "difficulty": 0.55
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "4cb4ec6ff66696b0ea1a52f47cabf68c",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which physicist developed relativity and explained the photoelectric effect?",
+    "context": "The equation E = mc² linked mass and energy.",
+    "question": "Which physicist developed the theory of relativity?",
     "answer": "Einstein",
     "aliases": [
       "Albert Einstein"
     ],
     "fact": "In 1952, Israel offered Einstein its presidency, and he turned it down.",
-    "difficulty": 0.12
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "765d13c4428e88d0fec72d4f050c68e7",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which scientist was the first woman to win a Nobel Prize and later won a second?",
+    "context": "Two elements associated with her work are polonium and radium.",
+    "question": "Which scientist became the first woman to win a Nobel Prize?",
     "answer": "Curie",
     "aliases": [
       "Marie Curie",
       "Madame Curie"
     ],
     "fact": "Her laboratory notebooks remain so radioactive that they are stored in lead-lined boxes and handled with care.",
-    "difficulty": 0.2
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "36e885a09caa80e93f03ec4fc11848dd",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which Italian astronomer discovered four large moons orbiting Jupiter in 1610?",
+    "context": "In 1610 a telescope revealed four points of light moving around Jupiter.",
+    "question": "Which Italian astronomer described those moons?",
     "answer": "Galileo",
     "aliases": [
       "Galileo Galilei"
     ],
     "fact": "He first named the moons the Medicean stars after his patrons, the Medici family, and they are now called the Galilean moons.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "743a4cd0115492e44c942fccf213ad03",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which naturalist developed evolution by natural selection after sailing on HMS Beagle?",
+    "context": "A voyage on HMS Beagle helped shape his ideas about species.",
+    "question": "Which English naturalist wrote On the Origin of Species?",
     "answer": "Darwin",
     "aliases": [
       "Charles Darwin"
     ],
     "fact": "Darwin spent his final decades studying earthworms, and he wrote a whole book about how they shape the soil.",
-    "difficulty": 0.34
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "d9281f68f51a4aeab556ee5385c6bf96",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "The microscope was pioneered by which Dutch scientist in the late 1600s?",
+    "context": "A Dutch lens maker examined drops of water through tiny single-lens microscopes.",
+    "question": "Who reported seeing living organisms he called animalcules?",
     "answer": "Leeuwenhoek",
     "aliases": [
       "Van Leeuwenhoek",
       "Antonie van Leeuwenhoek"
     ],
-    "fact": "He is credited with the first sighting of bacteria in 1676, and he also described red blood cells.",
-    "difficulty": 0.65
+    "fact": "His handmade microscopes used a single small lens rather than the multiple lenses found in most microscopes today.",
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "cf731e5afa6915fe02ee36b0fa598f3f",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which chemist won Nobel Prizes in both chemistry and peace?",
+    "context": "The author of The Nature of the Chemical Bond also campaigned against nuclear testing.",
+    "question": "Which American chemist won Nobel Prizes in both chemistry and peace?",
     "answer": "Pauling",
     "aliases": [
       "Linus Pauling"
     ],
     "fact": "He championed high-dose vitamin C for decades, a claim that most medical research has not supported.",
-    "difficulty": 0.55
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "cd8354c46126434ca07ea8d3f846ee9c",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which astronomer discovered Uranus in 1781 from a garden in Bath?",
+    "context": "A musician and telescope maker spotted an unfamiliar object from Bath in 1781.",
+    "question": "Who identified the planet Uranus?",
     "answer": "Herschel",
     "aliases": [
       "William Herschel"
     ],
     "fact": "His sister Caroline was also a skilled astronomer, and she discovered several comets of her own.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "b29281579f567bbb95b47e9fe5b50c34",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which self-taught English scientist discovered electromagnetic induction in 1831?",
+    "context": "Moving a magnet near a coil can produce an electric current.",
+    "question": "Which English scientist discovered electromagnetic induction in 1831?",
     "answer": "Faraday",
     "aliases": [
       "Michael Faraday"
     ],
     "fact": "Faraday gave famous Christmas Lectures for young people at the Royal Institution, a tradition that continues today.",
-    "difficulty": 0.65
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "05629acb10dfd8a6127ed420c9060dd2",
     "topic": "science",
     "subtopic": "famous scientists",
-    "question": "Which Scottish physicist unified electricity, magnetism, and light?",
+    "context": "Four famous equations describe how electric and magnetic fields behave.",
+    "question": "Which Scottish physicist unified electricity, magnetism and light?",
     "answer": "Maxwell",
     "aliases": [
       "James Clerk Maxwell",
@@ -518,32 +613,38 @@
       "Clerk Maxwell"
     ],
     "fact": "Maxwell's equations showed that light is an electromagnetic wave, which is why radio waves and visible light are so closely related.",
-    "difficulty": 0.8
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "73cf0be79e2dc6921f53b70d317432fc",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "Which Hungarian doctor cut maternity deaths by insisting on handwashing in the 1840s?",
+    "context": "In a Vienna maternity clinic, doctors washed their hands before examining patients.",
+    "question": "Which Hungarian physician introduced the practice to reduce deaths in the 1840s?",
     "answer": "Semmelweis",
     "aliases": [
       "Ignaz Semmelweis"
     ],
     "fact": "His handwashing rule sharply cut deaths in his Vienna clinic, yet many doctors rejected the idea for years.",
-    "difficulty": 0.65
+    "difficulty": 0.87
   },
   {
+    "sourceKey": "9733d13724ff4a98bb213818572a8a23",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "Which antibiotic was discovered by Alexander Fleming in 1928?",
+    "context": "Alexander Fleming saw that mold had stopped bacteria growing on a dish.",
+    "question": "Which antibiotic did the observation lead him to identify?",
     "answer": "Penicillin",
     "aliases": [],
     "fact": "The mold belonged to the genus Penicillium, and factories still grow related fungi in huge tanks to make the drug.",
-    "difficulty": 0.15
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "6c912eafb74dcd5eff7c70f854515ccc",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "What type of invisible radiation did he discover?",
+    "context": "In 1895 Wilhelm Röntgen made an image of the bones in his wife's hand.",
+    "question": "What invisible rays had he discovered?",
     "answer": "X rays",
     "aliases": [
       "X-rays",
@@ -552,23 +653,27 @@
       "Xray"
     ],
     "fact": "Roentgen refused to patent his discovery, and he went on to win the first Nobel Prize in Physics in 1901.",
-    "difficulty": 0.5
+    "difficulty": 0.29
   },
   {
+    "sourceKey": "432b7823d7883bd63ce9e19c930d217e",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "Which disease devastated Native American populations after European contact?",
+    "context": "Edward Jenner's early vaccination work aimed to prevent a disfiguring disease.",
+    "question": "Which human disease did the World Health Organization declare eradicated in 1980?",
     "answer": "Smallpox",
     "aliases": [
       "Small pox"
     ],
     "fact": "Smallpox was declared eradicated in 1980, the only human disease ever wiped out completely.",
-    "difficulty": 0.32
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "afe122e16d11459569729c4ed9f46712",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "What phenomenon makes unstable atoms spontaneously release particles and energy?",
+    "context": "Henri Becquerel found that uranium salts could affect a wrapped photographic plate.",
+    "question": "What phenomenon causes unstable atomic nuclei to emit particles or radiation?",
     "answer": "Radioactivity",
     "aliases": [
       "Radioactive"
@@ -577,38 +682,46 @@
     "difficulty": 0.55
   },
   {
+    "sourceKey": "defc525f7caaaa6822a1bf13674fc092",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "Which planet was found through mathematics before anyone had seen it?",
+    "context": "Irregularities in the orbit of Uranus suggested another planet's pull.",
+    "question": "Which planet did astronomers identify in 1846 near its predicted position?",
     "answer": "Neptune",
     "aliases": [],
     "fact": "Johann Galle spotted Neptune in 1846, within about one degree of where the math had predicted it would be.",
-    "difficulty": 0.55
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "68f61e8d074ca873c750e3fa13ac4bfd",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "Which icy dwarf world was once counted as the ninth planet?",
+    "context": "The solar system's familiar list of nine planets changed in 2006.",
+    "question": "Which former ninth planet was reclassified as a dwarf planet?",
     "answer": "Pluto",
     "aliases": [],
     "fact": "Venetia Burney, an 11-year-old English girl, suggested the name Pluto over breakfast, and it was adopted.",
-    "difficulty": 0.6
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "8cbd53faaf53c0d45330b7ecd15d288c",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "What are rapidly spinning neutron stars that emit regular radio pulses called?",
+    "context": "Jocelyn Bell Burnell spotted radio pulses repeating with remarkable regularity.",
+    "question": "What is a spinning neutron star seen through such pulses called?",
     "answer": "Pulsar",
     "aliases": [
       "Pulsars"
     ],
     "fact": "The team briefly joked the signal might come from little green men, but the source was a spinning neutron star.",
-    "difficulty": 0.75
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "ec17d9c81fd8b46a8d12c9ef9510161f",
     "topic": "science",
     "subtopic": "great discoveries",
-    "question": "What is the leftover microwave glow from the early universe called?",
+    "context": "Even far from any star, sensitive instruments detect a faint glow across the sky.",
+    "question": "What microwave radiation is left over from the early universe?",
     "answer": "Cosmic microwave background",
     "aliases": [
       "Cosmic background radiation",
@@ -616,112 +729,133 @@
       "Microwave background"
     ],
     "fact": "The astronomers first blamed pigeon droppings in their giant antenna, but cleaning them out did not remove the hiss.",
-    "difficulty": 0.85
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "1199efacffc532968dcc92e9d3788008",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "Which dinosaur lived roughly 68 to 66 million years ago, so it was closer in time to us than to Stegosaurus?",
+    "context": "In western North America near the end of the dinosaur age",
+    "question": "Which huge two-fingered predator has a name meaning tyrant lizard king?",
     "answer": "Tyrannosaurus",
     "aliases": [
       "T rex",
-      "Tyrannosaurus rex"
+      "Tyrannosaurus rex",
+      "T-rex"
     ],
     "fact": "Tyrannosaurus rex lived roughly 68 to 66 million years ago, so it was closer in time to us than to Stegosaurus.",
-    "difficulty": 0.1
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "038051771d066548e82dc030b695bf8e",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "Which plated dinosaur with tail spikes had a brain about the size of a walnut, which is tiny for an animal that weighed several tons?",
+    "context": "In the late Jurassic, some plant eaters had elaborate defenses.",
+    "question": "Which dinosaur had large plates along its back and spikes on its tail?",
     "answer": "Stegosaurus",
     "aliases": [
       "Stegosaur",
       "Stego"
     ],
-    "fact": "Stegosaurus had a brain about the size of a walnut, which is tiny for an animal that weighed several tons.",
-    "difficulty": 0.25
+    "fact": "Stegosaurus carried two rows of bony plates, and its tail spikes could serve as defensive weapons.",
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "1a78aea25cada807c992447150c92392",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "What living animals are the descendants of one dinosaur lineage?",
+    "context": "One branch of feathered dinosaurs survived the end-Cretaceous extinction.",
+    "question": "What living group, including sparrows and penguins, descends from that branch?",
     "answer": "Birds",
     "aliases": [
       "Bird"
     ],
     "fact": "Many dinosaurs had feathers, and fossils show feathered species from several dinosaur groups, not just the ancestors of birds.",
-    "difficulty": 0.3
+    "difficulty": 0.35
   },
   {
+    "sourceKey": "f8d2fdb65ebd645e1885a427aed84306",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "What word describes organic material slowly turned to stone through mineral replacement?",
+    "context": "A log can keep its shape after minerals replace its tissues.",
+    "question": "What term means the process of turning organic material to stone?",
     "answer": "Petrification",
     "aliases": [
       "Petrified",
       "Petrify"
     ],
     "fact": "Petrified wood in Arizona's Petrified Forest is more than 200 million years old, with colorful minerals preserving its grain.",
-    "difficulty": 0.5
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "9da8b86abd0587d1ab90ada4f2cea8b0",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "What is the scientific study of fossils and ancient life called?",
+    "context": "Scientists can reconstruct extinct life from bones, footprints and pollen.",
+    "question": "What branch of science studies fossils?",
     "answer": "Paleontology",
     "aliases": [
       "Palaeontology"
     ],
     "fact": "Paleontology combines Greek words for 'ancient,' 'being,' and 'study,' a neat summary of what the field does.",
-    "difficulty": 0.5
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "c6252ed76a2d17e1db6e96ca3933b4ab",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "Which dinosaur group included many long-necked plant eaters such as Brachiosaurus?",
+    "context": "Brachiosaurus and Diplodocus ate plants and walked on four columnlike legs.",
+    "question": "What group name do we give those long-necked dinosaurs?",
     "answer": "Sauropods",
     "aliases": [
       "Sauropod"
     ],
     "fact": "A sauropod's neck bones were hollow and filled with air sacs, which made those enormous necks surprisingly light.",
-    "difficulty": 0.65
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "b873689770a5ad85182178e317bfe684",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "What geologic period, named for a region of Wales, began then?",
+    "context": "Early trilobites flourished during an explosion of animal diversity.",
+    "question": "What geological period, named for an old Latin name for Wales, began about 539 million years ago?",
     "answer": "Cambrian",
     "aliases": [],
     "fact": "Trilobites lived for roughly 270 million years, far longer than the dinosaurs managed to survive.",
-    "difficulty": 0.6
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "40c7198bdb01d5285c793cb1a7e7956e",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "Which early bird-like fossil creature had teeth, claws on its wing fingers, and a long bony tail, making it a striking link between dinosaurs and birds?",
+    "context": "A feathered fossil from Germany had teeth and a long bony tail.",
+    "question": "What early bird relative has a name meaning ancient wing?",
     "answer": "Archaeopteryx",
     "aliases": [
       "Archaeopterix"
     ],
     "fact": "Archaeopteryx had teeth, claws on its wing fingers, and a long bony tail, making it a striking link between dinosaurs and birds.",
-    "difficulty": 0.75
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "ee3c77c3abb64a24479e84bf210f7ead",
     "topic": "science",
     "subtopic": "dinosaurs and fossils",
-    "question": "What was the name of the first-described dinosaur?",
-    "answer": "Megalosaurus",
+    "context": "At a dig site, a paleontologist uncovers the mineralized remains of an ancient animal.",
+    "question": "What is a preserved remain or trace of ancient life called?",
+    "answer": "Fossil",
     "aliases": [
-      "Megalosaur"
+      "Fossils"
     ],
-    "fact": "The name Megalosaurus means 'great lizard' in Greek, and it was among the first dinosaurs ever named by science.",
-    "difficulty": 0.85
+    "fact": "Footprints and burrows can become fossils even when none of the animal's body survives.",
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "36b90c23f7560b11a62344d24934d376",
     "topic": "science",
     "subtopic": "units and measurement",
-    "question": "What is the basic metric unit of length?",
+    "context": "On a standard running track, a lap measures 400 of these units.",
+    "question": "What is the SI base unit of length?",
     "answer": "Meter",
     "aliases": [
       "Metre",
@@ -729,11 +863,13 @@
       "Metres"
     ],
     "fact": "The meter was originally defined as one ten-millionth of the distance from the North Pole to the equator.",
-    "difficulty": 0.1
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "47f3bb06ad8a3ad1dd46b21cdd651490",
     "topic": "science",
     "subtopic": "units and measurement",
+    "context": "In the metric system, kilo is a prefix for a power of ten.",
     "question": "How many grams make up one kilogram?",
     "answer": "1000",
     "aliases": [
@@ -741,233 +877,279 @@
       "One thousand"
     ],
     "fact": "For over a century the kilogram was defined by a single platinum-iridium cylinder kept under lock and key near Paris.",
-    "difficulty": 0.15
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "91a81aa8d4083827758f085b7fcb82a1",
     "topic": "science",
     "subtopic": "units and measurement",
-    "question": "At what Celsius temperature does water boil at sea level?",
+    "context": "At sea level under standard atmospheric pressure",
+    "question": "At how many degrees Celsius does pure water boil?",
     "answer": "100",
     "aliases": [
       "One hundred"
     ],
     "fact": "Anders Celsius first set zero as the boiling point and 100 as the freezing point, and the scale was flipped after his death.",
-    "difficulty": 0.3
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "cdc88420b125ecc751b17ba72ce9f9a9",
     "topic": "science",
     "subtopic": "units and measurement",
+    "context": "Clocks divide a minute into sixty equal parts.",
     "question": "What is the SI base unit of time?",
     "answer": "Second",
     "aliases": [
       "Seconds"
     ],
     "fact": "Today's best atomic clocks are so precise they would lose less than a second over several billion years.",
-    "difficulty": 0.4
+    "difficulty": 0.29
   },
   {
+    "sourceKey": "aed80f0a4ba03245ec47d4d39a9f3c75",
     "topic": "science",
     "subtopic": "units and measurement",
-    "question": "What is the SI unit of electrical resistance?",
+    "context": "On electrical diagrams, Ω stands for a unit of resistance.",
+    "question": "What is that unit called?",
     "answer": "Ohm",
     "aliases": [
       "Ohms"
     ],
     "fact": "Georg Ohm taught at secondary schools for years before he landed a university job, despite the importance of his discoveries.",
-    "difficulty": 0.55
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "83c2d380126181486e302bf4c942bbed",
     "topic": "science",
     "subtopic": "units and measurement",
-    "question": "What is the SI unit of energy?",
+    "context": "A food label may list energy in kilojoules.",
+    "question": "What is the unprefixed SI unit of energy?",
     "answer": "Joule",
     "aliases": [
       "Joules"
     ],
     "fact": "One joule is roughly the energy needed to lift a small apple about one meter off the ground.",
-    "difficulty": 0.5
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "0df6065090ddd65f4f7949416b42b97d",
     "topic": "science",
     "subtopic": "units and measurement",
-    "question": "Which unit measures the visible light output of a source?",
+    "context": "When buying a bulb, brightness is often listed separately from watts.",
+    "question": "What unit measures total visible light output?",
     "answer": "Lumen",
     "aliases": [
       "Lumens"
     ],
     "fact": "A modern LED bulb can produce about 800 lumens while drawing only around 8 to 10 watts of power.",
-    "difficulty": 0.45
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "e3c86347a39b8d774c8449347135eab5",
     "topic": "science",
     "subtopic": "units and measurement",
-    "question": "Which ancient Greek geographer is credited with calculating Earth's circumference?",
-    "answer": "Eratosthenes",
-    "aliases": [],
-    "fact": "He compared the angle of a shadow in Alexandria with the sunlit bottom of a well in Syene, a city far to the south.",
-    "difficulty": 0.7
+    "context": "Around a circular track, the shortest route straight across goes through its center.",
+    "question": "What is that distance across a circle called?",
+    "answer": "Diameter",
+    "aliases": [
+      "The diameter"
+    ],
+    "fact": "A circle's diameter is twice its radius, the distance from the center to the edge.",
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "88e949b1b9ec4d2efc9179ed328e7553",
     "topic": "science",
     "subtopic": "units and measurement",
-    "question": "Which scientist's name is attached to the constant for particles in one mole?",
+    "context": "A mole contains a fixed number of elementary entities.",
+    "question": "Whose surname is attached to the constant that gives that number?",
     "answer": "Avogadro",
     "aliases": [
       "Avogadro number"
     ],
     "fact": "A mole of sand grains would cover the entire United States to a depth of several meters.",
-    "difficulty": 0.9
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "3cfcd2159c04ed7b78b47d0e2b63b552",
     "topic": "science",
     "subtopic": "plants and botany",
-    "question": "What do we call the giant California trees, the tallest living things on Earth?",
-    "answer": "Redwood",
+    "context": "In the foggy forests of coastal California",
+    "question": "What kind of tree includes the tallest living trees on Earth?",
+    "answer": "Coast redwood",
     "aliases": [
+      "Redwood",
       "Redwoods",
-      "Coast redwood"
+      "Coastal redwood",
+      "Sequoia sempervirens"
     ],
     "fact": "The tallest known tree, a coast redwood nicknamed Hyperion, stands more than 115 meters tall.",
-    "difficulty": 0.2
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "f4ccf8743742312528336b55525a2b3f",
     "topic": "science",
     "subtopic": "plants and botany",
-    "question": "Which vascular tissue in plants transports water and minerals upward from roots?",
+    "context": "Water can travel from roots all the way to the uppermost leaves.",
+    "question": "Which plant tissue carries water and dissolved minerals upward?",
     "answer": "Xylem",
     "aliases": [],
     "fact": "Some tall trees lift water more than 100 meters up through their xylem, using tension created as water evaporates from leaves.",
-    "difficulty": 0.65
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "ed7c73fa47a13acc6d7b9a732ee888bf",
     "topic": "science",
     "subtopic": "plants and botany",
-    "question": "What plant from the Carolinas snaps shut on insects?",
+    "context": "In nutrient-poor Carolina wetlands",
+    "question": "Which carnivorous plant has hinged traps that snap shut on insects?",
     "answer": "Venus flytrap",
     "aliases": [
       "Venus fly trap",
       "Flytrap"
     ],
     "fact": "A Venus flytrap ignores a single touch and snaps shut only after two trigger hairs are touched within about 20 seconds.",
-    "difficulty": 0.4
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "3a48eb506a972ab7621271740ef4241c",
     "topic": "science",
     "subtopic": "plants and botany",
-    "question": "What is the name of the transfer of pollen to a flower's stigma?",
+    "context": "A bee brushes pollen from an anther onto a flower's stigma.",
+    "question": "What is the term for that transfer?",
     "answer": "Pollination",
     "aliases": [
       "Pollinate"
     ],
     "fact": "Some orchids have evolved flowers that look and smell like female insects, so males visit them and try to mate.",
-    "difficulty": 0.34
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "47bddfd70c2208e5fa2914b01139fdbe",
     "topic": "science",
     "subtopic": "plants and botany",
-    "question": "What are the tiny pores that open and close on plant leaves called?",
+    "context": "On a leaf, guard cells control openings used for gas exchange.",
+    "question": "What are those tiny pores called?",
     "answer": "Stomata",
     "aliases": [
       "Stoma"
     ],
     "fact": "Each stoma is flanked by two guard cells that swell or shrink to open and close the pore.",
-    "difficulty": 0.55
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "5c4f3c9278ce8e9ce241dd964ffb1534",
     "topic": "science",
     "subtopic": "plants and botany",
-    "question": "Which plant group produces seeds that are enclosed within a fruit?",
+    "context": "Oaks and orchids both reproduce through flowers.",
+    "question": "What scientific group includes plants whose seeds develop within a fruit?",
     "answer": "Angiosperms",
     "aliases": [
       "Angiosperm",
       "Flowering plants"
     ],
     "fact": "The name angiosperm comes from Greek words meaning 'vessel seed,' describing seeds enclosed in a protective fruit.",
-    "difficulty": 0.6
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "f57968879207dc6f51d89d32df3d87b7",
     "topic": "science",
     "subtopic": "plants and botany",
-    "question": "What is the mutually beneficial partnership between fungi and plant roots called?",
+    "context": "Some underground fungi supply minerals to plant roots in return for sugars.",
+    "question": "What is the name for such a fungus-root association?",
     "answer": "Mycorrhiza",
     "aliases": [
       "Mycorrhizae",
       "Mycorrhizal"
     ],
     "fact": "Fossils suggest plants and these fungi were already partnering about 400 million years ago, when land plants were still small and simple.",
-    "difficulty": 0.7
+    "difficulty": 0.87
   },
   {
+    "sourceKey": "ddb0993fc37be2f1ee866177b11dec5c",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "Which twenty-second habit with soap and water removes germs from your hands?",
+    "context": "Before preparing food",
+    "question": "What simple hygiene habit involves scrubbing with soap and water?",
     "answer": "Handwashing",
     "aliases": [
       "Hand washing",
       "Washing hands"
     ],
     "fact": "Scrubbing for about twenty seconds, roughly the time it takes to sing Happy Birthday twice, removes most germs.",
-    "difficulty": 0.08
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "de3a487edc1a4430dda939fb81c3bfec",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "What type of germ causes most common colds?",
+    "context": "Sneezing and a runny nose are common cold symptoms.",
+    "question": "What kind of infectious agent causes a common cold?",
     "answer": "Virus",
     "aliases": [
       "Viruses"
     ],
     "fact": "More than 200 different viruses can cause the common cold, which is why no single cure has ever worked.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "6bc9d3cec23b9f546abeb75ec03a353b",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "What disease results when the body cannot make or properly use insulin?",
+    "context": "Insulin helps control the amount of glucose in the blood.",
+    "question": "What condition results when the body makes too little insulin or uses it poorly?",
     "answer": "Diabetes",
     "aliases": [
       "Diabetes mellitus"
     ],
     "fact": "Before insulin was discovered in 1921, many people with type 1 diabetes died within a few years of diagnosis.",
-    "difficulty": 0.34
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "69be50114c39b80a247ef00f8bffd692",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "Which physician, often called the father of medicine lived about 2,400 years ago, and the medical texts attributed to him were written by several authors?",
+    "context": "A medical oath bears the name of a physician from the Greek island of Kos.",
+    "question": "Who is traditionally called the father of medicine?",
     "answer": "Hippocrates",
     "aliases": [
       "Hippocrates of Kos"
     ],
     "fact": "Hippocrates lived about 2,400 years ago, and the medical texts attributed to him were written by several authors.",
-    "difficulty": 0.5
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "fa627953235dcb9cd845efdf0551225e",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "What is the protein in red blood cells that binds oxygen?",
+    "context": "Red blood cells carry oxygen from the lungs to the tissues.",
+    "question": "Which iron-containing protein binds that oxygen?",
     "answer": "Hemoglobin",
     "aliases": [
       "Haemoglobin"
     ],
     "fact": "Each hemoglobin molecule can bind four oxygen molecules, and binding one makes it easier for the next to attach.",
-    "difficulty": 0.65
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "174161ee7bdac1d1834d9567ada4372a",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "What is the medical term for the top blood pressure number?",
+    "context": "A blood pressure cuff gives two numbers as the heart beats and relaxes.",
+    "question": "What term describes the upper number, measured as the heart contracts?",
     "answer": "Systolic",
     "aliases": [
       "Systolic pressure"
     ],
     "fact": "Blood pressure is still reported in millimeters of mercury, a unit that dates back to early mercury-filled gauges.",
-    "difficulty": 0.6
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "f9a41b32ffafa027d2f9f9356b9132fa",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "Which test records the heart's electrical rhythm using electrodes on the skin?",
+    "context": "Clinicians place electrodes on a patient's chest and limbs.",
+    "question": "What test records the electrical activity of the heart?",
     "answer": "Electrocardiogram",
     "aliases": [
       "ECG",
@@ -978,120 +1160,1464 @@
     "difficulty": 0.65
   },
   {
+    "sourceKey": "1c5af7bc37c70902f3bb94a59aaf751f",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "What word describes diseases in which the immune system attacks the body itself?",
+    "context": "In conditions such as lupus, immune defenses mistakenly target healthy tissue.",
+    "question": "What adjective describes diseases caused by that kind of response?",
     "answer": "Autoimmune",
     "aliases": [
       "Autoimmune disease",
       "Autoimmune disorder"
     ],
     "fact": "Women account for roughly three quarters of autoimmune disease diagnoses, a striking imbalance that scientists still study.",
-    "difficulty": 0.7
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "5986b89e7aaaa97480eed868a30c159f",
     "topic": "science",
     "subtopic": "medicine and health",
-    "question": "Which waste product is measured in blood tests to assess kidney function?",
+    "context": "Muscles produce a waste product that healthy kidneys filter from the blood.",
+    "question": "Which substance is commonly measured to help estimate kidney filtration?",
     "answer": "Creatinine",
     "aliases": [
       "Creatinin"
     ],
     "fact": "This waste product comes from muscle activity, so people with more muscle mass usually have higher normal levels.",
-    "difficulty": 0.85
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "81fbf9e3799a5b46a706ae1408bee32f",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "What is the name of the vast body of salt water covering most of Earth?",
+    "context": "Viewed from space, most of Earth's surface looks blue.",
+    "question": "What is the vast body of salt water covering most of the planet called?",
     "answer": "Ocean",
     "aliases": [
       "Oceans"
     ],
     "fact": "Only about 2.5 percent of Earth's water is fresh, and most of that is locked up in glaciers and ice sheets.",
-    "difficulty": 0.15
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "759d58ed2992c2bc1c5c2ccd786282a4",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
+    "context": "From the air we breathe up to the edge of space",
     "question": "What is the layer of gases surrounding Earth called?",
     "answer": "Atmosphere",
     "aliases": [],
     "fact": "The atmosphere has no sharp edge, and scientists draw the boundary with space around 100 kilometers up.",
-    "difficulty": 0.15
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "f613432d9e2ed3c2e41adf3849370598",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "What is the horseshoe-shaped Pacific zone of frequent volcanoes and earthquakes called?",
+    "context": "Earthquakes and volcanic arcs trace the rim of the Pacific.",
+    "question": "What nickname describes that horseshoe-shaped zone?",
     "answer": "Ring of Fire",
     "aliases": [
       "Pacific Ring of Fire"
     ],
     "fact": "Roughly three quarters of Earth's active volcanoes sit along this zone, which wraps around most of the Pacific.",
-    "difficulty": 0.45
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "6db9d65c5dd15d7ac668bf51de899fcf",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "Which soft, partly molten layer of the upper mantle flows so slowly that plates above it drift only a few centimeters each year, about as fast as fingernails grow?",
+    "context": "Below the rigid lithosphere, part of the upper mantle deforms slowly.",
+    "question": "What is the name of that relatively soft layer?",
     "answer": "Asthenosphere",
     "aliases": [],
     "fact": "The asthenosphere flows so slowly that plates above it drift only a few centimeters each year, about as fast as fingernails grow.",
-    "difficulty": 0.7
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "a6c2866f52d0ed5bef6b7f15deb9a5cf",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "Which rock family forms when molten material cools and hardens?",
+    "context": "Basalt and granite form from cooling molten material.",
+    "question": "What rock family includes both?",
     "answer": "Igneous",
     "aliases": [
       "Igneous rock"
     ],
     "fact": "Granite is an igneous rock that cooled slowly underground, letting crystals grow large enough to see with your naked eye.",
-    "difficulty": 0.45
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "10f8c6c72b80423e14bc0a1e0cdc253b",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "What do we call the huge spinning storm that forms over the western Pacific?",
+    "context": "A tropical cyclone's regional name depends on where it forms.",
+    "question": "What is a hurricane-strength tropical cyclone in the northwestern Pacific called?",
     "answer": "Typhoon",
     "aliases": [
       "Typhoons"
     ],
     "fact": "The same kind of storm is called a cyclone in the Indian Ocean and a hurricane over the Atlantic and eastern Pacific.",
-    "difficulty": 0.4
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "89e5ac79b210d2fc22c1920a5d74a295",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "What is the name of the layer of atmosphere where most weather occurs?",
+    "context": "Clouds and storms form mainly in the atmosphere's lowest layer.",
+    "question": "What is that layer called?",
     "answer": "Troposphere",
     "aliases": [],
     "fact": "Nearly all of the planet's weather happens in the troposphere, and the air there gets colder the higher you climb.",
-    "difficulty": 0.55
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "e2f5736457f60f327824a32502ce97ad",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "Which clouds are thin and wispy and usually found at high altitude?",
+    "context": "High in the sky, ice crystals form delicate streaks sometimes called mares' tails.",
+    "question": "What are those thin, wispy clouds called?",
     "answer": "Cirrus",
     "aliases": [
       "Cirrus clouds"
     ],
     "fact": "Cirrus clouds usually sit about 5 to 13 kilometers up, where temperatures are far below freezing.",
-    "difficulty": 0.7
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "68278128e5acf8e5202505308da86cf3",
     "topic": "science",
     "subtopic": "earth science, volcanoes and weather",
-    "question": "Which liquid-metal layer surrounding Earth's solid center helps generate its magnetic field?",
+    "context": "Earth's inner core is solid, but metal circulates in the layer above it.",
+    "question": "What is that liquid layer called?",
     "answer": "Outer core",
     "aliases": [
       "Outer Core",
       "Liquid outer core"
     ],
     "fact": "The outer core churns like a giant dynamo, and its motion helps shield Earth from charged particles in the solar wind.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "6ddb7d616393cfb66c1ae0630899528f",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "Your body has an organ that covers its entire outer surface.",
+    "question": "What is the body's largest organ?",
+    "answer": "Skin",
+    "aliases": [],
+    "fact": "An average adult carries roughly two square meters of skin, making it a surprisingly roomy biological raincoat.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "5c9e96f9b2723976dc437f5af0205c0e",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "When light gets brighter, your pupil becomes smaller.",
+    "question": "Which colored part of the eye adjusts the pupil's size?",
+    "answer": "Iris",
+    "aliases": [],
+    "fact": "The iris adjusts the pupil with tiny muscles, much like a camera controlling its aperture.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "537fdcb4aa7031f504ec192d9ea759ce",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "When you breathe in, a broad muscle below the lungs contracts and moves downward.",
+    "question": "What muscle separates the chest and abdomen?",
+    "answer": "Diaphragm",
+    "aliases": [],
+    "fact": "A hiccup happens when the diaphragm spasms and the vocal cords snap shut with comic timing.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "e654ef7c9cc30e77e70707fbad3ea4fd",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "A small cut sets off a process that plugs the damaged blood vessel.",
+    "question": "Which tiny blood components stick together to help stop the bleeding?",
+    "answer": "Platelets",
+    "aliases": [
+      "Thrombocytes",
+      "Platelet"
+    ],
+    "fact": "Platelets are cell fragments rather than complete cells, yet they perform emergency repairs throughout the bloodstream.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "a5654c060739250f9c27c8bdaf59c5cd",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "At the back of the brain, a deeply folded structure fine-tunes movement.",
+    "question": "Which region helps coordinate balance and precision?",
+    "answer": "Cerebellum",
+    "aliases": [],
+    "fact": "The cerebellum contains more than half of the brain's neurons despite occupying only about one-tenth of its volume.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "f0a6de9d373f219ba4d5f24e58d5987a",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "Food and air pass through a shared part of the throat.",
+    "question": "What flap helps keep food out of the airway when you swallow?",
+    "answer": "Epiglottis",
+    "aliases": [],
+    "fact": "The epiglottis acts like a tiny traffic controller, steering food toward the esophagus instead of the lungs.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "01a2029a5636921a6d32421a5c563d6b",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "The hammer, anvil and stirrup transmit vibrations from the eardrum.",
+    "question": "What is the collective name for those bones?",
+    "answer": "Ossicles",
+    "aliases": [
+      "Auditory ossicles",
+      "Ear bones"
+    ],
+    "fact": "The stapes is the smallest bone in the body and resembles a miniature stirrup.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "bb1c6c1eaa21e5cef8ecf3a76355dbe0",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "Where the brainstem meets the spinal cord",
+    "question": "Which brainstem region helps regulate breathing and heart rate?",
+    "answer": "Medulla oblongata",
+    "aliases": [
+      "Medulla"
+    ],
+    "fact": "The medulla quietly handles essential automatic jobs while the conscious brain gets all the publicity.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "6815cff54e4cf91644eb3f16c00a9291",
+    "topic": "science",
+    "subtopic": "the human body",
+    "context": "Look in a mirror and open your mouth wide.",
+    "question": "What is the small dangling structure at the back of the soft palate called?",
+    "answer": "Uvula",
+    "aliases": [
+      "Palatine uvula"
+    ],
+    "fact": "The uvula helps spread saliva and participates in the gag reflex, despite looking mostly decorative.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "04dd1594c1fbddd9628f2f0028c1aa1e",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "On the periodic table, look at the element with the symbol Na.",
+    "question": "Which metallic element combines with chlorine to form table salt?",
+    "answer": "Sodium",
+    "aliases": [
+      "Natrium"
+    ],
+    "fact": "Pure sodium reacts so eagerly with water that laboratories commonly store it under oil.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "46d543fdb2d28058ee5ab78893a25e9d",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "Lemon juice scores low and soapy water scores high.",
+    "question": "Which scale measures how acidic or basic a solution is?",
+    "answer": "pH",
+    "aliases": [
+      "pH scale"
+    ],
+    "fact": "Each whole step on the scale represents a tenfold change in hydrogen ion concentration.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "770abb75cc85f876d4f58bf27a3934d0",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "Unsealing a bottle lowers the pressure in a carbonated drink.",
+    "question": "What dissolved gas bubbles out?",
+    "answer": "Carbon dioxide",
+    "aliases": [
+      "CO2",
+      "Carbonic acid gas"
+    ],
+    "fact": "Dissolved carbon dioxide forms a little carbonic acid, which gives sparkling water its faint bite.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "71b9ede2d37ea14e3ce83f412da0a741",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "Enzymes help reactions happen quickly inside cells.",
+    "question": "What general term describes a substance that speeds a reaction without being consumed overall?",
+    "answer": "Catalyst",
+    "aliases": [],
+    "fact": "Catalysts offer reactions a lower-energy route, behaving like molecular shortcuts rather than ingredients.",
+    "difficulty": 0.6
+  },
+  {
+    "sourceKey": "ce229b9ae3a77bfca30966d9d60554ab",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "Carbon-12 and carbon-14 have the same number of protons.",
+    "question": "What are atoms of an element with different neutron counts called?",
+    "answer": "Isotopes",
+    "aliases": [
+      "Isotope"
+    ],
+    "fact": "Bananas contain a naturally radioactive isotope of potassium, but eating one poses no meaningful danger.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "0ac8b8f95aa9a90ec3ee6e98fb131e25",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "In a water molecule, hydrogen and oxygen share electrons.",
+    "question": "What type of chemical bond is formed by sharing electron pairs?",
+    "answer": "Covalent bond",
+    "aliases": [
+      "Covalent bonding",
+      "Covalent"
+    ],
+    "fact": "Diamond's hardness comes from carbon atoms joined in a vast three-dimensional network of shared electrons.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "1a2049b423e3ecf56c626cb0509a6cf6",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "One brittle metal can form colorful, stair-stepped crystals.",
+    "question": "Which element has the chemical symbol Bi?",
+    "answer": "Bismuth",
+    "aliases": [],
+    "fact": "Bismuth crystals can grow into rainbow-colored staircases because a thin oxide layer bends reflected light.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "acec2245d5b30740d530a6e94fca8bb6",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "Dry ice leaves no liquid puddle as it disappears.",
+    "question": "What phase change takes a solid straight to a gas?",
+    "answer": "Sublimation",
+    "aliases": [
+      "Subliming",
+      "Sublimate"
+    ],
+    "fact": "Dry ice performs this disappearing act at ordinary pressure, creating fog without leaving a puddle.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "1f81311914b7c728cb861aa0f341fd8c",
+    "topic": "science",
+    "subtopic": "chemistry and the elements",
+    "context": "Diamond and graphite consist of the same element arranged in different ways.",
+    "question": "What is the term for one distinct structural form of an element?",
+    "answer": "Allotrope",
+    "aliases": [
+      "Allotropes",
+      "Allotropy"
+    ],
+    "fact": "Graphite and diamond are carbon varieties whose different atomic arrangements give them wildly different personalities.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "f848f4878965b769fd53590e5cedd65c",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "A runner covers ten kilometers in one hour.",
+    "question": "Which quantity do you calculate by dividing distance traveled by elapsed time?",
+    "answer": "Speed",
+    "aliases": [],
+    "fact": "Light in a vacuum covers nearly 300,000 kilometers every second, the universe's ultimate speed limit.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "7efa7a024041e54684f5127030c8683b",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "A household circuit breaker carries a rating such as 15 A.",
+    "question": "What is the full name of the unit of electric current?",
+    "answer": "Ampere",
+    "aliases": [
+      "Amp",
+      "Amperes",
+      "Amps"
+    ],
+    "fact": "The unit honors Andre-Marie Ampere, whose experiments helped establish the science of electromagnetism.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "1c3c260dce9d3b2d44f0ca9eba1492a8",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "A floating boat displaces water.",
+    "question": "What is the name for the upward force a fluid exerts on an object?",
+    "answer": "Buoyancy",
+    "aliases": [
+      "Buoyant force",
+      "Upthrust"
+    ],
+    "fact": "A steel ship floats because its hollow shape displaces enough water to balance its total weight.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "5789bcde8049556080848493733caa02",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "When a bus brakes suddenly, a standing passenger tends to keep moving.",
+    "question": "What property makes matter resist a change in its motion?",
+    "answer": "Inertia",
+    "aliases": [],
+    "fact": "Seat belts matter because passengers keep moving forward when a car abruptly stops.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "352080c84d43a2702e7745b341be218e",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "A tuning fork vibrates a certain number of times each second.",
+    "question": "What quantity measures the number of cycles per second?",
+    "answer": "Frequency",
+    "aliases": [],
+    "fact": "Human ears typically detect frequencies from about 20 to 20,000 hertz when young and healthy.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "b94770a5b609acce634c5dd4552d12ac",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "A long wrench makes turning a stubborn nut easier.",
+    "question": "What is the name for the turning effect of a force about a pivot?",
+    "answer": "Torque",
+    "aliases": [
+      "Moment",
+      "Moment of force"
+    ],
+    "fact": "A longer wrench increases turning power by placing the applied force farther from the pivot.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "9f0f3d60a8d62e8f9deef63078d22df0",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "A siren sounds higher as an ambulance approaches, then lower as it leaves.",
+    "question": "What effect explains that change in pitch?",
+    "answer": "Doppler effect",
+    "aliases": [
+      "Doppler shift"
+    ],
+    "fact": "Astronomers use the same phenomenon to measure whether distant stars and galaxies approach or recede.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "c13f0cb5e4dd40559a22ef75768591bd",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "Some materials undergo a remarkable change below a critical temperature.",
+    "question": "What phenomenon lets them carry electric current with zero resistance?",
+    "answer": "Superconductivity",
+    "aliases": [
+      "Superconducting state"
+    ],
+    "fact": "Some superconductors levitate magnets, producing demonstrations that look suspiciously like science-fiction props.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "57f7de3c85062b084e3f3fb244323d3f",
+    "topic": "science",
+    "subtopic": "physics and forces",
+    "context": "In thermodynamics, energy tends to spread out as isolated systems evolve.",
+    "question": "What quantity measures how many microscopic arrangements can correspond to a system's state?",
+    "answer": "Entropy",
+    "aliases": [],
+    "fact": "The second law says total entropy tends to increase, giving time a preferred direction in everyday processes.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "9c51e29cb8e4cd9dff52c894afcce48d",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "Inherited instructions are encoded in a molecule with a double-helix shape.",
+    "question": "Which molecule carries those instructions in human cells?",
+    "answer": "DNA",
+    "aliases": [
+      "Deoxyribonucleic acid"
+    ],
+    "fact": "Uncoiled DNA from one human cell would stretch roughly two meters despite fitting inside a microscopic nucleus.",
+    "difficulty": 0.2
+  },
+  {
+    "sourceKey": "02af1c7e479362effa1e20bea1f9b80c",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "During cell division, long DNA molecules pack into distinct structures.",
+    "question": "What is one package of DNA and proteins that carries many genes called?",
+    "answer": "Chromosome",
+    "aliases": [
+      "Chromosomes"
+    ],
+    "fact": "Before cell division, chromosomes condense into compact shapes that are easier to move without tangling.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "c7f37f705ca673c508b187df75c4b241",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "A copying error can alter a cell's hereditary instructions.",
+    "question": "What term describes a lasting change to a DNA sequence?",
+    "answer": "Mutation",
+    "aliases": [
+      "Genetic mutation"
+    ],
+    "fact": "Most mutations are neutral, and some become useful raw material for evolution over many generations.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "82fe79a8fc63253ff828738f75f03d6c",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "A cell reads messenger RNA to link amino acids together.",
+    "question": "Which cell structure assembles those amino acids into a protein?",
+    "answer": "Ribosome",
+    "aliases": [
+      "Ribosomes"
+    ],
+    "fact": "Ribosomes read messenger molecules like molecular chefs following recipes copied from genetic instructions.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "6f264bb3e88fd78a88f5be114a8a326f",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "Eggs and sperm contain half the usual number of chromosomes.",
+    "question": "Which type of cell division makes that reduction possible?",
+    "answer": "Meiosis",
+    "aliases": [
+      "Meiotic division"
+    ],
+    "fact": "Meiosis shuffles genetic material, helping siblings differ even when they share the same parents.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "bb1163ac7d6da85eafba5267c0c570d0",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "In Mendel's peas, one inherited copy could be enough to show a trait.",
+    "question": "What term describes an allele expressed when just one copy is present?",
+    "answer": "Dominant",
+    "aliases": [
+      "Dominant allele",
+      "Dominance"
+    ],
+    "fact": "Dominant does not mean common or better; it only describes how a trait appears genetically.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "e149c0f4c3896b52f3c0ad138c7f4bbf",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "A chromosome's ends need protection when DNA is copied.",
+    "question": "What is the repetitive DNA cap at each end called?",
+    "answer": "Telomere",
+    "aliases": [
+      "Telomeres"
+    ],
+    "fact": "Telomeres are often compared to shoelace tips because they help keep chromosome ends from fraying.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "4d807fbd890fb06c9a2c4358a0ebca10",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "A bacterial cell can carry DNA separate from its main chromosome.",
+    "question": "What is one of its small, usually circular extra DNA molecules called?",
+    "answer": "Plasmid",
+    "aliases": [
+      "Plasmids",
+      "Plasmid DNA"
+    ],
+    "fact": "Bacteria can exchange plasmids, sometimes spreading antibiotic resistance like microscopic trading cards.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "1792e27f71dfb68ebecec52296ceb920",
+    "topic": "science",
+    "subtopic": "cells and genetics",
+    "context": "Two cells with the same genetic sequence can use different sets of genes.",
+    "question": "Which field studies lasting changes in gene activity without a change to that sequence?",
+    "answer": "Epigenetics",
+    "aliases": [
+      "Epigenetic science"
+    ],
+    "fact": "Chemical tags can switch genes up or down while leaving the underlying genetic letters unchanged.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "76a921a251fb391d2915e4cafb1db924",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "Above ground, molten rock is called lava.",
+    "question": "What is molten rock below Earth's surface called?",
+    "answer": "Magma",
+    "aliases": [],
+    "fact": "Once molten rock reaches the surface, geologists give it a different name: lava.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "3a066f53ea6039e0134d22a8f88074e4",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "Along a fault, two blocks of rock can suddenly slip.",
+    "question": "What ground-shaking event does that movement cause?",
+    "answer": "Earthquake",
+    "aliases": [
+      "Quake",
+      "Seismic event"
+    ],
+    "fact": "Most earthquakes last under a minute, though their waves can travel around the entire planet.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "18e7a5c23810a616bc98e653572bb72d",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "Falling air pressure can signal an approaching storm.",
+    "question": "Which instrument measures atmospheric pressure?",
+    "answer": "Barometer",
+    "aliases": [],
+    "fact": "Falling pressure often signals approaching stormy weather, while rising pressure commonly accompanies clearing skies.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "d0c26aefb8758858cd540b40bf4f7e47",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "A river can carry soil away and gradually carve a valley.",
+    "question": "What is the term for wearing away and moving rock or soil?",
+    "answer": "Erosion",
+    "aliases": [],
+    "fact": "Wind, water, ice, and gravity are all capable sculptors of landscapes over time.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "2b7dcf0627825a3891d08ec72acef793",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "On a muggy day, sweating does less to cool you.",
+    "question": "What weather measurement describes the amount of water vapor in the air?",
+    "answer": "Humidity",
+    "aliases": [
+      "Relative humidity"
+    ],
+    "fact": "High humidity slows sweat evaporation, explaining why a muggy day feels hotter than the thermometer suggests.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "d34bbec7c0fbd63e552aba0c1175812e",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "An earthquake begins underground at its focus.",
+    "question": "What is the point on Earth's surface directly above the focus called?",
+    "answer": "Epicenter",
+    "aliases": [
+      "Epicentre"
+    ],
+    "fact": "Damage need not be greatest at the epicenter because geology and building design strongly influence shaking.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "68d7b34c5a15caae89c5e49ea96bbaf1",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "At the base of Earth's crust, earthquake waves suddenly change speed.",
+    "question": "What is the full name of the boundary between Earth's crust and mantle?",
+    "answer": "Mohorovicic discontinuity",
+    "aliases": [
+      "Moho",
+      "Mohorovičić discontinuity"
+    ],
+    "fact": "Seismic waves suddenly speed up across the Moho, revealing a major change in rock composition.",
+    "difficulty": 0.92
+  },
+  {
+    "sourceKey": "3b2bbdbf73a97af515533aea500048aa",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "Air drops much of its moisture as it rises over a mountain range.",
+    "question": "What is the drier region on the downwind side called?",
+    "answer": "Rain shadow",
+    "aliases": [
+      "Precipitation shadow"
+    ],
+    "fact": "Mountains squeeze moisture from rising air, leaving descending air on the far side much drier.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "18cef92284373dd28066aef65cb0c5e8",
+    "topic": "science",
+    "subtopic": "earth science, volcanoes and weather",
+    "context": "On a volcano, heavy rain or melting ice can mix with loose ash.",
+    "question": "What single word names those fast-moving mixtures of water and volcanic debris?",
+    "answer": "Lahars",
+    "aliases": [
+      "Lahar",
+      "Volcanic mudflows"
+    ],
+    "fact": "Lahars can race along river valleys far beyond a volcano, sometimes resembling rivers of wet concrete.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "36f9c39642c200641a26dece1993a500",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "At Gombe in Tanzania, she observed wild chimpanzees using tools.",
+    "question": "Which primatologist carried out that long-term study?",
+    "answer": "Jane Goodall",
+    "aliases": [
+      "Goodall",
+      "Dame Jane Goodall"
+    ],
+    "fact": "Her observations of chimpanzees making tools helped overturn the idea that tool use was uniquely human.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "4250428acdf55aa51ecb31b49beeb217",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "A French scientist showed how heating drinks could help them keep longer.",
+    "question": "Who helped establish the germ theory of disease and lent his name to that heating process?",
+    "answer": "Louis Pasteur",
+    "aliases": [
+      "Pasteur"
+    ],
+    "fact": "Pasteur began investigating spoiled drinks before his research transformed medicine and food safety.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "358ce518f5ed88ae6606d6caab897c34",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "A Cambridge physicist made black holes famous far beyond academic journals.",
+    "question": "Who wrote A Brief History of Time?",
+    "answer": "Stephen Hawking",
+    "aliases": [
+      "Hawking",
+      "Stephen William Hawking"
+    ],
+    "fact": "Hawking showed that black holes can emit radiation, meaning they are not completely black after all.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "4f67d7e74b77e596dfba2546158a756e",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "Raymond Gosling took the X-ray diffraction image Photo 51 under his supervisor's direction.",
+    "question": "Which scientist supervised him and helped reveal DNA's structure?",
+    "answer": "Rosalind Franklin",
+    "aliases": [
+      "Franklin",
+      "Rosalind Elsie Franklin"
+    ],
+    "fact": "Franklin also made important discoveries about viruses and the microscopic structure of coal.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "68a1a9b6b6906688ccc91a8152fcec6b",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "In 1962 a book asked what would happen if birds fell silent.",
+    "question": "Which marine biologist wrote Silent Spring?",
+    "answer": "Rachel Carson",
+    "aliases": [
+      "Carson",
+      "Rachel Louise Carson"
+    ],
+    "fact": "Carson's earlier books celebrated ocean life, blending rigorous biology with unusually graceful prose.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "767931cc1048e7800e2b5eedbb98ded7",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "In the story told in Hidden Figures, John Glenn asks for a mathematician to verify the numbers.",
+    "question": "Which NASA mathematician checked his orbital trajectory?",
+    "answer": "Katherine Johnson",
+    "aliases": [
+      "Johnson",
+      "Katherine Coleman Johnson",
+      "Katherine Goble Johnson"
+    ],
+    "fact": "Glenn personally requested that Johnson verify the electronic computer's calculations before his historic launch.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "86bd8eb0456b8efff4a3aa39b7f744b2",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "A physicist developed the law of gravitation and three laws of motion.",
+    "question": "Which English scientist is associated with the story of a falling apple?",
+    "answer": "Isaac Newton",
+    "aliases": [
+      "Newton",
+      "Sir Isaac Newton"
+    ],
+    "fact": "Newton also experimented with prisms, showing that white light contains a range of colors.",
+    "difficulty": 0.25
+  },
+  {
+    "sourceKey": "d685f615b5d076d637c2f8432b8cacb6",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "Stars in the outer parts of galaxies orbit faster than visible matter alone predicts.",
+    "question": "Which American astronomer measured rotation curves with Kent Ford?",
+    "answer": "Vera Rubin",
+    "aliases": [
+      "Rubin",
+      "Vera Cooper Rubin"
+    ],
+    "fact": "Rubin found that stars far from galactic centers moved much faster than visible matter alone predicted.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "b81742233c3a0f2c08fdaf47b5c97f79",
+    "topic": "science",
+    "subtopic": "famous scientists",
+    "context": "An Austrian-born physicist interpreted the splitting of uranium nuclei with her nephew Otto Frisch.",
+    "question": "Who helped explain nuclear fission in 1938?",
+    "answer": "Lise Meitner",
+    "aliases": [
+      "Meitner",
+      "Lise Meitner-Simon"
+    ],
+    "fact": "Element 109 was named meitnerium in recognition of her work in physics.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "cbe22b9c31a3fa7357707ff947b873d7",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "A drop of pond water can contain an unseen world of tiny organisms.",
+    "question": "Which optical instrument makes those organisms visible?",
+    "answer": "Microscope",
+    "aliases": [
+      "Optical microscope",
+      "Light microscope"
+    ],
+    "fact": "Early microscopes turned drops of pond water into crowded zoos of previously invisible life.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "690cee3174c99a4a2faa4952a405a16a",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "In 1796 Edward Jenner used cowpox to protect against smallpox.",
+    "question": "What general practice of training immune defenses did his work pioneer?",
+    "answer": "Vaccination",
+    "aliases": [
+      "Immunization",
+      "Immunisation"
+    ],
+    "fact": "The word vaccine comes from vacca, the Latin word for cow, honoring Jenner's cowpox connection.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "43bd6add68a5bd225647b8a84db2b893",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "Dmitri Mendeleev left empty spaces where unknown elements ought to fit.",
+    "question": "What organized chart of the elements did he develop?",
+    "answer": "Periodic table",
+    "aliases": [
+      "Periodic table of elements",
+      "Periodic system"
+    ],
+    "fact": "Several elements later fit his predicted gaps so well that his bold blank spaces looked prophetic.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "51701438ff68eeb682fa0983126cd811",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "At the University of Toronto, researchers studied a substance produced by the pancreas.",
+    "question": "Which hormone did their work make available for treating diabetes?",
+    "answer": "Insulin",
+    "aliases": [],
+    "fact": "One early patient improved so dramatically that the hospital ward reportedly seemed transformed overnight.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "eb683057438c36f0693543eaa72a0353",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "DNA looks like a twisted ladder.",
+    "question": "What two-word term describes its pair of winding strands?",
+    "answer": "Double helix",
+    "aliases": [
+      "DNA double helix",
+      "Double-helical structure"
+    ],
+    "fact": "The elegant structure explains copying because each strand can serve as a template for its partner.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "4de1cfb2031123890206c0b9795301e5",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "Continents move slowly and earthquakes cluster along certain boundaries.",
+    "question": "Which theory explains that motion through moving slabs of Earth's outer shell?",
+    "answer": "Plate tectonics",
+    "aliases": [
+      "Tectonic plate theory"
+    ],
+    "fact": "The theory unified earthquakes, volcanoes, mountain building, and continental drift under one moving framework.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "57ed84dc48bb6b73fe381142ed66a62d",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "At CERN in 2012, two experiments independently observed a long-predicted new particle.",
+    "question": "Which particle is associated with the field that gives many elementary particles mass?",
+    "answer": "Higgs boson",
+    "aliases": [
+      "Higgs particle",
+      "God particle"
+    ],
+    "fact": "The ATLAS and CMS experiments independently found evidence for the particle at CERN.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "7d6274f7f053afd6b02710606736a6d8",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "Some bacteria keep molecular records of earlier encounters with viruses.",
+    "question": "What name for that defense system also names a family of gene-editing tools?",
+    "answer": "CRISPR",
+    "aliases": [
+      "CRISPR-Cas9",
+      "CRISPR Cas9"
+    ],
+    "fact": "Bacteria preserve snippets of viral genetic material as a molecular mugshot collection for future attacks.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "922701376de23d48c1bc8934788a501b",
+    "topic": "science",
+    "subtopic": "great discoveries",
+    "context": "Two merging black holes produced a signal that reached LIGO in 2015.",
+    "question": "What ripples in spacetime did the observatory detect?",
+    "answer": "Gravitational waves",
+    "aliases": [
+      "Gravitational wave"
+    ],
+    "fact": "The detected signal came from two merging black holes more than a billion light-years away.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "9b7c2017956e92afec23a296a54fdce0",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "In the late Cretaceous, a plant eater carried a bony frill behind its head.",
+    "question": "Which dinosaur had two long brow horns and a shorter nose horn?",
+    "answer": "Triceratops",
+    "aliases": [
+      "Triceratops horridus"
+    ],
+    "fact": "Its skull could reach about one-third of its total body length, making it spectacularly top-heavy-looking.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "4daf374a43aa9168695c175201dbcfc0",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "In Jurassic Park, a pack of clever predators stalks the visitors.",
+    "question": "What dinosaur was portrayed much larger than its real feathered counterpart?",
+    "answer": "Velociraptor",
+    "aliases": [
+      "Velociraptor mongoliensis",
+      "Raptor"
+    ],
+    "fact": "The real animal was roughly turkey-sized, although its sickle-shaped toe claw was genuinely formidable.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "fd8c5ffcb9a9944787b1ee81de847b9d",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "Beneath Mexico's Yucatán Peninsula lies the Chicxulub impact crater.",
+    "question": "What kind of rocky space object struck there roughly 66 million years ago?",
+    "answer": "Asteroid",
+    "aliases": [
+      "Chicxulub asteroid",
+      "Impactor"
+    ],
+    "fact": "The impact blasted material worldwide and left a crater roughly 180 kilometers across beneath Mexico's Yucatan Peninsula.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "ca087c0b72cca80f3ca53f3e30c5a04c",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "A sticky substance from ancient trees sometimes trapped insects whole.",
+    "question": "What is the hardened fossil resin called?",
+    "answer": "Amber",
+    "aliases": [
+      "Fossilized resin",
+      "Fossilised resin"
+    ],
+    "fact": "Amber can preserve tiny hairs, pollen grains, and even air bubbles from vanished ecosystems.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "e2385dc52e2b8fa748286aa7214fe4a8",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "Fossils can preserve traces of an animal's behavior as well as its body.",
+    "question": "What scientific term describes fossilized droppings?",
+    "answer": "Coprolite",
+    "aliases": [
+      "Coprolites",
+      "Fossilized feces",
+      "Fossilized dung"
+    ],
+    "fact": "Coprolites reveal ancient diets, parasites, and food webs, proving that even prehistoric poop can become valuable evidence.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "5b3da5359d3d1cbf85496f8dc679fc84",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "Pteranodon flew on wings stretched across elongated fingers.",
+    "question": "What group of flying reptiles included Pteranodon?",
+    "answer": "Pterosaur",
+    "aliases": [
+      "Pterosaurs",
+      "Pterosauria"
+    ],
+    "fact": "Pterosaurs were not dinosaurs, despite sharing their world and routinely crashing dinosaur-themed merchandise.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "3effa292b404cff25cda43c3120cba9e",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "A Tyrannosaurus ate meat, while a Triceratops fed on plants.",
+    "question": "What is the general term for an animal that eats plants?",
+    "answer": "Herbivore",
+    "aliases": [
+      "Herbivores",
+      "Plant eater"
+    ],
+    "fact": "Many plant-eating dinosaurs had teeth suited to slicing or grinding tough vegetation.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "463968b428c18a3ebc10a5ac03029b3b",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "Jurassic Park's fictional raptors resemble a larger North American relative of Velociraptor.",
+    "question": "Which sickle-clawed dinosaur has a name meaning terrible claw?",
+    "answer": "Deinonychus",
+    "aliases": [
+      "Deinonychus antirrhopus"
+    ],
+    "fact": "Its discovery helped launch the dinosaur renaissance, replacing sluggish-lizard stereotypes with active, agile predators.",
+    "difficulty": 0.91
+  },
+  {
+    "sourceKey": "2320c14df1b25666f4a85030face4c46",
+    "topic": "science",
+    "subtopic": "dinosaurs and fossils",
+    "context": "About 252 million years ago, an extinction event wiped out much of marine life.",
+    "question": "What extinction event marks the boundary before the Triassic?",
+    "answer": "Permian extinction",
+    "aliases": [
+      "Great Dying",
+      "End-Permian extinction",
+      "Permian-Triassic extinction"
+    ],
+    "fact": "The Great Dying eliminated most marine species and remains Earth's most severe known extinction event.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "eb49597f8a72c2a7b9cb317b34ad2695",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "Pure water freezes at 32 degrees Fahrenheit under ordinary conditions.",
+    "question": "On which widely used scale does it freeze at zero?",
+    "answer": "Celsius",
+    "aliases": [
+      "Centigrade",
+      "Celsius scale"
+    ],
+    "fact": "Anders Celsius originally proposed his scale in reverse, with boiling at zero and freezing at 100.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "14c7d847352f7a08845b09e3c5a0df7c",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "In the international system of units, mass and weight measure different things.",
+    "question": "What is the SI base unit of mass?",
+    "answer": "Kilogram",
+    "aliases": [
+      "kg",
+      "Kilograms",
+      "Kilo"
+    ],
+    "fact": "Since 2019, the kilogram has been defined using a fundamental constant rather than a metal cylinder.",
+    "difficulty": 0.43
+  },
+  {
+    "sourceKey": "bd7b79948142df067a87c5541c6884b0",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "A cube ten centimeters on each side has a familiar volume.",
+    "question": "Which metric unit is equal to that cubic decimeter?",
+    "answer": "Liter",
+    "aliases": [
+      "Litre",
+      "L",
+      "Liters",
+      "Litres"
+    ],
+    "fact": "A liter of pure water has a mass very close to one kilogram under everyday conditions.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "55ccbded2b465519ee1e42519358bc14",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "Electrical appliances carry a rating for how quickly they use energy.",
+    "question": "What SI unit measures power?",
+    "answer": "Watt",
+    "aliases": [
+      "Watts",
+      "W"
+    ],
+    "fact": "One watt equals one joule of energy transferred each second.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "01dcc4f20e2d5a564df1fbf73a918bb5",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "A radio receiver can tune to millions of cycles per second.",
+    "question": "What unit denotes a single cycle per second?",
+    "answer": "Hertz",
+    "aliases": [
+      "Hz"
+    ],
+    "fact": "The human heartbeat at 60 beats per minute has a frequency of exactly one hertz.",
+    "difficulty": 0.61
+  },
+  {
+    "sourceKey": "f3a07cceefe01c40f423e31776514d1d",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "Chemists use an SI unit for amount of substance.",
+    "question": "What unit contains a fixed number of specified particles?",
+    "answer": "Mole",
+    "aliases": [
+      "Mol"
+    ],
+    "fact": "One mole contains exactly 602,214,076,000,000,000,000,000 specified entities, a truly unreasonable guest list.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "5c162291cb26800b7fd2676392535f8b",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "On a thermometer, the markings might be in degrees Celsius or Fahrenheit.",
+    "question": "What property of an object does a thermometer measure?",
+    "answer": "Temperature",
+    "aliases": [
+      "Its temperature"
+    ],
+    "fact": "Some thermometers use a liquid that expands as it warms to show the reading.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "83549268f0b03f72c689535da270a94d",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "A radioactive sample undergoes a certain number of nuclear decays each second.",
+    "question": "Which SI unit is equal to one decay per second?",
+    "answer": "Becquerel",
+    "aliases": [
+      "Bq",
+      "Becquerels"
+    ],
+    "fact": "One becquerel means one atomic nucleus transforms each second, an extremely small amount of activity.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "3c225d5ef58f143001bfaa50c1b48d72",
+    "topic": "science",
+    "subtopic": "units and measurement",
+    "context": "The SI has a base unit for light intensity in a particular direction.",
+    "question": "What is that unit, whose name is related to candle?",
+    "answer": "Candela",
+    "aliases": [
+      "cd",
+      "Candelas"
+    ],
+    "fact": "Its name comes from the Latin word for candle, preserving a flicker of history in modern measurement.",
+    "difficulty": 0.91
+  },
+  {
+    "sourceKey": "dfc811e927bb0cc539fcebd60dda1d21",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "Inside green leaves, light supplies the energy to turn carbon dioxide and water into sugars.",
+    "question": "What is that process called?",
+    "answer": "Photosynthesis",
+    "aliases": [
+      "Photosynthetic process"
+    ],
+    "fact": "Plants release oxygen by splitting water molecules, not by extracting it directly from carbon dioxide.",
+    "difficulty": 0.35
+  },
+  {
+    "sourceKey": "203ab9f4945cf4986311463a5ea0d5d3",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "Below the soil surface",
+    "question": "Which plant organs usually absorb water and anchor a plant?",
+    "answer": "Roots",
+    "aliases": [
+      "Root",
+      "Root system"
+    ],
+    "fact": "Some desert plants spread shallow roots astonishingly wide to capture brief rainfall before it vanishes.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "39199ab416a0860c93154135e7ff54db",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "Leaves absorb sunlight using pigments in their cells.",
+    "question": "What is the green pigment called?",
+    "answer": "Chlorophyll",
+    "aliases": [],
+    "fact": "Chlorophyll reflects green wavelengths more strongly, which is why most leaves look green to humans.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "fe5db648618c043cbd123946062be79a",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "A sunflower can go from seed to flower to new seed in one season.",
+    "question": "What is the gardening term for a plant that completes its life cycle that quickly?",
+    "answer": "Annual",
+    "aliases": [
+      "Annual plant"
+    ],
+    "fact": "Many garden favorites are annuals that race from seed to flower and back to seed in months.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "26c400beedc17025fbca79b152901d86",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "A shoot bends toward light while a root grows in response to gravity.",
+    "question": "What is the general name for directional growth in response to a stimulus?",
+    "answer": "Tropism",
+    "aliases": [
+      "Tropic response"
+    ],
+    "fact": "Young sunflowers track the Sun across the sky, a light-driven movement that stops as they mature.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "b8cb3dfed39a3e14f108e4ab568e9126",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "Pollen lands on the stigma and grows down through the style toward the ovary.",
+    "question": "What is the collective name for that female flower structure?",
+    "answer": "Pistil",
+    "aliases": [],
+    "fact": "A flower may have one carpel or several fused together into a compound reproductive structure.",
     "difficulty": 0.8
+  },
+  {
+    "sourceKey": "da78c89326736b82636a2c8cce2e56f1",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "A tree trunk has wood inside and a protective layer on the outside.",
+    "question": "What is the name for that rough outer covering?",
+    "answer": "Bark",
+    "aliases": [
+      "Tree bark"
+    ],
+    "fact": "On some species the outer covering peels in strips as the trunk grows.",
+    "difficulty": 0.11
+  },
+  {
+    "sourceKey": "8d8c44680bf4d7aba56cb35043f09698",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "Some plants bloom only after a run of long, uninterrupted nights.",
+    "question": "What is the name for a plant's response to the duration of day and night?",
+    "answer": "Photoperiodism",
+    "aliases": [
+      "Photoperiodic response"
+    ],
+    "fact": "Some plants flower only when nights exceed a critical length, making darkness the real scheduling cue.",
+    "difficulty": 0.91
+  },
+  {
+    "sourceKey": "421493762a042a0be933929a6bbfe3e0",
+    "topic": "science",
+    "subtopic": "plants and botany",
+    "context": "A ripe apple can speed up the ripening of nearby fruit.",
+    "question": "Which gaseous plant hormone causes that effect?",
+    "answer": "Ethylene",
+    "aliases": [
+      "Ethene"
+    ],
+    "fact": "A ripe banana releases the gas, helping nearby avocados or tomatoes hurry toward snack readiness.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "c9e9fad570e779fe9e7d2b40851b3ad5",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "Penicillin is part of a family of medicines used against bacteria.",
+    "question": "What general class of medicines includes penicillin?",
+    "answer": "Antibiotics",
+    "aliases": [
+      "Antibiotic",
+      "Antibacterial drugs"
+    ],
+    "fact": "Unnecessary use encourages resistant bacteria, turning once-manageable infections into much tougher opponents.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "c40b781c9f80dc8353352881e630871c",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "An operating team can numb an area or temporarily render a patient unconscious.",
+    "question": "What is the medical practice of preventing pain during surgery called?",
+    "answer": "Anesthesia",
+    "aliases": [
+      "Anaesthesia",
+      "Anesthetic",
+      "Anaesthetic"
+    ],
+    "fact": "Before modern anesthesia, speed was considered one of a surgeon's most valuable skills.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "d3491444c6d907be5f57694787e53b55",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "At the wrist or the side of the neck",
+    "question": "What rhythmic beat can you feel as the heart pumps?",
+    "answer": "Pulse",
+    "aliases": [
+      "Heartbeat",
+      "Arterial pulse"
+    ],
+    "fact": "Clinicians can learn about heart rate and rhythm simply by feeling an artery near the skin.",
+    "difficulty": 0.27
+  },
+  {
+    "sourceKey": "a3679c19ee705f385f7701cef583f493",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "In a trial, some participants receive a pill with no active medicine.",
+    "question": "What is the term for an inactive comparison treatment?",
+    "answer": "Placebo",
+    "aliases": [
+      "Placebo treatment",
+      "Sugar pill"
+    ],
+    "fact": "Expectations alone can sometimes change reported symptoms, making careful comparison groups essential in medical research.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "553bfa0e31834ed7dd89def2fade8b40",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "Milk and leafy greens can supply a mineral found in tooth enamel.",
+    "question": "Which mineral is a major building material for bones and teeth?",
+    "answer": "Calcium",
+    "aliases": [
+      "Ca"
+    ],
+    "fact": "The body also needs calcium for muscle contraction, nerve signaling, and normal blood clotting.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "8ef1692616ada8289284b4b0bd876c38",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "During long sea voyages, fresh citrus helped protect sailors from scurvy.",
+    "question": "Which vitamin deficiency causes scurvy?",
+    "answer": "Vitamin C",
+    "aliases": [
+      "Ascorbic acid",
+      "Ascorbate"
+    ],
+    "fact": "Citrus juice prevented the disease because the vitamin is essential for making sturdy collagen.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "1471113ae20c1ba568e512c8bc7bc458",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "A laboratory can examine cells from a suspicious lump under a microscope.",
+    "question": "What procedure removes a small tissue sample for that examination?",
+    "answer": "Biopsy",
+    "aliases": [
+      "Tissue biopsy",
+      "Tissue sampling"
+    ],
+    "fact": "Samples may be taken with needles, endoscopes, or surgery depending on the organ and question involved.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "0b3d81c85ac883f7b523bf4654c5c9e2",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "Someone exposed to a contagious disease may be asked to stay apart from others.",
+    "question": "What is the traditional public health term for separating people after a possible exposure?",
+    "answer": "Quarantine",
+    "aliases": [],
+    "fact": "The word traces to an Italian term for forty days, reflecting historical waiting periods for arriving ships.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "629dbb2eaf0ce79920ccc0ae3007233f",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "A clinician cleans the skin before an injection.",
+    "question": "What type of germ-reducing substance is meant for use on living tissue?",
+    "answer": "Antiseptic",
+    "aliases": [
+      "Antiseptics",
+      "Topical antiseptic"
+    ],
+    "fact": "Antiseptics are formulated for skin, while many disinfectants are too harsh and intended for surfaces.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "8535fcf83cb382b87bb810f4ec16e58d",
+    "topic": "science",
+    "subtopic": "medicine and health",
+    "context": "Rabies can pass between a mammal and a person.",
+    "question": "What is the term for a disease that naturally passes from animals to humans?",
+    "answer": "Zoonosis",
+    "aliases": [
+      "Zoonotic disease",
+      "Zoonotic infection"
+    ],
+    "fact": "Rabies, plague, and several influenzas are zoonoses, linking human health closely with animal health.",
+    "difficulty": 0.84
   }
 ]

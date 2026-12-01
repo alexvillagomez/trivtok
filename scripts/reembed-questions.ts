@@ -34,8 +34,8 @@ async function main() {
   `;
 
   // 2. re-embed every question.
-  const rows = await sql<{ id: string; question: string; answer: string }[]>`
-    select id, question, answer from questions order by id
+  const rows = await sql<{ id: string; context: string; question: string; answer: string }[]>`
+    select id, context, question, answer from questions order by id
   `;
   console.log(`Re-embedding ${rows.length} questions…`);
   for (let start = 0; start < rows.length; start += BATCH) {

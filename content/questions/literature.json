@@ -1,29 +1,35 @@
 [
   {
+    "sourceKey": "320b830ea0db4c6bb796456e3c95ad4c",
     "topic": "literature",
     "subtopic": "classic novels",
+    "context": "Elizabeth Bennet meets Mr. Darcy at a country dance.",
     "question": "Who wrote the novel Pride and Prejudice?",
     "answer": "Jane Austen",
     "aliases": [
       "Austen"
     ],
     "fact": "The first edition's title page credited the book only as 'By the Author of Sense and Sensibility.'",
-    "difficulty": 0.1
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "c5c793e3606d8fd730d262ecf963a05b",
     "topic": "literature",
     "subtopic": "classic novels",
-    "question": "Which 1861 Charles Dickens novel follows an orphan named Pip?",
+    "context": "Pip grows up on the Kent marshes.",
+    "question": "Which Charles Dickens novel follows his rise from blacksmith's apprentice to gentleman?",
     "answer": "Great Expectations",
     "aliases": [
       "Great Expectation"
     ],
     "fact": "Dickens first published this novel in weekly installments in his own magazine, so readers waited for each new chapter.",
-    "difficulty": 0.2
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "231f3a4fc06ae156559c20c50b75929d",
     "topic": "literature",
     "subtopic": "classic novels",
+    "context": "In Herman Melville's seafaring novel",
     "question": "What is the name of the giant white whale that Captain Ahab hunts?",
     "answer": "Moby Dick",
     "aliases": [
@@ -31,35 +37,41 @@
       "Moby"
     ],
     "fact": "Melville's novel sold poorly in his lifetime and was only hailed as a masterpiece decades after his death in 1891.",
-    "difficulty": 0.28
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "d93d105820d7dd93ba653dfd12a0b893",
     "topic": "literature",
     "subtopic": "classic novels",
-    "question": "What is the name of the moorland estate that gives the novel its title?",
+    "context": "In Emily Brontë's novel about Catherine and Heathcliff",
+    "question": "Which Yorkshire estate gives the book its title?",
     "answer": "Wuthering Heights",
     "aliases": [
       "Wuthering"
     ],
     "fact": "Emily Brontë first published the novel under the male pen name Ellis Bell, a common trick among women writers of the era.",
-    "difficulty": 0.66
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "520fc10da1fb7e012632d08e243ce22d",
     "topic": "literature",
     "subtopic": "classic novels",
-    "question": "Which Victor Hugo novel features the ex-convict Jean Valjean?",
+    "context": "The story opens with a bishop sheltering a stranger.",
+    "question": "Which Victor Hugo novel follows the ex-convict Jean Valjean?",
     "answer": "Les Miserables",
     "aliases": [
       "Les Mis",
       "Les Miserable"
     ],
     "fact": "The musical based on the novel opened in London in 1985 and has since been performed around the world.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "2e5e413a97956a49d320bfa0b4e7a797",
     "topic": "literature",
     "subtopic": "classic novels",
-    "question": "Which literary gentleman famously tilts at windmills?",
+    "context": "In Miguel de Cervantes's Spanish adventure",
+    "question": "Which self-appointed knight mistakes windmills for giants?",
     "answer": "Don Quixote",
     "aliases": [
       "Quixote",
@@ -67,12 +79,14 @@
       "Quijote"
     ],
     "fact": "Cervantes is said to have started the novel while imprisoned, and it is one of the most translated books ever written.",
-    "difficulty": 0.66
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "c97d684218cd5d29a85a47c3d0a10b1d",
     "topic": "literature",
     "subtopic": "classic novels",
-    "question": "Which Tolstoy novel centers on a married Russian aristocrat?",
+    "context": "The story opens with a family scandal in Moscow.",
+    "question": "Which Tolstoy novel follows a married aristocrat's love affair with Count Vronsky?",
     "answer": "Anna Karenina",
     "aliases": [
       "Anna Karenin",
@@ -80,32 +94,38 @@
       "Anna"
     ],
     "fact": "The novel was serialized in a Russian magazine over several years, so readers followed Anna's story in monthly installments.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "e556b87899023003f08466b9c334b8ef",
     "topic": "literature",
     "subtopic": "classic novels",
+    "context": "Louisa May Alcott based the family on her own.",
     "question": "Which novel follows the four March sisters during the American Civil War?",
     "answer": "Little Women",
     "aliases": [],
     "fact": "Alcott partly based the heroine Jo on herself, and readers wanted more so badly that she wrote a sequel.",
-    "difficulty": 0.15
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "b2ed6ac45e3cb15afbdfafd41372ae94",
     "topic": "literature",
     "subtopic": "classic novels",
+    "context": "The narrator grows up to teach at Thornfield Hall.",
     "question": "Which Charlotte Brontë novel is named for its orphaned narrator?",
     "answer": "Jane Eyre",
     "aliases": [
       "Eyre"
     ],
     "fact": "Charlotte Brontë first published the novel under the pen name Currer Bell, a name that hid her gender.",
-    "difficulty": 0.42
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "f209b83d386b86bd3bcd3d79558a080a",
     "topic": "literature",
     "subtopic": "famous authors",
-    "question": "Which literary character or work is a riverboat call meaning two fathoms deep, the water depth that let steamboats pass safely?",
+    "context": "The author of Huckleberry Finn once piloted Mississippi steamboats.",
+    "question": "What pen name did he borrow from a riverboat depth call?",
     "answer": "Mark Twain",
     "aliases": [
       "Twain",
@@ -113,11 +133,13 @@
       "Samuel Langhorne Clemens"
     ],
     "fact": "Mark Twain is a riverboat call meaning two fathoms deep, the water depth that let steamboats pass safely.",
-    "difficulty": 0.28
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "bc107370b2a9e23b42172fc38d82b770",
     "topic": "literature",
     "subtopic": "famous authors",
+    "context": "The first book follows a boy to Hogwarts.",
     "question": "Who wrote the Harry Potter series?",
     "answer": "JK Rowling",
     "aliases": [
@@ -127,66 +149,78 @@
       "Rowling"
     ],
     "fact": "Rowling's publisher reportedly suggested she use initials, worried that boys would not pick up a book written by a woman.",
-    "difficulty": 0.1
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "d2ceee917a0d14a020558dc5d9ffcde8",
     "topic": "literature",
     "subtopic": "famous authors",
-    "question": "Who wrote the Poirot mysteries?",
+    "context": "Hercule Poirot solves Murder on the Orient Express.",
+    "question": "Which mystery writer created the Belgian detective?",
     "answer": "Agatha Christie",
     "aliases": [
       "Christie"
     ],
     "fact": "Christie's play The Mousetrap has run in London's West End since 1952, one of the longest continuous runs in theatre history.",
-    "difficulty": 0.2
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "2b68e1910df81ed9d608173242513f1a",
     "topic": "literature",
     "subtopic": "famous authors",
+    "context": "Ebenezer Scrooge gets three ghostly visitors on Christmas Eve.",
     "question": "Who wrote A Christmas Carol?",
     "answer": "Charles Dickens",
     "aliases": [
       "Dickens"
     ],
     "fact": "Dickens wrote A Christmas Carol in only about six weeks in 1843, and it became an instant hit.",
-    "difficulty": 0.1
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "c271d3ab7d4c64fd020f68159c380678",
     "topic": "literature",
     "subtopic": "famous authors",
+    "context": "The story follows a Cuban fisherman far out at sea.",
     "question": "Who wrote The Old Man and the Sea?",
     "answer": "Ernest Hemingway",
     "aliases": [
       "Hemingway"
     ],
     "fact": "Hemingway wrote The Old Man and the Sea in Cuba, and it earned him the Pulitzer Prize in 1953.",
-    "difficulty": 0.35
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "ca590c5ecfc8e0d448426b0efaa3d87b",
     "topic": "literature",
     "subtopic": "famous authors",
+    "context": "Sethe, the protagonist, has escaped slavery in Kentucky.",
     "question": "Who wrote the novel Beloved?",
     "answer": "Toni Morrison",
     "aliases": [
       "Morrison"
     ],
     "fact": "Before her first novel appeared in 1970, Morrison spent years working as a book editor in New York.",
-    "difficulty": 0.66
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "8e75052a7914fcb130f649db7acda690",
     "topic": "literature",
     "subtopic": "famous authors",
+    "context": "The novel follows Clarissa through a single day in London.",
     "question": "Who wrote the novel Mrs Dalloway?",
     "answer": "Virginia Woolf",
     "aliases": [
       "Woolf"
     ],
     "fact": "Woolf and her husband ran the Hogarth Press from their dining room, hand-setting type for her early books.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "f75a4f44f4eee35bd128130c3a6d558a",
     "topic": "literature",
     "subtopic": "famous authors",
+    "context": "Big Brother watches over the citizens of Oceania.",
     "question": "Who wrote Nineteen Eighty-Four?",
     "answer": "George Orwell",
     "aliases": [
@@ -194,11 +228,13 @@
       "Eric Blair"
     ],
     "fact": "Orwell wrote Nineteen Eighty-Four in 1948 and reportedly swapped the last two digits of that year for the title.",
-    "difficulty": 0.38
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "446bbdb48187deb131c8c30562c9538e",
     "topic": "literature",
     "subtopic": "famous authors",
+    "context": "Pierre Bezukhov comes of age during the Napoleonic Wars.",
     "question": "Who wrote War and Peace?",
     "answer": "Leo Tolstoy",
     "aliases": [
@@ -206,11 +242,13 @@
       "Lev Tolstoy"
     ],
     "fact": "Tolstoy gave up the copyright to his later works, letting anyone publish them, as part of his effort to live simply.",
-    "difficulty": 0.36
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "a409b433a4a85e5852ce168c58c76958",
     "topic": "literature",
     "subtopic": "Shakespeare",
+    "context": "In Shakespeare's Verona",
     "question": "Which tragedy features the feuding Montagues and Capulets?",
     "answer": "Romeo and Juliet",
     "aliases": [
@@ -218,29 +256,35 @@
       "Romeo Juliet"
     ],
     "fact": "Juliet is not yet fourteen in the play; her father says she has not yet seen fourteen years.",
-    "difficulty": 0.15
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "07299a5d8ea6804255cdcfdfaa98259f",
     "topic": "literature",
     "subtopic": "Shakespeare",
+    "context": "The prince returns home to Elsinore.",
     "question": "Which Shakespeare play follows a Danish prince haunted by his murdered father's ghost?",
     "answer": "Hamlet",
     "aliases": [],
     "fact": "The skull scene in Hamlet features Yorick, a court jester whose skull the prince holds while remembering him.",
-    "difficulty": 0.36
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "8635b888d6fe22fd2eb101a697cf4b81",
     "topic": "literature",
     "subtopic": "Shakespeare",
+    "context": "The story unfolds in medieval Scotland.",
     "question": "Which Shakespeare play follows a Scottish general driven toward murder by three witches?",
     "answer": "Macbeth",
     "aliases": [],
     "fact": "Macbeth was reportedly first performed for King James I, who had written a book about witchcraft.",
-    "difficulty": 0.4
+    "difficulty": 0.3
   },
   {
+    "sourceKey": "5c4bcf9d7b4711236550f63653420f7c",
     "topic": "literature",
     "subtopic": "Shakespeare",
+    "context": "Before his London theater career, Shakespeare married in Stratford.",
     "question": "What was the name of Shakespeare's wife?",
     "answer": "Anne Hathaway",
     "aliases": [
@@ -248,12 +292,14 @@
       "Anne"
     ],
     "fact": "In his will, Shakespeare left his wife his 'second-best bed', a line that has sparked debate ever since.",
-    "difficulty": 0.65
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "79f2bb36510e147068bb51090205775a",
     "topic": "literature",
     "subtopic": "Shakespeare",
-    "question": "What was the name of that playhouse?",
+    "context": "Shakespeare's company performed on the south bank of the Thames.",
+    "question": "What was the name of its circular London playhouse?",
     "answer": "Globe",
     "aliases": [
       "Globe Theatre",
@@ -261,32 +307,38 @@
       "The Globe"
     ],
     "fact": "The original Globe burned down in 1613 when a cannon fired during a play set its thatched roof on fire.",
-    "difficulty": 0.66
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "d665cb4fe4ecc7a5d3d6d6d510dc1edf",
     "topic": "literature",
     "subtopic": "Shakespeare",
-    "question": "What English town was Shakespeare born in?",
+    "context": "The playwright grew up beside the River Avon.",
+    "question": "In which English town was William Shakespeare born?",
     "answer": "Stratford",
     "aliases": [
       "Stratford-upon-Avon",
       "Stratford upon Avon"
     ],
     "fact": "Shakespeare's traditional birthday is April 23, which is also said to be the day he died, though that is only a tradition.",
-    "difficulty": 0.36
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "781758c9fd4e85bbd0ef556123aacadf",
     "topic": "literature",
     "subtopic": "Shakespeare",
-    "question": "Who is the villain who tricks Othello into believing his wife is unfaithful?",
+    "context": "In Shakespeare's tragedy about a general in Venice",
+    "question": "Which ensign convinces Othello that Desdemona has betrayed him?",
     "answer": "Iago",
     "aliases": [],
     "fact": "Shakespeare based Othello's plot on an Italian short story by Giraldi Cinthio, published in 1565.",
-    "difficulty": 0.42
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "679759d60f4ac0f862fe1fef38d464e8",
     "topic": "literature",
     "subtopic": "Shakespeare",
+    "context": "Oberon's servant puts an enchanted flower to mischievous use.",
     "question": "What is the name of the mischievous fairy servant in 'A Midsummer Night's Dream'?",
     "answer": "Puck",
     "aliases": [
@@ -294,23 +346,27 @@
       "Robin"
     ],
     "fact": "Shakespeare's mischievous sprite draws on English folklore about household spirits who play tricks on farm folk.",
-    "difficulty": 0.66
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "c2feb160b5754d166705c8c532e044d9",
     "topic": "literature",
     "subtopic": "Shakespeare",
-    "question": "How many sonnets were in that collection?",
+    "context": "Shakespeare's poems about love and time appeared together in 1609.",
+    "question": "How many sonnets are in Shakespeare's 1609 collection?",
     "answer": "154",
     "aliases": [
       "one hundred fifty-four",
       "one hundred and fifty-four"
     ],
     "fact": "The 1609 collection was dedicated to a mysterious 'Mr. W.H.', whose identity scholars still debate.",
-    "difficulty": 0.85
+    "difficulty": 0.88
   },
   {
+    "sourceKey": "5fb13666473d18a364d2ef4a95c356e3",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "In A. A. Milne's stories about Christopher Robin",
     "question": "Which honey-loving bear lives in the Hundred Acre Wood?",
     "answer": "Pooh",
     "aliases": [
@@ -319,11 +375,13 @@
       "Winnie"
     ],
     "fact": "The real stuffed toys that inspired Milne's stories are now on display at a New York public library.",
-    "difficulty": 0.1
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "0987468790df15fcc42a27df4cafb45d",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "The rhyming picture book features Thing One and Thing Two.",
     "question": "Who wrote 'The Cat in the Hat'?",
     "answer": "Seuss",
     "aliases": [
@@ -332,53 +390,63 @@
       "Theodor Geisel"
     ],
     "fact": "Seuss's first children's book was reportedly rejected by about 27 publishers before one finally accepted it.",
-    "difficulty": 0.22
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "11114a22a3f2ec246b3d4a63e0cbf645",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "The same author wrote Matilda.",
     "question": "Who wrote Charlie and the Chocolate Factory?",
     "answer": "Roald Dahl",
     "aliases": [
       "Dahl"
     ],
     "fact": "Before he became a children's writer, Dahl was a fighter pilot in World War II who flew with the Royal Air Force.",
-    "difficulty": 0.2
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "b6cd155fc3df3ba012816ee761d2bda0",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "The author also painted the illustrations of Mr. McGregor's garden.",
     "question": "Who wrote The Tale of Peter Rabbit?",
     "answer": "Beatrix Potter",
     "aliases": [
       "Potter"
     ],
     "fact": "Potter first privately printed the story in 1901 and later became a successful farmer in England's Lake District.",
-    "difficulty": 0.35
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "1bfd3a6c11ad3f480715cd9bdea142ef",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "A mischievous boy wears a wolf suit to dinner.",
     "question": "Which boy sails to the monsters in Maurice Sendak's Where the Wild Things Are?",
     "answer": "Max",
     "aliases": [],
     "fact": "Sendak's picture book won the Caldecott Medal in 1964 and remains one of the most beloved picture books ever made.",
-    "difficulty": 0.4
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "d9bd3e96fe79b1a3c5fe24cea41d3564",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "In E. B. White's story about friendship on a farm",
     "question": "Which clever spider saves Wilbur the pig by weaving words into her web?",
     "answer": "Charlotte",
     "aliases": [
       "Charlotte A. Cavatica"
     ],
     "fact": "E.B. White wrote the book while living on a farm in Maine, and it has sold millions of copies.",
-    "difficulty": 0.33
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "bdc16163679bc765eeb0f7300380cea9",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "In Lewis Carroll's children's story",
     "question": "Which girl follows the White Rabbit down a hole into Wonderland?",
     "answer": "Alice",
     "aliases": [
@@ -388,59 +456,71 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "121fff56b5c2b2d5eace189152476f32",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "Wendy and her brothers fly away to Neverland.",
     "question": "What is the name of the boy who refuses to grow up?",
     "answer": "Peter Pan",
     "aliases": [
       "Peter"
     ],
     "fact": "The first actor to play Peter Pan on stage was a woman, and women have played the role in many productions since.",
-    "difficulty": 0.15
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "e86e805947242e8e61fdb4ac0721488d",
     "topic": "literature",
     "subtopic": "children's books",
+    "context": "A little rabbit says goodnight in Margaret Wise Brown's bedtime story.",
     "question": "Which 1947 picture book bids goodnight to everything in a green room?",
     "answer": "Goodnight Moon",
     "aliases": [
       "Good Night Moon"
     ],
     "fact": "The book's illustrator, Clement Hurd, painted its cozy room in soft colors, and the book has since sold millions of copies.",
-    "difficulty": 0.37
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "cbf0a83118642f6523106da667feae6c",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
+    "context": "In The Lion, the Witch and the Wardrobe",
     "question": "What is the name of the great lion who rules the land of Narnia?",
     "answer": "Aslan",
     "aliases": [],
     "fact": "Lewis said the Narnia stories began with a mental picture of a faun carrying parcels through a snowy wood.",
-    "difficulty": 0.45
+    "difficulty": 0.31
   },
   {
+    "sourceKey": "95505eef8f6aa4a80b1fb32ecfb10ed7",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
+    "context": "The Fremen share their home world with giant sandworms.",
     "question": "Which desert planet is the main setting of Frank Herbert's Dune?",
     "answer": "Arrakis",
     "aliases": [],
     "fact": "Dune was reportedly rejected by about twenty publishers before it became one of the best-selling science fiction novels ever.",
-    "difficulty": 0.66
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "d1ed1c481784bd803ec1a56bb120d246",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
+    "context": "The same writer imagined a mathematician who predicts the fall of a galactic empire.",
     "question": "Who created the Foundation series and the Three Laws of Robotics?",
     "answer": "Isaac Asimov",
     "aliases": [
       "Asimov"
     ],
     "fact": "Asimov wrote or edited more than 500 books, including popular guides to Shakespeare and the Bible.",
-    "difficulty": 0.66
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "85732665dffead80b9ebe64e0a4226ab",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
+    "context": "The series begins with a young wizard named Ged.",
     "question": "Who wrote the Earthsea fantasy novels?",
     "answer": "Ursula Le Guin",
     "aliases": [
@@ -449,11 +529,13 @@
       "Ursula K Le Guin"
     ],
     "fact": "Le Guin's novel The Left Hand of Darkness imagines a people who have no fixed gender most of the time.",
-    "difficulty": 0.66
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "04c8f729f11b88d20386b8b1c78e6272",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
+    "context": "Bilbo Baggins leaves the Shire with a company of dwarves.",
     "question": "Who wrote The Hobbit?",
     "answer": "Tolkien",
     "aliases": [
@@ -462,79 +544,93 @@
       "John Ronald Reuel Tolkien"
     ],
     "fact": "Tolkien invented full Elvish languages with their own grammar years before he wrote the stories that used them.",
-    "difficulty": 0.35
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "42842495c0a71c6c73e85564634636ba",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
+    "context": "Terry Pratchett set dozens of novels in one fantastical place.",
     "question": "Which comic fantasy world rests on four elephants standing on a giant turtle?",
     "answer": "Discworld",
     "aliases": [
       "Disc World"
     ],
     "fact": "Pratchett wrote more than forty novels in the series and kept writing after announcing he had early-onset Alzheimer's.",
-    "difficulty": 0.75
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "fe6b4eca685ab0b8bf72bc1251618ebd",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
-    "question": "What is the name of the school he attends?",
+    "context": "In Harry Potter",
+    "question": "What school of witchcraft and wizardry does Harry attend?",
     "answer": "Hogwarts",
     "aliases": [
       "Hogwarts School"
     ],
     "fact": "Hogwarts's Latin motto, 'Draco dormiens nunquam titillandus,' means 'never tickle a sleeping dragon.'",
-    "difficulty": 0.15
+    "difficulty": 0.06
   },
   {
+    "sourceKey": "50f03cdc902ccadffc945492a160bee7",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
-    "question": "Which wizard guides the hobbit Frodo on that quest?",
+    "context": "In The Lord of the Rings",
+    "question": "Which wizard sends Frodo on his quest to destroy the One Ring?",
     "answer": "Gandalf",
     "aliases": [
       "Gandalf the Grey",
       "Mithrandir"
     ],
     "fact": "Tolkien took the name Gandalf from a list of dwarf names in an old Norse poem, the Elder Edda.",
-    "difficulty": 0.45
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "a0f1ea84364b972b56929e6370a1cb8e",
     "topic": "literature",
     "subtopic": "fantasy and sci-fi series",
-    "question": "What is the name of the girl who travels through time and space to find him?",
+    "context": "In Madeleine L'Engle's A Wrinkle in Time",
+    "question": "Which girl crosses space with her little brother to rescue their missing father?",
     "answer": "Meg Murry",
     "aliases": [
       "Meg"
     ],
     "fact": "L'Engle's A Wrinkle in Time was reportedly rejected by about thirty publishers before it won the Newbery Medal.",
-    "difficulty": 0.66
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "472be5b7ea9e0723c516e8745d10ced2",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "In Edgar Allan Poe's poem about a late-night visitor",
     "question": "What black bird keeps repeating the word 'Nevermore'?",
     "answer": "Raven",
     "aliases": [
       "The Raven"
     ],
     "fact": "The Baltimore Ravens football team is named after this bird, in honor of Poe, who lived in that city.",
-    "difficulty": 0.38
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "28206a3d43f0d06196f17621360de8e9",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "The poem opens with two roads diverging in a yellow wood.",
     "question": "Who wrote the poem 'The Road Not Taken'?",
     "answer": "Robert Frost",
     "aliases": [
       "Frost"
     ],
     "fact": "Frost reportedly wrote 'The Road Not Taken' partly to tease his friend Edward Thomas, who was famously indecisive.",
-    "difficulty": 0.37
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "93d30621001da6f874e745c74ac9b020",
     "topic": "literature",
     "subtopic": "poetry and poets",
-    "question": "Which poet from Amherst, Massachusetts, wrote 'Because I could not stop for Death'?",
+    "context": "The poet lived much of her life in a Massachusetts family home.",
+    "question": "Which American poet wrote “Because I could not stop for Death”?",
     "answer": "Emily Dickinson",
     "aliases": [
       "Dickinson"
@@ -543,8 +639,10 @@
     "difficulty": 0.66
   },
   {
+    "sourceKey": "2b993df6d9cd01252f6f1f4eba931092",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "The collection includes the long poem “Song of Myself.”",
     "question": "Who wrote the collection Leaves of Grass?",
     "answer": "Walt Whitman",
     "aliases": [
@@ -552,44 +650,52 @@
       "Walter Whitman"
     ],
     "fact": "Whitman once worked as a printer's compositor, so he may have set some of the type for his own first edition.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "c15e06ac8c72c37dddb78c98a3c7aabc",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "The author also wrote and illustrated The Giving Tree.",
     "question": "Who wrote the poetry book Where the Sidewalk Ends?",
     "answer": "Shel Silverstein",
     "aliases": [
       "Silverstein"
     ],
     "fact": "Silverstein wrote the country song 'A Boy Named Sue,' which Johnny Cash turned into a number one hit in 1969.",
-    "difficulty": 0.38
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "190ac3a986c2f52e0710f8edf0b63587",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "The poet helped shape the Harlem Renaissance.",
     "question": "Which poet wrote the collection The Weary Blues?",
     "answer": "Langston Hughes",
     "aliases": [
       "Hughes"
     ],
     "fact": "Hughes got his first break by slipping three of his poems beside a famous poet's dinner plate at a hotel where he worked.",
-    "difficulty": 0.46
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "66cde45d0a2f1aec15427224da503bc8",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "The poem appeared in Songs of Experience.",
     "question": "Which English poet wrote 'The Tyger'?",
     "answer": "William Blake",
     "aliases": [
       "Blake"
     ],
     "fact": "Because Blake hand-colored each copy of some books differently, no two copies of those works look exactly alike.",
-    "difficulty": 0.66
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "cf35674cb3ceaf53702d15c31aaf03ff",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "The sonnets are addressed to a woman named Laura.",
     "question": "Which Italian poet wrote the sonnet collection Canzoniere?",
     "answer": "Petrarch",
     "aliases": [
@@ -597,31 +703,37 @@
       "Petrarca"
     ],
     "fact": "Petrarch's poems about Laura helped establish the sonnet sequence as a major European literary form.",
-    "difficulty": 0.66
+    "difficulty": 0.88
   },
   {
+    "sourceKey": "ccb65bed9f791cde7558a12d42ecb47b",
     "topic": "literature",
     "subtopic": "poetry and poets",
+    "context": "In the tradition of ancient Greek epic poetry",
     "question": "Which legendary poet is traditionally credited with the Iliad and the Odyssey?",
     "answer": "Homer",
     "aliases": [
       "Homeros"
     ],
     "fact": "The epics were likely performed aloud for generations before being written down, which is why the poet's identity is uncertain.",
-    "difficulty": 0.25
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "024a587d2fb6339567d8699e7c15fc2c",
     "topic": "literature",
     "subtopic": "famous characters",
-    "question": "What is the name of Harry's owl?",
+    "context": "In Harry Potter",
+    "question": "What is the name of Harry's snowy owl?",
     "answer": "Hedwig",
     "aliases": [],
     "fact": "Unlike most owls, snowy owls are often active during the day, hunting in broad daylight across Arctic tundra.",
-    "difficulty": 0.36
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "6382cac80f525a6025e33484991982a4",
     "topic": "literature",
     "subtopic": "famous characters",
+    "context": "In The Hunger Games",
     "question": "What is the name of the District 12 girl who volunteers to take her sister's place?",
     "answer": "Katniss Everdeen",
     "aliases": [
@@ -629,26 +741,31 @@
       "Everdeen"
     ],
     "fact": "Suzanne Collins said the idea came to her while flipping between reality TV and war coverage on television.",
-    "difficulty": 0.35
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "a28f1f2e3c8744dbcb4611f41a6a8481",
     "topic": "literature",
     "subtopic": "famous characters",
-    "question": "What is the name of the mysterious millionaire who throws lavish parties next door?",
+    "context": "Nick Carraway moves to West Egg in F. Scott Fitzgerald's novel.",
+    "question": "Which millionaire throws lavish parties next door?",
     "answer": "Jay Gatsby",
     "aliases": [
       "Gatsby"
     ],
     "fact": "Fitzgerald's working title for the novel was 'Trimalchio in West Egg,' a nod to a character from an ancient Roman satire.",
-    "difficulty": 0.3
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "b706cd5dd92ac55e1830501033f261c6",
     "topic": "literature",
     "subtopic": "famous characters",
+    "context": "In Mary Shelley's novel about bringing the dead to life",
     "question": "What is the name of the scientist who creates the creature?",
     "answer": "Victor Frankenstein",
     "aliases": [
       "Victor",
+      "Frankenstein",
       "Dr Frankenstein",
       "Doctor Frankenstein"
     ],
@@ -656,19 +773,23 @@
     "difficulty": 0.36
   },
   {
+    "sourceKey": "d00c2db24d5c853103edbd14f80acdfa",
     "topic": "literature",
     "subtopic": "famous characters",
+    "context": "In William Golding's Lord of the Flies",
     "question": "Which boy leads the hunters and paints his face on the island?",
     "answer": "Jack",
     "aliases": [
       "Jack Merridew"
     ],
     "fact": "Lord of the Flies was reportedly rejected by about twenty publishers before it appeared, and Golding later won the Nobel Prize.",
-    "difficulty": 0.45
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "e8bc37de9736be0145e8b5a9f38e5eea",
     "topic": "literature",
     "subtopic": "famous characters",
+    "context": "At Battle School, children train to fight an alien enemy.",
     "question": "Which gifted child commands humanity's fleet in Orson Scott Card's science-fiction novel?",
     "answer": "Ender",
     "aliases": [
@@ -676,11 +797,13 @@
       "Andrew Wiggin"
     ],
     "fact": "Ender's Game began as a 1977 short story, and the novel went on to win both the Hugo and Nebula awards.",
-    "difficulty": 0.7
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "d88a2c9e93c3797890acc01714d8a382",
     "topic": "literature",
     "subtopic": "famous characters",
+    "context": "In Arthur Conan Doyle's mysteries",
     "question": "Which detective lives at 221B Baker Street?",
     "answer": "Sherlock Holmes",
     "aliases": [
@@ -688,22 +811,26 @@
       "Sherlock"
     ],
     "fact": "Arthur Conan Doyle based the detective partly on his former teacher Joseph Bell, a surgeon who could deduce patients' lives.",
-    "difficulty": 0.1
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "888982d81ba7bf50f1df44431a66528e",
     "topic": "literature",
     "subtopic": "famous characters",
-    "question": "What is the name of the clever witch who is Harry's best friend?",
+    "context": "In Harry Potter",
+    "question": "Which Muggle-born witch becomes best friends with Harry and Ron?",
     "answer": "Hermione Granger",
     "aliases": [
       "Hermione"
     ],
     "fact": "Hermione is one of the few Harry Potter characters who is Muggle-born, meaning her parents have no magic at all.",
-    "difficulty": 0.3
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "4df6562af020a57a160f4e414a8cdb99",
     "topic": "literature",
     "subtopic": "famous characters",
+    "context": "A girl nicknamed Scout narrates the novel from a child's point of view.",
     "question": "What is the name of the lawyer father in To Kill a Mockingbird?",
     "answer": "Atticus Finch",
     "aliases": [
@@ -711,206 +838,248 @@
       "Finch"
     ],
     "fact": "Harper Lee published only one other novel, Go Set a Watchman, in 2015, decades after To Kill a Mockingbird.",
-    "difficulty": 0.33
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "5a87a6da56a9d7769d43eec620b74f5e",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "At the opening of Dickens's A Tale of Two Cities",
     "question": "Complete the line: 'It was the best of times, it was the ___ of times.'",
     "answer": "worst",
     "aliases": [],
     "fact": "The novel's ending, about a man's self-sacrifice on the guillotine, is one of the most celebrated endings in fiction.",
-    "difficulty": 0.1
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "2c194066666ee832f138c5da263e98ab",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "At the opening of Herman Melville's Moby-Dick",
     "question": "Complete the famous first line: 'Call me ___.'",
     "answer": "Ishmael",
     "aliases": [],
     "fact": "Ishmael is the only crew member who survives the sinking of the Pequod, floating to safety on a coffin.",
-    "difficulty": 0.4
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "259773239c6f3e61610d466de4344bf9",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "In a poem that imagines hope as a bird",
     "question": "Complete Emily Dickinson's line: 'Hope is the thing with ___.'",
     "answer": "feathers",
     "aliases": [],
     "fact": "Emily Dickinson wrote roughly 1,800 poems but rarely gave them titles, numbering them instead.",
-    "difficulty": 0.4
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "19a74465ec18e62a28298356651c247c",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "In George Orwell's Nineteen Eighty-Four",
     "question": "Complete the slogan: 'Big ___ is watching you.'",
     "answer": "Brother",
     "aliases": [
       "Big Brother"
     ],
     "fact": "The phrase Big Brother entered everyday English and later became the name of a famous reality television show.",
-    "difficulty": 0.1
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "dd7dcb1cbf2f4ce5e492268d8886e563",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "In the balcony scene of Romeo and Juliet",
     "question": "Complete the line: 'But soft, what light through yonder window ___?'",
     "answer": "breaks",
     "aliases": [
       "break"
     ],
     "fact": "Romeo calls Juliet the sun in this speech, saying the moon is envious of her beauty.",
-    "difficulty": 0.4
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "e9809bd31e8452b98d461aadf4c76911",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "At the opening of J. R. R. Tolkien's The Hobbit",
     "question": "Complete the famous first line: 'In a hole in the ___ there lived a hobbit.'",
     "answer": "ground",
     "aliases": [],
     "fact": "Tolkien said he wrote this sentence on a blank page of an exam paper, with no idea yet what a hobbit was.",
-    "difficulty": 0.2
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "f739aba61f0aaa931642110f0cf48a8c",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "In Shakespeare's As You Like It",
     "question": "Complete the line: 'All the world's a ___.'",
     "answer": "stage",
     "aliases": [],
     "fact": "The speech describes seven ages of man, from a crying infant to a forgetful old age in the play.",
-    "difficulty": 0.2
+    "difficulty": 0.29
   },
   {
+    "sourceKey": "3a403744cf53335da3ded417277e4f24",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "In Shakespeare's Hamlet",
     "question": "Complete Polonius's line: 'Brevity is the soul of ___.'",
     "answer": "wit",
     "aliases": [],
     "fact": "Polonius, who speaks this line, goes on at great length, and Hamlet later stabs him through a curtain.",
-    "difficulty": 0.35
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "58d5c4667634b2fbc8b3e35c310046a8",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "Lady Macbeth tries to wash imagined blood from her hands.",
     "question": "Complete the line: 'Out, damned ___!'",
     "answer": "spot",
     "aliases": [],
     "fact": "The murder of King Duncan happens offstage in Macbeth, so the audience hears about it instead of seeing it.",
-    "difficulty": 0.4
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "eebbe845ad62375cfeef234500d4fc5f",
     "topic": "literature",
     "subtopic": "first lines and famous quotes",
+    "context": "Winston Smith's London keeps unusual time.",
     "question": "In Orwell's 1984, the opening clocks strike what hour?",
     "answer": "thirteen",
     "aliases": [
       "13"
     ],
     "fact": "In Orwell's novel, Britain is renamed Airstrip One, part of the superstate Oceania.",
-    "difficulty": 0.65
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "9780f4e28a1d2030e453caa01868f251",
     "topic": "literature",
     "subtopic": "literary terms",
+    "context": "Tongue twisters often use this sound pattern.",
     "question": "What term describes repeating the same starting consonant sound in nearby words, as in 'Peter Piper picked'?",
     "answer": "Alliteration",
     "aliases": [],
     "fact": "Beowulf, the Old English epic, is built on alliteration, with each line's stressed words sharing a starting sound.",
-    "difficulty": 0.25
+    "difficulty": 0.29
   },
   {
+    "sourceKey": "2dbb6158b5d3359d550bee511fc566ff",
     "topic": "literature",
     "subtopic": "literary terms",
+    "context": "“Her smile was like sunshine” is one example.",
     "question": "What figure of speech compares two things using the word 'like' or 'as'?",
     "answer": "Simile",
     "aliases": [],
     "fact": "Homer's epics include long similes that can stretch for several lines before returning to the battle.",
-    "difficulty": 0.15
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "44deb4df3dae87f4aaac6dca27c27ec3",
     "topic": "literature",
     "subtopic": "literary terms",
-    "question": "What is the name of the line rhythm, with five stressed beats in each line?",
+    "context": "Shakespeare often wrote verse in a da-DUM rhythm.",
+    "question": "What meter uses five pairs of unstressed and stressed syllables per line?",
     "answer": "Iambic pentameter",
     "aliases": [
       "Pentameter",
       "Iambic"
     ],
     "fact": "Chaucer wrote in an early form of this same line, and the rhythm has shaped English poetry for six centuries.",
-    "difficulty": 0.7
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "2beac70f84acd4b00973d0d481311908",
     "topic": "literature",
     "subtopic": "literary terms",
+    "context": "A novel usually follows one person's goals and choices.",
     "question": "What term means the main character of a story, often its hero?",
     "answer": "Protagonist",
     "aliases": [],
     "fact": "Protagonist comes from Greek words meaning 'first contestant', a term borrowed from theater competitions.",
-    "difficulty": 0.36
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "663dd0414cc86bcbf4d438f24763802f",
     "topic": "literature",
     "subtopic": "literary terms",
+    "context": "A mystery writer might mention a missing key long before it matters.",
     "question": "What term describes hints that suggest events that will happen later?",
     "answer": "Foreshadowing",
     "aliases": [
       "Foreshadow"
     ],
     "fact": "A saying attributed to playwright Anton Chekhov holds that a gun shown in act one must go off by act three.",
-    "difficulty": 0.35
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "ce515355effccbd9949d96c681f25868",
     "topic": "literature",
     "subtopic": "literary terms",
+    "context": "In Romeo and Juliet, the audience knows Juliet's death is staged.",
     "question": "What term names the gap between what the audience knows and what characters know?",
     "answer": "Dramatic irony",
     "aliases": [],
     "fact": "In Sophocles's Oedipus Rex, the audience grasps the truth about Oedipus long before he does.",
-    "difficulty": 0.7
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "1063a0581cbeab8cd7244eb38509d508",
     "topic": "literature",
     "subtopic": "literary terms",
+    "context": "The Odyssey and Beowulf are examples.",
     "question": "What term describes a long narrative poem celebrating heroic deeds?",
     "answer": "Epic",
     "aliases": [
       "Epic poem"
     ],
     "fact": "The only surviving manuscript of Beowulf was damaged by a fire in 1731, which burned away some of its edges.",
-    "difficulty": 0.25
+    "difficulty": 0.41
   },
   {
+    "sourceKey": "b8d82819e3a40013720b37dbf2a0ec05",
     "topic": "literature",
     "subtopic": "literary terms",
-    "question": "What short Japanese poem form follows a 5-7-5 syllable pattern?",
+    "context": "The short Japanese form is often taught in English classrooms.",
+    "question": "What three-line poem traditionally uses a 5-7-5 pattern of sound units?",
     "answer": "Haiku",
     "aliases": [],
     "fact": "Matsuo Basho's famous 'old pond' poem describes a frog jumping into water and is among Japan's best-known poems.",
-    "difficulty": 0.1
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "02d16b32c0be53abd8f726431d804f64",
     "topic": "literature",
     "subtopic": "literary terms",
+    "context": "Shakespeare wrote an entire collection in this verse form.",
     "question": "Which form requires 14 lines, typically in iambic pentameter, with a turn in argument?",
     "answer": "Sonnet",
     "aliases": [],
     "fact": "The word sonnet comes from the Italian sonetto, meaning 'little song' or 'little sound'.",
-    "difficulty": 0.35
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "92aa62cb3edcb4475d0e1b6237030195",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "Robert Langdon investigates a murder at the Louvre.",
     "question": "Who wrote the bestseller The Da Vinci Code?",
     "answer": "Dan Brown",
     "aliases": [
       "Brown"
     ],
     "fact": "The Da Vinci Code was adapted into a 2006 film starring Tom Hanks as the symbologist Robert Langdon.",
-    "difficulty": 0.35
+    "difficulty": 0.41
   },
   {
+    "sourceKey": "36d5f2d2a312ef36ef1234c037c92b86",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "In Gillian Flynn's Gone Girl",
     "question": "What is the name of the wife who vanishes on her fifth wedding anniversary?",
     "answer": "Amy Dunne",
     "aliases": [
@@ -918,11 +1087,13 @@
       "Dunne"
     ],
     "fact": "Gillian Flynn wrote the screenplay for the 2014 film adaptation, which was directed by David Fincher.",
-    "difficulty": 0.65
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "b91ae822c542633fbe734e0482f2ba40",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "One novel follows a family snowed in at the Overlook Hotel.",
     "question": "Which author wrote The Shining and Carrie?",
     "answer": "Stephen King",
     "aliases": [
@@ -932,30 +1103,36 @@
     "difficulty": 0.15
   },
   {
+    "sourceKey": "62f60f321d787271d47797ed3dbebfdb",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "The story follows a shepherd named Santiago seeking treasure.",
     "question": "Who wrote The Alchemist?",
     "answer": "Paulo Coelho",
     "aliases": [
       "Coelho"
     ],
     "fact": "The Alchemist has been translated into dozens of languages, making it one of the most translated books in history.",
-    "difficulty": 0.36
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "524d8da8478966096f96df8a0c1ba57d",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "The novel opens with Amir remembering his childhood in Kabul.",
     "question": "Who wrote The Kite Runner?",
     "answer": "Khaled Hosseini",
     "aliases": [
       "Hosseini"
     ],
     "fact": "The title of The Kite Runner refers to kite fighting, a popular pastime in Kabul in which kites are flown to cut others down.",
-    "difficulty": 0.7
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "4e5d7c50c4fb1d78de741ff7d1f63d3d",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "In Veronica Roth's Divergent",
     "question": "What is the name of the heroine who transfers into the Dauntless faction?",
     "answer": "Tris",
     "aliases": [
@@ -963,44 +1140,52 @@
       "Beatrice Prior"
     ],
     "fact": "Divergent's five factions are named after virtues, such as honesty and selflessness, with each devoted to one trait.",
-    "difficulty": 0.65
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "0da47da815d9367179e9080f08bdef92",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "The novel follows astronaut Mark Watney after his crew leaves Mars.",
     "question": "Who wrote The Martian?",
     "answer": "Andy Weir",
     "aliases": [
       "Weir"
     ],
     "fact": "The Martian was adapted into a 2015 film starring Matt Damon as a botanist stranded on the Red Planet.",
-    "difficulty": 0.4
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "dba035e914701b0a4a4bc7ebe1273dc9",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "The series opens with The Girl with the Dragon Tattoo.",
     "question": "Who wrote the Millennium trilogy?",
     "answer": "Stieg Larsson",
     "aliases": [
       "Larsson"
     ],
     "fact": "Larsson died in 2004, before any of the three Millennium novels were published, so he never saw the series become a hit.",
-    "difficulty": 0.75
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "73cca06b756c2eccba4e12b9625d8d47",
     "topic": "literature",
     "subtopic": "modern bestsellers",
+    "context": "Wade Watts hunts for an Easter egg inside a virtual world.",
     "question": "Who wrote Ready Player One?",
     "answer": "Ernest Cline",
     "aliases": [
       "Cline"
     ],
     "fact": "Cline co-wrote the screenplay for the 2018 Steven Spielberg film adaptation of Ready Player One.",
-    "difficulty": 0.45
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "26bc0fab84176c644d91b1b5dc0fe095",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
+    "context": "In Charles Perrault's fairy tale",
     "question": "What is the name of the girl who loses a glass slipper at the ball?",
     "answer": "Cinderella",
     "aliases": [],
@@ -1008,76 +1193,92 @@
     "difficulty": 0.05
   },
   {
+    "sourceKey": "e5f5da330323832fd4e9a243089375fd",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
-    "question": "Which Athenian hero enters that maze and slays the beast?",
+    "context": "In the Greek myth of the Minotaur",
+    "question": "Which Athenian hero follows Ariadne's thread through the labyrinth?",
     "answer": "Theseus",
     "aliases": [],
     "fact": "Theseus found his way back out of the maze by following a ball of thread that Ariadne gave him.",
-    "difficulty": 0.35
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "d267ed09e6c005c23b0b20e8b56855c0",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
+    "context": "In the Greek poet Hesiod's account",
     "question": "Which woman in Greek myth opened a forbidden jar and released the world's troubles?",
     "answer": "Pandora",
     "aliases": [],
     "fact": "According to Hesiod, hope stays inside the container after all the evils have escaped into the world.",
-    "difficulty": 0.66
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "29af42879c44cdbe63931e09e80a4073",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
+    "context": "In the legends of Camelot",
     "question": "Who was the wizard and counselor to King Arthur?",
     "answer": "Merlin",
     "aliases": [
       "Merlyn"
     ],
     "fact": "Some medieval versions say Merlin's father was a demon, which explains his prophecies and his unusual powers.",
-    "difficulty": 0.65
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "0711aeaabe78fa26ea845eea61a72ad4",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
+    "context": "In the ballads of Sherwood Forest",
     "question": "Which legendary outlaw robs from the rich and gives to the poor?",
     "answer": "Robin Hood",
     "aliases": [
       "Robin"
     ],
     "fact": "Historians still debate whether a real person inspired the Robin Hood legend, since no record has confirmed one.",
-    "difficulty": 0.12
+    "difficulty": 0.11
   },
   {
+    "sourceKey": "d96882ab48b47e80d08f28deeb22da5e",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
+    "context": "In Carlo Collodi's Italian children's story",
     "question": "Which wooden puppet's nose grows when he lies?",
     "answer": "Pinocchio",
     "aliases": [],
     "fact": "In Collodi's original story, the puppet is hung from a tree by thieves early on, a far darker tale than the famous film.",
-    "difficulty": 0.1
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "f68e041f5b6a378006d1ccdac51dd73b",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
+    "context": "In the myths of Asgard",
     "question": "Which Norse god wields the hammer Mjolnir?",
     "answer": "Thor",
     "aliases": [],
     "fact": "Thor can eat his goats for dinner and bring them back to life by tapping their bones with his hammer.",
-    "difficulty": 0.3
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "5bee76ddfb10ea4f445dbf46e0842bf2",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
-    "question": "Who is the greatest Greek warrior in the Iliad?",
+    "context": "Homer's poem opens with the hero's anger at Agamemnon.",
+    "question": "Which Greek warrior kills Hector in the Iliad?",
     "answer": "Achilles",
     "aliases": [],
     "fact": "Achilles's mother held him by one heel when dipping him, leaving that spot the only vulnerable point on his body.",
-    "difficulty": 0.7
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "70b622855507808edb2380d6a5c5d018",
     "topic": "literature",
     "subtopic": "myths and fairy tales in literature",
-    "question": "What trail of small pieces do the children drop to mark their way home?",
+    "context": "In Hansel and Gretel",
+    "question": "What do the children scatter in the forest that birds later eat?",
     "answer": "Breadcrumbs",
     "aliases": [
       "Bread crumbs",
@@ -1085,6 +1286,6 @@
       "Breadcrumb"
     ],
     "fact": "In the Grimms' first 1812 edition, the cruel parent who abandons the children is their mother, not a stepmother.",
-    "difficulty": 0.36
+    "difficulty": 0.28
   }
 ]

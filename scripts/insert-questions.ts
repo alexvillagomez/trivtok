@@ -3,7 +3,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { basename, join } from "node:path";
 import { sql } from "../lib/db/client";
 import { recomputeCentroids, upsertTopics, type TopicSeed } from "../lib/db/topics";
-import { cardKey, existingCardKeys, insertQuestions, type QuestionSeed } from "../lib/db/questions";
+import { sourceKey, revision, existingRevisions, saveQuestions, type QuestionSeed } from "../lib/db/questions";
 import { findExistingDuplicate, inBatchDuplicates } from "../lib/db/dedup";
 import { embedAndCompress, embedDedup, embeddingInput } from "../lib/embeddings/embed";
 import { localDedupVectors, localRecVectors } from "../lib/embeddings/local";
@@ -37,11 +37,11 @@ function loadTopicSeeds(): TopicSeed[] {
   return file.topics.map((t) => ({ id: t.id, label: t.label, sortOrder: t.sortOrder }));
 }
 
-type Summary = { file: string; inserted: number; invalid: number; duplicate: number; present: number };
+type Summary = { file: string; inserted: number; updated: number; invalid: number; duplicate: number; present: number };
 
 async function importFile(file: string, topicIds: Set<string>): Promise<Summary> {
   const topicId = basename(file, ".json");
-  const summary: Summary = { file, inserted: 0, invalid: 0, duplicate: 0, present: 0 };
+  const summary: Summary = { file, inserted: 0, updated: 0, invalid: 0, duplicate: 0, present: 0 };
 
   let cards: AuthoredQuestion[];
   try {
@@ -69,8 +69,8 @@ async function importFile(file: string, topicIds: Set<string>): Promise<Summary>
   let valid = cards.map((q, i) => ({ q, i })).filter(({ i }) => !bad.has(i));
 
   // 2. skip cards already in the DB
-  const have = await existingCardKeys(topicId);
-  const fresh = valid.filter(({ q }) => !have.has(cardKey(topicId, q.question)));
+  const have = await existingRevisions(topicId);
+  const fresh = valid.filter(({ q }) => have.get(sourceKey(q)) !== revision(q));
   summary.present = valid.length - fresh.length;
   valid = fresh;
   if (valid.length === 0) return summary;
@@ -86,6 +86,7 @@ async function importFile(file: string, topicIds: Set<string>): Promise<Summary>
   const dropped = new Set<number>();
   const inBatch = inBatchDuplicates(dedup, valid.map(({ q }) => q.answer));
   for (const [idx, firstIdx] of inBatch) {
+    if (have.has(sourceKey(valid[idx].q))) continue;
     dropped.add(idx);
     console.log(`  duplicate (batch) [${valid[idx].q.answer}] ~ #${valid[firstIdx].i}: ${valid[idx].q.question}`);
   }
@@ -93,28 +94,19 @@ async function importFile(file: string, topicIds: Set<string>): Promise<Summary>
   for (let k = 0; k < valid.length; k++) {
     if (dropped.has(k)) continue;
     const { q } = valid[k];
-    const hit = await findExistingDuplicate(dedup[k], q.answer);
+    const existing = have.has(sourceKey(q));
+    const hit = existing ? null : await findExistingDuplicate(dedup[k], q.answer);
     if (hit) {
       dropped.add(k);
       console.log(`  duplicate (bank, cos ${hit.sim.toFixed(2)}) [${q.answer}] ~ [${hit.answer}]: ${q.question}`);
       continue;
     }
-    seeds.push({
-      topicId,
-      subtopic: q.subtopic ?? null,
-      question: q.question,
-      answer: q.answer,
-      aliases: q.aliases,
-      fact: q.fact,
-      difficulty: q.difficulty,
-      embedding: rec[k],
-      embedding256: dedup[k],
-    });
+    seeds.push({ card:q, embedding:rec[k], embedding256:dedup[k] });
+    if (existing) summary.updated++;
+    else summary.inserted++;
   }
   summary.duplicate = dropped.size;
-
-  // 5. insert
-  summary.inserted = await insertQuestions(seeds);
+  await saveQuestions(seeds);
   return summary;
 }
 
@@ -136,13 +128,13 @@ async function main() {
     console.log(`\n${file}`);
     summaries.push(await importFile(file, topicIds));
     const s = summaries[summaries.length - 1];
-    console.log(`  -> inserted ${s.inserted}, invalid ${s.invalid}, duplicate ${s.duplicate}, already present ${s.present}`);
+    console.log(`  -> inserted ${s.inserted}, updated ${s.updated}, invalid ${s.invalid}, duplicate ${s.duplicate}, already present ${s.present}`);
   }
 
   const centroids = await recomputeCentroids();
   const total = (key: keyof Omit<Summary, "file">) => summaries.reduce((n, s) => n + s[key], 0);
   console.log(
-    `\nDone: ${files.length} file(s) — inserted ${total("inserted")}, invalid ${total("invalid")}, ` +
+    `\nDone: ${files.length} file(s) — inserted ${total("inserted")}, updated ${total("updated")}, invalid ${total("invalid")}, ` +
       `duplicate ${total("duplicate")}, already present ${total("present")}. Centroids recomputed for ${centroids} topic(s).`,
   );
   await sql.end();

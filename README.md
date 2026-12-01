@@ -3,7 +3,7 @@
 **An endless typed-trivia adventure starring the Trekker: a chunky everything
 vehicle that drives, dives, flies, and rocket-boosts through a generative world.**
 
-Each card contains one short, self-contained question. Players have 30 seconds
+Each card introduces its subject in one line, then asks a direct question. Players have 30 seconds
 and unlimited guesses, then get a one-line fact before trekking onward. The
 scenery never stops moving: every few cards the route flows into another seeded
 biome, and the Trekker folds its wheels into fins, sprouts wings, or fires its
@@ -17,7 +17,7 @@ TrivTrek learns two separate things:
 2. **Difficulty** — Bayesian ability learned only from correctness.
 
 New players begin near an 85% target chance of success, easing toward their
-chosen difficulty over the first 25 answered cards. Keeping interest and
+chosen difficulty over the first 25 answered cards. The eligible pool widens from familiar answers (difficulty 0.25 or below) to the full bank over that period. Keeping interest and
 ability independent prevents “I like this” from being confused with “I know
 this already.”
 
@@ -47,7 +47,6 @@ happens in the live app.
 
 ```powershell
 npm install
-npm run db:reset -- --yes
 npm run migrate
 npm run questions:import -- content/questions --local-embeddings
 npm run dev
@@ -55,6 +54,12 @@ npm run dev
 
 Run the dev server from this repository’s real path, not through a Windows
 directory link, so Next.js resolves its files correctly.
+
+To refresh an existing bank, run the migration and question import above. Keep a card’s
+`sourceKey` when editing its introduction, ask, answer, or difficulty. The importer
+updates the existing question and its vectors in place, preserving its ID and play
+history. A repeat import skips unchanged cards. New cards can use a short unique
+identifier within the topic, such as `lunar-first-step`.
 
 ## Verification
 

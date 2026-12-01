@@ -1,30 +1,36 @@
 [
   {
+    "sourceKey": "ac4ef82a1ab5ae1a12f8d281b5231889",
     "topic": "food",
     "subtopic": "world cuisines",
-    "question": "Which country is the home of sushi and ramen?",
+    "context": "At a noodle counter in Tokyo",
+    "question": "Which country's cuisine gave us ramen and sushi?",
     "answer": "Japan",
     "aliases": [
       "Nippon",
       "Nihon"
     ],
     "fact": "The Japanese word itadakimasu, said before a meal, roughly means 'I humbly receive'.",
-    "difficulty": 0.15
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "886230a1fa56c5465c6130a30b6d4de3",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "In the kitchens of Puebla and Oaxaca",
     "question": "Which country is famous for tacos and mole?",
     "answer": "Mexico",
     "aliases": [
       "Mexican"
     ],
     "fact": "Corn was domesticated in Mexico thousands of years ago from a wild grass called teosinte.",
-    "difficulty": 0.2
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "e8e95d265992ab13d7823d6a237a1df4",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "Saffron rice cooks in a wide, shallow pan on the Mediterranean coast.",
     "question": "Paella originated in the Valencia region of which country?",
     "answer": "Spain",
     "aliases": [
@@ -32,12 +38,14 @@
       "España"
     ],
     "fact": "Traditional Valencian paella was cooked over open wood fires, and the crispy bottom layer is called the socarrat.",
-    "difficulty": 0.45
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "fb94be7dfae927d39c62049836a7f50c",
     "topic": "food",
     "subtopic": "world cuisines",
-    "question": "Kimchi is a traditional staple of which Asian country?",
+    "context": "At a Seoul dinner table, fermented vegetables often arrive in small side dishes.",
+    "question": "Which culinary tradition is the source of kimchi?",
     "answer": "Korea",
     "aliases": [
       "South Korea",
@@ -45,101 +53,119 @@
       "Republic of Korea"
     ],
     "fact": "Kimchi is so central in Korea that the country has a special refrigerator model made just for storing it.",
-    "difficulty": 0.5
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "b5f3b1cccffaa5e491a30ed390380f4c",
     "topic": "food",
     "subtopic": "world cuisines",
-    "question": "Feijoada is the national dish of which country?",
+    "context": "In Rio de Janeiro, slow-cooked black beans and pork make a hearty stew.",
+    "question": "Which country is especially associated with the black-bean stew feijoada?",
     "answer": "Brazil",
     "aliases": [
       "Brasil"
     ],
     "fact": "Feijoada is traditionally served with orange slices, which help cut the richness of the beans and meat.",
-    "difficulty": 0.75
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "244fe96e21d7aed675bb51c1048e4617",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "From the pizzerias of Naples to the cafés of Rome",
     "question": "Which country is famous for pizza and gelato?",
     "answer": "Italy",
     "aliases": [
       "Italia"
     ],
     "fact": "Gelato usually contains less air than ice cream, which is why it feels denser and silkier on the tongue.",
-    "difficulty": 0.25
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "d47cc96d62102680135e85a469350f92",
     "topic": "food",
     "subtopic": "world cuisines",
-    "question": "Pho is the national dish of which country?",
+    "context": "Street stalls in Hanoi serve bowls of fragrant rice-noodle soup.",
+    "question": "Which country's cuisine is home to pho?",
     "answer": "Vietnam",
     "aliases": [
       "Viet Nam"
     ],
     "fact": "The beef broth for pho is often simmered for hours with charred ginger and onion to deepen its flavor.",
-    "difficulty": 0.66
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "24f9c4e046ca36f620ac6d2f70f24d85",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "In Addis Ababa, diners tear off pieces of sour flatbread to scoop up stews.",
     "question": "Injera is a staple flatbread of which East African country?",
     "answer": "Ethiopia",
     "aliases": [
       "Ethiopian"
     ],
     "fact": "Injera is traditionally made from teff, one of the smallest grains in the world.",
-    "difficulty": 0.8
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "006c48433cb61de4de0d78f50c45236e",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "The dish takes its English name from an older name for Beijing.",
     "question": "Peking duck comes from the capital of which country?",
     "answer": "China",
     "aliases": [
       "Chinese"
     ],
     "fact": "Peking duck is traditionally carved at the table, and the crisp skin is often served separately from the meat.",
-    "difficulty": 0.7
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "e3a7c54669480dacc2b2a7e213692e38",
     "topic": "food",
     "subtopic": "origins of famous dishes",
-    "question": "Which Italian queen is the classic Neapolitan pizza traditionally named after?",
+    "context": "On a classic Neapolitan pizza",
+    "question": "Which queen shares her name with the tomato, basil, and mozzarella pizza?",
     "answer": "Margherita",
     "aliases": [
       "Queen Margherita",
       "Margarita"
     ],
     "fact": "Its tomato, mozzarella, and basil toppings are said to echo the red, white, and green of the Italian flag.",
-    "difficulty": 0.35
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "8a8f262d72475f0f2037951cbca67542",
     "topic": "food",
     "subtopic": "origins of famous dishes",
+    "context": "A Tijuana restaurant helped popularize a salad dressed with Parmesan and garlic.",
     "question": "The Mexican-origin salad with romaine and croutons is called the ___ salad.",
     "answer": "Caesar",
     "aliases": [
       "Caesar salad"
     ],
     "fact": "Caesar salad is traditionally credited to Caesar Cardini, who served it in Tijuana in the 1920s, not to any Roman emperor.",
-    "difficulty": 0.6
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "d97601d19bfe5464d194048cf1655ad8",
     "topic": "food",
     "subtopic": "origins of famous dishes",
-    "question": "Which famous Viennese chocolate cake was once at the center of a long legal fight between two Vienna hotels over who had the right to sell the original?",
+    "context": "In Vienna, a famous chocolate cake has a thin layer of apricot jam.",
+    "question": "What is the name of the chocolate-glazed cake associated with the Hotel Sacher?",
     "answer": "Sachertorte",
     "aliases": [
       "Sacher torte",
       "Sacher Torte"
     ],
     "fact": "Sachertorte was once at the center of a long legal fight between two Vienna hotels over who had the right to sell the original.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "ad5518d58be6954047d9fbe126640d17",
     "topic": "food",
     "subtopic": "origins of famous dishes",
+    "context": "In Bangkok, vendors toss rice noodles with tamarind, peanuts, and bean sprouts.",
     "question": "Which Southeast Asian kingdom made its tamarind noodle stir-fry a national dish?",
     "answer": "Thailand",
     "aliases": [
@@ -147,33 +173,39 @@
       "Siam"
     ],
     "fact": "Pad Thai is cooked over very high heat in a wok so the noodles pick up a smoky flavor called wok hei.",
-    "difficulty": 0.68
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "45c771213ec3dafd2f7baedb34558ce0",
     "topic": "food",
     "subtopic": "origins of famous dishes",
+    "context": "Named for a ballerina, the dessert often comes topped with fruit and cream.",
     "question": "Which dessert is a baked meringue associated with Australia and New Zealand?",
     "answer": "Pavlova",
     "aliases": [
       "Anna Pavlova"
     ],
     "fact": "The dancer Anna Pavlova toured Australia and New Zealand in the 1920s, which helps explain why both countries claim the dessert.",
-    "difficulty": 0.66
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "328f49c08806962a04838f081c247c99",
     "topic": "food",
     "subtopic": "origins of famous dishes",
+    "context": "At a French bakery, butter is folded between many thin layers of dough.",
     "question": "What is the name of the flaky crescent-shaped pastry?",
     "answer": "Croissant",
     "aliases": [
       "Croissants"
     ],
     "fact": "A popular legend links the crescent shape to a 1683 siege of Vienna, though food historians doubt the story.",
-    "difficulty": 0.35
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "5b39e89946e97c927db5d8cfaf988ba8",
     "topic": "food",
     "subtopic": "origins of famous dishes",
+    "context": "Coffee-soaked ladyfingers alternate with mascarpone in this chilled dessert.",
     "question": "Which Italian dessert's name translates roughly to 'pick me up'?",
     "answer": "Tiramisu",
     "aliases": [
@@ -181,38 +213,46 @@
       "Tiramisu cake"
     ],
     "fact": "Tiramisu's origin is disputed, with several Italian regions each claiming to have invented it.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "193fb51dfeb39466ca16a02189bd5d6d",
     "topic": "food",
     "subtopic": "spices and ingredients",
+    "context": "A pinch of fine red threads can color an entire pan of paella.",
     "question": "Which spice, harvested from crocus stigmas, is famous for its golden color?",
     "answer": "Saffron",
     "aliases": [],
     "fact": "Saffron threads are hand-picked, and it takes well over 100 flowers to produce a single gram.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "57a8cbb37f68719ac6482d23e1e9b212",
     "topic": "food",
     "subtopic": "spices and ingredients",
+    "context": "Dark specks in some ice creams come from the seeds inside long brown pods.",
     "question": "Which flavoring is extracted from the pods of an orchid?",
     "answer": "Vanilla",
     "aliases": [],
     "fact": "Vanilla pods must be cured for months, with a sweating and drying process that develops their aroma.",
-    "difficulty": 0.66
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "ff5f17b8ed388f200be082b6422dc0e4",
     "topic": "food",
     "subtopic": "spices and ingredients",
-    "question": "What spice is rolled from the bark of Cinnamomum trees?",
+    "context": "In a spice jar, the whole spice looks like a tiny rolled scroll.",
+    "question": "Which spice stick is often stirred into hot apple cider?",
     "answer": "Cinnamon",
     "aliases": [],
     "fact": "Ceylon cinnamon is considered the true cinnamon, while the more common cassia variety comes from a different species.",
-    "difficulty": 0.7
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "f7382e28d34f9b538b6ece3aad578d20",
     "topic": "food",
     "subtopic": "spices and ingredients",
+    "context": "At the table, a grinder often sits beside the salt shaker.",
     "question": "Which ground spice is the dried berry of a climbing vine native to India?",
     "answer": "Pepper",
     "aliases": [
@@ -221,74 +261,88 @@
       "Peppercorns"
     ],
     "fact": "Black, green, and white peppercorns all come from the same vine and differ mainly in how they are processed.",
-    "difficulty": 0.3
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "967b46c93b8ee3fe79a3d7186db0a315",
     "topic": "food",
     "subtopic": "spices and ingredients",
+    "context": "In an Indian spice cupboard",
     "question": "Which spice, a relative of ginger, is prized for its golden color?",
     "answer": "Turmeric",
     "aliases": [],
     "fact": "Turmeric's color comes mainly from a pigment called curcumin, which is also used to dye food and cloth.",
-    "difficulty": 0.65
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "b1a489597a8e55854b0f9998688a3ef5",
     "topic": "food",
     "subtopic": "spices and ingredients",
-    "question": "Which spice from a ginger-family plant flavors Scandinavian buns?",
+    "context": "The fragrant green pods also appear in masala chai.",
+    "question": "Which spice gives Swedish kardemummabullar their distinctive aroma?",
     "answer": "Cardamom",
     "aliases": [
       "Cardamon"
     ],
     "fact": "Cardamom is one of the world's most expensive spices by weight, and Guatemala is a major producer.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "49a63dddc484667abad43c82497affe6",
     "topic": "food",
     "subtopic": "fruits and vegetables",
-    "question": "Which fruit is mashed into guacamole?",
+    "context": "In Mexican cooking",
+    "question": "Which fruit gives guacamole its creamy green base?",
     "answer": "Avocado",
     "aliases": [
       "Avocados",
       "Alligator pear"
     ],
     "fact": "Avocados do not ripen on the tree; they are picked firm and ripen afterward, and botanically they are berries.",
-    "difficulty": 0.15
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "59bcc47098dde84bc29ff1d3eacbdccf",
     "topic": "food",
     "subtopic": "fruits and vegetables",
-    "question": "Which yellow fruit is botanically classified as a berry?",
+    "context": "In the fruit bowl",
+    "question": "Which peelable yellow fruit grows in bunches and is botanically a berry?",
     "answer": "Banana",
     "aliases": [
       "Bananas"
     ],
     "fact": "Strawberries are not true berries in botany, because their seeds sit on the outside of the fruit.",
-    "difficulty": 0.35
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "d4a7d6adde0ab0c10fec50f707dcbb00",
     "topic": "food",
     "subtopic": "fruits and vegetables",
+    "context": "In Italian cooking, the same fruit goes into marinara and pizza sauce.",
     "question": "Which red produce item is botanically a berry but cooked as a vegetable?",
     "answer": "Tomato",
     "aliases": [
       "Tomatoes"
     ],
     "fact": "An 1893 US Supreme Court case ruled tomatoes were vegetables for tariff purposes, despite botany calling them fruit.",
-    "difficulty": 0.65
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "5a53155d06089a5c09fc553ada454b71",
     "topic": "food",
     "subtopic": "fruits and vegetables",
+    "context": "Strawberry pies sometimes include a second ingredient with tart pink stalks.",
     "question": "Which plant's stalks are used in pies while its leaves are toxic?",
     "answer": "Rhubarb",
     "aliases": [],
     "fact": "Rhubarb roots were used as a laxative in traditional medicine long before the stalks became a pie ingredient.",
-    "difficulty": 0.7
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "a7bac3877e8168de1bdbc6261c71b37e",
     "topic": "food",
     "subtopic": "fruits and vegetables",
+    "context": "Alphonso and Kesar are two varieties of the fruit.",
     "question": "Which tropical stone fruit is the national fruit of India?",
     "answer": "Mango",
     "aliases": [
@@ -296,11 +350,13 @@
       "Mangos"
     ],
     "fact": "Mango trees can live for centuries, and the fruit belongs to the same plant family as cashews and pistachios.",
-    "difficulty": 0.66
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "9b0627da1bc87f3508a127c922efe808",
     "topic": "food",
     "subtopic": "fruits and vegetables",
+    "context": "Under its fuzzy brown skin, the fruit is usually green with tiny black seeds.",
     "question": "What fruit was originally called Chinese gooseberry before its name changed?",
     "answer": "Kiwi",
     "aliases": [
@@ -308,87 +364,103 @@
       "Kiwi fruit"
     ],
     "fact": "New Zealand growers renamed the fruit after the flightless bird that is the country's national emblem.",
-    "difficulty": 0.45
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "9ba4ba258f5cd7ca712eea162da0d593",
     "topic": "food",
     "subtopic": "fruits and vegetables",
-    "question": "Which tuber, domesticated in the Andes, became a European staple?",
+    "context": "In the Andes, farmers grow thousands of varieties of this crop.",
+    "question": "Which tuber is used to make French fries and gnocchi?",
     "answer": "Potato",
     "aliases": [
       "Potatoes",
       "Spud"
     ],
     "fact": "Peru alone grows thousands of potato varieties, and the Andes are home to more kinds than anywhere else.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "05f65b3d7975af13aee554a6cc016be0",
     "topic": "food",
     "subtopic": "coffee and tea",
-    "question": "Coffee beans are the seeds of a fruit commonly called a what?",
+    "context": "On a coffee farm, the seeds are removed from small red fruits.",
+    "question": "Which familiar stone fruit gives the coffee fruit its common name?",
     "answer": "Cherry",
     "aliases": [
       "Cherries",
       "Coffee cherry"
     ],
     "fact": "Most coffee fruits hold two seeds, which is why many beans have a flat side where they pressed together.",
-    "difficulty": 0.35
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "79843356b4ebb547d8c03196caf8870a",
     "topic": "food",
     "subtopic": "coffee and tea",
+    "context": "Earl Grey gets its fragrance from citrus peel rather than tea leaves alone.",
     "question": "Earl Grey tea is flavored with oil from which citrus fruit?",
     "answer": "Bergamot",
     "aliases": [
       "Bergamot orange"
     ],
     "fact": "Bergamot oil is pressed from the peel, and it is used in perfumes as well as tea.",
-    "difficulty": 0.68
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "13ccebdb990ebd7d63cdc0e9c3ad6cab",
     "topic": "food",
     "subtopic": "coffee and tea",
+    "context": "Instead of steeping the leaves, a tea maker whisks fine green powder into water.",
     "question": "Which powdered green tea is central to Japan's tea ceremony?",
     "answer": "Matcha",
     "aliases": [],
     "fact": "Tea plants for matcha are shaded for weeks before harvest, which boosts their chlorophyll and sweetness.",
-    "difficulty": 0.7
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "87ef4fc107e25178def86937c7410851",
     "topic": "food",
     "subtopic": "coffee and tea",
-    "question": "Which small, intense Italian coffee describes a brewing method rather than a bean, and a standard shot is usually about 30 milliliters?",
+    "context": "A barista forces hot water through finely ground beans.",
+    "question": "What short, concentrated coffee forms the base of a latte?",
     "answer": "Espresso",
     "aliases": [
       "Expresso"
     ],
     "fact": "Espresso describes a brewing method rather than a bean, and a standard shot is usually about 30 milliliters.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "50ce83b87b9c02b9d9b65bca328d4206",
     "topic": "food",
     "subtopic": "coffee and tea",
+    "context": "Even a cup of black tea can make you feel more awake.",
     "question": "Which stimulant found in coffee and tea is the world's most widely used psychoactive drug?",
     "answer": "Caffeine",
     "aliases": [],
     "fact": "Caffeine is a natural insect deterrent, which is one reason plants like coffee and tea produce it.",
-    "difficulty": 0.35
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "dcbf9ce35be0b6eaddde161551c50b43",
     "topic": "food",
     "subtopic": "baking and desserts",
-    "question": "What is the surname of the innkeeper traditionally credited with the chocolate chip cookie?",
+    "context": "At Massachusetts's Toll House Inn, a baker mixed chopped chocolate into cookie dough.",
+    "question": "What was the last name of Ruth, the innkeeper credited with the chocolate chip cookie?",
     "answer": "Wakefield",
     "aliases": [
       "Ruth Wakefield",
       "Ruth Graves Wakefield"
     ],
     "fact": "The cookie is traditionally said to have been invented at the Toll House Inn in Massachusetts in 1938.",
-    "difficulty": 0.6
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "e31d0811ffa6353ca249d51fe5d857e7",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "A diner cracks the thin sugar crust with a spoon to reach the custard.",
     "question": "Which French dessert is a custard topped with a crackly caramel layer?",
     "answer": "Crème brûlée",
     "aliases": [
@@ -397,11 +469,13 @@
       "Creme Brulee"
     ],
     "fact": "Crème brûlée is traditionally credited to France, though Catalan cooks claim a similar dessert as their own.",
-    "difficulty": 0.35
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "ebe3ab9acf736b3e5aebc19a91a4ac34",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "Diamond-shaped pieces of this pastry often reveal dozens of paper-thin layers.",
     "question": "Which Middle Eastern pastry features layers of phyllo with nuts and honey syrup?",
     "answer": "Baklava",
     "aliases": [
@@ -409,31 +483,37 @@
       "Baklavah"
     ],
     "fact": "Versions of baklava are made across the Middle East, the Balkans, and Greece, each with its own nut and syrup style.",
-    "difficulty": 0.35
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "ee8c882bb9866c87ec69a5417792965b",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "The rice dough can also wrap a small scoop of ice cream.",
     "question": "Which chewy Japanese rice cake is pounded until smooth?",
     "answer": "Mochi",
     "aliases": [],
     "fact": "Traditional mochi is made by pounding steamed glutinous rice with a large wooden mallet in a stone mortar.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "02b85f1f782b59a83b7b5f0198d7054e",
     "topic": "food",
     "subtopic": "baking and desserts",
-    "question": "Which puffed batter side dish traditionally baked in beef fat were traditionally eaten first in a meal, to fill people up before the expensive beef arrived?",
+    "context": "In Britain, this crisp, hollow side dish is served alongside a Sunday roast.",
+    "question": "What is the name of the puffed batter pudding traditionally baked in beef drippings?",
     "answer": "Yorkshire pudding",
     "aliases": [
       "Yorkshire puddings"
     ],
     "fact": "Yorkshire puddings were traditionally eaten first in a meal, to fill people up before the expensive beef arrived.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "98d05c33733e91b39684bb33609f701e",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "Bakers save a little of one bubbling flour-and-water mixture for the next loaf.",
     "question": "Which bread gets its tang from a wild fermented starter?",
     "answer": "Sourdough",
     "aliases": [
@@ -441,22 +521,26 @@
       "Sourdough bread"
     ],
     "fact": "Many bakeries keep their starter alive for decades, feeding it flour and water every single day.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "33e6103d1f4348baf77683c5894dcda1",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "At French weddings, small pastry puffs can be stacked into a cone.",
     "question": "What is the name of the tower of caramel-glued cream puffs?",
     "answer": "Croquembouche",
     "aliases": [
       "Croquembuche"
     ],
     "fact": "Its name roughly translates as 'crunch in the mouth', referring to the crackly caramel coating.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "d3e4498dac8e0f38eb0e4185a4c596f1",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "The dessert's Spanish name describes its soak of evaporated, condensed, and fresh milk.",
     "question": "What is the name of the sponge cake soaked in three milks?",
     "answer": "Tres leches",
     "aliases": [
@@ -465,84 +549,100 @@
       "3 leches"
     ],
     "fact": "Bakers often poke holes in the sponge so the milk soaks in, and the cake is popular across Latin America.",
-    "difficulty": 0.66
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "58874630a651ac118cfa71868e169dc1",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "A French novelist described dipping the small cake in tea.",
     "question": "Which small shell-shaped cake triggered a famous memory in Proust's novel?",
     "answer": "Madeleine",
     "aliases": [
       "Madeleines"
     ],
     "fact": "In Proust's novel, dipping one into tea brings back a whole childhood in a single rush of memory.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "914fe882027948c32dcc9597ff794ea2",
     "topic": "food",
     "subtopic": "drinks",
-    "question": "What is the name of the Cuban rum drink with fresh mint?",
+    "context": "At a cocktail bar in Havana",
+    "question": "Which rum cocktail combines mint, lime, sugar, and soda?",
     "answer": "Mojito",
     "aliases": [
       "Mojitos"
     ],
     "fact": "Mint leaves for a mojito are usually gently bruised rather than chopped, which releases their oils without bitterness.",
-    "difficulty": 0.3
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "92cd0d252627f1b658d6f25502baad92",
     "topic": "food",
     "subtopic": "drinks",
-    "question": "What is the fermented drink made from rice popular in East Asia?",
+    "context": "In Japan, brewers use a mold called koji to help ferment rice.",
+    "question": "Which traditional Japanese alcoholic drink is brewed from rice?",
     "answer": "Sake",
     "aliases": [
       "Saké"
     ],
     "fact": "Sake is brewed more like beer than wine, because rice starches must be converted to sugar while fermentation happens.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "688223610406dafbff0ef088cb469b64",
     "topic": "food",
     "subtopic": "drinks",
+    "context": "Its recipe begins with honey and water instead of grapes or grain.",
     "question": "Which ancient honey-based alcoholic drink is often linked to Norse legend?",
     "answer": "Mead",
     "aliases": [],
     "fact": "Some archaeologists trace honey wine back thousands of years, making it one of humanity's oldest fermented drinks.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "1d7c010b8fdc3227c9faeb1b848763b1",
     "topic": "food",
     "subtopic": "drinks",
+    "context": "The same ingredient gives a gin and tonic its characteristic bitter edge.",
     "question": "What bitter compound from cinchona bark gives tonic water its taste?",
     "answer": "Quinine",
     "aliases": [],
     "fact": "Tonic water glows blue under ultraviolet light because its quinine fluoresces.",
-    "difficulty": 0.72
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "942e87bbad9d51c1b3f89caa5beda676",
     "topic": "food",
     "subtopic": "drinks",
-    "question": "Which soft drink was first sold in 1886 as a headache remedy?",
+    "context": "At a soda fountain in Atlanta, a pharmacist sold glasses of a new cola.",
+    "question": "Which soft drink introduced there in 1886 uses a red-and-white script logo?",
     "answer": "Coca-Cola",
     "aliases": [
       "Coca Cola",
       "Coke"
     ],
     "fact": "The original formula included coca leaf extract, and the cocaine was removed from the recipe in the early 1900s.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "41cf0fc09bbf6c4c24bbace3a7fac826",
     "topic": "food",
     "subtopic": "drinks",
+    "context": "On a French wine label",
     "question": "What name is protected for sparkling wine from one northeastern French region?",
     "answer": "Champagne",
     "aliases": [],
     "fact": "The region's chalky soil and cool climate give its sparkling wine a bright, crisp acidity.",
-    "difficulty": 0.4
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "fe4485810f370474c238b6cd6436ba45",
     "topic": "food",
     "subtopic": "drinks",
-    "question": "What is the name of the Argentine herbal infusion sipped from a gourd?",
+    "context": "A metal straw called a bombilla filters leaves from the drink.",
+    "question": "What herbal infusion do people traditionally share from a gourd in Argentina?",
     "answer": "Mate",
     "aliases": [
       "Maté",
@@ -550,20 +650,24 @@
       "Yerba"
     ],
     "fact": "The yerba mate plant belongs to the holly family, and its dried leaves are steeped in hot water.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "c1d3e00d7a4a99afe88b6780b5f9e037",
     "topic": "food",
     "subtopic": "drinks",
+    "context": "A classic martini combines this spirit with dry vermouth.",
     "question": "What clear spirit gets its flavor from juniper berries?",
     "answer": "Gin",
     "aliases": [],
     "fact": "Juniper berries are actually small cones from a shrub-like relative of the cypress family.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "bbbf869b24e861cfb2806695a094e0d8",
     "topic": "food",
     "subtopic": "drinks",
+    "context": "In the fields of Jalisco, Mexico",
     "question": "Tequila is distilled from which spiky plant?",
     "answer": "Agave",
     "aliases": [
@@ -571,65 +675,77 @@
       "Blue Agave"
     ],
     "fact": "Tequila must be made from blue agave to be legally called tequila in Mexico and many other countries.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "201fc5260fdd7ffd5377e4caabec2472",
     "topic": "food",
     "subtopic": "cooking techniques",
-    "question": "Which food or drink keeps meat at an exact temperature, so a steak can cook evenly from edge to center?",
+    "context": "A chef seals a steak in a bag and sets up a temperature-controlled water bath.",
+    "question": "What is the French name for cooking food in a precisely heated water bath?",
     "answer": "Sous vide",
     "aliases": [
       "Sous-vide",
       "Sousvide"
     ],
     "fact": "Sous vide keeps meat at an exact temperature, so a steak can cook evenly from edge to center.",
-    "difficulty": 0.35
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "699885ee9f10e6ff5e5509acba85f68b",
     "topic": "food",
     "subtopic": "cooking techniques",
+    "context": "A cook transfers green beans directly from boiling water to an ice bath.",
     "question": "What is the term for briefly boiling food and then chilling it to stop cooking?",
     "answer": "Blanching",
     "aliases": [
       "Blanch"
     ],
     "fact": "Blanching also loosens tomato and peach skins, so they slip off easily after the brief bath.",
-    "difficulty": 0.2
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "10623cc0ddfa61605a640ec67ad61686",
     "topic": "food",
     "subtopic": "cooking techniques",
-    "question": "What knife cut produces thin matchstick strips called?",
+    "context": "A cook wants narrow strips of carrot to put in a salad.",
+    "question": "What French knife cut turns vegetables into matchsticks?",
     "answer": "Julienne",
     "aliases": [
       "Julienne cut"
     ],
     "fact": "Julienne is one of the classic knife cuts of French cooking, and the strips are roughly an eighth of an inch thick.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "4b23926da72175ca654845faf6d1eafe",
     "topic": "food",
     "subtopic": "cooking techniques",
-    "question": "What is the term for loosening browned bits from a pan with liquid?",
+    "context": "After searing meat, flavorful browned bits cling to the skillet.",
+    "question": "What verb means to loosen browned bits from a pan by adding wine or stock?",
     "answer": "Deglaze",
     "aliases": [
       "Deglazing"
     ],
     "fact": "The browned bits stuck to the pan, called fond, are concentrated flavor that becomes the base of many sauces.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "165d3d97dae588aa0b5cde032412e87d",
     "topic": "food",
     "subtopic": "cooking techniques",
+    "context": "Duck legs prepared this way can be stored under a layer of duck fat.",
     "question": "What is the French term for meat slowly cooked and preserved in its own fat?",
     "answer": "Confit",
     "aliases": [],
     "fact": "Duck confit was a traditional way to preserve meat in southwest France long before refrigeration existed.",
-    "difficulty": 0.6
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "d959da5429991001dbdb7956d7031cf3",
     "topic": "food",
     "subtopic": "cooking techniques",
+    "context": "When making mayonnaise, the cook separates a raw egg before whisking in oil.",
     "question": "Which part of the egg acts as the emulsifier in mayonnaise?",
     "answer": "Yolk",
     "aliases": [
@@ -638,11 +754,13 @@
       "Yolks"
     ],
     "fact": "Lecithin in egg yolk keeps oil and water from separating, which is what holds mayonnaise together.",
-    "difficulty": 0.68
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "54ad09b3c595f6ef3fea62ca12d6742c",
     "topic": "food",
     "subtopic": "cooking techniques",
+    "context": "At a restaurant, crêpes Suzette sometimes arrive with a brief blue flame.",
     "question": "What is the cooking term for igniting alcohol poured over food?",
     "answer": "Flambé",
     "aliases": [
@@ -651,20 +769,24 @@
       "Flambéing"
     ],
     "fact": "Flambéing often burns off only part of the alcohol, so a flambéed dish still contains some.",
-    "difficulty": 0.35
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "13aa3dad02bd02903a12b8aeee0ee5d4",
     "topic": "food",
     "subtopic": "cooking techniques",
+    "context": "In Cajun cooking, a cook stirs oil and flour together until richly browned.",
     "question": "What is the name of the cooked flour-and-fat thickener used in gumbo?",
     "answer": "Roux",
     "aliases": [],
     "fact": "Dark roux for Cajun gumbo can take 30 minutes or more of constant stirring to reach a deep chocolate color.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "3c2170b98a77b2728d4aaa75be7200aa",
     "topic": "food",
     "subtopic": "cooking techniques",
+    "context": "To test spaghetti, take a bite before draining the pot.",
     "question": "What Italian term describes pasta cooked to be firm to the bite?",
     "answer": "Al dente",
     "aliases": [
@@ -672,11 +794,13 @@
       "Aldente"
     ],
     "fact": "Al dente literally means 'to the tooth' in Italian.",
-    "difficulty": 0.15
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "ae882719e422548cdecae682e3588fc7",
     "topic": "food",
     "subtopic": "fast food and food brands",
+    "context": "At a drive-through selling Big Macs",
     "question": "Which burger chain is known for its golden arches logo?",
     "answer": "McDonald's",
     "aliases": [
@@ -685,11 +809,13 @@
       "Mickey D's"
     ],
     "fact": "The first McDonald's opened in 1940 in San Bernardino, California, as a barbecue-style drive-in.",
-    "difficulty": 0.15
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "c5d5135d35b32e90b3ec679982322e83",
     "topic": "food",
     "subtopic": "fast food and food brands",
+    "context": "The fried-chicken company's logo shows a man with glasses and a string tie.",
     "question": "What is the surname of the Colonel who founded the Kentucky Fried Chicken chain?",
     "answer": "Sanders",
     "aliases": [
@@ -698,11 +824,13 @@
       "Colonel Harland Sanders"
     ],
     "fact": "Harland Sanders received his honorary colonel title in 1935 from Kentucky's governor.",
-    "difficulty": 0.66
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f70d5f140444455e4f541178f765399a",
     "topic": "food",
     "subtopic": "fast food and food brands",
+    "context": "The chain began in Seattle and puts a green siren on its cups.",
     "question": "Which coffee chain's name comes from a first mate in Moby-Dick?",
     "answer": "Starbucks",
     "aliases": [
@@ -710,22 +838,26 @@
       "Starbucks Coffee"
     ],
     "fact": "The original Starbucks logo showed a twin-tailed siren, a mythical sea creature borrowed from an old woodcut.",
-    "difficulty": 0.66
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "984fc84bc2b0aebd6c020705e2c679cc",
     "topic": "food",
     "subtopic": "fast food and food brands",
+    "context": "At the counter, customers choose their bread and watch a sandwich being assembled.",
     "question": "Which chain's footlong subs are a fast-food staple?",
     "answer": "Subway",
     "aliases": [
       "Subway sandwiches"
     ],
     "fact": "Subway has more than 35,000 locations, making it one of the largest restaurant chains in the world by count.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "5464e33350ca3b1069abb7611e6f2dbc",
     "topic": "food",
     "subtopic": "fast food and food brands",
+    "context": "Look for the number 57 on a familiar glass ketchup bottle.",
     "question": "Which condiment brand from near Pittsburgh is famous for its tomato ketchup?",
     "answer": "Heinz",
     "aliases": [
@@ -733,23 +865,27 @@
       "Heinz Ketchup"
     ],
     "fact": "Heinz has used the slogan '57 Varieties' for well over a century, and the number has become a famous brand symbol.",
-    "difficulty": 0.35
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "3a623fe9c74c553f6b0432aded9b0563",
     "topic": "food",
     "subtopic": "fast food and food brands",
-    "question": "What is the name of the chocolate company behind that Pennsylvania company town?",
+    "context": "In Pennsylvania, a candy maker built a town around his chocolate factory.",
+    "question": "Which company makes the foil-wrapped chocolates called Kisses?",
     "answer": "Hershey",
     "aliases": [
       "Hershey's",
       "Hershey Company"
     ],
     "fact": "The town's streets include Chocolate Avenue and Cocoa Avenue, which reflect how completely the company shaped the place.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "ce8b75c487705bbf1b5b57615006e5cd",
     "topic": "food",
     "subtopic": "fast food and food brands",
+    "context": "A smiling red-haired girl with pigtails appears on its sign.",
     "question": "Which burger chain is named after the founder's daughter?",
     "answer": "Wendy's",
     "aliases": [
@@ -757,22 +893,26 @@
       "Wendy"
     ],
     "fact": "Founder Dave Thomas appeared in the chain's TV commercials as its spokesman for years.",
-    "difficulty": 0.66
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "c29eec6eb6f2a4f25474513f9065dff1",
     "topic": "food",
     "subtopic": "fast food and food brands",
+    "context": "The slender bottle of pepper sauce has a diamond-shaped label.",
     "question": "Which hot pepper sauce is made on Louisiana's Avery Island?",
     "answer": "Tabasco",
     "aliases": [
       "Tabasco sauce"
     ],
     "fact": "Tabasco peppers are mixed with salt and aged in barrels for up to three years before being blended with vinegar.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "e287b5cbc104b7a367d693f2de6a2be4",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "At an Italian dinner table",
     "question": "Which aged, grainy Italian cheese is the standard for grating over pasta?",
     "answer": "Parmesan",
     "aliases": [
@@ -781,104 +921,124 @@
       "Parmigiano Reggiano"
     ],
     "fact": "Authentic Parmigiano-Reggiano can only be made in specific provinces of northern Italy, under strict rules.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "59bfba61dc909a6edf74d87ad258e0c6",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "The same cheese appears in Welsh rarebit and in many grilled-cheese sandwiches.",
     "question": "What English cheese takes its name from a Somerset village?",
     "answer": "Cheddar",
     "aliases": [
       "Cheddar cheese"
     ],
     "fact": "Cheddaring is the process of stacking and turning blocks of curd, which helps give cheddar its sharp flavor.",
-    "difficulty": 0.35
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "ca10c62822fddaabc96675afc5f9940c",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "In a Greek village salad, a creamy white slab often rests on top.",
     "question": "Which crumbly brined cheese is a staple of Greek salads?",
     "answer": "Feta",
     "aliases": [
       "Feta cheese"
     ],
     "fact": "Feta has protected status in the European Union, so only cheese made in specific regions can carry the name.",
-    "difficulty": 0.25
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "982092f47c46fc669c241516c5c6576d",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "Its blue veins develop in the limestone caves near a village in Aveyron.",
     "question": "Which sheep's-milk blue cheese is matured in caves in southern France?",
     "answer": "Roquefort",
     "aliases": [
       "Roquefort cheese"
     ],
     "fact": "Roquefort's blue veins come from Penicillium mold that is introduced into the curd before the cheese is aged.",
-    "difficulty": 0.75
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "0b3f9df189b8bcf23d02d381993622aa",
     "topic": "food",
     "subtopic": "cheese and dairy",
-    "question": "Which Dutch cheese is famously sold coated in red wax?",
+    "context": "Young wheels of this Dutch cheese taste mild, while aged examples develop crunchy crystals.",
+    "question": "Which Dutch cheese is named for a market town near Rotterdam?",
     "answer": "Gouda",
     "aliases": [
       "Gouda cheese"
     ],
     "fact": "Gouda is named after the town of Gouda in the Dutch province of South Holland.",
-    "difficulty": 0.35
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "b57e5a074a37c87ff2a9f5e40c19ced6",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "Cultures of bacteria and yeast ferment the milk into a drink, sometimes with a little fizz.",
     "question": "Which tangy fermented milk drink is made with cultured grains?",
     "answer": "Kefir",
     "aliases": [],
     "fact": "Kefir grains are not true grains; they are colonies of bacteria and yeasts held together by a matrix.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "aa2fd053ab0580369a3c7f4dd40f93ad",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "Cooks heat butter and remove its milk solids to make a golden cooking fat.",
     "question": "Which clarified butter is used widely in Indian cooking?",
     "answer": "Ghee",
     "aliases": [
       "Ghi"
     ],
     "fact": "Ghee keeps for months without refrigeration because removing the milk solids removes most of the water.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "a0f7e026dba897e04fa30539b036f757",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "In palak dishes, spinach surrounds little white cubes that hold their shape.",
     "question": "Which non-melting fresh cheese appears in many Indian dishes?",
     "answer": "Paneer",
     "aliases": [],
     "fact": "Paneer is made by curdling heated milk with an acid such as lemon juice instead of using rennet.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "5d8c048886855ff4b019d332ec01843b",
     "topic": "food",
     "subtopic": "food science",
+    "context": "A seared steak and a toasted slice of bread owe much of their flavor to the same chemistry.",
     "question": "What is the name of the browning reaction between amino acids and sugars?",
     "answer": "Maillard reaction",
     "aliases": [
       "Maillard"
     ],
     "fact": "The reaction is named after French chemist Louis-Camille Maillard, who studied it in the early 1900s.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "ec94a91076244dd50915421970d34943",
     "topic": "food",
     "subtopic": "food science",
+    "context": "Parmesan, mushrooms, and soy sauce all share a distinct savory quality.",
     "question": "What is the name of the fifth basic taste, which means savory?",
     "answer": "Umami",
     "aliases": [],
     "fact": "Umami was named by chemist Kikunae Ikeda, who identified glutamate in kelp broth in 1908.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "0dfa0d1605da7af6e08ceb05c1bac4f1",
     "topic": "food",
     "subtopic": "food science",
+    "context": "Leave a bread dough to prove, and tiny gas bubbles inflate it.",
     "question": "What microorganism makes bread rise by releasing carbon dioxide?",
     "answer": "Yeast",
     "aliases": [
@@ -886,42 +1046,50 @@
       "Bakers yeast"
     ],
     "fact": "Baker's yeast is a fungus, and the same species is also used to make beer and wine.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "c9891274cccaedff892225c435796403",
     "topic": "food",
     "subtopic": "food science",
+    "context": "Bread flour makes a stretchy dough when it is mixed with water and kneaded.",
     "question": "What protein network gives kneaded wheat dough its stretch?",
     "answer": "Gluten",
     "aliases": [],
     "fact": "Gluten is a combination of two proteins, glutenin and gliadin, that together form the stretchy network.",
-    "difficulty": 0.35
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "4d1541db98cda04a5432336774cc8695",
     "topic": "food",
     "subtopic": "food science",
+    "context": "Most of a chili's heat is concentrated around the pale tissue that holds its seeds.",
     "question": "What compound makes chili peppers taste hot?",
     "answer": "Capsaicin",
     "aliases": [
       "Capsaicine"
     ],
     "fact": "Capsaicin binds to a heat-sensing receptor in the mouth, so the brain reads its burn as heat even though no heat is present.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "787001d0bb6ddb37b266d7ac57ade1e5",
     "topic": "food",
     "subtopic": "food science",
+    "context": "Some people choose special milk or take a lactase tablet before eating dairy.",
     "question": "What sugar in milk do many adults struggle to digest after losing an enzyme?",
     "answer": "Lactose",
     "aliases": [
       "Milk sugar"
     ],
     "fact": "Most mammal babies make the enzyme that digests lactose, and many adults stop producing it as they grow up.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "c0f631b4db9625649218b0952fdb6c02",
     "topic": "food",
     "subtopic": "food science",
+    "context": "Dairies briefly heat milk to make it safer to drink.",
     "question": "Which heat treatment kills harmful bacteria in milk without boiling it?",
     "answer": "Pasteurization",
     "aliases": [
@@ -930,20 +1098,24 @@
       "Pasteurised"
     ],
     "fact": "Pasteurization was first developed to stop wine and beer from spoiling, before it was applied to milk.",
-    "difficulty": 0.25
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "24fc0be4be7125621e3a67e73520011b",
     "topic": "food",
     "subtopic": "food science",
-    "question": "Which sweet food has been found still edible in ancient Egyptian tombs?",
+    "context": "In a hive, bees evaporate water from nectar and seal it in wax cells.",
+    "question": "What sweet food do bees store in the cells?",
     "answer": "Honey",
     "aliases": [],
-    "fact": "Honey's low water content and acidity make it so resistant to spoilage that it hardly ever goes bad.",
-    "difficulty": 0.2
+    "fact": "Honey's low water content and acidity make it difficult for many microorganisms to grow.",
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "e1597019f50fd132794d6ad70722a7e5",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "Phyllo pastry with spinach and feta appears on menus in Athens.",
     "question": "Which country's home cooking includes moussaka and spanakopita?",
     "answer": "Greece",
     "aliases": [
@@ -951,11 +1123,13 @@
       "Hellas"
     ],
     "fact": "Greece is among the world's largest per-person consumers of olive oil, which appears in nearly every dish.",
-    "difficulty": 0.3
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "e33fb5d7103547690d8460048a18a2e1",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "In Delhi, a meal might include lentils, spiced rice, and flatbread.",
     "question": "Which country's cuisine includes dal and biryani?",
     "answer": "India",
     "aliases": [
@@ -963,42 +1137,50 @@
       "Bharat"
     ],
     "fact": "Chili peppers reached India from the Americas only in the 1500s, yet they now define many regional dishes.",
-    "difficulty": 0.35
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "7e62801c65ef1772fe6d2b0a70d91cc1",
     "topic": "food",
     "subtopic": "world cuisines",
+    "context": "Along the coast near Lima, cooks dress raw fish with citrus and chili.",
     "question": "Which country's national dish is ceviche?",
     "answer": "Peru",
     "aliases": [
       "Perú"
     ],
     "fact": "Ceviche's citrus cure does not cook the fish with heat, but the acid still changes the texture of its protein.",
-    "difficulty": 0.25
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "087e080056f0b0e4378ef82383e254c3",
     "topic": "food",
     "subtopic": "spices and ingredients",
+    "context": "Hungarian cooks season stews with a sweet or hot red spice.",
     "question": "What ground powder made from dried peppers gives goulash its color?",
     "answer": "Paprika",
     "aliases": [],
     "fact": "Paprika is made from dried Capsicum peppers, the same genus that gives us both chili peppers and bell peppers.",
-    "difficulty": 0.25
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "74260a6d7cedf45923229ff2e71c8bf6",
     "topic": "food",
     "subtopic": "spices and ingredients",
+    "context": "When grated, a little of this brown seed can flavor eggnog or béchamel.",
     "question": "What warm spice is the seed of an evergreen tree from the Banda Islands?",
     "answer": "Nutmeg",
     "aliases": [
       "Nut meg"
     ],
     "fact": "Nutmeg is the seed inside a fruit, and the bright red coating around it becomes the spice mace.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "fb7b587b41ff26657e7032acaad42b56",
     "topic": "food",
     "subtopic": "fruits and vegetables",
+    "context": "Split open a pomegranate and the edible red pieces spill out.",
     "question": "What is the botanical term for the juicy sacs around pomegranate seeds?",
     "answer": "Arils",
     "aliases": [
@@ -1008,8 +1190,10 @@
     "difficulty": 0.8
   },
   {
+    "sourceKey": "78219efe31362321ce1049be8dc4cb7d",
     "topic": "food",
     "subtopic": "fruits and vegetables",
+    "context": "Its bumpy pink-red peel comes off to reveal fragrant flesh around a brown seed.",
     "question": "Which small red fruit with translucent white flesh is a popular tropical treat?",
     "answer": "Lychee",
     "aliases": [
@@ -1017,75 +1201,89 @@
       "Lichee"
     ],
     "fact": "Lychee belongs to the soapberry family, which also includes the rambutan.",
-    "difficulty": 0.66
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "03e92b9c4029aa985da548f1b12e9271",
     "topic": "food",
     "subtopic": "coffee and tea",
-    "question": "What is the traditional name of that long-handled pot used to brew Turkish coffee?",
+    "context": "In a Turkish coffeehouse, grounds and water are heated together before pouring.",
+    "question": "What is the Turkish name for the small, long-handled coffee pot?",
     "answer": "Cezve",
     "aliases": [
       "Ibrik",
       "Jezve"
     ],
     "fact": "Turkish coffee grounds are never filtered out, and many people read the patterns they leave in the cup.",
-    "difficulty": 0.8
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "7498bf91b8d95e7a599ed7d01b904e00",
     "topic": "food",
     "subtopic": "coffee and tea",
-    "question": "Which partly oxidized Chinese tea leaves are bruised and rolled during processing, so the flavor can range from floral to roasted?",
+    "context": "Tea makers control oxidation to create styles between green and black tea.",
+    "question": "What family of Chinese teas includes partly oxidized varieties such as Tieguanyin?",
     "answer": "Oolong",
     "aliases": [
       "Oolong tea",
       "Wulong"
     ],
     "fact": "Oolong leaves are bruised and rolled during processing, so the flavor can range from floral to roasted.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "2c1a8d96b06bb4ad216277826c333489",
     "topic": "food",
     "subtopic": "origins of famous dishes",
-    "question": "What is the name of the Japanese fried batter dish that Portuguese traders are said to have inspired?",
+    "context": "At a Japanese noodle shop",
+    "question": "What is the Japanese name for shrimp or vegetables fried in a light batter?",
     "answer": "Tempura",
     "aliases": [],
     "fact": "Tempura batter is kept very cold and mixed lightly, so the coating stays crisp rather than chewy.",
-    "difficulty": 0.7
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "7db2192498ec2a1a55884f3a4328cdb6",
     "topic": "food",
     "subtopic": "origins of famous dishes",
+    "context": "In a New York deli, a round roll might come with cream cheese and lox.",
     "question": "What ring-shaped bread roll is traditionally boiled before it is baked?",
     "answer": "Bagel",
     "aliases": [
       "Bagels"
     ],
     "fact": "Bagels are boiled before baking, a step that gives them their glossy, chewy crust.",
-    "difficulty": 0.4
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "f8abb039edfbb0e65f03dd58de20e022",
     "topic": "food",
     "subtopic": "origins of famous dishes",
-    "question": "What is the name of the modern Japanese fish-and-rice dish?",
+    "context": "In Japan, vinegared rice can be rolled in seaweed or topped with fish.",
+    "question": "What is the Japanese dish built around seasoned rice called?",
     "answer": "Sushi",
     "aliases": [],
     "fact": "The fermented rice was usually discarded, and only the preserved fish was eaten, unlike the fresh dish of today.",
-    "difficulty": 0.45
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "6fdd98963e8bfb993629616816b2acf2",
     "topic": "food",
     "subtopic": "cooking techniques",
+    "context": "A cook choosing oil for a very hot wok needs to know its heat limit.",
     "question": "What term names the threshold temperature at which an oil starts to break down?",
     "answer": "Smoke point",
     "aliases": [
       "Smoking point"
     ],
     "fact": "Refined avocado oil has a smoke point near 500 degrees Fahrenheit, higher than extra-virgin olive oil.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "939862f903133602cb4dbe960dd34412",
     "topic": "food",
     "subtopic": "cheese and dairy",
+    "context": "On a traditional Neapolitan pizza, white pools of cheese melt between the tomatoes.",
     "question": "Which soft Italian cheese is the classic topping on pizza?",
     "answer": "Mozzarella",
     "aliases": [
@@ -1093,15 +1291,17 @@
       "Mozzerella"
     ],
     "fact": "Authentic mozzarella di bufala is best eaten fresh, often within a few days of being made.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "d5ef926692d4a33ed569b6b0a99e32fb",
     "topic": "food",
     "subtopic": "baking and desserts",
+    "context": "This French bakery loaf has a tender yellow crumb and a glossy crust.",
     "question": "What is the name of the buttery, egg-rich French bread?",
     "answer": "Brioche",
     "aliases": [],
     "fact": "Traditional brioche is so rich in butter and eggs that many bakers treat it more like a cake than a loaf.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   }
 ]

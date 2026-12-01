@@ -1,54 +1,66 @@
 [
   {
+    "sourceKey": "0190c7dfbe62bba378c0d97b0f66103d",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "Which character sings the song 'Smelly Cat' on Friends?",
+    "context": "At Central Perk in Friends",
+    "question": "Which character picks up a guitar and sings “Smelly Cat”?",
     "answer": "Phoebe",
     "aliases": [
       "Phoebe Buffay",
       "Buffay"
     ],
     "fact": "Lisa Kudrow, the actress who played her, performed the silly 'Smelly Cat' song herself on screen.",
-    "difficulty": 0.3
+    "difficulty": 0.27
   },
   {
+    "sourceKey": "f7d7818db37309c9839f809d075c377d",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is the name of the rival company that bought Dunder Mifflin in The Office?",
-    "answer": "Sabre",
+    "context": "In the U.S. version of The Office",
+    "question": "What everyday product does Dunder Mifflin's Scranton branch sell?",
+    "answer": "Paper",
     "aliases": [
-      "Sabre Corporation"
+      "Office paper",
+      "Printer paper",
+      "Copy paper"
     ],
-    "fact": "Kathy Bates played Jo Bennett, the Sabre boss who takes over Dunder Mifflin in the American version of The Office.",
-    "difficulty": 0.7
+    "fact": "Michael Scott manages a sales team that includes Jim Halpert and Dwight Schrute.",
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "71f7b196e02750c216e06a43856760f1",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is Rachel's surname on Friends?",
+    "context": "In Friends",
+    "question": "What is Rachel's last name?",
     "answer": "Green",
     "aliases": [
       "Rachel Green"
     ],
     "fact": "Jennifer Aniston's shaggy layered haircut, nicknamed 'the Rachel,' became one of the most copied hairstyles of the 1990s.",
-    "difficulty": 0.45
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "32a12a964e95b1167cc623ccc959f5f8",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is the name of the paper company at the center of The Office?",
+    "context": "In the U.S. version of The Office",
+    "question": "Which paper company employs Michael Scott in Scranton?",
     "answer": "Dunder Mifflin",
     "aliases": [
       "Dunder",
       "Mifflin"
     ],
     "fact": "The British original of The Office was set at a different paper firm, Wernham Hogg, located in England.",
-    "difficulty": 0.2
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "933ef76f9860a10be9fb81c70d0b168d",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "Which actor played the bumbling regional manager Michael Scott on The Office?",
+    "context": "In the U.S. version of The Office",
+    "question": "Which actor plays Scranton branch manager Michael Scott?",
     "answer": "Steve Carell",
     "aliases": [
       "Carell",
@@ -56,11 +68,13 @@
       "Steve Carrell"
     ],
     "fact": "Michael Scott's clueless boss persona was adapted from David Brent, the boss played by Ricky Gervais in the British original.",
-    "difficulty": 0.35
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "3a43ed5b00798d284426f619f7fdd9cc",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Seinfeld",
     "question": "What is the last name of Jerry's eccentric neighbor who barges into his apartment unannounced?",
     "answer": "Kramer",
     "aliases": [
@@ -68,54 +82,63 @@
       "Cosmo"
     ],
     "fact": "Seinfeld co-creator Larry David later starred in Curb Your Enthusiasm, playing a fictionalized version of himself.",
-    "difficulty": 0.4
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "a459e216307071ae9599229ce29a4d29",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "In Parks and Recreation",
     "question": "In which U.S. state is the fictional town of Pawnee located?",
     "answer": "Indiana",
     "aliases": [
       "IN"
     ],
     "fact": "Parks and Recreation ran for seven seasons, ending in 2015, and Leslie Knope's love of waffles became a running joke.",
-    "difficulty": 0.3
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "1b6d6bad07ecbb602defdc30845079c4",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "In Parks and Recreation",
     "question": "Who plays the mustachioed, meat-loving libertarian Ron Swanson?",
     "answer": "Nick Offerman",
     "aliases": [
       "Offerman"
     ],
     "fact": "Offerman is a real woodworker who has written books and built furniture, so Ron Swanson's passions were partly his own.",
-    "difficulty": 0.45
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "7aff0e7aaf8e20f6034b896949fa747b",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is the first name of the snobbish radio psychiatrist in Seattle?",
+    "context": "After leaving Cheers, Dr. Crane gets his own radio show.",
+    "question": "What is the Seattle psychiatrist's first name?",
     "answer": "Frasier",
     "aliases": [
-      "Frasier Crane",
-      "Crane"
+      "Frasier Crane"
     ],
     "fact": "Frasier ran for 11 seasons, from 1993 to 2004, and its lead character had first appeared as a bar regular on Cheers.",
-    "difficulty": 0.4
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "6f6e75bbc67f9a88d82a2acc99ec3d6c",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is the name of the Boston bar at the center of the sitcom?",
+    "context": "In the sitcom about bartender Sam Malone and regular customer Norm",
+    "question": "What is the name of Sam's Boston bar?",
     "answer": "Cheers",
     "aliases": [],
     "fact": "The fictional bar's exterior was filmed at a real Boston pub, the Bull and Finch, which inspired the show's look.",
-    "difficulty": 0.25
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "7731fc180cd7db0439be5635fc8021ad",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On The Big Bang Theory",
     "question": "What is the first name of the physicist with a rigid routine who lives with Leonard?",
     "answer": "Sheldon",
     "aliases": [
@@ -123,50 +146,60 @@
       "Cooper"
     ],
     "fact": "Jim Parsons, who played Sheldon, won four Emmy Awards for the role.",
-    "difficulty": 0.25
+    "difficulty": 0.35
   },
   {
+    "sourceKey": "c580f8365fd312881ec820cf9a484840",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "What is the chemistry teacher's secret street name?",
+    "context": "In Breaking Bad",
+    "question": "What alias does chemistry teacher Walter White adopt?",
     "answer": "Heisenberg",
     "aliases": [],
     "fact": "The alias borrows from Werner Heisenberg, the physicist known for the uncertainty principle in quantum mechanics.",
-    "difficulty": 0.3
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "2ec65951262aa801542849cc4dffb912",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "What is the first name of Walt's former student and partner?",
+    "context": "In Breaking Bad",
+    "question": "What is the first name of Walt's former student and business partner?",
     "answer": "Jesse",
     "aliases": [
       "Jesse Pinkman",
       "Pinkman"
     ],
     "fact": "The show's title is slang for going off the rails, and its final episode drew over 10 million American viewers.",
-    "difficulty": 0.35
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "bf4673228d5b42a8a90ffbd481a18baa",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In Game of Thrones",
     "question": "What is the name of the Stark family's ancestral castle in the North?",
     "answer": "Winterfell",
     "aliases": [],
     "fact": "House Stark's motto is 'Winter is Coming,' a phrase that became one of the show's most quoted lines.",
-    "difficulty": 0.3
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "c06766d66d24f2fc32b830a491ca7368",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In Game of Thrones",
     "question": "What is the name of Jon Snow's white direwolf?",
     "answer": "Ghost",
     "aliases": [],
     "fact": "Ghost is the only albino direwolf in the Stark litter, a detail the show uses to hint at Jon's hidden heritage.",
-    "difficulty": 0.4
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "2650545c75d7e341adb17df843132495",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In Mad Men, an Army uniform helps Don Draper take on a new identity.",
     "question": "What was the birth name of advertising executive Don Draper?",
     "answer": "Dick Whitman",
     "aliases": [
@@ -174,22 +207,26 @@
       "Richard Whitman"
     ],
     "fact": "The show's title is a nickname for the ad men who worked on New York's Madison Avenue in the 1960s.",
-    "difficulty": 0.55
+    "difficulty": 0.82
   },
   {
+    "sourceKey": "91e41d343b9ad5d7fa6a6597082b9534",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "The HBO drama moves between the police, the docks, and City Hall.",
     "question": "In which U.S. city is HBO's The Wire set?",
     "answer": "Baltimore",
     "aliases": [
       "Charm City"
     ],
     "fact": "The Wire's creator David Simon was a crime reporter for the Baltimore Sun before he wrote the show.",
-    "difficulty": 0.45
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "257e03c1937a86c273599a5dee3e425c",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In The Wire",
     "question": "Which stick-up man whistles 'The Farmer in the Dell' before robbing drug dealers?",
     "answer": "Omar",
     "aliases": [
@@ -197,59 +234,66 @@
       "Little"
     ],
     "fact": "Omar's whistled tune is a simple playground song, and the character is one of TV's most quoted and beloved antiheroes.",
-    "difficulty": 0.7
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "dbbc839db498accc202954a036a01664",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "What is the name of the media company the Roy family runs in Succession?",
+    "context": "In Succession",
+    "question": "What media conglomerate does the Roy family control?",
     "answer": "Waystar Royco",
     "aliases": [
       "Waystar",
       "Royco"
     ],
     "fact": "The fictional media empire is widely seen as inspired by real family-run media dynasties, which made the show feel uncomfortably real.",
-    "difficulty": 0.65
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "7f87be5723360f8ad6985088d4b9899a",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "What is the surname of the lawyer who was born Jimmy McGill?",
+    "context": "In Better Call Saul",
+    "question": "After Jimmy McGill starts practicing law as Saul, what surname does he use?",
     "answer": "Goodman",
     "aliases": [
-      "Saul Goodman",
-      "Saul"
+      "Saul Goodman"
     ],
     "fact": "The name Saul Goodman is a pun on 'It's all good, man,' a catchphrase Jimmy uses constantly before he rebrands himself.",
-    "difficulty": 0.45
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "35c8e0271ef6599e1b052dca9f78053a",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "In which New Jersey town does Tony Soprano live with his family?",
-    "answer": "North Caldwell",
+    "context": "In Breaking Bad",
+    "question": "What school subject does Walter White teach before his criminal career?",
+    "answer": "Chemistry",
     "aliases": [
-      "Caldwell"
+      "High school chemistry"
     ],
-    "fact": "The Sopranos' final scene famously cuts to black in a diner, leaving Tony's fate deliberately unclear.",
-    "difficulty": 0.8
+    "fact": "Walter works at the same Albuquerque high school his son attends.",
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "68516780b45eb0616dd43dbfff7922a2",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "What is the first name of Tony Soprano's psychiatrist?",
+    "context": "In The Sopranos",
+    "question": "What is the first name of Dr. Melfi, the psychiatrist Tony sees?",
     "answer": "Jennifer",
     "aliases": [
-      "Jennifer Melfi",
-      "Melfi",
-      "Dr. Melfi"
+      "Jennifer Melfi"
     ],
     "fact": "Lorraine Bracco, who played Dr. Melfi, had earlier appeared in Goodfellas, another Hollywood mob movie.",
-    "difficulty": 0.7
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "9a2fb0ba868a2daa256d87e1e67aaa1a",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In Breaking Bad",
     "question": "What is the first name of Walt's DEA agent brother-in-law?",
     "answer": "Hank",
     "aliases": [
@@ -257,46 +301,54 @@
       "Schrader"
     ],
     "fact": "Hank's rock collection, gathered in his off hours, becomes a running motif in the show.",
-    "difficulty": 0.6
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "43f26c91edd144bfb1fff009b9aaa6f0",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "What is the surname of Tony Soprano's nephew Christopher?",
-    "answer": "Moltisanti",
+    "context": "In Game of Thrones",
+    "question": "What fire-breathing creatures does Daenerys raise from eggs?",
+    "answer": "Dragons",
     "aliases": [
-      "Christopher Moltisanti"
+      "Dragon"
     ],
-    "fact": "Michael Imperioli, who played Christopher, also wrote several episodes of the show himself.",
-    "difficulty": 0.85
+    "fact": "Daenerys names one of the hatchlings Drogon after her husband, Khal Drogo.",
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "783774c89bdcf6d59d4ff1222615b2f2",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "Who shot J.R. Ewing in the 1980 cliffhanger?",
+    "context": "At the Southfork Ranch on Dallas",
+    "question": "Who shot J.R. Ewing in the mystery resolved in 1980?",
     "answer": "Kristin",
     "aliases": [
       "Kristin Shepard"
     ],
     "fact": "The 'Who shot J.R.?' mystery became one of the biggest TV events of its era, with audiences tuning in by the tens of millions.",
-    "difficulty": 0.65
+    "difficulty": 0.87
   },
   {
+    "sourceKey": "6e6207a1c37a0522e7bf3ef4b3ec3448",
     "topic": "tv",
     "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
-    "question": "What is the surname of the stern commander of the Galactica fleet?",
+    "context": "In the 2004 Battlestar Galactica",
+    "question": "What is the surname of Commander William, who leads the military fleet?",
     "answer": "Adama",
     "aliases": [
       "Bill Adama",
       "William Adama"
     ],
     "fact": "The reboot's Cylons began as clunky robots, but later models looked human and some had human-like faces.",
-    "difficulty": 0.6
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "c0b85b64ecb0a4e464bebff565da4468",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
-    "question": "Who is Homer's supervisor at the Nuclear Power Plant?",
+    "context": "On The Simpsons",
+    "question": "Which elderly millionaire owns the nuclear plant where Homer works?",
     "answer": "Burns",
     "aliases": [
       "Mr. Burns",
@@ -304,74 +356,87 @@
       "Charles Montgomery Burns"
     ],
     "fact": "Mr. Burns's famous 'Excellent!' is voiced by Harry Shearer, who also voices Ned Flanders.",
-    "difficulty": 0.25
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "322f55ee3ffbec9ecc268a34bbea7afb",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
-    "question": "Which former Simpsons writer co-developed Futurama alongside Matt Groening?",
-    "answer": "David X. Cohen",
+    "context": "In SpongeBob SquarePants",
+    "question": "Which fruit is SpongeBob's house shaped like?",
+    "answer": "Pineapple",
     "aliases": [
-      "David Cohen",
-      "Cohen"
+      "A pineapple"
     ],
-    "fact": "David X. Cohen studied physics before he became a writer, and Futurama's science jokes often reflect that background.",
-    "difficulty": 0.7
+    "fact": "SpongeBob shares his home in Bikini Bottom with his pet snail, Gary.",
+    "difficulty": 0.06
   },
   {
+    "sourceKey": "b001ee3270e6f9be9d1f6445c019c4fd",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In SpongeBob SquarePants",
     "question": "What is the name of SpongeBob's best friend, a pink sea star?",
     "answer": "Patrick",
     "aliases": [
       "Patrick Star"
     ],
     "fact": "Patrick Star is voiced by Bill Fagerbakke, who has played the role since the show premiered in 1999.",
-    "difficulty": 0.15
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "fb20db149d9726154080fcfd31087379",
     "topic": "tv",
     "subtopic": "kids and teen TV",
+    "context": "In Steven Universe",
     "question": "What is the gem name of Steven's mother, the Crystal Gems' founding leader?",
     "answer": "Rose Quartz",
     "aliases": [],
     "fact": "Steven Universe was created by Rebecca Sugar, who became the first woman to create a show solo for Cartoon Network.",
-    "difficulty": 0.65
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "5966098b6615643eadba9465296b2905",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In Avatar: The Last Airbender",
     "question": "What is the name of the 12-year-old monk who is the Avatar?",
     "answer": "Aang",
     "aliases": [],
     "fact": "The show's creators drew heavily on Chinese, Japanese, Tibetan, and Inuit cultures to build its world.",
-    "difficulty": 0.3
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "1168c995681fe3b42bb708cd31ddea03",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In Avatar: The Last Airbender",
     "question": "What is the name of the banished Fire Nation prince who hunts the Avatar?",
     "answer": "Zuko",
     "aliases": [
       "Prince Zuko"
     ],
     "fact": "Zuko's voice actor, Dante Basco, also voiced Rufio, the Lost Boys' leader, in the 1991 film Hook.",
-    "difficulty": 0.4
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "97fc85f0ec1918577c9ea7ef2ea1d851",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "The Griffin family lives on Spooner Street.",
     "question": "What is the name of the fictional Rhode Island town where Family Guy is set?",
     "answer": "Quahog",
     "aliases": [
       "Quahog, Rhode Island"
     ],
     "fact": "A quahog is a hard-shell clam, and the town's name is a playful nod to the region's famous clam chowder.",
-    "difficulty": 0.5
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "39e0cf83de610d0a69682da85d116445",
     "topic": "tv",
     "subtopic": "reality and competition shows",
+    "context": "In Netflix's Queer Eye",
     "question": "Which Fab Five member is the show's food and wine expert?",
     "answer": "Antoni Porowski",
     "aliases": [
@@ -379,71 +444,82 @@
       "Porowski"
     ],
     "fact": "Queer Eye's Fab Five each specialize in one area, and the Netflix reboot began streaming in 2018.",
-    "difficulty": 0.6
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "04b84c245a743b0b48d877345c4cb127",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
-    "question": "Which eccentric professor runs Planet Express, the delivery company in Futurama?",
+    "context": "The crew's boss is also Fry's distant relative.",
+    "question": "Which elderly professor runs Planet Express on Futurama?",
     "answer": "Farnsworth",
     "aliases": [
       "Professor Farnsworth",
       "Hubert Farnsworth"
     ],
     "fact": "Futurama was created by Matt Groening, who also created The Simpsons, and the show was cancelled and revived several times.",
-    "difficulty": 0.45
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "d7520de0140eb274061e0c84ddf05dc7",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
-    "question": "What breed of dog is the cartoon Bluey?",
+    "context": "Bluey and her sister Bingo live in Brisbane.",
+    "question": "Which Australian dog breed is Bluey?",
     "answer": "Blue Heeler",
     "aliases": [
       "Heeler",
       "Australian Cattle Dog"
     ],
     "fact": "Bluey is made in Brisbane, Australia, and the show is written so parents enjoy it as much as their kids do.",
-    "difficulty": 0.3
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "d07c33c00a9391caf41f1517aa565d92",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
-    "question": "Which co-creator, alongside Bryan Konietzko, made Avatar: The Last Airbender?",
-    "answer": "Michael Dante DiMartino",
+    "context": "In The Simpsons",
+    "question": "What color is Marge Simpson's towering hair?",
+    "answer": "Blue",
     "aliases": [
-      "DiMartino",
-      "Dante DiMartino",
-      "Mike DiMartino"
+      "Dark blue",
+      "Navy blue"
     ],
-    "fact": "DiMartino and Konietzko went on to co-create The Legend of Korra, a sequel series set decades after Avatar.",
-    "difficulty": 0.75
+    "fact": "Marge's hair is drawn as a tall beehive that rises well above Homer's head.",
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "1d0c2b08976caa74942a2a9736a5bda3",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In Adventure Time",
     "question": "What is the name of Finn's shape-shifting dog best friend?",
     "answer": "Jake",
     "aliases": [
       "Jake the Dog"
     ],
     "fact": "John DiMaggio voices Jake, and he also voices Bender on Futurama.",
-    "difficulty": 0.3
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "b26bbdb8cabbc6b554948941d267c495",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "The series begins with Will Byers disappearing on his bicycle.",
     "question": "In which fictional Indiana town do the Stranger Things kids live?",
     "answer": "Hawkins",
     "aliases": [
       "Hawkins, Indiana"
     ],
     "fact": "The Duffer Brothers, who created the show, modeled it on 1980s Spielberg and Stephen King stories they grew up loving.",
-    "difficulty": 0.3
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "c6650f22ba05e571e74ccf480cc016f4",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
-    "question": "Which actor plays the protagonist Seong Gi-hun in Squid Game?",
+    "context": "The actor's character wears a green tracksuit numbered 456.",
+    "question": "Who plays Seong Gi-hun in Squid Game?",
     "answer": "Lee Jung-jae",
     "aliases": [
       "Jung-jae Lee",
@@ -451,23 +527,27 @@
       "Jung Jae Lee"
     ],
     "fact": "Lee Jung-jae became the first Asian actor to win the Primetime Emmy for Outstanding Lead Actor in a Drama Series.",
-    "difficulty": 0.65
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "7782c9076bd735db7f9819360cabb5b5",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
-    "question": "How many contestants sign up for the deadly games in Squid Game?",
+    "context": "In the first season of Squid Game",
+    "question": "How many contestants enter the game?",
     "answer": "456",
     "aliases": [
       "four hundred fifty-six",
       "four hundred and fifty-six"
     ],
     "fact": "Creator Hwang Dong-hyuk spent about a decade trying to sell the script before Netflix finally bought it.",
-    "difficulty": 0.45
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "9e27219c6bae62f6c940e56805ecd700",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In the first episode of Squid Game",
     "question": "What playground game, where a giant doll calls out commands, is the show's first challenge?",
     "answer": "Red Light, Green Light",
     "aliases": [
@@ -475,12 +555,14 @@
       "Red Light"
     ],
     "fact": "The giant doll that calls the games was designed to look like a child, which many viewers found unsettling.",
-    "difficulty": 0.35
+    "difficulty": 0.44
   },
   {
+    "sourceKey": "4c6aeb0e6e6494563c4f66916a438b77",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
-    "question": "Which British monarch's reign is the center of Netflix's The Crown?",
+    "context": "The series opens with Princess Elizabeth's marriage to Philip.",
+    "question": "Which British monarch's reign does The Crown follow?",
     "answer": "Elizabeth II",
     "aliases": [
       "Queen Elizabeth II",
@@ -488,11 +570,13 @@
       "Elizabeth"
     ],
     "fact": "The Crown recast its lead every two seasons, with Claire Foy, Olivia Colman, and Imelda Staunton playing the Queen in turn.",
-    "difficulty": 0.25
+    "difficulty": 0.41
   },
   {
+    "sourceKey": "e091bb39fa1fec72db49266c873baaa5",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In Bridgerton",
     "question": "Who is the anonymous gossip writer Lady Whistledown?",
     "answer": "Penelope Featherington",
     "aliases": [
@@ -500,132 +584,154 @@
       "Featherington"
     ],
     "fact": "Bridgerton is adapted from Julia Quinn's romance novels, which kicked off a long series of books about the Bridgerton siblings.",
-    "difficulty": 0.65
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "8c8e146202b0de9974f20e7adb8788cb",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
-    "question": "In which U.S. state is the lakeside resort town of the show set?",
+    "context": "In Ozark",
+    "question": "To which U.S. state does Marty Byrde move his family from Chicago?",
     "answer": "Missouri",
     "aliases": [
       "MO"
     ],
     "fact": "Ozark was mostly filmed in Georgia, even though its story takes place around Missouri's Lake of the Ozarks.",
-    "difficulty": 0.35
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "0d2ff87c3bb35c887c59c77ea04fc114",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In the first season of The Witcher",
     "question": "What is the name of the monster hunter that Henry Cavill plays?",
     "answer": "Geralt",
     "aliases": [
       "Geralt of Rivia"
     ],
     "fact": "The Witcher novels were written by Polish author Andrzej Sapkowski, and they inspired successful video games too.",
-    "difficulty": 0.3
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "6e96c397c518633fb5f9e55e8fe1a497",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In The Boys",
     "question": "What is the name of the all-powerful, Superman-like leader of the superhero team The Seven?",
     "answer": "Homelander",
     "aliases": [],
     "fact": "Antony Starr, who plays the character, is a New Zealand actor, and the role made him a global star.",
-    "difficulty": 0.7
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "0b59ef647667de0ebe5f47f3dcf8aeba",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
-    "question": "What is the official name of the Mandalorian's green companion?",
+    "context": "In The Mandalorian",
+    "question": "What is the name of the small green child nicknamed Baby Yoda?",
     "answer": "Grogu",
-    "aliases": [
-      "Baby Yoda"
-    ],
+    "aliases": [],
     "fact": "Grogu is around 50 years old, but he looks like a toddler because he belongs to Yoda's species.",
-    "difficulty": 0.4
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "cd0417d20c38398245d6ee16171349f4",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "Martin Freeman plays the detective's flatmate Dr. Watson.",
     "question": "Which actor plays the detective in the BBC's modern-day Sherlock?",
     "answer": "Benedict Cumberbatch",
     "aliases": [
       "Cumberbatch"
     ],
     "fact": "Martin Freeman, who plays Dr. John Watson in the same show, also starred as Bilbo in The Hobbit films.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "06394eae9cdb272fbcb194f2152f31d8",
     "topic": "tv",
     "subtopic": "reality and competition shows",
+    "context": "The first American Survivor season takes place on Borneo.",
     "question": "Who won the first season of Survivor in 2000?",
     "answer": "Richard Hatch",
     "aliases": [
       "Hatch"
     ],
     "fact": "Richard Hatch later went to prison for tax evasion, tied to income from his Survivor winnings.",
-    "difficulty": 0.7
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "1f43fd524dc2740f39bba256baa87aae",
     "topic": "tv",
     "subtopic": "reality and competition shows",
-    "question": "Which model-turned-host has hosted the cooking competition Top Chef since 2006?",
+    "context": "On the U.S. cooking competition Top Chef",
+    "question": "Which cookbook author hosted the series from its second season through its twentieth?",
     "answer": "Padma Lakshmi",
     "aliases": [
       "Lakshmi",
       "Padma"
     ],
     "fact": "Padma Lakshmi has written several cookbooks, and she also wrote a memoir about her life and her family's food.",
-    "difficulty": 0.65
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "0bbba3d2be61ce7cc22050d27d4bc84f",
     "topic": "tv",
     "subtopic": "reality and competition shows",
+    "context": "The contestants cook dinner services under a notoriously demanding chef.",
     "question": "Which celebrity chef is famous for his yelling on Hell's Kitchen?",
     "answer": "Gordon Ramsay",
     "aliases": [
       "Ramsay"
     ],
     "fact": "Before Hell's Kitchen made him a TV star, Gordon Ramsay was a Michelin-starred chef in London.",
-    "difficulty": 0.35
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "294a1410f2acea9e50c2fb5e73e5bb22",
     "topic": "tv",
     "subtopic": "reality and competition shows",
+    "context": "The designers present a runway show at the end of each challenge.",
     "question": "Which German supermodel hosted Project Runway for many seasons?",
     "answer": "Heidi Klum",
     "aliases": [
       "Klum"
     ],
     "fact": "Heidi Klum was a Victoria's Secret Angel before hosting Project Runway, and she also judges America's Got Talent.",
-    "difficulty": 0.35
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "021a5fd7b40a531010c15ca7baf80079",
     "topic": "tv",
     "subtopic": "reality and competition shows",
-    "question": "What is the British version of Shark Tank called, named after its panel of investors?",
+    "context": "British entrepreneurs pitch businesses in a BBC show.",
+    "question": "What is the British counterpart to Shark Tank called?",
     "answer": "Dragons' Den",
     "aliases": [
       "Dragons Den",
       "The Dragons' Den"
     ],
     "fact": "The format began in Japan as Money Tigers, and Britain's version took the Dragons' Den name.",
-    "difficulty": 0.6
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "4e97735b5afb40ae4464e3a11beb070f",
     "topic": "tv",
     "subtopic": "reality and competition shows",
-    "question": "Which race show, hosted by Phil Keoghan, sends teams around the world?",
+    "context": "Contestants follow clues to reach a pit stop at the end of each leg.",
+    "question": "Which globe-trotting competition show is hosted in the U.S. by Phil Keoghan?",
     "answer": "The Amazing Race",
     "aliases": [
       "Amazing Race"
     ],
     "fact": "Teams on the show are often forced to fly, drive, or even hike long distances, with the last team out eliminated at each leg.",
-    "difficulty": 0.3
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "8f67ac157995ee20dc2622a39257ce54",
     "topic": "tv",
     "subtopic": "reality and competition shows",
+    "context": "MTV's first cast shared a loft in SoHo.",
     "question": "Which city hosted the first season of The Real World in 1992?",
     "answer": "New York",
     "aliases": [
@@ -633,33 +739,41 @@
       "NYC"
     ],
     "fact": "The Real World's first season is widely credited with launching the modern reality TV boom that followed.",
-    "difficulty": 0.5
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "0aad79a6abed2106af74048bb94621fa",
     "topic": "tv",
     "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
+    "context": "The original NBC edition of the quiz show debuted in 1964.",
     "question": "Who was the original host of Jeopardy! before Alex Trebek took over in 1984?",
     "answer": "Art Fleming",
     "aliases": [
       "Fleming"
     ],
     "fact": "Art Fleming hosted the original run of Jeopardy! starting in 1964, years before Alex Trebek took over the show.",
-    "difficulty": 0.7
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "73f986bd20d64fbf07007c2871b36bb0",
     "topic": "tv",
-    "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
-    "question": "Which host ran the classic Hollywood Squares during its long original run from 1966 to 1981?",
-    "answer": "Peter Marshall",
+    "subtopic": "game shows",
+    "context": "On the U.S. word-puzzle game show once hosted by Pat Sajak",
+    "question": "What giant object do contestants spin to set a dollar value before calling a consonant?",
+    "answer": "Wheel",
     "aliases": [
-      "Marshall"
+      "The prize wheel",
+      "Prize wheel",
+      "A wheel"
     ],
-    "fact": "Hollywood Squares has been revived several times over the decades, with a different host each time.",
-    "difficulty": 0.7
+    "fact": "The board reveals every instance of a correctly guessed letter in the puzzle.",
+    "difficulty": 0.06
   },
   {
+    "sourceKey": "31b63e083167d1002c139b1d3b245a96",
     "topic": "tv",
     "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
+    "context": "Winners of pricing games spun the Big Wheel.",
     "question": "Which host ran The Price Is Right for 35 years, from 1972 to 2007?",
     "answer": "Bob Barker",
     "aliases": [
@@ -667,33 +781,39 @@
       "Robert Barker"
     ],
     "fact": "Bob Barker ended every episode by reminding viewers to spay and neuter their pets.",
-    "difficulty": 0.45
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "d2973733a366f8c5c5c1895fe1aa6d74",
     "topic": "tv",
     "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
+    "context": "The original British quiz offered lifelines such as Phone a Friend.",
     "question": "Which British-born quiz show asks contestants escalating questions for a million dollars?",
     "answer": "Millionaire",
     "aliases": [
       "Who Wants to Be a Millionaire"
     ],
     "fact": "The format started in Britain in 1998 and became one of the first TV game shows to be sold to countries worldwide.",
-    "difficulty": 0.3
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "0602ec68a5e6382332f13f0f3bc61651",
     "topic": "tv",
     "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
-    "question": "What IBM computer beat Ken Jennings at Jeopardy! in 2011?",
+    "context": "IBM sent a machine to compete against two Jeopardy! champions.",
+    "question": "What was the computer that defeated Ken Jennings and Brad Rutter in 2011 called?",
     "answer": "Watson",
     "aliases": [
       "IBM Watson"
     ],
     "fact": "Watson was named after IBM's founder Thomas J. Watson, and the machine won a $1 million prize.",
-    "difficulty": 0.55
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "dd3838bb222998ace37807746a19c557",
     "topic": "tv",
     "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
+    "context": "Contestants weigh a banker's cash offer against sealed briefcases.",
     "question": "Which comedian hosted the American version of Deal or No Deal?",
     "answer": "Howie Mandel",
     "aliases": [
@@ -701,22 +821,26 @@
       "Howie"
     ],
     "fact": "Howie Mandel is also a comedian who has judged America's Got Talent for years.",
-    "difficulty": 0.5
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "b2e72ea6a4892782941da921f68c77d4",
     "topic": "tv",
     "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
-    "question": "Which game show host lends his name to a famous probability puzzle about choosing doors?",
+    "context": "On Let's Make a Deal, contestants gambled on what was behind a door.",
+    "question": "Which host gave his name to the three-door probability puzzle?",
     "answer": "Monty Hall",
     "aliases": [
       "Hall"
     ],
     "fact": "Monty Hall hosted Let's Make a Deal for decades, and the probability puzzle named after him confuses even mathematicians.",
-    "difficulty": 0.65
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "2b48009586b4f9257d06fa86487b0302",
     "topic": "tv",
     "subtopic": "game shows (Jeopardy!, Wheel of Fortune, The Price Is Right)",
+    "context": "The champion later stepped behind the Jeopardy! host's lectern.",
     "question": "Which champion won 74 straight Jeopardy! games in 2004?",
     "answer": "Ken Jennings",
     "aliases": [
@@ -724,56 +848,66 @@
       "Kenneth Jennings"
     ],
     "fact": "Ken Jennings later lost to IBM's Watson in a 2011 match, a humbling end to a famous run.",
-    "difficulty": 0.7
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "44706b2ae122cfe19bc4d2483338359c",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the name of the diner where the FBI agent eats his cherry pie in Twin Peaks?",
+    "context": "On Twin Peaks",
+    "question": "At which diner does Agent Cooper order cherry pie from Norma's staff?",
     "answer": "Double R",
     "aliases": [
       "Double R Diner"
     ],
     "fact": "David Lynch's Twin Peaks used the diner as a home base, and its cherry pie became a cult favorite with fans.",
-    "difficulty": 0.7
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "34d255fa95cb2907ae38d1ee5d88e266",
     "topic": "tv",
     "subtopic": "kids and teen TV",
-    "question": "Which puppeteer performed both Big Bird and Oscar the Grouch on Sesame Street?",
-    "answer": "Caroll Spinney",
+    "context": "On Sesame Street",
+    "question": "Which furry blue character sings that the letter C is good enough for him?",
+    "answer": "Cookie Monster",
     "aliases": [
-      "Spinney"
+      "The Cookie Monster"
     ],
-    "fact": "Caroll Spinney performed Big Bird and Oscar for nearly 50 years, and he retired from the show in 2018.",
-    "difficulty": 0.7
+    "fact": "His googly eyes point in different directions as he gobbles up his favorite snack.",
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "baa1c883df1cd8ac3addc72a3aba72b8",
     "topic": "tv",
     "subtopic": "kids and teen TV",
-    "question": "What is the first name of the host who looks for clues with the pup?",
+    "context": "At the start of Blue's Clues",
+    "question": "What is the first name of the original host in the green striped shirt?",
     "answer": "Steve",
     "aliases": [
       "Steve Burns"
     ],
     "fact": "Blue's Clues famously pauses after each question so kids have time to answer out loud.",
-    "difficulty": 0.2
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "c8760bf3c43335ce0600fc8e4e0b1129",
     "topic": "tv",
     "subtopic": "kids and teen TV",
-    "question": "What is the name of the luxury hotel where the twins live in The Suite Life of Zack & Cody?",
+    "context": "In The Suite Life of Zack & Cody",
+    "question": "What is the name of the Boston hotel where the twins live?",
     "answer": "Tipton",
     "aliases": [
       "Tipton Hotel"
     ],
     "fact": "Its spinoff, The Suite Life on Deck, moved the characters onto a luxury cruise ship.",
-    "difficulty": 0.6
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "9a2dd8bd7adbb5e8f5ee9cb20140f16d",
     "topic": "tv",
     "subtopic": "kids and teen TV",
-    "question": "What is the name of the great-uncle who runs the tourist-trap shack in Gravity Falls?",
+    "context": "In Gravity Falls",
+    "question": "What first name follows “Grunkle” in the nickname of the twins' great-uncle?",
     "answer": "Stan",
     "aliases": [
       "Grunkle Stan",
@@ -781,101 +915,124 @@
       "Stanford"
     ],
     "fact": "Alex Hirsch, who created the show, voices both Stan and his twin brother Ford.",
-    "difficulty": 0.45
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "733838a1e2f0bb28d0679f78922b0565",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Seinfeld",
     "question": "What is the surname of Elaine's Rangers-loving boyfriend, played by Patrick Warburton?",
     "answer": "Puddy",
     "aliases": [
       "David Puddy"
     ],
     "fact": "Patrick Warburton, who played Puddy, also voiced the lovable Kronk in Disney's The Emperor's New Groove.",
-    "difficulty": 0.65
+    "difficulty": 0.84
   },
   {
+    "sourceKey": "1472d661c09b5be801961c07ad1c2828",
     "topic": "tv",
     "subtopic": "kids and teen TV",
-    "question": "In which upscale Los Angeles neighborhood does Will Smith's character move in?",
+    "context": "In the sitcom about a West Philadelphia teenager joining the wealthy Banks family",
+    "question": "Which Los Angeles neighborhood becomes Will's new home?",
     "answer": "Bel-Air",
     "aliases": [
       "Bel Air"
     ],
     "fact": "The show's theme song was co-written and performed by Will Smith, who later became one of Hollywood's biggest movie stars.",
-    "difficulty": 0.3
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "dba0094073be0d8c937526233ff597e0",
     "topic": "tv",
     "subtopic": "kids and teen TV",
-    "question": "Which television figure or show testified before the US Senate in 1969 to defend funding for public TV, and he was a Presbyterian minister?",
-    "answer": "Fred",
+    "context": "On public television, he invited children to be his neighbor.",
+    "question": "Which soft-spoken host traded his jacket for a cardigan at the start of each show?",
+    "answer": "Fred Rogers",
     "aliases": [
-      "Fred Rogers",
+      "Rogers",
       "Mister Rogers",
-      "Mr. Rogers"
+      "Mr. Rogers",
+      "Fred"
     ],
     "fact": "Fred Rogers testified before the US Senate in 1969 to defend funding for public TV, and he was a Presbyterian minister.",
-    "difficulty": 0.25
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "ebf44b77cb702f990bce539ab42a399e",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is the name of the stubborn dog in Frasier's Seattle apartment?",
-    "answer": "Eddie",
+    "context": "On Friends",
+    "question": "What kind of business is Central Perk, where the friends sit on an orange couch?",
+    "answer": "Coffee shop",
     "aliases": [
-      "Eddie the Dog"
+      "Cafe",
+      "Café",
+      "Coffeehouse",
+      "Coffee house",
+      "Coffee bar"
     ],
-    "fact": "Frasier's dog Eddie was played by a Jack Russell terrier, a breed known for its boundless energy.",
-    "difficulty": 0.65
+    "fact": "Rachel works there as a waitress before finding a job in fashion.",
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "197a4291fbff5ea4e43c743a643e81be",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the surname of Rose, the Ninth Doctor's first companion?",
+    "context": "In Doctor Who",
+    "question": "What is the surname of Rose, the companion played by Billie Piper?",
     "answer": "Tyler",
     "aliases": [
       "Rose Tyler"
     ],
     "fact": "Billie Piper, who played Rose, had a UK number one pop hit as a teen singer before she joined the show.",
-    "difficulty": 0.65
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "f59436db23c23d19840c8564fca2c8d2",
     "topic": "tv",
     "subtopic": "kids and teen TV",
-    "question": "What is the name of the rat who trains the Teenage Mutant Ninja Turtles?",
+    "context": "In Teenage Mutant Ninja Turtles",
+    "question": "What is the name of the rat who teaches the four brothers martial arts?",
     "answer": "Splinter",
     "aliases": [
       "Master Splinter"
     ],
     "fact": "Kevin Eastman and Peter Laird created the Turtles as a comic parody of Marvel's Daredevil.",
-    "difficulty": 0.3
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "1c3118af9803aa1d4d4e8ce933054615",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
-    "question": "What is the surname of the family who runs the burger restaurant on Bob's Burgers?",
+    "context": "On Bob's Burgers",
+    "question": "What surname do Bob, Linda, and their children share?",
     "answer": "Belcher",
     "aliases": [
       "Bob Belcher"
     ],
     "fact": "H. Jon Benjamin, who voices Bob, also voices the spy Sterling Archer in the animated series Archer.",
-    "difficulty": 0.2
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "ae249ae5eac9a7a7d76783acccf7064c",
     "topic": "tv",
     "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
-    "question": "In which U.S. state is the mountain town of South Park located?",
+    "context": "In South Park",
+    "question": "In which U.S. state do Stan, Kyle, Cartman, and Kenny live?",
     "answer": "Colorado",
     "aliases": [
       "CO"
     ],
     "fact": "Trey Parker and Matt Stone, who created the show, voice most of its main characters themselves.",
-    "difficulty": 0.25
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "f14070980b1bed59b72c74224077a024",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Schitt's Creek",
     "question": "What is the first name of the former soap star mother played by Catherine O'Hara?",
     "answer": "Moira",
     "aliases": [
@@ -883,163 +1040,191 @@
       "Rose"
     ],
     "fact": "The cast of Schitt's Creek swept the Emmys in 2020, winning a record number of awards for a comedy series.",
-    "difficulty": 0.5
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "f38184b6c4f6222ea60cf0c532fd2071",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is the number of the fictional New York precinct in Brooklyn Nine-Nine?",
+    "context": "In the police sitcom about Detective Jake Peralta and Captain Holt",
+    "question": "What numbered Brooklyn precinct do the detectives work in?",
     "answer": "99th",
     "aliases": [
       "Ninety-Ninth",
       "99"
     ],
     "fact": "Andy Samberg, who plays Jake Peralta, got his start with the comedy group The Lonely Island.",
-    "difficulty": 0.4
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "645afab71a2f6a8ddf771c8a89263f3b",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "The hotel's owner constantly upsets his guests at a seaside hotel in Torquay.",
     "question": "Which comedian co-created and starred as the hotelier Basil in Fawlty Towers?",
     "answer": "John Cleese",
     "aliases": [
       "Cleese"
     ],
     "fact": "John Cleese wrote Fawlty Towers with his then-wife Connie Booth, and the show has only 12 episodes.",
-    "difficulty": 0.4
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "c65064c090db54ba9ae2a2a014a7c3b5",
     "topic": "tv",
     "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
-    "question": "What is the nickname of the eldest Tanner daughter on Full House?",
+    "context": "On Full House",
+    "question": "What two-letter nickname does Donna Jo Tanner use?",
     "answer": "DJ",
     "aliases": [
-      "Donna Jo",
-      "Donna",
-      "Donna Tanner"
+      "D.J.",
+      "DJ Tanner"
     ],
     "fact": "Bob Saget, who played the dad Danny Tanner, later hosted America's Funniest Home Videos.",
-    "difficulty": 0.35
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "4ac5c23146081e77581d32a0b83d1c66",
     "topic": "tv",
     "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
-    "question": "What is the real first name of the mastermind known as 'The Professor'?",
+    "context": "In Money Heist",
+    "question": "What is the real first name of the mastermind known as the Professor?",
     "answer": "Sergio",
     "aliases": [
       "Sergio Marquina",
       "Marquina"
     ],
     "fact": "The gang's masks depict the face of painter Salvador Dali, and they became a worldwide protest symbol.",
-    "difficulty": 0.7
+    "difficulty": 0.85
   },
   {
+    "sourceKey": "137bf0b5c22649f957178ce7a77af255",
     "topic": "tv",
     "subtopic": "classic TV",
-    "question": "Which actress played the scatterbrained housewife Ricardo on the sitcom I Love Lucy?",
+    "context": "The redheaded comedian starred opposite her husband Desi Arnaz.",
+    "question": "Which actress played Lucy Ricardo on I Love Lucy?",
     "answer": "Lucille Ball",
     "aliases": [
       "Lucille",
       "Ball"
     ],
     "fact": "Lucille Ball co-founded the Desilu studio with her husband, which later became a major Hollywood production company.",
-    "difficulty": 0.15
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "8f4151fc019b8f1b1e7e3b8e994ff0e5",
     "topic": "tv",
     "subtopic": "classic TV",
+    "context": "The host closed many episodes by addressing the audience on camera.",
     "question": "Who created and hosted the anthology series The Twilight Zone?",
     "answer": "Rod Serling",
     "aliases": [
       "Serling"
     ],
     "fact": "Rod Serling wrote dozens of the show's episodes himself, making the series a showcase for his writing.",
-    "difficulty": 0.4
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "5c2c07aab57b2246bdb81d192b1f341a",
     "topic": "tv",
     "subtopic": "classic TV",
-    "question": "What is the nickname of Arthur Fonzarelli on Happy Days?",
+    "context": "On Happy Days",
+    "question": "What nickname does leather-jacketed Arthur Fonzarelli use?",
     "answer": "Fonzie",
     "aliases": [
       "The Fonz",
       "Fonz"
     ],
     "fact": "The phrase 'jump the shark' comes from a 1977 Happy Days episode in which the Fonz literally jumps a shark on water skis.",
-    "difficulty": 0.3
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "2680d0ddc6e6712f321ae63d7e0a1eb6",
     "topic": "tv",
     "subtopic": "classic TV",
+    "context": "The series follows military doctors during the Korean War.",
     "question": "Who played the wisecracking surgeon Hawkeye Pierce on M*A*S*H?",
     "answer": "Alan Alda",
     "aliases": [
       "Alda"
     ],
     "fact": "The 1983 finale of M*A*S*H drew one of the largest TV audiences in history for a scripted broadcast.",
-    "difficulty": 0.35
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "ef2062d36284900af24190e53551a7ef",
     "topic": "tv",
     "subtopic": "classic TV",
-    "question": "What is the name of the sharp-witted Sicilian mother on The Golden Girls?",
+    "context": "On The Golden Girls",
+    "question": "What is the first name of Dorothy's Sicilian mother?",
     "answer": "Sophia",
     "aliases": [
       "Sophia Petrillo",
       "Petrillo"
     ],
     "fact": "The Golden Girls' theme song, 'Thank You for Being a Friend,' was written and recorded by Andrew Gold in 1978.",
-    "difficulty": 0.35
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "b62ea58151d7977932d1c84ed09fb5a3",
     "topic": "tv",
     "subtopic": "classic TV",
-    "question": "In which Midwestern city does Mary Richards work at a TV station?",
+    "context": "On The Mary Tyler Moore Show",
+    "question": "In which Midwestern city is the fictional station WJM based?",
     "answer": "Minneapolis",
     "aliases": [
       "Minneapolis, Minnesota"
     ],
     "fact": "The show's famous hat toss in its opening credits became a symbol of women's independence on television.",
-    "difficulty": 0.5
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "ba4dde289e169324dcd4b3b474db25f6",
     "topic": "tv",
     "subtopic": "classic TV",
+    "context": "On The Brady Bunch",
     "question": "What is the name of the Brady family's housekeeper, played by Ann B. Davis?",
     "answer": "Alice",
     "aliases": [
       "Alice Nelson"
     ],
     "fact": "The Brady Bunch's exterior house is a real home in Studio City, California, and it still draws fans as a tourist stop.",
-    "difficulty": 0.35
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "3743f7a85dd31244eade1c068850ce8e",
     "topic": "tv",
     "subtopic": "classic TV",
-    "question": "What is the name of the marshal played by James Arness on Gunsmoke?",
+    "context": "On the long-running television western Gunsmoke",
+    "question": "Which Dodge City marshal did James Arness play?",
     "answer": "Matt Dillon",
     "aliases": [
       "Dillon",
       "Marshal Dillon"
     ],
     "fact": "Gunsmoke ran for 20 seasons, from 1955 to 1975, making it one of the longest-running prime-time live-action series.",
-    "difficulty": 0.4
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "26622808dbcd7bf6629fabb825dd802c",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "Which teenage girl, the Doctor's granddaughter, travels with him in the first episode of Doctor Who?",
-    "answer": "Susan",
+    "context": "In Doctor Who",
+    "question": "What color is the police box that the Doctor travels in?",
+    "answer": "Blue",
     "aliases": [
-      "Susan Foreman"
+      "Dark blue",
+      "Navy blue"
     ],
-    "fact": "Susan Foreman was played by Carole Ann Ford, who left the show after the first season.",
-    "difficulty": 0.7
+    "fact": "The Doctor's ship looks small from the street but opens onto an enormous interior.",
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "c2674bd83ffc0e6ae18c84d6c7f5052d",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the name of the race the Doctor belongs to?",
+    "context": "In Doctor Who",
+    "question": "What is the Doctor's Gallifreyan society of time travelers called?",
     "answer": "Time Lord",
     "aliases": [
       "Time Lords",
@@ -1047,99 +1232,1501 @@
       "Timelords"
     ],
     "fact": "Doctor Who first aired in 1963, and the Doctor has been played by more than a dozen actors since then.",
-    "difficulty": 0.6
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "d0873ac8c9a85cdfdcacf3e8dac33545",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the name of Captain Kirk's starship in Star Trek?",
+    "context": "In the original Star Trek",
+    "question": "What is the name of Captain Kirk's starship?",
     "answer": "Enterprise",
     "aliases": [
       "USS Enterprise",
       "Starship Enterprise"
     ],
     "fact": "Star Trek's handheld communicator inspired the design of real flip phones, and a Motorola engineer has said so.",
-    "difficulty": 0.25
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "97b78a23dbc5338469115355f3123e49",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the name of Spock's home planet in Star Trek?",
+    "context": "In Star Trek",
+    "question": "Which planet is home to Spock's father, Sarek?",
     "answer": "Vulcan",
     "aliases": [],
     "fact": "The Vulcan salute came from a Jewish blessing that Leonard Nimoy remembered from his childhood synagogue.",
-    "difficulty": 0.35
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "ff3c1bfb5c990d5e694ca6057d5c971d",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "Who captained the Enterprise-D in Star Trek: The Next Generation?",
+    "context": "On Star Trek: The Next Generation",
+    "question": "Which captain does Patrick Stewart play?",
     "answer": "Picard",
     "aliases": [
       "Jean-Luc Picard",
       "Jean Luc Picard"
     ],
     "fact": "Patrick Stewart, who played Picard, later played Professor X in the X-Men films.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "47fb500c7e65c5f69985d2569cafa9db",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the name of the quirky FBI agent who loves cherry pie and coffee in Twin Peaks?",
+    "context": "On Twin Peaks",
+    "question": "Which FBI agent investigates Laura Palmer's death?",
     "answer": "Dale Cooper",
     "aliases": [
       "Cooper",
       "Agent Cooper"
     ],
     "fact": "David Lynch and Mark Frost co-created Twin Peaks, and 'Who killed Laura Palmer?' became a nationwide craze.",
-    "difficulty": 0.4
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "f052941bd1324b4e2ef68849269a34c4",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the first name of the captain of the ship Serenity in Firefly?",
+    "context": "In Firefly",
+    "question": "What is the first name of Captain Reynolds aboard Serenity?",
     "answer": "Malcolm",
     "aliases": [
       "Mal",
-      "Mal Reynolds",
-      "Reynolds"
+      "Mal Reynolds"
     ],
     "fact": "Firefly was cancelled in 2002 after a short run on Fox, but fans got a feature film, Serenity, in 2005.",
-    "difficulty": 0.4
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "a3102eab1aad32446ae79e438e38dd91",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the first name of the captain of Star Trek: Voyager?",
+    "context": "On Star Trek: Voyager",
+    "question": "What is Captain Janeway's first name?",
     "answer": "Kathryn",
     "aliases": [
       "Kathryn Janeway",
       "Janeway"
     ],
     "fact": "Kathryn Janeway, played by Kate Mulgrew, was the first woman to captain a Star Trek series.",
-    "difficulty": 0.45
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "07a733d277a4a887fa6bbaf74855644e",
     "topic": "tv",
     "subtopic": "classic TV",
-    "question": "Which network originally aired I Love Lucy in the 1950s?",
-    "answer": "CBS",
+    "context": "On Captain Kirk's Enterprise",
+    "question": "Which pointy-eared science officer is famous for a split-fingered salute?",
+    "answer": "Spock",
     "aliases": [
-      "CBS Television"
+      "Mr Spock",
+      "Mister Spock"
     ],
-    "fact": "I Love Lucy was among the first sitcoms filmed with multiple cameras in front of a live studio audience.",
-    "difficulty": 0.65
+    "fact": "Leonard Nimoy based the hand gesture on a blessing he remembered from childhood.",
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "f69f838e255e5835d4159f2d3748724e",
     "topic": "tv",
     "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
-    "question": "What is the first name of the FBI agent who believes in aliens in The X-Files?",
+    "context": "On The X-Files",
+    "question": "What is Agent Mulder's first name?",
     "answer": "Fox",
     "aliases": [
       "Fox Mulder",
       "Mulder"
     ],
     "fact": "The agents Mulder and Scully were played by David Duchovny and Gillian Anderson, who became household names.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "dccd8192fa95db94914221dd8d34b383",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Friends",
+    "question": "Which character works professionally as a chef?",
+    "answer": "Monica",
+    "aliases": [
+      "Monica Geller",
+      "Geller"
+    ],
+    "fact": "Courteney Cox was originally asked to read for Rachel but felt more drawn to the tightly wound chef.",
+    "difficulty": 0.34
+  },
+  {
+    "sourceKey": "a9189de819e833d2409e993c88a75dd3",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Seinfeld",
+    "question": "What is Costanza's first name?",
+    "answer": "George",
+    "aliases": [
+      "George Costanza"
+    ],
+    "fact": "Jason Alexander initially modeled the character on Woody Allen before realizing he was based on Larry David.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "a8752baf9806d8a617e9f7958f84221c",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "In Parks and Recreation",
+    "question": "Which actress plays the relentlessly upbeat Leslie Knope?",
+    "answer": "Amy Poehler",
+    "aliases": [
+      "Poehler",
+      "Amy Meredith Poehler"
+    ],
+    "fact": "The writers changed Leslie from an inept official into a highly capable optimist after the first season.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "d1f404074e81ccf436111970f4fa121b",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Brooklyn Nine-Nine",
+    "question": "Which actor plays deadpan Captain Raymond Holt?",
+    "answer": "Andre Braugher",
+    "aliases": [
+      "Braugher",
+      "Andre Keith Braugher"
+    ],
+    "fact": "Braugher's famously controlled delivery made even the word 'bone' into one of the show's loudest jokes.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "eab7e57fd50adb445de232b25ca97f3b",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Arrested Development",
+    "question": "What is the central family's surname?",
+    "answer": "Bluth",
+    "aliases": [
+      "The Bluths",
+      "Bluth family"
+    ],
+    "fact": "The show's frozen-banana stand was inspired by a real stand visited by creator Mitchell Hurwitz as a child.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "fbe7d1e251a3a3cdba2117f632dc54d6",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Community",
+    "question": "What is the study group's fictional Colorado college?",
+    "answer": "Greendale",
+    "aliases": [
+      "Greendale Community College",
+      "GCC"
+    ],
+    "fact": "The campus exteriors were filmed at Los Angeles City College, whose palm trees occasionally betrayed the Colorado setting.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "0eac312461e369bce5b07f2145900dc5",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On 30 Rock",
+    "question": "What three-letter title names Liz Lemon's sketch show?",
+    "answer": "TGS",
+    "aliases": [
+      "The Girlie Show",
+      "TGS with Tracy Jordan"
+    ],
+    "fact": "The fictional program's studio number, 6H, was also the real NBC studio used by Saturday Night Live's predecessors.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "5acdabf1252245f8979d239dc580f9dd",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Schitt's Creek",
+    "question": "What is the full name of the mayor played by Chris Elliott?",
+    "answer": "Roland Schitt",
+    "aliases": [
+      "Roland",
+      "Mayor Schitt"
+    ],
+    "fact": "Chris Elliott wore a prosthetic belly and deliberately unfortunate sideburns to make the mayor extra irritating.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "14cc64596704923eee44087a94f3296a",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On The Good Place",
+    "question": "What is the first name of the neighborhood's supernatural architect?",
+    "answer": "Michael",
+    "aliases": [
+      "Architect Michael"
+    ],
+    "fact": "Ted Danson's bow ties were selected to look deliberately cheerful and just slightly too perfect.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "35210ff88abff7edc8ad0d133a193978",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Cheers",
+    "question": "What is the full name of the mail carrier who dispenses questionable trivia at the bar?",
+    "answer": "Cliff Clavin",
+    "aliases": [
+      "Cliff",
+      "Clavin",
+      "Clifford Clavin"
+    ],
+    "fact": "John Ratzenberger suggested adding a know-it-all barfly after originally auditioning for a different role.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "b4500feb51ff2221cbc09088f507f7d0",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "In The Fresh Prince of Bel-Air's opening song",
+    "question": "Which Pennsylvania city does Will leave to go live with his aunt and uncle?",
+    "answer": "Philadelphia",
+    "aliases": [
+      "Philly",
+      "West Philadelphia",
+      "West Philly"
+    ],
+    "fact": "Will's new home is on the other side of the country in Los Angeles.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "3e4c7064f33cf021980e752d1f6252f1",
+    "topic": "tv",
+    "subtopic": "sitcoms (Friends, The Office, Seinfeld, Parks and Rec)",
+    "context": "On Veep",
+    "question": "What is Vice President Meyer's first name?",
+    "answer": "Selina",
+    "aliases": [
+      "Selina Meyer",
+      "Meyer"
+    ],
+    "fact": "Julia Louis-Dreyfus consulted real political insiders while building the character's spectacularly profane Washington vocabulary.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "36407034ea6a7a3d40ddf884547e8c86",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "On Dexter",
+    "question": "What forensic specialty is Morgan's day job?",
+    "answer": "Blood spatter",
+    "aliases": [
+      "Bloodstain pattern analysis",
+      "Blood splatter analysis",
+      "Blood spatter analyst",
+      "Blood splatter analyst"
+    ],
+    "fact": "The opening credits turn breakfast and dental floss into ominous images without showing an actual crime.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "4ab3d6a724fecef25bd89599fc43983e",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In the early seasons of Mad Men",
+    "question": "At which advertising agency does Don Draper work alongside Roger and Bert?",
+    "answer": "Sterling Cooper",
+    "aliases": [
+      "Sterling Cooper Advertising Agency"
+    ],
+    "fact": "The agency's offices were built with ceilings, an unusual choice that helped cameras capture the cramped corporate atmosphere.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "c89772404c49b3d1325650c3dcfa4bd6",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "On Game of Thrones",
+    "question": "What seat does the ruler of the Seven Kingdoms claim?",
+    "answer": "Iron Throne",
+    "aliases": [
+      "The Iron Throne"
+    ],
+    "fact": "The television prop used hundreds of individually cast sword shapes and was much smaller than George R. R. Martin imagined.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "48b2c1c61acd1e812cff97d53ae53641",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In The Sopranos, Tony regularly meets with Dr. Melfi.",
+    "question": "What is Dr. Melfi's profession?",
+    "answer": "Psychiatrist",
+    "aliases": [
+      "Therapist",
+      "Psychotherapist",
+      "Psychiatry"
+    ],
+    "fact": "The first episode introduces their sessions after Tony begins having panic attacks.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "9d9d32c20d2c17fed9466e795a257470",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In Breaking Bad",
+    "question": "What three-character name appears on the car wash that Walt and Skyler buy?",
+    "answer": "A1A",
+    "aliases": [
+      "A1A Car Wash",
+      "A1A Carwash"
+    ],
+    "fact": "The real Albuquerque location is an operating business where fans have repeatedly tried tossing pizzas onto its roof.",
+    "difficulty": 0.88
+  },
+  {
+    "sourceKey": "fd4643861d3df3ab05f2de43c3d6df19",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "On The Wire",
+    "question": "What is the surname of the brilliant but self-destructive detective played by Dominic West?",
+    "answer": "McNulty",
+    "aliases": [
+      "Jimmy McNulty",
+      "James McNulty"
+    ],
+    "fact": "Dominic West is English and used recordings of American voices to help maintain his Baltimore accent.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "80772d32b55bfa964652dfaa526429f2",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "On Mad Men",
+    "question": "What is the first name of Don Draper's daughter?",
+    "answer": "Sally",
+    "aliases": [
+      "Sally Draper"
+    ],
+    "fact": "Kiernan Shipka learned to smoke herbal cigarettes for scenes despite being far too young for tobacco.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "fc522d1fcc9a8e5988e3b09d70f32427",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "On Succession",
+    "question": "What is the full name of Waystar's formidable patriarch?",
+    "answer": "Logan Roy",
+    "aliases": [
+      "Logan",
+      "Roy"
+    ],
+    "fact": "Brian Cox based parts of the tycoon's physical presence on several media moguls rather than copying only one.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "818b40c78f15ac9fda2d3bf2ef1bcb47",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "On Better Call Saul",
+    "question": "Which Los Pollos Hermanos restaurateur secretly runs a drug empire?",
+    "answer": "Gus Fring",
+    "aliases": [
+      "Gustavo Fring",
+      "Gus",
+      "Fring"
+    ],
+    "fact": "Giancarlo Esposito cultivated the character's unnervingly precise posture and habit of carefully folding discarded clothing.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "58dd981d53ce2df9cd548a04ab3c482d",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In Deadwood, Al Swearengen runs a bar above the main thoroughfare.",
+    "question": "What is his saloon called?",
+    "answer": "Gem Saloon",
+    "aliases": [
+      "The Gem",
+      "Gem Theater",
+      "The Gem Theater"
+    ],
+    "fact": "A real Gem Theater operated in historical Deadwood, although the series greatly dramatized its owner's biography.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "79b60592353a1193544223b1f7b9630d",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "On Boardwalk Empire",
+    "question": "Which New Jersey city is Nucky Thompson's power base?",
+    "answer": "Atlantic City",
+    "aliases": [
+      "Atlantic City, New Jersey"
+    ],
+    "fact": "The production built a 300-foot boardwalk set in Brooklyn to recreate the resort during Prohibition.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "62104ab4c1fd3d31767bf704e4daddbb",
+    "topic": "tv",
+    "subtopic": "prestige dramas (Breaking Bad, Game of Thrones, The Sopranos)",
+    "context": "In Game of Thrones, House Stark has a warning about the changing seasons.",
+    "question": "Complete the family motto: “___ is coming.”",
+    "answer": "Winter",
+    "aliases": [
+      "Winter is coming"
+    ],
+    "fact": "Ned Stark uses the words in the first episode, which also takes its title from the motto.",
+    "difficulty": 0.14
+  },
+  {
+    "sourceKey": "a4e70feb52814281cbaa16a004e6ea22",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "On The Simpsons",
+    "question": "What town do Homer, Marge, and their children call home?",
+    "answer": "Springfield",
+    "aliases": [
+      "Springfield, USA"
+    ],
+    "fact": "Creator Matt Groening chose the name partly because Springfield is common across America and could feel like anywhere.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "864089786779bc0281ee8af99f99d3a8",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "On SpongeBob SquarePants",
+    "question": "What restaurant employs the title character?",
+    "answer": "Krusty Krab",
+    "aliases": [
+      "The Krusty Krab"
+    ],
+    "fact": "Its lobster-trap shape reflects creator Stephen Hillenburg's background as a marine science educator.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "ba9d996b308452848331fafe725ba30f",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In Scooby-Doo",
+    "question": "What is the gang's flower-painted van called?",
+    "answer": "Mystery Machine",
+    "aliases": [
+      "The Mystery Machine"
+    ],
+    "fact": "The van's exact make and model have never been consistently identified across the franchise's many versions.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "17f59f809d212356966f175be180c8aa",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In Avatar: The Last Airbender",
+    "question": "Which Southern Water Tribe girl travels with Aang?",
+    "answer": "Katara",
+    "aliases": [],
+    "fact": "Mae Whitman voiced the determined waterbender while still a teenager and recorded many scenes separately from her castmates.",
+    "difficulty": 0.64
+  },
+  {
+    "sourceKey": "661a7b865256d276081593a86fc4917a",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "On Bob's Burgers",
+    "question": "What is the first name of Bob Belcher's wife?",
+    "answer": "Linda",
+    "aliases": [
+      "Linda Belcher"
+    ],
+    "fact": "John Roberts developed her distinctive voice from an impression of his own mother.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "14d22cc316a74c6cd55103c0aefee7a9",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In the animated sitcom about a washed-up actor who once starred on Horsin' Around",
+    "question": "What kind of animal is the actor BoJack?",
+    "answer": "Horse",
+    "aliases": [
+      "A horse",
+      "Anthropomorphic horse"
+    ],
+    "fact": "His diamond-shaped forehead marking resembles the white patch found on some real horses.",
     "difficulty": 0.25
+  },
+  {
+    "sourceKey": "e8bb692bead9558de833b721e289837f",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In the early seasons of Archer",
+    "question": "What four-letter acronym does Sterling's mother use for her spy agency?",
+    "answer": "ISIS",
+    "aliases": [
+      "International Secret Intelligence Service"
+    ],
+    "fact": "The series quietly dropped the agency acronym after the real-world militant group became prominent in news coverage.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "77ef1a0ad018af716008b4f35ed04f04",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In Adult Swim's cartoon about a mad scientist who travels between dimensions",
+    "question": "What is the first name of Rick Sanchez's teenage grandson?",
+    "answer": "Morty",
+    "aliases": [
+      "Morty Smith",
+      "Mortimer Smith"
+    ],
+    "fact": "The pair began as a deliberately crude parody of Doc Brown and Marty McFly.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "4c46497c9556f4dcab7b7298b9eb58f9",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "On Futurama",
+    "question": "What is the name of Fry's cigar-smoking robot roommate?",
+    "answer": "Bender",
+    "aliases": [
+      "Bender Bending Rodriguez",
+      "Bender Rodriguez"
+    ],
+    "fact": "His serial number, 2716057, is a joke because it is expressible as the sum of two cubes.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "e6052e4e9888614aea0fd8d0eacfaf59",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In The Simpsons",
+    "question": "Which member of the Simpson family works at a nuclear power plant?",
+    "answer": "Homer",
+    "aliases": [
+      "Homer Simpson"
+    ],
+    "fact": "His workstation is in Sector 7-G of the Springfield plant.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "db0dd6c84bea5362421345b8e8ff1a0c",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "On SpongeBob SquarePants",
+    "question": "Who teaches the perpetually unsuccessful boating classes?",
+    "answer": "Mrs. Puff",
+    "aliases": [
+      "Mrs Puff",
+      "Poppy Puff"
+    ],
+    "fact": "Her classroom is shaped like a lighthouse, complete with a rotating light on its roof.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "cd5c05fb87daf8fb611372fbfb09b90e",
+    "topic": "tv",
+    "subtopic": "animated series (The Simpsons, SpongeBob, Avatar, Family Guy)",
+    "context": "In Scooby-Doo",
+    "question": "What kind of animal is Shaggy's talking best friend?",
+    "answer": "Dog",
+    "aliases": [
+      "A dog",
+      "Great Dane",
+      "A Great Dane"
+    ],
+    "fact": "Scooby and Shaggy often need a promise of snacks before they will investigate a spooky room.",
+    "difficulty": 0.06
+  },
+  {
+    "sourceKey": "17255b7778bfffb888451fb02d326976",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In Wednesday",
+    "question": "What academy does the title character attend?",
+    "answer": "Nevermore Academy",
+    "aliases": [
+      "Nevermore"
+    ],
+    "fact": "The Romanian castle used for exterior shots was digitally altered to gain impossible Gothic towers.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "4f5263a1d957563f6a8a62b340e37e34",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In The Queen's Gambit",
+    "question": "Which board game does Beth Harmon master?",
+    "answer": "Chess",
+    "aliases": [],
+    "fact": "Grandmaster Garry Kasparov advised the production, helping make its matches credible to serious players.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "0460dff901a852b07496a2d6472c4527",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In The Mandalorian",
+    "question": "What is the title character's given name?",
+    "answer": "Din Djarin",
+    "aliases": [
+      "Djarin",
+      "Din"
+    ],
+    "fact": "Pedro Pascal compared the helmeted bounty hunter's physical style to classic Western gunslingers and samurai heroes.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "cecdc70c5ea33c357f912a7a66c41383",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In Cobra Kai",
+    "question": "What martial art do the rival dojos teach?",
+    "answer": "Karate",
+    "aliases": [],
+    "fact": "Several cast members trained extensively so the show's elaborate tournament fights could use longer camera takes.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "29fa44765f58813d5387e7ef3916a144",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "At the Starcourt Mall in Stranger Things",
+    "question": "What nautical-themed ice cream shop employs Steve and Robin?",
+    "answer": "Scoops Ahoy",
+    "aliases": [
+      "Scoops"
+    ],
+    "fact": "The nautical uniforms became so popular that replica shops briefly appeared as real-world promotional pop-ups.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "b6ab9ad6fb1da6a857e648bfca7f3ad1",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "The role earned the American actor an Emmy.",
+    "question": "Which actor plays Winston Churchill in The Crown's first season?",
+    "answer": "John Lithgow",
+    "aliases": [
+      "Lithgow",
+      "John Arthur Lithgow"
+    ],
+    "fact": "The six-foot-four American actor used padding and posture changes to portray the much shorter British statesman.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "ee0a7bd0601fdfebf2ea3357dc0d9469",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In Orange Is the New Black",
+    "question": "What penitentiary houses Piper Chapman?",
+    "answer": "Litchfield",
+    "aliases": [
+      "Litchfield Penitentiary",
+      "Litchfield Federal Penitentiary"
+    ],
+    "fact": "The fictional prison was partly filmed at an abandoned children's psychiatric center in New York.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "941841d98cdeee1627df1d6865e817d3",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In The Umbrella Academy",
+    "question": "What number identifies the time-traveling sibling played by Aidan Gallagher?",
+    "answer": "Five",
+    "aliases": [
+      "Number Five",
+      "5",
+      "Number 5"
+    ],
+    "fact": "The character keeps his school uniform because time travel left his body stuck at age thirteen.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "bb71731a2f08a521bb98ff2e9166c270",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In Stranger Things",
+    "question": "What is Eleven's favorite brand of frozen waffles?",
+    "answer": "Eggo",
+    "aliases": [
+      "Eggos",
+      "Eggo waffles",
+      "Kellogg's Eggo"
+    ],
+    "fact": "Eleven walks out of a grocery store with boxes of them in the show's first season.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "cec0f5bdcf9b7707df0f90d4e9f157ad",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In Russian Doll",
+    "question": "What is the first name of the software engineer reliving her birthday party?",
+    "answer": "Nadia",
+    "aliases": [
+      "Nadia Vulvokov",
+      "Vulvokov"
+    ],
+    "fact": "The recurring birthday song was chosen partly for its cheerful contrast with the character's repeated deaths.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "ed0bbd19cf47519b9015749fc9a9a15b",
+    "topic": "tv",
+    "subtopic": "streaming hits (Stranger Things, Squid Game, The Crown)",
+    "context": "In Mindhunter",
+    "question": "What is the full name of Jonathan Groff's agent who interviews imprisoned serial killers?",
+    "answer": "Holden Ford",
+    "aliases": [
+      "Holden",
+      "Ford"
+    ],
+    "fact": "The fictional agent was loosely inspired by profiler John E. Douglas, whose memoir also supplied the series title.",
+    "difficulty": 0.88
+  },
+  {
+    "sourceKey": "5cfc8560414d4f264d9da8f697818025",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "The judge shared the panel with Paula Abdul and Simon Cowell.",
+    "question": "Which original American Idol judge frequently called contestants 'dawg'?",
+    "answer": "Randy Jackson",
+    "aliases": [
+      "Randy",
+      "Jackson",
+      "Randall Darius Jackson"
+    ],
+    "fact": "Before judging singers, he played bass for artists including Journey, Whitney Houston, and Mariah Carey.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "df9c3017acb05e0eb33e13006e463ffb",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "On The Great British Bake Off",
+    "question": "In which of the UK's four countries is the baking tent traditionally pitched?",
+    "answer": "England",
+    "aliases": [],
+    "fact": "The tent is deliberately open to outdoor temperatures, making chocolate and dough vulnerable to British weather.",
+    "difficulty": 0.39
+  },
+  {
+    "sourceKey": "e4ca138a338e1a2c6f27d986f1d807b8",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "On The Masked Singer",
+    "question": "What full-body disguise lets each celebrity sing anonymously before being unmasked?",
+    "answer": "Costume",
+    "aliases": [
+      "A costume",
+      "Mask",
+      "A mask",
+      "Costumes",
+      "Masks"
+    ],
+    "fact": "The elaborate outfits can weigh dozens of pounds and often require internal fans to cool performers.",
+    "difficulty": 0.29
+  },
+  {
+    "sourceKey": "51afe9ad6fbf1a35e0c8eae1e22be7da",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "On Survivor",
+    "question": "What final word completes the motto 'Outwit, Outplay, ___'?",
+    "answer": "Outlast",
+    "aliases": [],
+    "fact": "The three-part slogan appears on the logo and neatly summarizes the social, physical, and endurance game.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "0e47d5f9680cf094dfc3dbde170733d6",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "On The Biggest Loser",
+    "question": "Which physical change is measured as a percentage at the weekly weigh-in?",
+    "answer": "Weight loss",
+    "aliases": [
+      "Percentage of weight lost",
+      "Weight-loss percentage",
+      "Weight"
+    ],
+    "fact": "Contestants' results were ranked by percentage lost rather than raw pounds to compare different body sizes.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "622122cba110b6bcc8a3767af4563fac",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "The Netflix cast also includes fashion expert Tan France.",
+    "question": "Which grooming expert joined the Fab Five on the Queer Eye reboot?",
+    "answer": "Jonathan Van Ness",
+    "aliases": [
+      "Jonathan",
+      "Van Ness",
+      "JVN"
+    ],
+    "fact": "Before television fame, the former high-school cheerleader trained as a hairstylist at the Aveda Institute.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "ed405ca0ef34f88c7d6b1373fb945425",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "Boardroom scenes often ended with a contestant sent home.",
+    "question": "What two-word dismissal became the catchphrase of The Apprentice?",
+    "answer": "You're fired",
+    "aliases": [
+      "You are fired"
+    ],
+    "fact": "The finger-pointing catchphrase became so associated with the series that NBC sought trademark protection for merchandise.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "04bba28ea1d3fd52e2483003b01340a0",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "On Dancing with the Stars",
+    "question": "What trophy goes to the winning celebrity and professional partner?",
+    "answer": "Mirrorball Trophy",
+    "aliases": [
+      "Mirrorball",
+      "Mirror Ball Trophy",
+      "Mirror Ball"
+    ],
+    "fact": "The prize resembles a miniature disco ball, matching the ballroom competition's enthusiastic taste for sequins.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "86269da0eb67fc947a2537c8e1db7847",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "The participants must survive without a camera crew.",
+    "question": "Which History series follows contestants filming themselves in the wilderness?",
+    "answer": "Alone",
+    "aliases": [],
+    "fact": "With no camera crew beside them, participants manage batteries, memory cards, and framing while also finding food.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "c08a33f1cccd938235f1c3b965aaf8bf",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "On the singing competition The Voice",
+    "question": "What do coaches sit in that turns around when they like a singer?",
+    "answer": "Chair",
+    "aliases": [
+      "Chairs",
+      "Spinning chair",
+      "Red chair",
+      "Seat"
+    ],
+    "fact": "During blind auditions, the coaches initially face away from the stage to listen to each contestant.",
+    "difficulty": 0.11
+  },
+  {
+    "sourceKey": "27bd1fa063944e7f1b6dc07f18c2b478",
+    "topic": "tv",
+    "subtopic": "reality and competition shows",
+    "context": "On Project Runway",
+    "question": "Which mentor helped designers in the workroom with advice to “make it work”?",
+    "answer": "Tim Gunn",
+    "aliases": [
+      "Tim",
+      "Gunn",
+      "Timothy Gunn"
+    ],
+    "fact": "The phrase began as classroom advice during his long teaching career at Parsons School of Design.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "d903a4e59159f37d4cd0df6eaa8d1bef",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "On the children's show set on a New York street",
+    "question": "Which furry red Sesame Street monster speaks in a high-pitched third person?",
+    "answer": "Elmo",
+    "aliases": [],
+    "fact": "The puppet existed for years before performer Kevin Clash developed the giggly personality that made him famous.",
+    "difficulty": 0.11
+  },
+  {
+    "sourceKey": "5be3849ecc10cd84b7dcd141c8b7393d",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "On Dora the Explorer",
+    "question": "What is the name of Dora's monkey friend?",
+    "answer": "Boots",
+    "aliases": [
+      "Boots the Monkey"
+    ],
+    "fact": "His beloved red footwear was originally yellow during the character's early design stage.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "ff631b382a49cf741d03ffb9e18e8361",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "On Nickelodeon's show about tracking paw prints with a handy notebook",
+    "question": "What is the name of Steve's spotted puppy?",
+    "answer": "Blue",
+    "aliases": [
+      "Blue the dog",
+      "Blue the puppy"
+    ],
+    "fact": "Although colored blue, the clue-leaving animated dog is a girl.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "9aa28a8c303764374b1a69293facbfa4",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "On Hannah Montana",
+    "question": "What is the pop star's everyday identity?",
+    "answer": "Miley Stewart",
+    "aliases": [
+      "Miley",
+      "Miley Ray Stewart"
+    ],
+    "fact": "The protagonist was initially named Chloe before the writers renamed her to match Miley Cyrus.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "5bd1cf8cb3da4d400622c0caeb18017d",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "The Disney Channel series follows a middle-schooler and her animated inner voice.",
+    "question": "Which actress played the title character on Lizzie McGuire?",
+    "answer": "Hilary Duff",
+    "aliases": [
+      "Duff",
+      "Hilary Erhard Duff"
+    ],
+    "fact": "An animated alter ego voiced the character's private thoughts and wore a simplified version of her outfit.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "db206657151edac4cec83e94557c611a",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "On iCarly",
+    "question": "What is the full name of Carly's mischievous best friend and cohost?",
+    "answer": "Sam Puckett",
+    "aliases": [
+      "Sam",
+      "Samantha Puckett",
+      "Puckett"
+    ],
+    "fact": "Jennette McCurdy's character was famous for carrying a butter sock as an unexpectedly dairy-based weapon.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "e9dd597e6cb6c25f1c6b35e1ad797e73",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "On That's So Raven",
+    "question": "What is the title psychic teenager's surname?",
+    "answer": "Baxter",
+    "aliases": [
+      "Raven Baxter"
+    ],
+    "fact": "Raven-Symone's character often misinterprets her brief visions, creating the very mishaps she hopes to prevent.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "9905d02fa873f5057bea727663cf1897",
+    "topic": "tv",
+    "subtopic": "kids' and teen TV",
+    "context": "On The Magic School Bus",
+    "question": "What is the teacher's surname?",
+    "answer": "Frizzle",
+    "aliases": [
+      "Ms. Frizzle",
+      "Miss Frizzle",
+      "Valerie Frizzle"
+    ],
+    "fact": "Her dresses change to match each lesson, functioning as wearable previews of the day's scientific adventure.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "498cedbb69316920051e4de76fd6b615",
+    "topic": "tv",
+    "subtopic": "kids and teen TV",
+    "context": "In the children's cartoon about Dora and Boots",
+    "question": "What talking navigation tool helps Dora find her route?",
+    "answer": "Map",
+    "aliases": [
+      "The map",
+      "A map"
+    ],
+    "fact": "Map often describes a journey using three landmarks the audience can repeat.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "f147b9e05317819b25712aa01c846d37",
+    "topic": "tv",
+    "subtopic": "kids and teen TV",
+    "context": "On Sesame Street",
+    "question": "What color are Big Bird's feathers?",
+    "answer": "Yellow",
+    "aliases": [
+      "Bright yellow"
+    ],
+    "fact": "Big Bird's brown teddy bear has a name of its own, Radar.",
+    "difficulty": 0.08
+  },
+  {
+    "sourceKey": "f17e63a8b3dfd31be6cf62c768758bc3",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "On The Addams Family",
+    "question": "What name does the family give the disembodied hand that scurries around the house?",
+    "answer": "Thing",
+    "aliases": [
+      "Thing T. Thing",
+      "Thing Addams"
+    ],
+    "fact": "In the 1960s series, the hand usually emerged from boxes and was played by actor Ted Cassidy.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "86f9a433413c8ec396cf821a4c28930d",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "On Gilligan's Island",
+    "question": "What is the castaways' wrecked boat called?",
+    "answer": "Minnow",
+    "aliases": [
+      "S.S. Minnow",
+      "SS Minnow",
+      "The Minnow"
+    ],
+    "fact": "The vessel was named as a satirical jab at FCC chairman Newton Minow, who criticized television harshly.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "e24b3af8836a014c331ed6bbb82180db",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "On Knight Rider",
+    "question": "What four-letter name belongs to Michael Knight's talking car?",
+    "answer": "KITT",
+    "aliases": [
+      "K.I.T.T.",
+      "Knight Industries Two Thousand"
+    ],
+    "fact": "The glowing scanner on the modified Pontiac produced a distinctive swoosh borrowed from Battlestar Galactica sound effects.",
+    "difficulty": 0.63
+  },
+  {
+    "sourceKey": "7c3e67a904dedc3ce217ae83a4b53a76",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "On Bewitched",
+    "question": "What is the first name of Samantha Stephens's mortal husband?",
+    "answer": "Darrin",
+    "aliases": [
+      "Darrin Stephens",
+      "Darren"
+    ],
+    "fact": "Dick York and Dick Sargent both played the role, creating television's most famously unexplained recasting.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "bd6e41fdc583ec312988fb1170cb451c",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "In the 1960s Addams Family sitcom",
+    "question": "What do you do with your fingers twice during the theme tune?",
+    "answer": "Snap",
+    "aliases": [
+      "Snap them",
+      "Finger snap",
+      "Snap your fingers",
+      "Click",
+      "Click them",
+      "Click your fingers"
+    ],
+    "fact": "Composer Vic Mizzy wrote the jaunty theme that introduces the family.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "5bee4fde1bb6c0631f40f951c3de04d3",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "On Get Smart",
+    "question": "Which agent number identifies Maxwell Smart, the partner of Agent 99?",
+    "answer": "86",
+    "aliases": [
+      "Agent 86",
+      "Eighty-six",
+      "Eighty six"
+    ],
+    "fact": "The comedy's shoe phone became such an icon that one prop entered the Smithsonian collection.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "ab54f4615a7f6c95faa011e3b5c49c8e",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "Dorothy, Rose, Blanche, and Sophia share a house.",
+    "question": "Which Florida city is home to The Golden Girls?",
+    "answer": "Miami",
+    "aliases": [
+      "Miami, Florida"
+    ],
+    "fact": "The exterior house seen early in the series actually stood in Los Angeles before a replica was built.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "64f880bbbbf9f0faedb127041f237a81",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "In the 1960s British series The Prisoner",
+    "question": "What number is assigned to the spy taken to the Village?",
+    "answer": "Six",
+    "aliases": [
+      "Number Six",
+      "6",
+      "Number 6"
+    ],
+    "fact": "Patrick McGoohan insisted that the surreal series remain open to interpretation rather than explain every mystery.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "6894ff97f0bf83ca63faa13f07cf566e",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "In the British spy series The Avengers",
+    "question": "Which leather-clad agent did Diana Rigg play opposite John Steed?",
+    "answer": "Emma Peel",
+    "aliases": [
+      "Emma",
+      "Mrs. Peel",
+      "Peel"
+    ],
+    "fact": "Her surname came from the producers' desire for a character with 'man appeal,' shortened to M-appeal.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "678e35fdddf96059b492de82a7745254",
+    "topic": "tv",
+    "subtopic": "classic TV",
+    "context": "On Green Acres",
+    "question": "What is the name of the farming community where Oliver and Lisa Douglas settle?",
+    "answer": "Hooterville",
+    "aliases": [],
+    "fact": "The rural town also connects the sitcom's universe to Petticoat Junction and occasionally The Beverly Hillbillies.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "166aab2f9c2ee13464ad3610fe3ceac1",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "Vanna White joined him at the puzzle board the following year.",
+    "question": "Who began hosting the daytime Wheel of Fortune in 1981?",
+    "answer": "Pat Sajak",
+    "aliases": [
+      "Sajak",
+      "Patrick Leonard Sajdak",
+      "Patrick Sajdak"
+    ],
+    "fact": "Before spinning letters on television, he worked as an Army radio disc jockey in Vietnam.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "567be73f5bfd1ebb8bb54a96e228957c",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "On Jeopardy!",
+    "question": "Contestants must phrase responses as what kind of sentence?",
+    "answer": "Question",
+    "aliases": [
+      "A question",
+      "In the form of a question"
+    ],
+    "fact": "Contestants are given the clue as an answer, reversing the ordinary quiz format for a playful grammatical gimmick.",
+    "difficulty": 0.31
+  },
+  {
+    "sourceKey": "386900182f2d87f7ccc25c3f74eb29ee",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "At the start of The Price Is Right, four players estimate an item's price.",
+    "question": "What is the opening game in Contestants' Row called?",
+    "answer": "One Bid",
+    "aliases": [
+      "The One Bid"
+    ],
+    "fact": "Four contestants estimate one item's price without going over, and the closest advances onstage.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "8d27599538bef2e808260bb77381f88e",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "On Family Feud",
+    "question": "How many people are typically surveyed for each question?",
+    "answer": "100",
+    "aliases": [
+      "One hundred",
+      "A hundred"
+    ],
+    "fact": "The famous survey answers come from polling firms that contact people without revealing the show's identity.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "ce16a36c87e9bd601f40581566d2eb68",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "The original British quiz show asked players to vote each other off.",
+    "question": "Who delivered The Weakest Link's famous farewell?",
+    "answer": "Anne Robinson",
+    "aliases": [
+      "Robinson",
+      "Anne Josephine Robinson"
+    ],
+    "fact": "Her stern persona contrasted with a journalism career that included newspaper columns and consumer-affairs reporting.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "0a4fb4bc5e4177c04c0cd72b12713bd8",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "On Press Your Luck",
+    "question": "What cartoon creature wipes out a player's winnings when the board lands on it?",
+    "answer": "Whammy",
+    "aliases": [
+      "The Whammy",
+      "Whammies"
+    ],
+    "fact": "The mischievous animations often parody pop culture before gleefully wiping out a player's score.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "c8c074f60af58f94e26eb52d45f3fed4",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "On the 1970s Match Game",
+    "question": "Which actor with large glasses often sat beside Brett Somers?",
+    "answer": "Charles Nelson Reilly",
+    "aliases": [
+      "Reilly",
+      "Charles Reilly",
+      "CNR"
+    ],
+    "fact": "His oversized glasses, sailor caps, and theatrical reactions made him nearly as recognizable as the contestants.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "ee316b33d62276cec5bb85f775fec07b",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "On the U.S. version of Deal or No Deal",
+    "question": "What kind of closed container hides each possible cash prize?",
+    "answer": "Briefcase",
+    "aliases": [
+      "Case",
+      "Suitcase",
+      "Metal case",
+      "A briefcase"
+    ],
+    "fact": "Opening other cases removes possible dollar amounts from the board and changes the banker's offer.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "0abbbea442807b168a32e6636ff2be86",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "Twenty-One became the subject of the film Quiz Show.",
+    "question": "Which Columbia professor admitted receiving answers in advance?",
+    "answer": "Charles Van Doren",
+    "aliases": [
+      "Van Doren",
+      "Charles Lincoln Van Doren"
+    ],
+    "fact": "He eventually admitted receiving answers in advance, helping prompt congressional investigations into rigged quiz shows.",
+    "difficulty": 0.94
+  },
+  {
+    "sourceKey": "07839cd500d4a584d6d98a73b4ded0bd",
+    "topic": "tv",
+    "subtopic": "game shows",
+    "context": "In the original format of the million-dollar quiz hosted in Britain by Chris Tarrant",
+    "question": "Which lifeline lets a contestant call someone they know?",
+    "answer": "Phone a Friend",
+    "aliases": [
+      "Call a friend",
+      "Phone-a-friend"
+    ],
+    "fact": "The other two original lifelines were Ask the Audience and Fifty-Fifty.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "2470d1fa9abf5f35ac347c2d5ff4ba8c",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "In Doctor Who",
+    "question": "What is the Doctor's time-and-space machine called?",
+    "answer": "TARDIS",
+    "aliases": [
+      "The TARDIS",
+      "Time and Relative Dimension in Space"
+    ],
+    "fact": "Its police-box exterior remained stuck after a camouflage mechanism called the chameleon circuit malfunctioned.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "9eb5706bc02abd728119017c31d776ef",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On the original Star Trek",
+    "question": "What is Doctor McCoy's nickname?",
+    "answer": "Bones",
+    "aliases": [
+      "Doctor Bones",
+      "Dr. Bones"
+    ],
+    "fact": "The nickname echoes the old term 'sawbones,' a word once used for physicians and especially surgeons.",
+    "difficulty": 0.7
+  },
+  {
+    "sourceKey": "65eb22c7b65e1e9c0c5383de9cd0800a",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On The X-Files",
+    "question": "What is Agent Scully's first name?",
+    "answer": "Dana",
+    "aliases": [
+      "Dana Scully",
+      "Scully"
+    ],
+    "fact": "Gillian Anderson's skeptical scientist helped inspire many women to pursue careers in science and medicine.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "e0720122b2a48bbfdd74eb31d81249e5",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On Battlestar Galactica",
+    "question": "What robotic civilization threatens humanity?",
+    "answer": "Cylons",
+    "aliases": [
+      "Cylon",
+      "The Cylons"
+    ],
+    "fact": "The 2004 series reinvented some models as humans, making paranoia as dangerous as chrome battle robots.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "56454623f4cd4a96016209ae60367806",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On Star Trek: Deep Space Nine",
+    "question": "What is the surname of Benjamin, the officer who takes command of the station?",
+    "answer": "Sisko",
+    "aliases": [
+      "Benjamin Sisko",
+      "Ben Sisko",
+      "Captain Sisko",
+      "Commander Sisko"
+    ],
+    "fact": "Avery Brooks became the first Black performer to lead a Star Trek series.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "118ec3ad63360a7aa099f98cb17592df",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "In Doctor Who",
+    "question": "What is the name of the Doctor's robot dog?",
+    "answer": "K-9",
+    "aliases": [
+      "K9",
+      "K-9 Mark I",
+      "K9 Mark I"
+    ],
+    "fact": "The metal companion debuted in 1977 and addressed the Doctor with the perfectly mechanical honorific 'Master.'",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "3963ddfa3cbd71883bc02c6bd453dc37",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On Firefly",
+    "question": "What first name does the cheerful mechanic Frye go by aboard Serenity?",
+    "answer": "Kaylee",
+    "aliases": [
+      "Kaylee Frye",
+      "Kaywinnet Lee Frye"
+    ],
+    "fact": "Jewel Staite ate chocolate before filming because the character was written as happily fond of food.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "0886e6dbaf287fad7c6c0c0415a4e6ff",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On Orphan Black, a scientist named Cosima and a hustler named Sarah turn out to be clones.",
+    "question": "Which actor plays both Cosima and Sarah?",
+    "answer": "Tatiana Maslany",
+    "aliases": [
+      "Maslany",
+      "Tatiana Gabriele Maslany"
+    ],
+    "fact": "Motion-control cameras and body doubles let her argue, dance, and even impersonate one clone as another.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "4a3a66a48e925a97a7a83e1156da1d6c",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On Quantum Leap",
+    "question": "What is the nickname of Sam Beckett's holographic guide?",
+    "answer": "Al",
+    "aliases": [
+      "Al Calavicci",
+      "Albert Calavicci",
+      "Admiral Calavicci"
+    ],
+    "fact": "Dean Stockwell's colorful suits made the hologram look gloriously out of place in nearly every historical period.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "f4e64a59d87567459334093bbbacadb3",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "In the original Star Trek",
+    "question": "What word completes Spock's greeting “Live long and ___”?",
+    "answer": "Prosper",
+    "aliases": [
+      "Prosper."
+    ],
+    "fact": "The familiar raised-hand greeting first appeared in the episode Amok Time.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "669bb457e4a6a08d7ed70661d990c682",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On Farscape, a group of travelers escapes aboard a living vessel.",
+    "question": "What is the name of the Leviathan they call home?",
+    "answer": "Moya",
+    "aliases": [],
+    "fact": "Creature Shop puppetry gave the ship's alien passengers tactile faces and movements uncommon in television science fiction.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "72f0820d224b0b0c4c7eb08b4d3c9a66",
+    "topic": "tv",
+    "subtopic": "sci-fi TV (Doctor Who, Star Trek)",
+    "context": "On Red Dwarf",
+    "question": "What is the name of the ship's computer who advises Lister and Rimmer?",
+    "answer": "Holly",
+    "aliases": [],
+    "fact": "The computer was portrayed by Norman Lovett and later Hattie Hayridge, with both versions sharing an IQ of 6,000.",
+    "difficulty": 0.86
   }
 ]

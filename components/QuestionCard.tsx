@@ -23,7 +23,7 @@ type Props = {
 export default function QuestionCard({ q, done, outcome, liked, timeLeftFrac, secondsLeft, heartPop, onLike, onMenu, onTap }: Props) {
   const parts = q.question.split(/_{3,}/);
   const filledClass = outcome === "correct" ? "good" : "miss";
-  const long = q.question.length > 155;
+  const long = q.question.length + q.context.length > 157;
 
   return (
     <article className={`card ${long ? "dense" : ""}`} onClick={onTap}>
@@ -61,6 +61,7 @@ export default function QuestionCard({ q, done, outcome, liked, timeLeftFrac, se
       </div>
 
       <div className="card-body">
+        <p className="question-context">{q.context}</p>
         <p className="question">
           {parts.length > 1 ? (
             <>

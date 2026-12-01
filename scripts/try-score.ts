@@ -23,12 +23,12 @@ function axis0(): Embedding {
 }
 
 const bank: Question[] = [
-  { id: "easy", topicId: "t", question: "Easy question?", answer: "a", aliases: [], fact: "f", difficulty: 0.1, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
-  { id: "target", topicId: "t", question: "Target question?", answer: "a", aliases: [], fact: "f", difficulty: 0.3, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
-  { id: "medium", topicId: "t", question: "Medium question?", answer: "a", aliases: [], fact: "f", difficulty: 0.5, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
-  { id: "hard", topicId: "t", question: "Hard question?", answer: "a", aliases: [], fact: "f", difficulty: 0.8, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
-  { id: "loved", topicId: "t", question: "Loved question?", answer: "a", aliases: [], fact: "f", difficulty: 0.3, embedding: axis0(), likeCount: 40, dislikeCount: 2 },
-  { id: "hated", topicId: "t", question: "Hated question?", answer: "a", aliases: [], fact: "f", difficulty: 0.3, embedding: axis0(), likeCount: 2, dislikeCount: 40 },
+  { id: "easy", topicId: "t", context: "Quiz", question: "Easy question?", answer: "a", aliases: [], fact: "f", difficulty: 0.1, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
+  { id: "target", topicId: "t", context: "Quiz", question: "Target question?", answer: "a", aliases: [], fact: "f", difficulty: 0.3, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
+  { id: "medium", topicId: "t", context: "Quiz", question: "Medium question?", answer: "a", aliases: [], fact: "f", difficulty: 0.5, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
+  { id: "hard", topicId: "t", context: "Quiz", question: "Hard question?", answer: "a", aliases: [], fact: "f", difficulty: 0.8, embedding: axis0(), likeCount: 5, dislikeCount: 5 },
+  { id: "loved", topicId: "t", context: "Quiz", question: "Loved question?", answer: "a", aliases: [], fact: "f", difficulty: 0.3, embedding: axis0(), likeCount: 40, dislikeCount: 2 },
+  { id: "hated", topicId: "t", context: "Quiz", question: "Hated question?", answer: "a", aliases: [], fact: "f", difficulty: 0.3, embedding: axis0(), likeCount: 2, dislikeCount: 40 },
 ];
 
 const globalMean = globalLikeRate(bank);

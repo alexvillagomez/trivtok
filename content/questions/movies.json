@@ -1,7 +1,9 @@
 [
   {
+    "sourceKey": "a1522ecb31b3a297b3874035e8391546",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
+    "context": "In Disney's fairy tale about seven dwarfs",
     "question": "What is the name of the princess who bites a poisoned apple?",
     "answer": "Snow White",
     "aliases": [
@@ -9,33 +11,39 @@
       "Snow White and the Seven Dwarves"
     ],
     "fact": "Skeptics in Hollywood nicknamed the risky project 'Disney's Folly' before the film became a huge hit.",
-    "difficulty": 0.1
+    "difficulty": 0.07
   },
   {
+    "sourceKey": "37202d791f41a3ee29f9f8b389cabd92",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
+    "context": "In Toy Story",
     "question": "Which space-ranger action figure becomes Woody's rival?",
     "answer": "Buzz Lightyear",
     "aliases": [
       "Buzz"
     ],
     "fact": "The toy is named after astronaut Buzz Aldrin, the second person to walk on the Moon.",
-    "difficulty": 0.15
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "3321fd1dd0ce8d6e826e2604aa1a387f",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
-    "question": "What is the name of the anxious clownfish dad?",
+    "context": "In Finding Nemo",
+    "question": "What is the name of Nemo's anxious father?",
     "answer": "Marlin",
     "aliases": [
       "Marlin the clownfish"
     ],
     "fact": "Ellen DeGeneres voices Dory, the forgetful blue tang who helps Marlin search the ocean.",
-    "difficulty": 0.35
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "e85f9ba761b6f2bd7be4a4c53410c858",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
+    "context": "In Pixar's Up",
     "question": "What is the name of the grumpy widower who lifts his house with balloons?",
     "answer": "Carl",
     "aliases": [
@@ -43,20 +51,24 @@
       "Fredricksen"
     ],
     "fact": "Up was nominated for Best Picture in a year when the Academy expanded the category to ten films.",
-    "difficulty": 0.45
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "044e89c47824277572929fc2cae3a69b",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
+    "context": "In The Lion King",
     "question": "What is the name of the lion cub who grows up to become king?",
     "answer": "Simba",
     "aliases": [],
     "fact": "The Lion King's story was loosely inspired by Shakespeare's Hamlet, with a villainous uncle and a lost prince.",
-    "difficulty": 0.1
+    "difficulty": 0.11
   },
   {
+    "sourceKey": "ae06f699b02cad0f31502e0f0ae10470",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
+    "context": "In Ratatouille",
     "question": "What is the name of the rat with a talent for cooking?",
     "answer": "Remy",
     "aliases": [
@@ -66,48 +78,58 @@
     "difficulty": 0.35
   },
   {
+    "sourceKey": "a530c58c1d8d21122f7b3370fe25432f",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
-    "question": "What is the name of the sister with ice powers?",
+    "context": "In Frozen",
+    "question": "Which of the two royal sisters can create ice and snow?",
     "answer": "Elsa",
     "aliases": [],
     "fact": "The song 'Let It Go' from Frozen won the Academy Award for Best Original Song.",
-    "difficulty": 0.08
+    "difficulty": 0.07
   },
   {
+    "sourceKey": "d32edf329e2be80c3cc7af4a7aad26e2",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
+    "context": "In Disney's Moana",
     "question": "What is the name of the demigod who helps Moana?",
     "answer": "Maui",
     "aliases": [],
     "fact": "Maui is voiced by Dwayne Johnson, who was a professional wrestler before he became an actor.",
-    "difficulty": 0.35
+    "difficulty": 0.31
   },
   {
+    "sourceKey": "fafc9a2ab188e61dc9b78ed8c186c5a5",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
-    "question": "Which animated film was the first nominated for Best Picture?",
+    "context": "In 1991, Disney adapted a fairy tale about an enchanted rose.",
+    "question": "Which animated feature became the first to earn a Best Picture nomination?",
     "answer": "Beauty and the Beast",
     "aliases": [
       "Beauty & the Beast",
       "Beauty and Beast"
     ],
     "fact": "Lumiere, the talking candelabra, is voiced by Jerry Orbach, who later starred on TV's Law & Order.",
-    "difficulty": 0.4
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "1b2d5e51d102c931dbe987e193bc2540",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
-    "question": "Which bright yellow emotion leads the team in Inside Out?",
+    "context": "Inside Riley's mind in Pixar's Inside Out",
+    "question": "Which bright yellow emotion takes charge at headquarters?",
     "answer": "Joy",
     "aliases": [],
     "fact": "Amy Poehler voices Joy, and the film's core idea is that sadness can be useful, too.",
-    "difficulty": 0.12
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "df03b167a10c47622de3e18a4fdd4dc0",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
-    "question": "At Monsters, Inc., what is the name of the top scarer?",
+    "context": "On the scare floor in Monsters, Inc.",
+    "question": "Which blue, furry monster works alongside Mike Wazowski?",
     "answer": "Sulley",
     "aliases": [
       "James Sullivan",
@@ -115,11 +137,13 @@
       "Sullivan"
     ],
     "fact": "Monsters, Inc. was directed by Pete Docter, who went on to direct Up and Inside Out.",
-    "difficulty": 0.35
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "088d6bb5d86e1cc2cddcd70e8e25ae1f",
     "topic": "movies",
     "subtopic": "Star Wars",
+    "context": "In Star Wars",
     "question": "What is Anakin Skywalker's Sith name?",
     "answer": "Darth Vader",
     "aliases": [
@@ -129,9 +153,11 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "2d4e72cc899c349b576942d3ed4492d2",
     "topic": "movies",
     "subtopic": "Star Wars",
-    "question": "What is the name of the hermit who trains Luke Skywalker?",
+    "context": "In the original Star Wars film",
+    "question": "Which Jedi hermit gives Luke his father's lightsaber on Tatooine?",
     "answer": "Obi Wan Kenobi",
     "aliases": [
       "Obi-Wan",
@@ -141,11 +167,13 @@
       "Kenobi"
     ],
     "fact": "Alec Guinness, who played Obi-Wan, also played the criminal Fagin in David Lean's 1948 Oliver Twist.",
-    "difficulty": 0.15
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "963ff2f21f96c6d9469538fb1a7eeabd",
     "topic": "movies",
     "subtopic": "Star Wars",
+    "context": "Aboard the Millennium Falcon in Star Wars",
     "question": "What is the name of the Wookiee co-pilot?",
     "answer": "Chewbacca",
     "aliases": [
@@ -155,73 +183,87 @@
     "difficulty": 0.2
   },
   {
+    "sourceKey": "45e1d10788d1ce0f71449b98ec4a6c30",
     "topic": "movies",
     "subtopic": "Star Wars",
+    "context": "In Star Wars",
     "question": "What is the name of Han Solo's ship?",
     "answer": "Millennium Falcon",
     "aliases": [
       "Falcon"
     ],
     "fact": "A parsec measures distance, not time, which is why fans argued for decades over Han's Kessel Run boast.",
-    "difficulty": 0.35
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "0f49c39ebd5b49ee878039b4269ef4ab",
     "topic": "movies",
     "subtopic": "Star Wars",
-    "question": "What country's sand dunes stood in for Tatooine?",
+    "context": "During filming of the original Star Wars",
+    "question": "Which North African country's desert stood in for Tatooine?",
     "answer": "Tunisia",
     "aliases": [
       "Tunisian Republic"
     ],
     "fact": "Some of the Tatooine sets were built in Tunisia and still stand today as tourist attractions, including a hotel.",
-    "difficulty": 0.35
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "2dbf3595407c2066a99ff490ec4220a4",
     "topic": "movies",
     "subtopic": "Star Wars",
-    "question": "What is the name of the gambler who betrays Han Solo?",
+    "context": "In The Empire Strikes Back",
+    "question": "Which administrator of Cloud City turns Han Solo over to Darth Vader?",
     "answer": "Lando Calrissian",
     "aliases": [
       "Lando"
     ],
     "fact": "Billy Dee Williams, who plays Lando, later played Harvey Dent in Tim Burton's 1989 Batman film.",
-    "difficulty": 0.65
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "32626cfec3579ca5b1920ac6c5682e4a",
     "topic": "movies",
     "subtopic": "Star Wars",
+    "context": "In The Empire Strikes Back",
     "question": "What is the name of the tiny green Jedi Master who trains Luke?",
     "answer": "Yoda",
     "aliases": [],
     "fact": "Frank Oz, the puppeteer behind Yoda, also performed Miss Piggy in The Muppets.",
-    "difficulty": 0.12
+    "difficulty": 0.11
   },
   {
+    "sourceKey": "4be8d8e12b0f537b71e5d2d605b60d70",
     "topic": "movies",
     "subtopic": "Star Wars",
+    "context": "In Star Wars: A New Hope",
     "question": "What is the name of the Empire's superweapon battle station?",
     "answer": "Death Star",
     "aliases": [
       "Deathstar"
     ],
     "fact": "The Death Star's fatal flaw was a two-meter-wide exhaust port that Luke's fighter could hit.",
-    "difficulty": 0.15
+    "difficulty": 0.18
   },
   {
+    "sourceKey": "60961a3b41745a0b615027a1f948e975",
     "topic": "movies",
     "subtopic": "Star Wars",
-    "question": "Who is the bounty hunter with a jetpack and armor called 'Mandalorian'?",
+    "context": "In The Empire Strikes Back",
+    "question": "Which armored bounty hunter tracks the Millennium Falcon to Cloud City?",
     "answer": "Boba Fett",
     "aliases": [
       "Fett",
       "Boba"
     ],
     "fact": "Boba Fett first appeared in the 1978 Star Wars Holiday Special, a TV special that fans rarely revisit.",
-    "difficulty": 0.65
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "669c1cb9c56fea191a98b994cb968a15",
     "topic": "movies",
     "subtopic": "Star Wars",
+    "context": "In The Empire Strikes Back",
     "question": "Which smuggler is frozen in carbonite?",
     "answer": "Han Solo",
     "aliases": [
@@ -229,46 +271,54 @@
       "Solo"
     ],
     "fact": "Harrison Ford, who played Han, worked as a professional carpenter before he became an actor.",
-    "difficulty": 0.12
+    "difficulty": 0.3
   },
   {
+    "sourceKey": "895d3f1353c532f066666ea71dd82d3a",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
-    "question": "What is the name of the castle school Harry Potter attends?",
+    "context": "In Harry Potter",
+    "question": "Which school of witchcraft and wizardry does Harry attend?",
     "answer": "Hogwarts",
     "aliases": [
       "Hogwarts School of Witchcraft and Wizardry",
       "Hogwarts School"
     ],
     "fact": "The Hogwarts Express leaves from Platform Nine and Three-Quarters at King's Cross Station in London.",
-    "difficulty": 0.05
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "18fbe233ccbde4679cf05bf876986cfb",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
+    "context": "In the game of Quidditch in Harry Potter",
     "question": "What tiny winged ball must the Seeker catch to end a match?",
     "answer": "Snitch",
     "aliases": [
       "Golden Snitch"
     ],
     "fact": "The Golden Snitch is worth 150 points, so catching it ends the match with a huge bonus.",
-    "difficulty": 0.35
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "ba57dd844ad575ea4ddbef2c089ceaa9",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
-    "question": "What is the surname of the headmaster named Albus?",
+    "context": "In Harry Potter",
+    "question": "What is the last name of Hogwarts headmaster Albus?",
     "answer": "Dumbledore",
     "aliases": [
       "Albus Dumbledore",
       "Albus Percival Wulfric Brian Dumbledore"
     ],
     "fact": "Dumbledore's full name is Albus Percival Wulfric Brian Dumbledore, a mouthful even for a wizard.",
-    "difficulty": 0.35
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "bb1285ead503896af0a713bcaeeb7a6e",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
+    "context": "In The Fellowship of the Ring",
     "question": "Which wizard shouts 'You shall not pass!' at the Balrog?",
     "answer": "Gandalf",
     "aliases": [
@@ -277,32 +327,38 @@
       "Mithrandir"
     ],
     "fact": "Gandalf's elvish name is Mithrandir, which means 'grey pilgrim' in Sindarin.",
-    "difficulty": 0.4
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "dcbf917b25edb03095845ee35198f607",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
-    "question": "What is the name of the wizarding bank?",
+    "context": "In Harry Potter",
+    "question": "What is the name of the goblin-run bank in Diagon Alley?",
     "answer": "Gringotts",
     "aliases": [
       "Gringotts Wizarding Bank",
       "Gringotts Bank"
     ],
     "fact": "In Deathly Hallows, Harry and his friends escape Gringotts by riding a dragon out of the bank.",
-    "difficulty": 0.45
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "f4fc9dfa6927efb3bb5c00fbba339641",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
+    "context": "In Harry Potter",
     "question": "What is the name of Voldemort's snake?",
     "answer": "Nagini",
     "aliases": [],
     "fact": "Neville Longbottom destroys Nagini, the last Horcrux, with the Sword of Gryffindor during the Battle of Hogwarts.",
-    "difficulty": 0.65
+    "difficulty": 0.67
   },
   {
+    "sourceKey": "0bd32efe7e82d0ee08b2c14605691605",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
+    "context": "Lucy meets a magical queen beyond the wardrobe.",
     "question": "Who played the White Witch in the 2005 film The Chronicles of Narnia?",
     "answer": "Tilda Swinton",
     "aliases": [
@@ -310,31 +366,37 @@
       "Katherine Matilda Swinton"
     ],
     "fact": "The Chronicles of Narnia won the Academy Award for Best Makeup at the 2006 ceremony.",
-    "difficulty": 0.3
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "95252787f7cf7e8db5e7b219a617d5c6",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
-    "question": "What is the name of the magical land Dorothy visits?",
+    "context": "In the film starring Judy Garland",
+    "question": "Which magical land does Dorothy reach after a tornado hits Kansas?",
     "answer": "Oz",
     "aliases": [
       "Land of Oz"
     ],
     "fact": "The ruby slippers were silver in L. Frank Baum's book, and MGM changed them to ruby for the Technicolor film.",
-    "difficulty": 0.35
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "b45ff34235f58ad6880ad0f9321a81e9",
     "topic": "movies",
     "subtopic": "Harry Potter and fantasy films",
-    "question": "What is the name of Shrek's chatty sidekick?",
+    "context": "In the first Shrek movie",
+    "question": "Which talkative traveling companion is voiced by Eddie Murphy?",
     "answer": "Donkey",
     "aliases": [],
     "fact": "Eddie Murphy voiced Donkey, while Mike Myers gave the ogre Shrek his Scottish accent.",
-    "difficulty": 0.1
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "413d529245c030406d1b5705f9726b10",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
+    "context": "The film introduced Robert Downey Jr.'s Tony Stark.",
     "question": "Who directed the 2008 film Iron Man and also played Happy Hogan?",
     "answer": "Jon Favreau",
     "aliases": [
@@ -342,62 +404,74 @@
       "Jonathan Favreau"
     ],
     "fact": "Jon Favreau helped launch the Marvel Cinematic Universe and continued playing Happy Hogan in later films.",
-    "difficulty": 0.1
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "75e6153a29bf3e372004532dca636e39",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
+    "context": "In Black Panther",
     "question": "What is the rare metal that powers Wakanda's technology?",
     "answer": "Vibranium",
     "aliases": [],
     "fact": "Vibranium absorbs kinetic energy, which is why Captain America's shield can take a beating and bounce back.",
-    "difficulty": 0.35
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "50535496f7318961d6d1ab2f4363a987",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
+    "context": "In Avengers: Infinity War",
     "question": "What is the name of the Mad Titan who wears the Infinity Gauntlet?",
     "answer": "Thanos",
     "aliases": [],
     "fact": "Thanos first appeared in Marvel comics in 1973, created by writer and artist Jim Starlin.",
-    "difficulty": 0.35
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "f2eef76776155864c9a3ab55c97a67b7",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
+    "context": "The director first worked with Michael B. Jordan on Fruitvale Station.",
     "question": "Which filmmaker directed Black Panther?",
     "answer": "Ryan Coogler",
     "aliases": [
       "Coogler"
     ],
     "fact": "Black Panther won three Oscars, for costume design, production design, and original score.",
-    "difficulty": 0.65
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "af445424d5ab17524ee3cee93af3ec4d",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
-    "question": "What is the name of Peter Parker's aunt?",
+    "context": "In Spider-Man",
+    "question": "What is the first name of the aunt who raises Peter Parker?",
     "answer": "May Parker",
     "aliases": [
       "Aunt May",
       "May"
     ],
     "fact": "Stan Lee and Steve Ditko created Spider-Man for the comic Amazing Fantasy number 15 in 1962.",
-    "difficulty": 0.36
+    "difficulty": 0.27
   },
   {
+    "sourceKey": "226772cea90b354c106283504f23b7c3",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
+    "context": "In Guardians of the Galaxy",
     "question": "Which tree-like Guardian repeats 'I am ___'?",
     "answer": "Groot",
     "aliases": [],
     "fact": "Vin Diesel voices Groot, who has only a handful of words in the first film.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "0f38b46eab0b5bb6fe23ddfeb0e3d454",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
-    "question": "What is the surname of the surgeon who becomes Sorcerer Supreme?",
+    "context": "In the Marvel films",
+    "question": "What is the surname of Stephen, the surgeon who studies magic after a car crash?",
     "answer": "Strange",
     "aliases": [
       "Stephen Strange",
@@ -406,96 +480,114 @@
       "Dr Strange"
     ],
     "fact": "In the comics, Doctor Strange's cape is the Cloak of Levitation, which chooses its own wearer.",
-    "difficulty": 0.45
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "1020891014e9f243dfdc8d51ef1a1759",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
+    "context": "In Marvel's 2015 shrinking-hero film",
     "question": "What is the name of the thief who becomes Ant-Man?",
     "answer": "Scott Lang",
     "aliases": [
       "Lang"
     ],
     "fact": "Michael Douglas plays Hank Pym, the scientist who created the original Ant-Man suit in the film.",
-    "difficulty": 0.65
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "0ee7ab3e8ab335d583e81471e6ef0262",
     "topic": "movies",
     "subtopic": "Marvel and superhero films",
-    "question": "What is the real name of the hero, Captain America?",
+    "context": "In the original Avengers lineup",
+    "question": "What is Captain America's civilian name?",
     "answer": "Steve Rogers",
     "aliases": [
       "Steve",
       "Rogers"
     ],
     "fact": "Captain America first appeared in comics in 1941, drawn by Jack Kirby and written with Joe Simon.",
-    "difficulty": 0.15
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "33cd8bd097355ee5506e208f67b84694",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "In Casablanca",
     "question": "What is the first name of the cynical club owner played by Humphrey Bogart?",
     "answer": "Rick",
     "aliases": [
       "Rick Blaine"
     ],
     "fact": "The script was rewritten while the film was shot, so the ending was not finished until late in production.",
-    "difficulty": 0.35
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "ae48810ba2f1a7c97eff836c13b262fc",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
-    "question": "What is the one word whispered by Charles Foster Kane?",
+    "context": "In the opening scene of Citizen Kane",
+    "question": "What word does the dying newspaper publisher whisper?",
     "answer": "Rosebud",
     "aliases": [],
     "fact": "Citizen Kane was Welles's first feature film, made when he was only 25 years old.",
-    "difficulty": 0.35
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "1cab72c930494ef19589c71a41b96820",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "In Gone with the Wind",
     "question": "What is the first name of the heroine Vivien Leigh plays?",
     "answer": "Scarlett",
     "aliases": [
       "Scarlett O'Hara"
     ],
     "fact": "Gone with the Wind held the title of highest-grossing film for decades, and it still ranks near the top after inflation.",
-    "difficulty": 0.35
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "68cd109808b5c11b51444c16cc17cf5c",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "In The Maltese Falcon",
     "question": "What is the name of the private eye played by Humphrey Bogart?",
     "answer": "Sam Spade",
     "aliases": [
       "Spade"
     ],
     "fact": "The Maltese Falcon was John Huston's directing debut, and his father Walter Huston co-starred as the villain.",
-    "difficulty": 0.45
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "3cdeb890c85e21550398ef6528a11064",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "The film's most famous scene is a chariot race.",
     "question": "Which Charlton Heston epic tied Titanic and The Return of the King for the most Oscars, winning eleven?",
     "answer": "Ben Hur",
     "aliases": [
       "Ben-Hur"
     ],
     "fact": "Ben-Hur tied Titanic and The Return of the King for the most Oscars, winning eleven.",
-    "difficulty": 0.65
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "34dffa0eb6ad4c2a74a0e3e32ed8d5cf",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "In The Wizard of Oz",
     "question": "What is the name of Dorothy's little dog in the film?",
     "answer": "Toto",
     "aliases": [],
     "fact": "Toto was played by a female Cairn terrier named Terry, who was paid $125 a week for the role.",
-    "difficulty": 0.15
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "d6aacad1088e1adbb780ac6c7cd91ac6",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "Chaplin's bowler hat, cane, and oversize shoes became his signature costume.",
     "question": "What is the name of Charlie Chaplin's famous screen character?",
     "answer": "The Tramp",
     "aliases": [
@@ -503,75 +595,89 @@
       "Little Tramp"
     ],
     "fact": "Chaplin's Tramp first appeared on screen in 1914, and Chaplin wrote, directed, and starred in most of his films.",
-    "difficulty": 0.2
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "3a3cfa3c499d6df251fe4832f54741fa",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "The actor spent hours in makeup for the role.",
     "question": "Which actor played the monster in the 1931 film Frankenstein?",
     "answer": "Boris Karloff",
     "aliases": [
       "Karloff"
     ],
     "fact": "Karloff's name was left off the original 1931 credits, which showed a question mark instead.",
-    "difficulty": 0.4
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "735d351e33648fddb70f11a86f72c3a4",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
+    "context": "Dorothy sings “Over the Rainbow” at her Kansas farm.",
     "question": "Which young actress played Dorothy in The Wizard of Oz?",
     "answer": "Judy Garland",
     "aliases": [
       "Garland"
     ],
     "fact": "Judy Garland was about 16 years old during filming, and she sang 'Over the Rainbow' for the role.",
-    "difficulty": 0.35
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "4c16706876387533e3e4e04625749df2",
     "topic": "movies",
     "subtopic": "Classic Hollywood",
-    "question": "What is the name of Audrey Hepburn's character in Breakfast at Tiffany's?",
+    "context": "Breakfast at Tiffany's opens outside a New York jewelry store.",
+    "question": "What is the name of the character Audrey Hepburn plays?",
     "answer": "Holly Golightly",
     "aliases": [
       "Holly",
       "Golightly"
     ],
     "fact": "Givenchy designed Hepburn's little black dress for the film, and it is one of cinema's most famous costumes.",
-    "difficulty": 0.65
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "faa89834bfd281adcf9552077b56ecc2",
     "topic": "movies",
     "subtopic": "The Oscars",
-    "question": "Who holds the record for the most Academy Awards won?",
+    "context": "One producer repeatedly won for animated shorts.",
+    "question": "Who won 22 competitive Academy Awards over the course of his career?",
     "answer": "Walt Disney",
     "aliases": [
       "Walter Disney",
       "Disney"
     ],
     "fact": "Walt Disney earned 22 Oscars over his career, the most any individual has ever won.",
-    "difficulty": 0.65
+    "difficulty": 0.67
   },
   {
+    "sourceKey": "51289e642689d3995353c2ce68b24153",
     "topic": "movies",
     "subtopic": "The Oscars",
+    "context": "At the inaugural Academy Awards, the top prize went to a silent film about fighter pilots.",
     "question": "What was the title of the first Best Picture Oscar winner?",
     "answer": "Wings",
     "aliases": [],
     "fact": "The first Academy Awards ceremony lasted only about fifteen minutes, far shorter than today's broadcasts.",
-    "difficulty": 0.75
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "75fb8091a07984474ba8bbe12827a37f",
     "topic": "movies",
     "subtopic": "The Oscars",
-    "question": "What film was that Best Picture winner?",
+    "context": "Bong Joon Ho directed a thriller about two families in Seoul.",
+    "question": "Which South Korean film won Best Picture at the 2020 Oscars?",
     "answer": "Parasite",
     "aliases": [],
     "fact": "Parasite won four Oscars that night, becoming the first non-English-language film to win Best Picture.",
-    "difficulty": 0.2
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "4c65b9f7c6ae035d91e9680159a3e71c",
     "topic": "movies",
     "subtopic": "The Oscars",
+    "context": "Steven Spielberg directed the 2012 presidential drama.",
     "question": "Which British actor won Best Actor for playing Abraham Lincoln?",
     "answer": "Daniel Day Lewis",
     "aliases": [
@@ -583,40 +689,48 @@
     "difficulty": 0.65
   },
   {
+    "sourceKey": "4cb1591db632d3c506baac8b07843d97",
     "topic": "movies",
     "subtopic": "The Oscars",
+    "context": "The first win came for playing lawyer Andrew Beckett.",
     "question": "Which actor won back-to-back Best Actor Oscars for Philadelphia and Forrest Gump?",
     "answer": "Tom Hanks",
     "aliases": [
       "Hanks"
     ],
     "fact": "Hanks was the first actor to win consecutive Best Actor Oscars since Spencer Tracy in the late 1930s.",
-    "difficulty": 0.65
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "557f10acdd0f18cc510731c7938dcaa4",
     "topic": "movies",
     "subtopic": "The Oscars",
-    "question": "What alloy is the statuette cast from before it is gold-plated?",
-    "answer": "Britannium",
+    "context": "For decades the Oscars used a tin-based alloy beneath their gold plating.",
+    "question": "What was the alloy used for Oscar statuettes before the switch back to bronze in 2016?",
+    "answer": "Britannia metal",
     "aliases": [
-      "Britannia metal",
+      "Britannium",
       "Britannia"
     ],
     "fact": "Oscar winners cannot sell their statuettes without first offering them back to the Academy for one dollar.",
-    "difficulty": 0.7
+    "difficulty": 0.91
   },
   {
+    "sourceKey": "b812578575c07db3a88604bffaf78d6d",
     "topic": "movies",
     "subtopic": "The Oscars",
+    "context": "Jack and Rose meet aboard an ocean liner.",
     "question": "Which 1997 James Cameron film won 11 Oscars, including Best Picture?",
     "answer": "Titanic",
     "aliases": [],
     "fact": "The love theme 'My Heart Will Go On' was written by James Horner and Will Jennings for the film.",
-    "difficulty": 0.65
+    "difficulty": 0.18
   },
   {
+    "sourceKey": "0b416a68466501f3c6d97f3599958f86",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
+    "context": "In the film about a Philadelphia fighter taking on Apollo Creed",
     "question": "What is the name of the underdog boxer Sylvester Stallone plays?",
     "answer": "Rocky",
     "aliases": [
@@ -624,23 +738,27 @@
       "Balboa"
     ],
     "fact": "Stallone wrote the script himself and reportedly refused large offers for it unless he could star.",
-    "difficulty": 0.12
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "d92fc7193ff1c8be122c6f7f34079ba3",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
-    "question": "What is the surname of the crime family in The Godfather?",
+    "context": "In Francis Ford Coppola's first film about Don Vito",
+    "question": "What is the family's surname in The Godfather?",
     "answer": "Corleone",
     "aliases": [
       "Corleone family",
       "The Corleones"
     ],
     "fact": "Marlon Brando, who played Vito, refused his Best Actor Oscar for the role and sent a protest speaker instead.",
-    "difficulty": 0.35
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "0416fc4d37f5dc1a9ee8ca948aeefc34",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
+    "context": "In Martin Scorsese's Taxi Driver",
     "question": "Which cabbie keeps asking the mirror, 'You talkin' to me'?",
     "answer": "Travis Bickle",
     "aliases": [
@@ -648,67 +766,79 @@
       "Bickle"
     ],
     "fact": "Robert De Niro largely improvised the mirror scene, and the line became one of film's most quoted.",
-    "difficulty": 0.35
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "3dea5d22d55ec42c449b19121d1801ca",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
-    "question": "Who says 'Frankly, my dear, I don't give a damn' to end the film?",
+    "context": "In Gone with the Wind",
+    "question": "Which character dismisses Scarlett as he walks out the door?",
     "answer": "Rhett Butler",
     "aliases": [
       "Rhett",
       "Butler"
     ],
     "fact": "The American Film Institute ranked this line near the top of its list of the greatest movie quotes ever.",
-    "difficulty": 0.35
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "b5017b69b9c2d1523a939539612b0d3a",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
+    "context": "The performance earned a posthumous Oscar.",
     "question": "Which actor played the Joker in The Dark Knight?",
     "answer": "Heath Ledger",
     "aliases": [
       "Ledger"
     ],
     "fact": "Ledger won the Best Supporting Actor Oscar for the role after he died in early 2008.",
-    "difficulty": 0.35
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "b9840f7e169a9de36e23460af77a82e7",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
+    "context": "In the original Top Gun",
     "question": "What is the callsign of pilot Pete Mitchell, played by Tom Cruise?",
     "answer": "Maverick",
     "aliases": [
       "Mav"
     ],
     "fact": "Top Gun was the highest-grossing film of 1986 in the United States.",
-    "difficulty": 0.35
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "e8538bb9c82cb6a90a66c254494e95e1",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
+    "context": "Four paranormal investigators set up shop in a New York firehouse.",
     "question": "Its theme song asks 'Who ya gonna call?' Which 1984 comedy is it?",
     "answer": "Ghostbusters",
     "aliases": [
       "Ghost Busters"
     ],
     "fact": "Ray Parker Jr.'s theme song for the film hit number one on the Billboard Hot 100 in 1984.",
-    "difficulty": 0.2
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "143add9ecf66330b0e4691ddcf13b762",
     "topic": "movies",
     "subtopic": "Iconic quotes and scenes",
+    "context": "The action takes place at Nakatomi Plaza on Christmas Eve.",
     "question": "What is the surname of the cop who shouts 'Yippee-ki-yay' in Die Hard?",
     "answer": "McClane",
     "aliases": [
       "John McClane"
     ],
     "fact": "The villain-filled skyscraper in Die Hard is named Nakatomi Plaza, after a fictional Japanese corporation.",
-    "difficulty": 0.35
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "861f96cf192af3c6ce4e33c1590a674c",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
+    "context": "In Alfred Hitchcock's Psycho",
     "question": "What is the name of the motel owner played by Anthony Perkins?",
     "answer": "Norman Bates",
     "aliases": [
@@ -716,11 +846,13 @@
       "Bates"
     ],
     "fact": "The famous shower scene was filmed in about seven days and used chocolate syrup for the blood.",
-    "difficulty": 0.35
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "2fa8f5d80ba2314f41c9349628fe4234",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
+    "context": "In John Carpenter's Halloween",
     "question": "What is the name of the silent masked killer who stalks Haddonfield?",
     "answer": "Michael Myers",
     "aliases": [
@@ -728,23 +860,27 @@
       "Myers"
     ],
     "fact": "John Carpenter composed the film's famous synth theme himself, on a budget of roughly $300,000.",
-    "difficulty": 0.35
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "836786d902fcfa144cfa797b6b94cf17",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
-    "question": "What is the name of the writer who goes mad at the hotel?",
+    "context": "In The Shining",
+    "question": "What is the name of the winter caretaker at the Overlook Hotel?",
     "answer": "Jack Torrance",
     "aliases": [
       "Jack",
       "Torrance"
     ],
     "fact": "The film's famous hedge maze was built as a set at Elstree Studios in England.",
-    "difficulty": 0.4
+    "difficulty": 0.67
   },
   {
+    "sourceKey": "c055bbd72897d9fa20c068412e8882a4",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
+    "context": "FBI trainee Clarice Starling visits a high-security cell for advice.",
     "question": "What is the name of the brilliant, cannibalistic psychiatrist in The Silence of the Lambs?",
     "answer": "Hannibal Lecter",
     "aliases": [
@@ -757,20 +893,24 @@
     "difficulty": 0.4
   },
   {
+    "sourceKey": "aca9c328eee73dd1bfb024fe959862de",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
-    "question": "What is the name of the officer who survives the creature?",
+    "context": "In Ridley Scott's Alien",
+    "question": "Which warrant officer escapes the destruction of the Nostromo?",
     "answer": "Ripley",
     "aliases": [
       "Ellen Ripley",
       "Ellen"
     ],
     "fact": "The creature was designed by H.R. Giger, who won an Oscar for Best Visual Effects on this film.",
-    "difficulty": 0.35
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "b2cc9c6b6dc0bf25d79dc2ede7cab1a4",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
+    "context": "In John Carpenter's The Thing",
     "question": "What is the name of the helicopter pilot played by Kurt Russell?",
     "answer": "MacReady",
     "aliases": [
@@ -779,11 +919,13 @@
       "Mac Ready"
     ],
     "fact": "The Thing is based on John W. Campbell's 1938 novella Who Goes There?",
-    "difficulty": 0.7
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "7e51f67ec2924e7f3414181810a16403",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
+    "context": "In Steven Spielberg's Jaws",
     "question": "What is the name of the police chief who hunts the shark?",
     "answer": "Brody",
     "aliases": [
@@ -791,155 +933,183 @@
       "Chief Brody"
     ],
     "fact": "Peter Benchley wrote the 1974 novel Jaws, and later said he regretted how it made people fear sharks.",
-    "difficulty": 0.35
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "c439d08e581b28322b2c4f94a8cd1f90",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
-    "question": "Which cult horror film was reportedly made for about sixty thousand dollars and earned around two hundred million dollars?",
+    "context": "Three student filmmakers disappear in the Maryland woods.",
+    "question": "Which 1999 found-footage horror film tells their story?",
     "answer": "Blair Witch",
     "aliases": [
       "The Blair Witch Project",
       "Blair Witch Project"
     ],
     "fact": "The Blair Witch Project was reportedly made for about sixty thousand dollars and earned around two hundred million dollars.",
-    "difficulty": 0.35
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "d280bfcc57656c34c42cf7eada942cb8",
     "topic": "movies",
     "subtopic": "Horror and thrillers",
+    "context": "The same filmmaker went on to direct Scream.",
     "question": "Which director created Freddy Krueger in A Nightmare on Elm Street?",
     "answer": "Craven",
     "aliases": [
       "Wes Craven"
     ],
     "fact": "Wes Craven drew on news reports of people who died in their sleep, which inspired the nightmare premise.",
-    "difficulty": 0.65
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "17a5c83139abb8a6d2ad872926185914",
     "topic": "movies",
     "subtopic": "Film scores and composers",
+    "context": "The shark's theme begins with two alternating notes.",
     "question": "Who composed the score for Jaws?",
     "answer": "John Williams",
     "aliases": [
       "Williams"
     ],
     "fact": "John Williams has earned five Oscars and more than fifty Oscar nominations over his career.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "4643929b26ff11b84eab12987a47b0b0",
     "topic": "movies",
     "subtopic": "Film scores and composers",
+    "context": "Christopher Nolan's dream thriller features a slow, booming brass theme.",
     "question": "Who composed the score for Inception?",
     "answer": "Hans Zimmer",
     "aliases": [
       "Zimmer"
     ],
     "fact": "Zimmer won the Oscar for Best Original Score for The Lion King in 1995.",
-    "difficulty": 0.5
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "7dab7d89d3a72b9762b31e3213631dfe",
     "topic": "movies",
     "subtopic": "Film scores and composers",
+    "context": "The spaghetti western's theme imitates a coyote howl.",
     "question": "Who composed the score for The Good, the Bad and the Ugly?",
     "answer": "Ennio Morricone",
     "aliases": [
       "Morricone"
     ],
     "fact": "Morricone finally won a competitive Oscar in 2016, for The Hateful Eight, after decades of nominations.",
-    "difficulty": 0.65
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "56efbb04a863428bd9de5898b429570c",
     "topic": "movies",
     "subtopic": "Film scores and composers",
+    "context": "Hitchcock's shower scene is punctuated by shrieking strings.",
     "question": "Which composer wrote the score for Psycho?",
     "answer": "Bernard Herrmann",
     "aliases": [
       "Herrmann"
     ],
     "fact": "Herrmann's Psycho score uses only string instruments, which makes the shower scene feel so sharp.",
-    "difficulty": 0.65
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "ea5449e25badd81f1735d54437f02fc8",
     "topic": "movies",
     "subtopic": "Film scores and composers",
-    "question": "Who composed the Batman score?",
+    "context": "In Tim Burton's 1989 Batman",
+    "question": "Who composed the film's orchestral score?",
     "answer": "Danny Elfman",
     "aliases": [
       "Elfman"
     ],
     "fact": "Danny Elfman also sang the singing voice of Jack Skellington in The Nightmare Before Christmas.",
-    "difficulty": 0.5
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "34f2b0e61e27ec61c7f6f0415176d8ca",
     "topic": "movies",
     "subtopic": "Film scores and composers",
+    "context": "The Fellowship theme returns throughout Peter Jackson's trilogy.",
     "question": "Who composed the scores for The Lord of the Rings films?",
     "answer": "Howard Shore",
     "aliases": [
       "Shore"
     ],
     "fact": "Howard Shore also composed the eerie score for The Silence of the Lambs.",
-    "difficulty": 0.65
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "b841761f3ad6743759a450105f861723",
     "topic": "movies",
     "subtopic": "Film scores and composers",
+    "context": "The opening scene shows runners training along a beach.",
     "question": "Who composed the synth score for Chariots of Fire?",
     "answer": "Vangelis",
     "aliases": [
       "Evangelos Papathanassiou"
     ],
     "fact": "Vangelis won the Oscar for Chariots of Fire's score, and the theme is often used in slow-motion running scenes.",
-    "difficulty": 0.65
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "c4e0ea11667f4ec1cb2f2419009a98dd",
     "topic": "movies",
     "subtopic": "Film scores and composers",
+    "context": "The flashback about Carl and Ellie's marriage is set to “Married Life.”",
     "question": "Who composed the score for Pixar's Up?",
     "answer": "Michael Giacchino",
     "aliases": [
       "Giacchino"
     ],
     "fact": "Michael Giacchino won an Oscar for Best Original Score for Up in 2010.",
-    "difficulty": 0.65
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "3138810e5f9ba015781578fe67b1ce92",
     "topic": "movies",
     "subtopic": "Behind the scenes and box office",
+    "context": "In Jurassic Park",
     "question": "What is the surname of the park's founder, played by Richard Attenborough?",
     "answer": "Hammond",
     "aliases": [
       "John Hammond"
     ],
     "fact": "Richard Attenborough, who played Hammond, is the older brother of nature broadcaster David Attenborough.",
-    "difficulty": 0.4
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "43bee17b21c2d294b3d7610d8cd4e21f",
     "topic": "movies",
     "subtopic": "Behind the scenes and box office",
+    "context": "Much of Middle-earth was filmed in the director's native New Zealand.",
     "question": "Who directed the Lord of the Rings trilogy?",
     "answer": "Peter Jackson",
     "aliases": [
       "Jackson"
     ],
     "fact": "Most of the main cast signed contracts for all three films at once, so the trilogy was filmed as one long production.",
-    "difficulty": 0.65
+    "difficulty": 0.41
   },
   {
+    "sourceKey": "99ddb76cff7c65ce9d8b3b0fd897581b",
     "topic": "movies",
     "subtopic": "Behind the scenes and box office",
+    "context": "The filmmaker also directed the first two Terminator movies.",
     "question": "Which director made Avatar and Titanic?",
     "answer": "James Cameron",
     "aliases": [
       "Cameron"
     ],
     "fact": "James Cameron has made several deep-sea dives to the real Titanic wreck, which lies more than two miles down.",
-    "difficulty": 0.65
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "c919b80ff4c5e5d45155dcf0b47640b8",
     "topic": "movies",
     "subtopic": "Behind the scenes and box office",
+    "context": "Neo appears almost frozen while the camera moves around him.",
     "question": "What is the name of the slow-motion camera effect from The Matrix?",
     "answer": "Bullet time",
     "aliases": [
@@ -947,64 +1117,76 @@
       "bullet time effect"
     ],
     "fact": "The Matrix used more than a hundred still cameras in a row to build the bullet-time effect.",
-    "difficulty": 0.65
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "f706084c73188958ba38cfc25e253f9a",
     "topic": "movies",
     "subtopic": "Behind the scenes and box office",
+    "context": "The first film opens with a Rebel ship fleeing a Star Destroyer.",
     "question": "Who created the Star Wars saga?",
     "answer": "George Lucas",
     "aliases": [
       "Lucas"
     ],
     "fact": "George Lucas borrowed heavily from Akira Kurosawa's The Hidden Fortress when shaping the story of Star Wars.",
-    "difficulty": 0.65
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "1462a0d6994074f0a287b86600c757cd",
     "topic": "movies",
     "subtopic": "Behind the scenes and box office",
+    "context": "On the set of Jaws",
     "question": "What nickname did the crew give the mechanical shark?",
     "answer": "Bruce",
     "aliases": [],
     "fact": "Because the shark kept breaking down, Spielberg hid it and let music and point-of-view shots suggest its presence.",
-    "difficulty": 0.65
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "1899ee0f0377d1011b33f25acffe2995",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "His films include Psycho and Rear Window.",
     "question": "Which director was nicknamed 'The Master of Suspense'?",
     "answer": "Hitchcock",
     "aliases": [
       "Alfred Hitchcock"
     ],
     "fact": "Hitchcock made cameo appearances in almost all of his films, often seen in a crowd or a photograph.",
-    "difficulty": 0.2
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "c2566a63c765a8ef2fd8788c7211a150",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "The 1954 film follows warriors hired to defend a village in Japan.",
     "question": "Which director made the samurai epic Seven Samurai?",
     "answer": "Kurosawa",
     "aliases": [
       "Akira Kurosawa"
     ],
     "fact": "Seven Samurai inspired the American Western The Magnificent Seven, which came out in 1960.",
-    "difficulty": 0.65
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "5c32e1903eb7cca7d2195b8ce0679af2",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "The film follows intersecting crime stories in Los Angeles.",
     "question": "Which director made Pulp Fiction?",
     "answer": "Quentin Tarantino",
     "aliases": [
       "Tarantino"
     ],
     "fact": "Tarantino spent years working at a California video rental store, watching films on the job before his first screenplay.",
-    "difficulty": 0.35
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "3eae62c2eb020fe479c75081732a5add",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "The 1972 film opens with the wedding of Vito's daughter.",
     "question": "Who directed The Godfather?",
     "answer": "Francis Ford Coppola",
     "aliases": [
@@ -1012,22 +1194,26 @@
       "Francis Coppola"
     ],
     "fact": "The Godfather's famous theme was composed by Nino Rota, who also scored many of Fellini's films.",
-    "difficulty": 0.25
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "da133649bcd60b785e0eb90134eb4bb9",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "Chihiro works at a bathhouse in the animated film.",
     "question": "Who directed the animated film Spirited Away?",
     "answer": "Hayao Miyazaki",
     "aliases": [
       "Miyazaki"
     ],
     "fact": "Spirited Away became the first non-English-language film to win Best Animated Feature at the Oscars, in 2003.",
-    "difficulty": 0.2
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "0493ec18bcdef0fd13fa198e42590c3d",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "The low-budget 1968 horror film begins with an attack in a Pennsylvania cemetery.",
     "question": "Which director made Night of the Living Dead?",
     "answer": "George Romero",
     "aliases": [
@@ -1035,33 +1221,39 @@
       "George A. Romero"
     ],
     "fact": "Night of the Living Dead was shot in Pennsylvania on a budget of around $115,000 and became a huge hit.",
-    "difficulty": 0.65
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "b7202127527897be2c44a2489411d771",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "Each thriller plays with how its characters experience time.",
     "question": "Who directed Memento, Inception, and Tenet?",
     "answer": "Christopher Nolan",
     "aliases": [
       "Nolan"
     ],
     "fact": "Inception's famous hallway fight was filmed on a real rotating set, so actors could fight along the walls.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "d710ef42678ccc86320fcecbad5bcab8",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "One film brings dinosaurs back to life, while the other follows a stranded alien.",
     "question": "Which director made Jurassic Park and E.T.?",
     "answer": "Steven Spielberg",
     "aliases": [
       "Spielberg"
     ],
     "fact": "Schindler's List won seven Oscars in 1994, including Best Picture and Spielberg's first Best Director award.",
-    "difficulty": 0.2
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "817f4d4b1f94f0eb3e1dc55503d40656",
     "topic": "movies",
     "subtopic": "Famous directors",
+    "context": "Jack Nicholson stars in the adaptation of Stephen King's novel.",
     "question": "Who directed The Shining?",
     "answer": "Stanley Kubrick",
     "aliases": [
@@ -1071,39 +1263,47 @@
     "difficulty": 0.65
   },
   {
+    "sourceKey": "13f02277b308915bbae2bf7dc9643c57",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
+    "context": "The nanny arrives at the Banks home by flying umbrella.",
     "question": "Which actress played the title nanny in Mary Poppins?",
     "answer": "Julie Andrews",
     "aliases": [
       "Andrews"
     ],
     "fact": "Andrews lost the role of Eliza in My Fair Lady to Audrey Hepburn, then won an Oscar for Mary Poppins.",
-    "difficulty": 0.35
+    "difficulty": 0.44
   },
   {
+    "sourceKey": "f063b3e6547691b467231ffbcca8a789",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
-    "question": "What is the name of the young boy who dreams of becoming a musician in Coco?",
+    "context": "In Pixar's Coco",
+    "question": "What is the name of the young musician who visits the Land of the Dead?",
     "answer": "Miguel",
     "aliases": [
       "Miguel Rivera"
     ],
     "fact": "The song 'Remember Me' from Coco won the Oscar for Best Original Song.",
-    "difficulty": 0.35
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "b1ebdfe529680625134bd93652811f27",
     "topic": "movies",
     "subtopic": "Disney and Pixar animation",
-    "question": "What is the name of the flying baby elephant?",
+    "context": "In Disney's circus adventure",
+    "question": "Which baby elephant learns to fly with his oversized ears?",
     "answer": "Dumbo",
     "aliases": [],
     "fact": "Dumbo runs only about 64 minutes, which makes it one of Disney's shortest animated features.",
-    "difficulty": 0.2
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "2cbbf8e449117244f85ce5456ef72d14",
     "topic": "movies",
     "subtopic": "Star Wars",
+    "context": "In Star Wars: A New Hope",
     "question": "What is the name of the farm boy who becomes a Jedi?",
     "answer": "Luke Skywalker",
     "aliases": [
@@ -1111,6 +1311,1400 @@
       "Skywalker"
     ],
     "fact": "Mark Hamill, who played Luke, is also the voice of the Joker in many Batman animated projects.",
+    "difficulty": 0.14
+  },
+  {
+    "sourceKey": "e650af2687c65f6db003ded491122160",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In The Little Mermaid",
+    "question": "Which princess dreams of exploring the human world?",
+    "answer": "Ariel",
+    "aliases": [
+      "Princess Ariel"
+    ],
+    "fact": "Ariel's distinctive red hair was chosen partly to distinguish her from the blonde mermaid in Splash.",
     "difficulty": 0.15
+  },
+  {
+    "sourceKey": "408288d8e4a69d63a5b4fdf50110241a",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Toy Story",
+    "question": "Which cowboy doll belongs to Andy?",
+    "answer": "Woody",
+    "aliases": [
+      "Sheriff Woody"
+    ],
+    "fact": "Tom Hanks recorded dialogue for the pull-string cowboy across four theatrical films and several shorts.",
+    "difficulty": 0.15
+  },
+  {
+    "sourceKey": "7223074f641e67efbd942dbc45135364",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Finding Nemo",
+    "question": "Which forgetful blue fish helps search for the missing clownfish?",
+    "answer": "Dory",
+    "aliases": [],
+    "fact": "The character is a blue tang, a species whose real-life adults can grow to about a foot long.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "ec509e8d33e91d999ba4183ed6c0dd0a",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Cars",
+    "question": "What is the name of the red rookie race car?",
+    "answer": "Lightning McQueen",
+    "aliases": [
+      "McQueen",
+      "Lightning"
+    ],
+    "fact": "His racing number 95 honors 1995, the year Pixar released its first feature film.",
+    "difficulty": 0.3
+  },
+  {
+    "sourceKey": "100d106ce439154fc1e08f2e4b86be7a",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Encanto",
+    "question": "Which bespectacled Madrigal granddaughter receives no magical gift?",
+    "answer": "Mirabel",
+    "aliases": [
+      "Mirabel Madrigal"
+    ],
+    "fact": "Her name resembles the Spanish verb mirar, meaning to look, fitting a heroine who truly sees her family.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "5ff983e069bf58480751741388c1aee9",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Big Hero 6",
+    "question": "What inflatable healthcare robot befriends Hiro?",
+    "answer": "Baymax",
+    "aliases": [],
+    "fact": "His soft design was inspired by an inflatable robotic arm that filmmakers saw at Carnegie Mellon University.",
+    "difficulty": 0.52
+  },
+  {
+    "sourceKey": "764d4b529fc6e24ec29c1890c7e4fdfd",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In Star Wars",
+    "question": "Which princess records a desperate message for a Jedi general?",
+    "answer": "Leia Organa",
+    "aliases": [
+      "Leia",
+      "Princess Leia",
+      "General Leia Organa"
+    ],
+    "fact": "Carrie Fisher was only nineteen when principal photography began on the original film.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "f0353104631a13098b18e263d4f6e328",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In Star Wars",
+    "question": "Which blue-and-white astromech droid carries the Death Star plans?",
+    "answer": "R2-D2",
+    "aliases": [
+      "R2D2",
+      "Artoo Detoo",
+      "Artoo"
+    ],
+    "fact": "Sound designer Ben Burtt created the droid's voice by blending electronic tones with his own whistles and vocalizations.",
+    "difficulty": 0.4
+  },
+  {
+    "sourceKey": "66b8e2204bef64e9483638d25f92126d",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In the Star Wars prequels",
+    "question": "Which politician secretly rules as Darth Sidious?",
+    "answer": "Palpatine",
+    "aliases": [
+      "Emperor Palpatine",
+      "Sheev Palpatine",
+      "Chancellor Palpatine"
+    ],
+    "fact": "Ian McDiarmid was in his thirties when makeup transformed him into the elderly emperor for Return of the Jedi.",
+    "difficulty": 0.51
+  },
+  {
+    "sourceKey": "49c17680e67ba88a437978f7b4b56444",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In the Marvel films",
+    "question": "What is the civilian name of Iron Man?",
+    "answer": "Tony Stark",
+    "aliases": [
+      "Anthony Stark",
+      "Anthony Edward Stark",
+      "Stark"
+    ],
+    "fact": "Robert Downey Jr. hid snacks around sets, and some of his on-screen munching was reportedly improvised.",
+    "difficulty": 0.19
+  },
+  {
+    "sourceKey": "172dbd847c5d91a9dca490039279cc4f",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In the Marvel films",
+    "question": "Which hammer-wielding Avenger comes from Asgard?",
+    "answer": "Thor",
+    "aliases": [
+      "Thor Odinson"
+    ],
+    "fact": "Chris Hemsworth gained substantial muscle for the role by following a demanding weightlifting and high-calorie routine.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "61f9c5ec0a340bb2dc369ef73997b334",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In the Marvel films",
+    "question": "What is Black Widow's full name?",
+    "answer": "Natasha Romanoff",
+    "aliases": [
+      "Natasha",
+      "Natalia Romanova",
+      "Natalia Alianovna Romanova"
+    ],
+    "fact": "Scarlett Johansson first appeared in the role in Iron Man 2, wearing a red wig for the character.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "acb21ce6172dd196463aff46a931306f",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In Guardians of the Galaxy",
+    "question": "What is Star-Lord's Earth name?",
+    "answer": "Peter Quill",
+    "aliases": [
+      "Quill",
+      "Peter Jason Quill"
+    ],
+    "fact": "Chris Pratt reportedly stole his costume so he could visit sick children dressed as the space hero.",
+    "difficulty": 0.57
+  },
+  {
+    "sourceKey": "d7f78ab9642ecbe823555dff0b419b94",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In Harry Potter",
+    "question": "Which brilliant Gryffindor student has Muggle parents?",
+    "answer": "Hermione Granger",
+    "aliases": [
+      "Hermione",
+      "Granger",
+      "Hermione Jean Granger"
+    ],
+    "fact": "Emma Watson kept some dental molds, a cloak, and her character's wand after filming ended.",
+    "difficulty": 0.21
+  },
+  {
+    "sourceKey": "5c05c03a2cf6a94954386a12b06d53d4",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In Harry Potter",
+    "question": "Which half-giant serves as Hogwarts gamekeeper?",
+    "answer": "Rubeus Hagrid",
+    "aliases": [
+      "Hagrid",
+      "Rubeus"
+    ],
+    "fact": "Robbie Coltrane's enormous costume included padding, while a taller body double handled many wide shots.",
+    "difficulty": 0.41
+  },
+  {
+    "sourceKey": "140788acf437e1d849cb1cd666004188",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In The Lord of the Rings",
+    "question": "Which hobbit carries the One Ring toward Mordor?",
+    "answer": "Frodo Baggins",
+    "aliases": [
+      "Frodo",
+      "Baggins",
+      "Frodo of the Nine Fingers"
+    ],
+    "fact": "Elijah Wood was filmed with forced perspective and oversized sets to appear much shorter than his human companions.",
+    "difficulty": 0.32
+  },
+  {
+    "sourceKey": "d226089e1bd1e2b4d31ea9ddef7a0d79",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "Ilsa returns to Rick's club as refugees stream through Morocco.",
+    "question": "Which actor plays nightclub owner Rick Blaine in Casablanca?",
+    "answer": "Humphrey Bogart",
+    "aliases": [
+      "Bogart",
+      "Humphrey DeForest Bogart"
+    ],
+    "fact": "The film's foggy airport finale used a soundstage, painted scenery, and undersized airplane cutouts to suggest distance.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "18f47a78211251035c4ed18cc6841137",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "The famous scene takes place on a hot New York night.",
+    "question": "Which actress's white dress billows above a subway grate in The Seven Year Itch?",
+    "answer": "Marilyn Monroe",
+    "aliases": [
+      "Monroe",
+      "Norma Jeane Mortenson",
+      "Norma Jeane Baker"
+    ],
+    "fact": "The noisy public shoot drew a huge crowd, so quieter close-ups were later recreated on a studio set.",
+    "difficulty": 0.37
+  },
+  {
+    "sourceKey": "c6a77eb22b6e55bd788fda8fcedd95b2",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "The musical follows Hollywood's changeover from silent films to talkies.",
+    "question": "Which dancer performs the title number while splashing through puddles in Singin' in the Rain?",
+    "answer": "Gene Kelly",
+    "aliases": [
+      "Kelly",
+      "Eugene Curran Kelly"
+    ],
+    "fact": "He performed the rain-soaked routine while ill with a fever, and the water made his wool suit shrink.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "1bc50111e5271a6a391bb984fbf0bbc1",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "His longtime collaborators include actor Robert De Niro and editor Thelma Schoonmaker.",
+    "question": "Which director made Goodfellas, Taxi Driver, and The Departed?",
+    "answer": "Martin Scorsese",
+    "aliases": [
+      "Scorsese",
+      "Martin Charles Scorsese"
+    ],
+    "fact": "As a child with asthma, he often watched movies instead of playing sports, nurturing his love of cinema.",
+    "difficulty": 0.58
+  },
+  {
+    "sourceKey": "133dfce19c30a548b7fc71e69037083f",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "Both horror films feature actor Daniel Kaluuya.",
+    "question": "Which filmmaker directed Get Out and Nope?",
+    "answer": "Jordan Peele",
+    "aliases": [
+      "Peele",
+      "Jordan Haworth Peele"
+    ],
+    "fact": "Before directing horror, he was best known as half of the sketch-comedy duo Key and Peele.",
+    "difficulty": 0.53
+  },
+  {
+    "sourceKey": "47972f57bac77083f0ab9a5f41de3c6e",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "The filmmaker co-wrote the movie about a doll leaving her perfect pink world.",
+    "question": "Which filmmaker directed Lady Bird and the 2023 movie Barbie?",
+    "answer": "Greta Gerwig",
+    "aliases": [
+      "Gerwig",
+      "Greta Celeste Gerwig"
+    ],
+    "fact": "She began as an actor and writer in low-budget independent films associated with the mumblecore movement.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "2cac00bac5f1d130b99db4e18929fd82",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "The gold figure depicts a knight standing on a film reel.",
+    "question": "What nickname is commonly used for an Academy Award statuette?",
+    "answer": "Oscar",
+    "aliases": [
+      "An Oscar",
+      "Oscar statuette"
+    ],
+    "fact": "The Academy officially adopted the famous nickname in 1939, though its exact origin remains disputed.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "43cd34975b1336070205d959c2f7989c",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "At the 2004 Oscars, Peter Jackson's trilogy reached its finale.",
+    "question": "Which Lord of the Rings film won all eleven awards it was nominated for?",
+    "answer": "Return of the King",
+    "aliases": [
+      "The Return of the King",
+      "LOTR Return of the King",
+      "Lord of the Rings Return of the King"
+    ],
+    "fact": "Its clean sweep included Best Picture, making it the first fantasy film to win the top prize.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "84d2bd49af8f0ab33820c1ade20bca94",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "The film follows a legal assistant investigating polluted drinking water.",
+    "question": "Which actress won Best Actress for portraying Erin Brockovich?",
+    "answer": "Julia Roberts",
+    "aliases": [
+      "Roberts",
+      "Julia Fiona Roberts"
+    ],
+    "fact": "Her vintage Valentino gown became one of the ceremony's most frequently remembered red-carpet looks.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "cf4add2d6940df9d1ac93043dfe30ca5",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In Steven Spielberg's film about a boy named Elliott",
+    "question": "Which movie alien wants to “phone home”?",
+    "answer": "E.T.",
+    "aliases": [
+      "ET",
+      "E T",
+      "E.T. the Extra-Terrestrial"
+    ],
+    "fact": "The creature's face was partly inspired by poet Carl Sandburg, Albert Einstein, and writer Ernest Hemingway.",
+    "difficulty": 0.24
+  },
+  {
+    "sourceKey": "144ebc9e9f943bb7af62ea8f2f39e0ab",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In Back to the Future",
+    "question": "What car model becomes a time machine?",
+    "answer": "DeLorean",
+    "aliases": [
+      "DMC-12",
+      "DeLorean DMC-12",
+      "DMC 12"
+    ],
+    "fact": "Three main vehicles were modified for filming, and one was sliced apart for interior camera shots.",
+    "difficulty": 0.44
+  },
+  {
+    "sourceKey": "f53750214b5964891a5bc7a68654d780",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In The Matrix",
+    "question": "Which colored pill does Neo choose to learn the truth?",
+    "answer": "Red",
+    "aliases": [
+      "Red pill",
+      "The red pill"
+    ],
+    "fact": "The pill's shiny case was actually made from a transparent capsule used for separating machine parts.",
+    "difficulty": 0.36
+  },
+  {
+    "sourceKey": "3144c29e2cf2327a67e4cb7232d1d5f9",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In Scream",
+    "question": "What nickname is given to the killer's white-masked identity?",
+    "answer": "Ghostface",
+    "aliases": [
+      "Ghost Face"
+    ],
+    "fact": "The mask was an existing novelty design discovered in a house during a location scout.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "46c0fa6cd31440652dcdecbb935d2d48",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In It",
+    "question": "What clown persona lures children in the town of Derry?",
+    "answer": "Pennywise",
+    "aliases": [
+      "Pennywise the Dancing Clown",
+      "Bob Gray"
+    ],
+    "fact": "Bill Skarsgard could move his eyes independently, so the unsettling crossed-eye effect required no digital trickery.",
+    "difficulty": 0.46
+  },
+  {
+    "sourceKey": "0e89a0442523640e06b36ec9f77344ea",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "The killer inhabits a redheaded Good Guy doll.",
+    "question": "Which murderous doll terrorizes a child named Andy in Child's Play?",
+    "answer": "Chucky",
+    "aliases": [
+      "Charles Lee Ray"
+    ],
+    "fact": "Multiple puppets with specialized expressions and movements were used to create the pint-sized villain.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "55fbc6cfae486bc18ae87dbd10f2e406",
+    "topic": "movies",
+    "subtopic": "Film scores and composers",
+    "context": "The composer worked with lyricist Howard Ashman on Disney musicals.",
+    "question": "Who composed the music for The Little Mermaid and Beauty and the Beast?",
+    "answer": "Alan Menken",
+    "aliases": [
+      "Menken",
+      "Alan Irwin Menken"
+    ],
+    "fact": "His eight competitive Academy Awards span music from The Little Mermaid through Pocahontas.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "bddf1dc1c04eae266fe98bf84a0986e3",
+    "topic": "movies",
+    "subtopic": "Film scores and composers",
+    "context": "The training montage builds to the song “Gonna Fly Now.”",
+    "question": "Who composed the triumphant training music and score for Rocky?",
+    "answer": "Bill Conti",
+    "aliases": [
+      "Conti",
+      "William Conti"
+    ],
+    "fact": "The score's brassy theme became a sporting-event staple far beyond the movie's Philadelphia steps.",
+    "difficulty": 0.84
+  },
+  {
+    "sourceKey": "ee4ca158bda267812ea0cb9c15fd63a2",
+    "topic": "movies",
+    "subtopic": "Behind the scenes and box office",
+    "context": "Ethan Hunt scales the outside of Dubai's Burj Khalifa in Ghost Protocol.",
+    "question": "Which actor performed many dangerous stunts himself in the Mission: Impossible films?",
+    "answer": "Tom Cruise",
+    "aliases": [
+      "Cruise",
+      "Thomas Cruise Mapother IV"
+    ],
+    "fact": "For one underwater sequence, he trained to hold his breath for several minutes.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "5699802ed11140f94fa9ac6cedd815ec",
+    "topic": "movies",
+    "subtopic": "Behind the scenes and box office",
+    "context": "James Cameron set the story on a moon called Pandora.",
+    "question": "Which 2009 science-fiction film popularized blue Na'vi characters and performance-capture filmmaking?",
+    "answer": "Avatar",
+    "aliases": [
+      "James Cameron's Avatar"
+    ],
+    "fact": "Its fictional language was developed by linguist Paul Frommer, who created a vocabulary and consistent grammar.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "a87c838429789f7069b13051d2559dd4",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In The Incredibles",
+    "question": "What is the superpowered family's surname?",
+    "answer": "Parr",
+    "aliases": [
+      "The Parr family",
+      "Parr family"
+    ],
+    "fact": "Their suburban home uses mid-century modern styling that echoes the movie's retro-futuristic superhero world.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "68ed0b126a928fc36298a717cd83c901",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In WALL-E",
+    "question": "What sleek probe robot does the lonely trash compactor adore?",
+    "answer": "EVE",
+    "aliases": [
+      "Eva",
+      "Extraterrestrial Vegetation Evaluator"
+    ],
+    "fact": "Apple designer Jony Ive informally advised Pixar on the probe's smooth, minimalist appearance.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "6a83e31408b88776e49afa06ecf65f95",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Mulan",
+    "question": "What is the heroine's tiny red dragon guardian called?",
+    "answer": "Mushu",
+    "aliases": [],
+    "fact": "Eddie Murphy recorded the fast-talking guardian before voicing another famous animated sidekick in Shrek.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "ee9d30f76a3701b7fe095e68a48bc93d",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In The Emperor's New Groove",
+    "question": "Which animal does Kuzco become?",
+    "answer": "Llama",
+    "aliases": [
+      "A llama"
+    ],
+    "fact": "The film began as a much more serious musical epic before being radically reworked into a buddy comedy.",
+    "difficulty": 0.47
+  },
+  {
+    "sourceKey": "ebbddc86a2d109c19dad4a88920420f7",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In The Empire Strikes Back",
+    "question": "On which icy planet does the Rebel Alliance hide?",
+    "answer": "Hoth",
+    "aliases": [],
+    "fact": "Snowy battle scenes were filmed near Finse, Norway, where a blizzard conveniently supplied authentic weather.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "0917ce252140bf9f3969888fcb570aa7",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In Return of the Jedi",
+    "question": "What furry forest species helps defeat Imperial troops?",
+    "answer": "Ewoks",
+    "aliases": [
+      "Ewok"
+    ],
+    "fact": "Their name is never spoken in the theatrical film, despite appearing prominently in credits and merchandise.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "7fd0172f9566410aed45ef18552dd7ab",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In The Phantom Menace",
+    "question": "What is the first name of the Gungan who accompanies Qui-Gon?",
+    "answer": "Jar Jar",
+    "aliases": [
+      "Jar Jar Binks",
+      "Binks"
+    ],
+    "fact": "Ahmed Best supplied both the voice and motion-reference performance for the pioneering digital character.",
+    "difficulty": 0.5
+  },
+  {
+    "sourceKey": "6c363d7a39f4fc4e01d826ea7a095d74",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In The Force Awakens",
+    "question": "What spherical droid rolls across the desert of Jakku?",
+    "answer": "BB-8",
+    "aliases": [
+      "BB8",
+      "BB 8"
+    ],
+    "fact": "A practical remote-controlled version delighted convention crowds before the movie's release.",
+    "difficulty": 0.45
+  },
+  {
+    "sourceKey": "93848d8a482b1658fb164a948261e938",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In Black Panther",
+    "question": "What is the name of T'Challa's genius younger sister?",
+    "answer": "Shuri",
+    "aliases": [
+      "Princess Shuri"
+    ],
+    "fact": "Her laboratory combines fictional Wakandan technology with playful inventions like sound-absorbing sneakers.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "fa987c1923fcb8703fc2ada5642d7d51",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In Avengers: Age of Ultron",
+    "question": "Which artificial being lifts Mjolnir shortly after awakening?",
+    "answer": "Vision",
+    "aliases": [
+      "The Vision"
+    ],
+    "fact": "Paul Bettany previously voiced JARVIS before appearing physically as the synthetic hero.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "7449e6a0a516cea74944228701186076",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In Spider-Man: Into the Spider-Verse",
+    "question": "Which teenager becomes his universe's web-slinging hero?",
+    "answer": "Miles Morales",
+    "aliases": [
+      "Miles",
+      "Morales",
+      "Miles Gonzalo Morales"
+    ],
+    "fact": "Animators often posed him on twos, using fewer frames, so his movement initially feels less polished than his mentors'.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "f67d3d710d80781a3530f70693f3c9bc",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In Captain Marvel",
+    "question": "What is the feline-looking alien companion's name?",
+    "answer": "Goose",
+    "aliases": [
+      "Goose the Flerken",
+      "The Flerken"
+    ],
+    "fact": "Four different cats played the seemingly ordinary pet, while visual effects handled its tentacled surprises.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "0a7eb0cbb5e9663022d9bca066e620d1",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In Harry Potter",
+    "question": "Which house-elf repeatedly warns Harry away from Hogwarts?",
+    "answer": "Dobby",
+    "aliases": [
+      "Dobby the house-elf",
+      "Dobby the house elf"
+    ],
+    "fact": "A full-size tennis ball on a stick helped actors aim their gaze before the digital character was added.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "633e933deef03ca7c01792146ec67cfe",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In The Lord of the Rings",
+    "question": "Which creature calls the Ring 'my precious'?",
+    "answer": "Gollum",
+    "aliases": [
+      "Smeagol",
+      "Sméagol"
+    ],
+    "fact": "Andy Serkis performed on set in a motion-capture suit, influencing how digital acting was approached thereafter.",
+    "difficulty": 0.33
+  },
+  {
+    "sourceKey": "b145de81cc6d6f3dd7a36506122b2f2e",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In The Princess Bride, Westley takes over a feared identity at sea.",
+    "question": "What pirate title does he inherit?",
+    "answer": "Dread Pirate Roberts",
+    "aliases": [
+      "The Dread Pirate Roberts",
+      "Roberts"
+    ],
+    "fact": "Cary Elwes and Mandy Patinkin trained extensively and performed almost all of their own sword fighting.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "45c4d281bbd94ccdefe02bacb5b6fd6a",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In Guillermo del Toro's Pan's Labyrinth",
+    "question": "What horned woodland creature gives Ofelia three tasks?",
+    "answer": "Faun",
+    "aliases": [
+      "The Faun",
+      "El Fauno"
+    ],
+    "fact": "Doug Jones wore elaborate prosthetics and learned his Spanish dialogue phonetically for the role.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "b51946ec4a38a3a48871e69ee558bbc1",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "In Some Like It Hot, two musicians hide out in an all-women band.",
+    "question": "What name does Jack Lemmon's character adopt?",
+    "answer": "Daphne",
+    "aliases": [],
+    "fact": "The final line, 'Nobody's perfect,' was initially considered a placeholder but survived into the finished comedy.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "e270c3dc47ee2795f09375dcbb3431be",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "The swashbuckling film pairs the actor with Olivia de Havilland.",
+    "question": "Which actor plays the title adventurer in the 1938 film The Adventures of Robin Hood?",
+    "answer": "Errol Flynn",
+    "aliases": [
+      "Flynn",
+      "Errol Leslie Thomson Flynn"
+    ],
+    "fact": "The production used three-strip Technicolor, giving its costumes and Sherwood Forest exceptionally vivid hues.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "2f7bbe6e295f207a8fb4b94a0e0bf7c7",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "The actress was herself a star of silent cinema.",
+    "question": "Which actress played silent-film star Norma Desmond in Sunset Boulevard?",
+    "answer": "Gloria Swanson",
+    "aliases": [
+      "Swanson",
+      "Gloria May Josephine Swanson"
+    ],
+    "fact": "Like her character, the actress had genuinely been a major star of silent cinema.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "98bb19ff0fe26633d0e3f56cdc86f131",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "In 12 Angry Men",
+    "question": "Which numbered juror, played by Henry Fonda, casts the first “not guilty” vote?",
+    "answer": "Juror 8",
+    "aliases": [
+      "Juror Eight",
+      "Number 8",
+      "Number Eight",
+      "Davis"
+    ],
+    "fact": "The camera lenses gradually lengthen as the drama progresses, making the jury room feel increasingly cramped.",
+    "difficulty": 0.76
+  },
+  {
+    "sourceKey": "c207dcc1eb3ef073522ed3924a964827",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "His production company is named 40 Acres and a Mule Filmworks.",
+    "question": "Which director made Do the Right Thing and Malcolm X?",
+    "answer": "Spike Lee",
+    "aliases": [
+      "Lee",
+      "Shelton Jackson Lee"
+    ],
+    "fact": "He often appears in his own films and uses a signature floating double-dolly shot.",
+    "difficulty": 0.62
+  },
+  {
+    "sourceKey": "e314ee1a893b4a0fcb2da3849171e69b",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "The Piano follows a pianist who moves to colonial New Zealand.",
+    "question": "Which New Zealand filmmaker directed The Piano and The Power of the Dog?",
+    "answer": "Jane Campion",
+    "aliases": [
+      "Campion",
+      "Elizabeth Jane Campion"
+    ],
+    "fact": "She became the first woman nominated twice for the Academy Award for Best Director.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "e6497c54ee462e94f32b993b00ffedff",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "Moonlight follows a young man in Miami through three stages of his life.",
+    "question": "Which director made Moonlight and If Beale Street Could Talk?",
+    "answer": "Barry Jenkins",
+    "aliases": [
+      "Jenkins",
+      "Barry James Jenkins"
+    ],
+    "fact": "He filmed Moonlight in his home city of Miami, often only blocks from where he grew up.",
+    "difficulty": 0.78
+  },
+  {
+    "sourceKey": "e0a0910fa125249bcc9e4c3f9681498e",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "The filmmaker's father directed The Godfather.",
+    "question": "Which director made Lost in Translation and Marie Antoinette?",
+    "answer": "Sofia Coppola",
+    "aliases": [
+      "Coppola",
+      "Sofia Carmina Coppola"
+    ],
+    "fact": "She became the third woman ever nominated for the Academy Award for Best Director.",
+    "difficulty": 0.71
+  },
+  {
+    "sourceKey": "d587d59b5ea9697a4ac877067fab0df6",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "The film follows the royal household after Princess Diana's death.",
+    "question": "Which actress won an Oscar for playing Queen Elizabeth II in The Queen?",
+    "answer": "Helen Mirren",
+    "aliases": [
+      "Mirren",
+      "Dame Helen Mirren",
+      "Helen Lydia Mirren"
+    ],
+    "fact": "She later reprised the monarch on stage in the play The Audience.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "039883b9305a7db20fc91755ed34300d",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "Robert Redford made his directing debut with a family drama.",
+    "question": "Which film won Best Picture over Raging Bull at the 1981 Oscars?",
+    "answer": "Ordinary People",
+    "aliases": [],
+    "fact": "Robert Redford won Best Director for his feature directing debut with the family drama.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "7bdafaaefcab48ba38e0d5f390778b7a",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In Dirty Dancing",
+    "question": "Baby says she was named after the first woman in the U.S. Cabinet. What is her first name?",
+    "answer": "Frances",
+    "aliases": [
+      "Frances Houseman",
+      "Frances Baby Houseman"
+    ],
+    "fact": "The famous crawling dance rehearsal was an unscripted warm-up that the director kept in the film.",
+    "difficulty": 0.73
+  },
+  {
+    "sourceKey": "1aac420e085326054d9ba8ce2f15fd56",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In The Big Lebowski",
+    "question": "Which vodka, coffee liqueur, and cream cocktail does the Dude order?",
+    "answer": "White Russian",
+    "aliases": [
+      "A White Russian",
+      "Caucasian"
+    ],
+    "fact": "Jeff Bridges sometimes chose the beverage's exact mixture depending on how energetic the scene needed him to feel.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "50d5fa49c9d9a1f5415fbd490f9f24fb",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In When Harry Met Sally, a Manhattan lunch inspires a fellow diner's order.",
+    "question": "Which delicatessen hosts the scene?",
+    "answer": "Katz's Deli",
+    "aliases": [
+      "Katz's",
+      "Katzs Deli",
+      "Katz Delicatessen",
+      "Katz's Delicatessen"
+    ],
+    "fact": "A sign now points visitors toward the exact table used in the scene.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "9050f9d80acbe2953e1a8d5e142ac524",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In Jerry Maguire",
+    "question": "What phrase does Rod Tidwell repeatedly demand from his agent?",
+    "answer": "Show me the money",
+    "aliases": [
+      "Show me money"
+    ],
+    "fact": "Cuba Gooding Jr.'s exuberant performance earned him the Academy Award for Best Supporting Actor.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "f6e2fdf98d246e88765a313829ad6dcc",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "At the end of The Sixth Sense",
+    "question": "What does psychologist Malcolm Crowe finally realize about himself?",
+    "answer": "He is dead",
+    "aliases": [
+      "Dead",
+      "He's dead",
+      "A ghost",
+      "He is a ghost"
+    ],
+    "fact": "Red objects subtly appear near moments when the living world touches the supernatural one.",
+    "difficulty": 0.54
+  },
+  {
+    "sourceKey": "9c9c1f15ff6c4ddeb8c1b9ce49367a16",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In Get Out",
+    "question": "What hypnotic mental prison traps Chris as a powerless observer?",
+    "answer": "Sunken Place",
+    "aliases": [
+      "The Sunken Place"
+    ],
+    "fact": "The falling imagery was filmed with actor Daniel Kaluuya suspended in a dark studio.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "0fbf1a36f6563fdc77b4432fd9785743",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In A Quiet Place",
+    "question": "What sense do the invading creatures use to hunt?",
+    "answer": "Hearing",
+    "aliases": [
+      "Sound",
+      "Their hearing"
+    ],
+    "fact": "The family's use of American Sign Language lets much of the story unfold without spoken dialogue.",
+    "difficulty": 0.42
+  },
+  {
+    "sourceKey": "73ea45c0de2073143a4f6005c4c55d51",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In Misery, Annie Wilkes insists Paul Sheldon bring back her favorite character.",
+    "question": "What is Paul Sheldon's profession?",
+    "answer": "Novelist",
+    "aliases": [
+      "Writer",
+      "Author",
+      "A novelist",
+      "A writer"
+    ],
+    "fact": "Kathy Bates won Best Actress for playing Annie Wilkes, a rare Oscar victory for a horror performance.",
+    "difficulty": 0.56
+  },
+  {
+    "sourceKey": "4b8491f12808cd4595a405fb0139b5d6",
+    "topic": "movies",
+    "subtopic": "Film scores and composers",
+    "context": "The same composer worked on director Damien Chazelle's film Whiplash.",
+    "question": "Who composed the jazzy, Oscar-winning score for La La Land?",
+    "answer": "Justin Hurwitz",
+    "aliases": [
+      "Hurwitz",
+      "Justin Gabriel Hurwitz"
+    ],
+    "fact": "He was Damien Chazelle's college roommate and has scored several of the director's films.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "67eb15f210b4f5c19b043a0e61927fa4",
+    "topic": "movies",
+    "subtopic": "Film scores and composers",
+    "context": "The composer traveled to West Africa to record instruments for the Wakandan score.",
+    "question": "Which composer created the choral score for Black Panther?",
+    "answer": "Ludwig Goransson",
+    "aliases": [
+      "Ludwig Göransson",
+      "Goransson",
+      "Göransson",
+      "Ludwig Emil Tomas Goransson"
+    ],
+    "fact": "He traveled through Senegal and South Africa to record musicians and study regional musical traditions.",
+    "difficulty": 0.83
+  },
+  {
+    "sourceKey": "647a04b3ed486afbb5e9fb50d2e406f7",
+    "topic": "movies",
+    "subtopic": "Film scores and composers",
+    "context": "The French film's soundtrack pairs accordion melodies with solo piano.",
+    "question": "Who composed the whimsical score for Amelie?",
+    "answer": "Yann Tiersen",
+    "aliases": [
+      "Tiersen",
+      "Yann Pierre Tiersen",
+      "Yann Tierson"
+    ],
+    "fact": "Much of the soundtrack uses pieces from his earlier albums rather than music originally written for the film.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "25349f6b4cb212f7d46132b49e5364ab",
+    "topic": "movies",
+    "subtopic": "Behind the scenes and box office",
+    "context": "Pixar set its first feature in a child's bedroom.",
+    "question": "Which 1995 comedy was the first feature film made entirely with computer animation?",
+    "answer": "Toy Story",
+    "aliases": [
+      "Disney Pixar's Toy Story",
+      "Pixar's Toy Story"
+    ],
+    "fact": "Rendering its roughly eighty-minute runtime required hundreds of networked computers working around the clock.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "ea53c787ff991cb49fc82f3d2fb2d01e",
+    "topic": "movies",
+    "subtopic": "Behind the scenes and box office",
+    "context": "The story follows unemployed steelworkers in Sheffield.",
+    "question": "Which 1997 British comedy follows their plan to put on a strip show?",
+    "answer": "The Full Monty",
+    "aliases": [
+      "Full Monty"
+    ],
+    "fact": "The modest British production became a worldwide hit and earned a Best Picture nomination.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "08b115553baaa8e962311c003f0663d0",
+    "topic": "movies",
+    "subtopic": "Behind the scenes and box office",
+    "context": "A filmmaker takes a still photo after each tiny adjustment to a puppet.",
+    "question": "What filmmaking technique makes miniature models appear to move independently, frame by frame?",
+    "answer": "Stop motion",
+    "aliases": [
+      "Stop-motion",
+      "Stop motion animation",
+      "Stop-motion animation"
+    ],
+    "fact": "A feature shot at twenty-four frames per second may require twenty-four tiny adjustments for one second of movement.",
+    "difficulty": 0.55
+  },
+  {
+    "sourceKey": "5fbe8bea2abc55c31f982bef159931ca",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Disney's The Sword in the Stone",
+    "question": "What nickname is young Arthur known by before he becomes king?",
+    "answer": "Wart",
+    "aliases": [
+      "The Wart"
+    ],
+    "fact": "Three different brothers voiced the boy, which caused noticeable changes in his voice between scenes.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "2767d958fff70a39649c82e18fd1bea3",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Ratatouille",
+    "question": "Which grim restaurant critic is transported back to childhood by a vegetable dish?",
+    "answer": "Anton Ego",
+    "aliases": [
+      "Ego",
+      "Anton"
+    ],
+    "fact": "His coffin-shaped office and gaunt silhouette visually exaggerate his intimidating reputation.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "49912efb245fde7cfb2ae8d5172a9563",
+    "topic": "movies",
+    "subtopic": "Disney and Pixar animation",
+    "context": "In Disney's Treasure Planet",
+    "question": "Which cyborg cook befriends Jim Hawkins before leading a pirate mutiny?",
+    "answer": "John Silver",
+    "aliases": [
+      "Long John Silver",
+      "Silver",
+      "Cyborg John Silver"
+    ],
+    "fact": "Animators blended hand-drawn characters with three-dimensional environments using a process Disney called Deep Canvas.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "54aff59277cd11be011dc39bd291b6b4",
+    "topic": "movies",
+    "subtopic": "Star Wars",
+    "context": "In Star Wars: A New Hope",
+    "question": "What call sign does Luke use when he flies his X-wing against the Death Star?",
+    "answer": "Red Five",
+    "aliases": [
+      "Red 5"
+    ],
+    "fact": "The designation later appeared on real-world memorabilia and even inspired the name of a game studio.",
+    "difficulty": 0.74
+  },
+  {
+    "sourceKey": "33cdc5d179aafe31272c7f9c9edd7feb",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In Thor: Ragnarok",
+    "question": "What is the name of Jeff Goldblum's flamboyant arena ruler?",
+    "answer": "Grandmaster",
+    "aliases": [
+      "The Grandmaster",
+      "En Dwi Gast"
+    ],
+    "fact": "The actor improvised extensively, helping turn the cosmic elder into a cheerfully chaotic showman.",
+    "difficulty": 0.67
+  },
+  {
+    "sourceKey": "7438efe027d6549b3d1a214283156e5d",
+    "topic": "movies",
+    "subtopic": "Marvel and superhero films",
+    "context": "In Ant-Man and the Wasp",
+    "question": "What alias does Ava Starr use when her body phases through walls?",
+    "answer": "Ghost",
+    "aliases": [],
+    "fact": "The film reimagined the comics character as a woman whose unstable condition causes involuntary phasing.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "ab37875e7e7db58188e9159c58d95178",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In Harry Potter",
+    "question": "What magical map reveals people moving around Hogwarts?",
+    "answer": "Marauder's Map",
+    "aliases": [
+      "The Marauder's Map",
+      "Marauders Map",
+      "The Marauders Map"
+    ],
+    "fact": "Its elaborate hand-lettered prop unfolds into a surprisingly large and intricate document.",
+    "difficulty": 0.66
+  },
+  {
+    "sourceKey": "5cb731ea4540d5dfccfafb188c5f7e8b",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In Labyrinth",
+    "question": "What is the name of the Goblin King played by David Bowie?",
+    "answer": "Jareth",
+    "aliases": [
+      "Jareth the Goblin King"
+    ],
+    "fact": "The crystal balls in his hands were manipulated by juggler Michael Moschen from behind Bowie's body.",
+    "difficulty": 0.77
+  },
+  {
+    "sourceKey": "5368331bd476a9a6237eef38c71e5d78",
+    "topic": "movies",
+    "subtopic": "Harry Potter and fantasy films",
+    "context": "In Willow",
+    "question": "What is the name of the baby with the birthmark that Queen Bavmorda fears?",
+    "answer": "Elora Danan",
+    "aliases": [
+      "Elora",
+      "Baby Elora"
+    ],
+    "fact": "Twin infants played the prophesied baby, following a common filmmaking practice for very young roles.",
+    "difficulty": 0.9
+  },
+  {
+    "sourceKey": "5468e7d6a291d4a2bbc7bf7cc9b7b130",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "In Double Indemnity",
+    "question": "Which insurance salesman narrates his confession into an office dictation machine?",
+    "answer": "Walter Neff",
+    "aliases": [
+      "Neff",
+      "Walter"
+    ],
+    "fact": "The film's shadowy lighting and fatalistic narration became defining features of American film noir.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "44ec9d6529195eff19ce6b4d4000b4d2",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "The western's lawman faces an approaching train on his wedding day.",
+    "question": "Which actor plays weary marshal Will Kane in High Noon?",
+    "answer": "Gary Cooper",
+    "aliases": [
+      "Cooper",
+      "Frank James Cooper"
+    ],
+    "fact": "The story unfolds in nearly real time, with clocks repeatedly emphasizing the approaching train.",
+    "difficulty": 0.81
+  },
+  {
+    "sourceKey": "859dc0943761497ee17f3dec44a5b0fe",
+    "topic": "movies",
+    "subtopic": "Classic Hollywood",
+    "context": "The Night of the Hunter gives its preacher LOVE and HATE knuckle tattoos.",
+    "question": "Which actor plays Harry Powell?",
+    "answer": "Robert Mitchum",
+    "aliases": [
+      "Mitchum",
+      "Robert Charles Durman Mitchum"
+    ],
+    "fact": "The preacher's LOVE and HATE knuckle tattoos became one of cinema's most copied villain details.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "3bd80a7ea2f13aea1692fe927f8b1290",
+    "topic": "movies",
+    "subtopic": "Famous directors",
+    "context": "Taste of Cherry won the Palme d'Or at Cannes.",
+    "question": "Which Iranian filmmaker directed both Taste of Cherry and Close-Up?",
+    "answer": "Abbas Kiarostami",
+    "aliases": [
+      "Kiarostami",
+      "Abbas Kiarostami Kani"
+    ],
+    "fact": "His work often blurred documentary and fiction, inviting viewers to question what was staged.",
+    "difficulty": 0.92
+  },
+  {
+    "sourceKey": "6b5e9b0d36c222307a7be5dd71b78874",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "Network's fictional news anchor delivers angry on-air monologues.",
+    "question": "Which actor received a posthumous Best Actor Oscar for Network?",
+    "answer": "Peter Finch",
+    "aliases": [
+      "Finch",
+      "Frederick George Peter Ingle Finch"
+    ],
+    "fact": "He was the first performer to win an acting Oscar after death.",
+    "difficulty": 0.82
+  },
+  {
+    "sourceKey": "648d6cc682a3549f8c391630d43c87db",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "Her screen credits include Roman Holiday and The Sting.",
+    "question": "Which costume designer won eight competitive Academy Awards?",
+    "answer": "Edith Head",
+    "aliases": [
+      "Head",
+      "Edith Claire Head"
+    ],
+    "fact": "Her trademark round glasses and blunt hairstyle helped inspire a designer character in The Incredibles.",
+    "difficulty": 0.85
+  },
+  {
+    "sourceKey": "db8d1e4231cf108f5e1ee924d3f5387e",
+    "topic": "movies",
+    "subtopic": "The Oscars",
+    "context": "Jon Voight and Dustin Hoffman play two outsiders in New York.",
+    "question": "Which 1969 Best Picture winner carried an X rating when it was released?",
+    "answer": "Midnight Cowboy",
+    "aliases": [],
+    "fact": "The rating was later changed to R without cuts as the classification system evolved.",
+    "difficulty": 0.75
+  },
+  {
+    "sourceKey": "75c525b988dc4a4b9765c36703fc6937",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In the 1976 satire Network",
+    "question": "Which anchorman tells his viewers to lean out of their windows and shout?",
+    "answer": "Howard Beale",
+    "aliases": [
+      "Beale",
+      "Howard"
+    ],
+    "fact": "The character's televised breakdown becomes a ratings sensation within the film's savage media satire.",
+    "difficulty": 0.86
+  },
+  {
+    "sourceKey": "91dec4524527354e12ff04e1a0d7f13f",
+    "topic": "movies",
+    "subtopic": "Iconic quotes and scenes",
+    "context": "In The Third Man, Harry and Holly meet at Vienna's Prater amusement park.",
+    "question": "On which giant ride do the two men speak in a cabin above the city?",
+    "answer": "Ferris wheel",
+    "aliases": [
+      "The Ferris wheel",
+      "Vienna Ferris wheel",
+      "Wiener Riesenrad",
+      "Riesenrad"
+    ],
+    "fact": "Vienna's real Wiener Riesenrad survived wartime damage and still carries visitors above the Prater.",
+    "difficulty": 0.72
+  },
+  {
+    "sourceKey": "4a40207b46f66e2168ad384d1581983d",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In the 1973 folk-horror film The Wicker Man",
+    "question": "Which fictional Scottish island does Sergeant Howie visit to find a missing child?",
+    "answer": "Summerisle",
+    "aliases": [
+      "Summer Isle"
+    ],
+    "fact": "Despite the story's warm May setting, filming occurred during chilly autumn weather in Scotland.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "6d3b7655e41ea8ca9750cb76931d07b3",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In Dario Argento's 1977 Suspiria",
+    "question": "What type of performing arts school does Suzy attend in Freiburg?",
+    "answer": "Ballet school",
+    "aliases": [
+      "Tanz Dance Academy",
+      "Tanz Academy",
+      "The Tanz Dance Academy",
+      "Dance academy",
+      "A dance academy",
+      "Dance school",
+      "Ballet academy",
+      "Ballet"
+    ],
+    "fact": "Its saturated colors came from printing the film with a nearly obsolete three-strip dye-transfer process.",
+    "difficulty": 0.79
+  },
+  {
+    "sourceKey": "e14da79ae1b1247cb5ce0a3fd40c9168",
+    "topic": "movies",
+    "subtopic": "Horror and thrillers",
+    "context": "In The Babadook",
+    "question": "What kind of object makes the creature spring from its illustrated pages?",
+    "answer": "Pop-up book",
+    "aliases": [
+      "A pop-up book",
+      "Book",
+      "Storybook",
+      "Mister Babadook book"
+    ],
+    "fact": "A limited run of real pop-up replicas was later produced through a crowdfunding campaign.",
+    "difficulty": 0.65
+  },
+  {
+    "sourceKey": "08baf22de3427bd8c1c7de392ac81df3",
+    "topic": "movies",
+    "subtopic": "Film scores and composers",
+    "context": "The composer also plays guitar with Radiohead.",
+    "question": "Which composer wrote the dissonant score for There Will Be Blood?",
+    "answer": "Jonny Greenwood",
+    "aliases": [
+      "Greenwood",
+      "Jonathan Richard Guy Greenwood"
+    ],
+    "fact": "His score was ruled ineligible for an Oscar because portions drew from preexisting concert music.",
+    "difficulty": 0.87
+  },
+  {
+    "sourceKey": "289811cd92f871efc0d0caf6d1334b0b",
+    "topic": "movies",
+    "subtopic": "Film scores and composers",
+    "context": "The score pairs Chinese percussion with Yo-Yo Ma's solo cello.",
+    "question": "Who composed the music for Crouching Tiger, Hidden Dragon?",
+    "answer": "Tan Dun",
+    "aliases": [
+      "Dun Tan",
+      "Tan"
+    ],
+    "fact": "The percussion-heavy score won both an Academy Award and a Grammy Award.",
+    "difficulty": 0.89
+  },
+  {
+    "sourceKey": "d71a41cf30015524f6d76a253af18b38",
+    "topic": "movies",
+    "subtopic": "Behind the scenes and box office",
+    "context": "Elizabeth Taylor stars opposite Richard Burton as Mark Antony.",
+    "question": "Which 1963 epic follows an Egyptian queen?",
+    "answer": "Cleopatra",
+    "aliases": [
+      "Cleopatra 1963",
+      "1963 Cleopatra"
+    ],
+    "fact": "Enormous sets, delays, and a studio relocation helped make it one of its era's costliest productions.",
+    "difficulty": 0.68
+  },
+  {
+    "sourceKey": "f5358278e9df6096f4db863f1699bbfa",
+    "topic": "movies",
+    "subtopic": "Behind the scenes and box office",
+    "context": "Michael Cimino directed the film after winning an Oscar for The Deer Hunter.",
+    "question": "Which 1980 western became notorious for its enormous budget and disastrous box-office performance?",
+    "answer": "Heaven's Gate",
+    "aliases": [
+      "Heavens Gate"
+    ],
+    "fact": "Its failure helped end the era when major studios granted young auteurs unusually broad control.",
+    "difficulty": 0.86
   }
 ]

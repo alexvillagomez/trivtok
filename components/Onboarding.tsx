@@ -7,12 +7,13 @@ import type { PublicTopic } from "@/lib/types";
 import AuthForm from "./AuthForm";
 import { TrekkerLogo } from "./Brand";
 import InterestPicker from "./InterestPicker";
+import { HeartIcon } from "./icons";
 
-// First-run flow, centered over the world: welcome → name → a few interests →
+// First-run flow, centered over the world: welcome → name → guide → interests →
 // save progress (account) or continue as a guest. Each step drives the little
 // car forward one hill.
 
-type Step = "welcome" | "name" | "interests" | "account" | "returning";
+type Step = "welcome" | "name" | "guide" | "interests" | "account" | "returning";
 
 type Props = {
   onStep: () => void;
@@ -51,7 +52,7 @@ export default function Onboarding({ onStep, onDone }: Props) {
     const saved = res.ok ? res.name : clean.slice(0, 24);
     setStoredName(saved);
     setName(saved);
-    go("interests");
+    go("guide");
   }
 
   async function submitInterests() {
@@ -136,11 +137,23 @@ export default function Onboarding({ onStep, onDone }: Props) {
           </form>
         )}
 
-        {step === "interests" && (
+        {step === "guide" && (
           <>
             <h2>Nice to meet you, {name}</h2>
+            <p className="muted">Type a guess or reveal the answer. Swipe up for the next question.</p>
+            <div className="onboarding-like">
+              <HeartIcon />
+              <p>Tap the heart when you like a question. With an account, you’ll get more trivia like it in your feed.</p>
+            </div>
+            <button className="btn primary wide" onClick={() => go("interests")}>Choose my topics</button>
+          </>
+        )}
+
+        {step === "interests" && (
+          <>
+            <h2>What are you into?</h2>
             <p className="muted">Pick a few things you’re into. You can change these anytime.</p>
-            <InterestPicker topics={topics} selected={picked} onChange={setPicked} />
+            <InterestPicker topics={topics} selected={picked} onChange={setPicked} showCheck={false} />
             {error && <p className="auth-msg error">{error}</p>}
             <button className="btn primary wide" onClick={submitInterests} disabled={busy}>
               {picked.length > 0 ? `Continue with ${picked.length}` : "Continue"}
@@ -177,7 +190,7 @@ export default function Onboarding({ onStep, onDone }: Props) {
       </div>
 
       <ol className="dots" aria-hidden="true">
-        {(["welcome", "name", "interests", "account"] as Step[]).map((s) => (
+        {(["welcome", "name", "guide", "interests", "account"] as Step[]).map((s) => (
           <li key={s} className={s === step || (s === "welcome" && step === "returning") ? "on" : ""} />
         ))}
       </ol>

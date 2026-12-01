@@ -10,9 +10,10 @@ type Props = {
   topics: PublicTopic[] | null; // null = still loading
   selected: string[];
   onChange: (ids: string[]) => void;
+  showCheck?: boolean;
 };
 
-export default function InterestPicker({ topics, selected, onChange }: Props) {
+export default function InterestPicker({ topics, selected, onChange, showCheck = true }: Props) {
   if (topics === null) {
     return <p className="muted center">Loading topics…</p>;
   }
@@ -35,7 +36,7 @@ export default function InterestPicker({ topics, selected, onChange }: Props) {
             aria-pressed={on}
             onClick={() => toggle(t.id)}
           >
-            {on && <CheckIcon className="chip-check" />}
+            {on && showCheck && <CheckIcon className="chip-check" />}
             {t.label}
           </button>
         );

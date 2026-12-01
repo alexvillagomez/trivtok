@@ -17,11 +17,13 @@ export type Embedding = number[];
 export type Question = {
   id: string;
   topicId: string;
+  context: string;
   question: string; // one self-contained ask, or a sentence with one ___ blank
   answer: string; // canonical display answer
   aliases: string[]; // other accepted forms (matching: lib/answer.ts)
   fact: string; // one-sentence "cool fact" revealed after the answer
   difficulty: number; // stored 0..1; logit-scaled at scoring time (b_i)
+  authoredDifficulty?: number; // public familiarity before player calibration
   embedding: Embedding; // e_i in R^64, normalized
   likeCount: number; // aggregate likes, for the rating factor
   dislikeCount: number; // aggregate dislikes, for the rating factor
@@ -35,6 +37,7 @@ export type PublicQuestion = {
   id: string;
   topicId: string;
   topicLabel: string;
+  context: string;
   question: string;
   answer: string;
   aliases: string[];
@@ -46,6 +49,7 @@ export function toPublicQuestion(q: Question, topicLabel: string): PublicQuestio
     id: q.id,
     topicId: q.topicId,
     topicLabel,
+    context: q.context,
     question: q.question,
     answer: q.answer,
     aliases: q.aliases,

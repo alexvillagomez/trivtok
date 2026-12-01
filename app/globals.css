@@ -1573,6 +1573,18 @@ button {
 .panel p {
   margin: 0;
 }
+.onboarding-like {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 4px 0;
+  padding: 15px 17px;
+  background: var(--accent-soft);
+  border-radius: 16px;
+  text-align: left;
+  line-height: 1.45;
+}
+.onboarding-like svg { flex: 0 0 26px; color: #b44058; }
 .wordmark.big {
   margin: 0;
   font-size: 50px;
@@ -1758,340 +1770,14 @@ button {
   }
 }
 
-/* ============================================================================
-   TRIVTREK ADVENTURE WORLD
-   The v2 world uses its own class namespace so the Trekker can cross land,
-   water, air and space while the feed remains an independent legible layer.
-   ========================================================================== */
-
-.trek-world {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  pointer-events: none;
-  isolation: isolate;
-  background: var(--world-bottom);
-  transition: background-color 1.2s ease;
+.question-context {
+  margin: 0 auto;
+  max-width: 43ch;
+  font-size: clamp(14px, 2vw, 17px);
+  line-height: 1.35;
+  color: #625744;
+  text-wrap: pretty;
 }
-.trek-world *,
-.trek-world *::before,
-.trek-world *::after {
-  box-sizing: border-box;
-}
-.trek-sky {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(var(--world-top), var(--world-bottom) 74%);
-  transition: background 1.2s ease;
-}
-.trek-biome {
-  position: absolute;
-  inset: 0;
-  animation: biome-arrive 1.25s ease both;
-}
-@keyframes biome-arrive {
-  from { opacity: 0; filter: saturate(0.55) blur(5px); }
-  to { opacity: 1; filter: saturate(1) blur(0); }
-}
-.trek-back {
-  position: absolute;
-  left: -8%;
-  width: 116%;
-  transform-origin: bottom;
-  will-change: background-position;
-}
-.trek-back-far {
-  bottom: 15%;
-  height: 27%;
-  opacity: 0.75;
-  background:
-    radial-gradient(70px 48px at 7% 100%, var(--world-far) 98%, transparent),
-    radial-gradient(110px 70px at 23% 100%, var(--world-far) 98%, transparent),
-    radial-gradient(82px 55px at 43% 100%, var(--world-far) 98%, transparent),
-    radial-gradient(130px 82px at 66% 100%, var(--world-far) 98%, transparent),
-    radial-gradient(92px 60px at 88% 100%, var(--world-far) 98%, transparent);
-  background-size: 760px 100%;
-  animation: trek-scroll-far calc(var(--travel-time) * 2.7) linear infinite;
-}
-.trek-back-mid {
-  bottom: 10%;
-  height: 22%;
-  background:
-    radial-gradient(95px 64px at 8% 100%, var(--world-mid) 98%, transparent),
-    radial-gradient(62px 46px at 26% 100%, var(--world-mid) 98%, transparent),
-    radial-gradient(125px 75px at 50% 100%, var(--world-mid) 98%, transparent),
-    radial-gradient(78px 54px at 74% 100%, var(--world-mid) 98%, transparent),
-    radial-gradient(106px 69px at 94% 100%, var(--world-mid) 98%, transparent);
-  background-size: 620px 100%;
-  animation: trek-scroll-mid calc(var(--travel-time) * 1.65) linear infinite;
-}
-@keyframes trek-scroll-far { to { background-position-x: -760px; } }
-@keyframes trek-scroll-mid { to { background-position-x: -620px; } }
-
-.trek-surface {
-  position: absolute;
-  left: -5%;
-  right: -5%;
-  bottom: -2%;
-  height: 16%;
-  overflow: hidden;
-  background: var(--world-ground);
-  border-top: 8px solid color-mix(in srgb, var(--world-mid) 76%, white);
-  box-shadow: inset 0 12px 22px rgba(0, 0, 0, 0.13);
-}
-.trek-surface i {
-  position: absolute;
-  inset: 20% -10%;
-  background: repeating-linear-gradient(100deg, transparent 0 70px, rgba(255, 255, 255, 0.12) 72px 78px, transparent 80px 150px);
-  animation: surface-rush calc(var(--travel-time) * 0.68) linear infinite;
-}
-.trek-surface i:last-child {
-  inset: 60% -10% 0;
-  opacity: 0.45;
-  animation-duration: calc(var(--travel-time) * 0.42);
-}
-@keyframes surface-rush { to { transform: translateX(-300px); } }
-
-.trek-props {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 9%;
-  height: 24%;
-  overflow: hidden;
-}
-.trek-props-track {
-  position: absolute;
-  inset: 0;
-  width: 200%;
-  animation: prop-stream var(--travel-time) linear infinite;
-  will-change: transform;
-}
-@keyframes prop-stream { to { transform: translateX(-50%); } }
-.trek-prop {
-  position: absolute;
-  bottom: 0;
-  width: clamp(42px, 7vw, 84px);
-  height: clamp(60px, 13vw, 125px);
-  transform-origin: bottom center !important;
-  overflow: visible;
-}
-.prop-meadow rect { fill: #74503d; }
-.prop-meadow circle { fill: #287b50; }
-.prop-meadow circle:nth-of-type(2) { fill: #3d9d59; }
-.prop-meadow circle:nth-of-type(3) { fill: #59b767; }
-.prop-jungle path:first-child { fill: none; stroke: #6a4932; stroke-width: 12; stroke-linecap: round; }
-.prop-jungle path:last-child { fill: #0f684d; }
-.prop-desert path { fill: #277a55; }
-.prop-mesa path { fill: #963e32; }
-.prop-ocean path:first-child { fill: #217c64; }
-.prop-ocean path:nth-child(2) { fill: #fff5d2; }
-.prop-ocean path:nth-child(3) { fill: #ef6a5a; }
-.prop-underwater path:first-child { fill: none; stroke: #31a77a; stroke-width: 9; stroke-linecap: round; }
-.prop-underwater path:last-child { fill: #f07176; }
-.prop-sky path:first-child { fill: rgba(255, 255, 255, 0.9); }
-.prop-sky path:last-child { fill: #67885f; }
-.prop-space { width: clamp(32px, 5vw, 62px); animation: asteroid-turn 9s linear infinite; }
-.prop-space path { fill: #77758b; }
-.prop-space circle { fill: #5a586f; }
-.prop-snow rect { fill: #5b4a42; }
-.prop-snow path:first-of-type { fill: #315e59; }
-.prop-snow path:last-of-type { fill: white; }
-.prop-city { width: clamp(44px, 7vw, 78px); }
-.prop-city > rect { fill: #20243a; }
-.prop-city g rect { fill: #ffd87a; animation: window-blink 5s steps(1) infinite; }
-.prop-city g rect:nth-child(3n) { fill: #68c7df; animation-delay: -2s; }
-@keyframes asteroid-turn { to { rotate: 360deg; } }
-@keyframes window-blink { 50% { opacity: 0.25; } }
-
-/* biome-specific terrain */
-.biome-desert .trek-back-far,
-.biome-snow .trek-back-far,
-.biome-sky .trek-back-far {
-  background:
-    linear-gradient(135deg, transparent 0 46%, var(--world-far) 47% 64%, transparent 65%) 0 100% / 430px 100%,
-    linear-gradient(45deg, transparent 0 48%, var(--world-far) 49% 70%, transparent 71%) 190px 100% / 510px 100%;
-}
-.biome-desert .trek-back-mid,
-.biome-snow .trek-back-mid {
-  background: linear-gradient(155deg, transparent 0 42%, var(--world-mid) 43% 76%, transparent 77%) 0 100% / 410px 100%;
-}
-.biome-ocean .trek-back,
-.biome-underwater .trek-back {
-  border-radius: 50% 50% 0 0;
-  background: repeating-radial-gradient(ellipse at 50% 110%, transparent 0 44px, var(--world-mid) 46px 64px, transparent 66px 104px);
-}
-.biome-ocean .trek-surface {
-  height: 20%;
-  border-top: 5px solid rgba(255, 255, 255, 0.82);
-  background: linear-gradient(#1599c3, #07698f);
-}
-.biome-ocean .trek-surface i,
-.biome-underwater .trek-surface i {
-  background: repeating-radial-gradient(ellipse at 50% 0, transparent 0 30px, rgba(255,255,255,.22) 32px 35px, transparent 37px 75px);
-}
-.biome-underwater .trek-sky { background: radial-gradient(circle at 55% -8%, #64d7dc, var(--world-top) 32%, var(--world-bottom) 88%); }
-.biome-underwater .trek-surface { border-color: #1b7e76; background: #063d53; }
-.biome-sky .trek-surface { opacity: 0; }
-.biome-sky .trek-props { bottom: 17%; height: 36%; }
-.biome-space .trek-back { opacity: 0.32; filter: blur(2px); }
-.biome-space .trek-surface { border-color: #57506f; background: #17162d; }
-.biome-city .trek-back { border-radius: 0; background: repeating-linear-gradient(90deg, var(--world-far) 0 42px, transparent 42px 49px, var(--world-far) 49px 102px, transparent 102px 110px); }
-.biome-city .trek-back-mid { background: repeating-linear-gradient(90deg, var(--world-mid) 0 58px, transparent 58px 65px, var(--world-mid) 65px 96px, transparent 96px 104px); }
-
-.trek-stars { position: absolute; inset: 0; }
-.trek-stars i { position: absolute; border-radius: 50%; background: white; animation: trek-twinkle 2.8s ease-in-out infinite alternate; }
-@keyframes trek-twinkle { from { opacity: .25; transform: scale(.7); } to { opacity: 1; transform: scale(1.25); } }
-.trek-orb {
-  position: absolute;
-  left: var(--body-x);
-  top: var(--body-y);
-  width: clamp(52px, 8vw, 88px);
-  aspect-ratio: 1;
-  translate: -50% -50%;
-  border-radius: 50%;
-  z-index: 0;
-}
-.trek-orb.sun { background: #ffe77c; box-shadow: 0 0 60px 20px rgba(255, 227, 106, .4); }
-.trek-orb.moon { background: #f4efd9; box-shadow: 0 0 34px 8px rgba(236, 241, 255, .26); overflow: hidden; }
-.trek-orb.moon i { position: absolute; inset: 0 0 0 45%; border-radius: 50%; background: #30345d; transform-origin: right; }
-.trek-planet { position: absolute; right: 8%; top: 14%; width: clamp(86px, 13vw, 150px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 32% 27%, #ffc779, #b55b76 65%, #572e67); box-shadow: inset -18px -14px 20px rgba(0,0,0,.28); }
-.trek-planet::after { content: ""; position: absolute; inset: 42% -30%; border: 9px solid rgba(225, 189, 151, .65); border-radius: 50%; rotate: -15deg; }
-.trek-planet i { position: absolute; inset: 0; border-radius: 50%; background: inherit; z-index: 1; clip-path: inset(0 0 50% 0); }
-
-.trek-bubbles { position: absolute; inset: 0; }
-.trek-bubbles > i { position: absolute; bottom: -8%; border: 1.5px solid rgba(210, 250, 255, .72); border-radius: 50%; animation: bubble-up 7s linear infinite; }
-@keyframes bubble-up { to { transform: translate(25px, -90vh) scale(.65); opacity: 0; } }
-.fish-school { position: absolute; right: -80px; top: 58%; animation: fish-cross calc(var(--travel-time) * 1.4) linear infinite; }
-.fish-school b { display: block; position: absolute; width: 18px; height: 9px; border-radius: 60% 45% 45% 60%; background: #ffd768; translate: calc((var(--n, 0)) * 18px) 0; }
-.fish-school b::after { content: ""; position: absolute; right: -6px; border: 5px solid transparent; border-left-color: #ffd768; }
-.fish-school b:nth-child(2) { transform: translate(-22px, -18px); }
-.fish-school b:nth-child(3) { transform: translate(-25px, 18px); }
-.fish-school b:nth-child(4) { transform: translate(-52px, -7px); }
-.fish-school b:nth-child(5) { transform: translate(-55px, 14px); }
-@keyframes fish-cross { to { transform: translateX(-120vw); } }
-.trek-birds { position: absolute; left: 0; top: 54%; animation: bird-cross calc(var(--travel-time) * 1.5) linear infinite; }
-.trek-birds i { position: absolute; width: 23px; height: 8px; border-top: 3px solid #3f455f; border-radius: 50%; transform: translate(calc(var(--i, 0) * 20px), 0); }
-.trek-birds i:nth-child(2) { translate: 28px -15px; }.trek-birds i:nth-child(3) { translate: 54px 2px; }.trek-birds i:nth-child(4) { translate: 82px -10px; }.trek-birds i:nth-child(5) { translate: 108px 7px; }
-@keyframes bird-cross { from { transform: translateX(-20vw); } to { transform: translateX(120vw); } }
-.trek-snowfall { position: absolute; inset: 0; }
-.trek-snowfall i { position: absolute; top: -5%; width: 5px; height: 5px; border-radius: 50%; background: white; animation: snow-fall 7s linear infinite; }
-@keyframes snow-fall { to { transform: translate(30px, 105vh); } }
-.trek-vines { position: absolute; inset: 0; }
-.trek-vines i { position: absolute; top: 0; left: 12%; width: 5px; height: 25%; border-radius: 0 0 50% 50%; background: #135f43; transform-origin: top; animation: vine-sway 3s ease-in-out infinite alternate; }
-.trek-vines i:nth-child(2) { left: 52%; height: 18%; animation-delay: -1s; }.trek-vines i:nth-child(3) { left: 83%; height: 31%; animation-delay: -2s; }
-@keyframes vine-sway { to { rotate: 5deg; } }
-.trek-spray { position: absolute; left: 54%; bottom: 15%; }
-.trek-spray i { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.75); animation: spray 1.1s ease-out infinite; }
-.trek-spray i:nth-child(2) { animation-delay: -.25s; }.trek-spray i:nth-child(3) { animation-delay: -.5s; }.trek-spray i:nth-child(4) { animation-delay: -.75s; }
-@keyframes spray { to { transform: translate(45px, -45px) scale(.2); opacity: 0; } }
-
-/* The Trekker stays in the uncovered lower band on phones. */
-.trekker-wrap {
-  position: absolute;
-  z-index: 5;
-  left: clamp(122px, 42vw, 47%);
-  bottom: max(calc(var(--safe-bottom) + 48px), 7vh);
-  width: clamp(165px, 24vw, 285px);
-  translate: -50% 0;
-  filter: drop-shadow(0 12px 10px rgba(7, 24, 42, .25));
-}
-.trekker { display: block; width: 100%; overflow: visible; animation: trekker-idle .72s ease-in-out infinite alternate; }
-@keyframes trekker-idle { to { transform: translateY(-5px) rotate(.8deg); } }
-.trekker-shadow ellipse { fill: rgba(4, 18, 29, .24); animation: shadow-breathe .72s ease-in-out infinite alternate; transform-origin: center; }
-@keyframes shadow-breathe { to { transform: scaleX(.9); opacity: .72; } }
-.trekker-body > path:first-child { fill: #ee6a44; stroke: #8f342b; stroke-width: 3; }
-.trekker-bumper { fill: #d65039; }
-.trekker-window { fill: #c8f1f4; stroke: #457b91; stroke-width: 2.5; }
-.trekker-window-split { fill: none; stroke: #457b91; stroke-width: 3; }
-.trekker-rack { fill: #293749; }
-.trekker-light { fill: #fff3a2; animation: light-blink 2.7s steps(1) infinite; }
-.trekker-eye { fill: #20384a; }
-.trekker-smile { fill: none; stroke: #7d2f2a; stroke-width: 2.5; stroke-linecap: round; }
-@keyframes light-blink { 48%, 52% { opacity: .2; } }
-.trekker-wheel { transform-box: fill-box; transform-origin: center; animation: wheel-spin calc(var(--travel-time) * .18) linear infinite; }
-.trekker-wheel circle:first-child { fill: #26303a; stroke: #111820; stroke-width: 3; }
-.trekker-wheel circle:nth-child(2) { fill: #bac3ca; }
-.trekker-wheel path { fill: none; stroke: #6b7882; stroke-width: 3; }
-@keyframes wheel-spin { to { rotate: 360deg; } }
-.trekker-wings, .trekker-fins, .trekker-boost { display: none; }
-.trekker-wings > path { fill: #f2b942; stroke: #8d6824; stroke-width: 3; }
-.trekker-rotor rect { fill: #3a4552; }
-.trekker-rotor { transform-origin: 112px 14px; animation: rotor-bob .35s ease-in-out infinite alternate; }
-.trekker-rotor rect:last-child { transform-origin: center; animation: rotor-spin .12s linear infinite; }
-@keyframes rotor-spin { to { transform: scaleX(.12); } }
-.trekker-fins > path { fill: #45afba; stroke: #246d82; stroke-width: 3; }
-.trekker-prop circle { fill: #384a55; }
-.trekker-prop path { fill: #efc84f; }
-.trekker-prop { transform-origin: 36px 84px; animation: prop-spin .16s linear infinite; }
-@keyframes prop-spin { 50% { transform: scaleY(.15); } }
-.trekker-exhaust { animation: puff-away 1.3s linear infinite; }
-.trekker-exhaust circle { fill: rgba(238, 244, 242, .72); }
-@keyframes puff-away { to { transform: translateX(-24px) scale(1.35); opacity: 0; } }
-.mode-marine .trekker-wheels { transform: translateY(-9px) scale(.65); transform-origin: center; opacity: .45; }
-.mode-marine .trekker-fins { display: block; }
-.mode-marine .trekker-exhaust { display: none; }
-.mode-flight .trekker-wheels { transform: translateY(-14px) scale(.6); transform-origin: center; }
-.mode-flight .trekker-wings { display: block; }
-.mode-flight .trekker-exhaust { display: none; }
-.mode-rocket .trekker-wheels { transform: translateY(-14px) scale(.55); transform-origin: center; }
-.mode-rocket .trekker-wings, .mode-rocket .trekker-boost { display: block; }
-.mode-rocket .trekker-boost path, .is-hot .trekker-boost path { fill: #ffca3a; stroke: #ff713e; stroke-width: 4; animation: boost-flicker .13s ease-in-out infinite alternate; transform-origin: right; }
-.mode-rocket .trekker-exhaust { display: none; }
-.is-hot.mode-drive .trekker-boost { display: block; }
-@keyframes boost-flicker { to { transform: scaleX(.75); } }
-
-.reaction-correct .trekker { animation: trekker-trick .92s cubic-bezier(.25,.75,.25,1), trekker-idle .72s .92s ease-in-out infinite alternate; }
-.reaction-wrong .trekker { animation: trekker-wobble .55s ease, trekker-idle .72s .55s ease-in-out infinite alternate; }
-.reaction-miss .trekker { animation: trekker-stall 1.2s ease, trekker-idle .9s 1.2s ease-in-out infinite alternate; }
-@keyframes trekker-trick {
-  0% { transform: translate(0,0) rotate(0); }
-  35% { transform: translate(35px,-72px) rotate(155deg) scale(1.06); }
-  68% { transform: translate(62px,-35px) rotate(360deg); }
-  100% { transform: translate(0,0) rotate(360deg); }
-}
-@keyframes trekker-wobble { 20% { transform: rotate(-5deg) translateX(-7px); } 45% { transform: rotate(5deg) translateX(6px); } 70% { transform: rotate(-3deg); } }
-@keyframes trekker-stall { 25% { transform: translateY(5px) rotate(-3deg); } 50% { transform: translateY(7px) rotate(2deg); } 100% { transform: translateY(2px); filter: grayscale(.25); } }
-
-.trek-speed-lines { position: absolute; inset: 48% 0 8%; z-index: 3; opacity: 0; transition: opacity .8s; }
-.heat-hot .trek-speed-lines, .heat-blazing .trek-speed-lines { opacity: .5; }
-.trek-speed-lines i { position: absolute; right: -30%; width: 18%; height: 2px; border-radius: 2px; background: rgba(255,255,255,.7); animation: speed-line .65s linear infinite; }
-.trek-speed-lines i:nth-child(2) { top: 13%; animation-delay: -.1s; }.trek-speed-lines i:nth-child(3) { top: 26%; animation-delay: -.35s; }.trek-speed-lines i:nth-child(4) { top: 42%; animation-delay: -.2s; }.trek-speed-lines i:nth-child(5) { top: 58%; animation-delay: -.5s; }.trek-speed-lines i:nth-child(6) { top: 72%; animation-delay: -.3s; }.trek-speed-lines i:nth-child(7) { top: 88%; animation-delay: -.6s; }
-@keyframes speed-line { to { transform: translateX(-150vw); } }
-.trek-route-label { position: absolute; left: 50%; bottom: calc(var(--safe-bottom) + 13px); z-index: 6; translate: -50% 0; color: rgba(255,255,255,.82); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; text-shadow: 0 1px 4px rgba(0,0,0,.35); }
-
-.trek-celebration { position: absolute; z-index: 8; left: clamp(122px, 42vw, 47%); bottom: max(calc(var(--safe-bottom) + 115px), 18vh); }
-.trek-celebration i { position: absolute; width: 8px; height: 8px; border-radius: 2px; background: #ffdc57; box-shadow: 0 0 9px rgba(255,226,101,.75); animation: biome-burst 1.15s ease-out forwards; }
-.trek-celebration i:nth-child(3n) { background: #76ecdb; }.trek-celebration i:nth-child(3n+1) { background: #ff7e91; border-radius: 50%; }
-.celebrate-meadow i { background: #ff8fbd; border-radius: 80% 0 80% 0; }
-.celebrate-jungle i { background: #65d36e; border-radius: 90% 0; }
-.celebrate-desert i { background: #f3bd63; border-radius: 50%; box-shadow: none; }
-.celebrate-ocean i,
-.celebrate-underwater i { border-radius: 50%; background: transparent; border: 2px solid #b9fbff; }
-.celebrate-sky i { width: 18px; height: 4px; border-radius: 50%; background: white; }
-.celebrate-space i { width: 4px; height: 18px; background: white; }
-.celebrate-snow i { border-radius: 50%; background: white; box-shadow: 0 0 8px rgba(255,255,255,.9); }
-.celebrate-city i { background: #6ff5ff; box-shadow: 0 0 10px #ff69cc; }
-@keyframes biome-burst { to { transform: translate(var(--dx), var(--dy)) rotate(260deg) scale(.3); opacity: 0; } }
-.trek-sputter { position: absolute; z-index: 8; left: calc(clamp(122px, 42vw, 47%) - 105px); bottom: max(calc(var(--safe-bottom) + 105px), 17vh); }
-.trek-sputter i { position: absolute; width: 12px; height: 12px; border-radius: 50%; background: #8a8991; animation: sputter .7s ease-out forwards; }
-.trek-sputter i:nth-child(2) { animation-delay: .08s; }.trek-sputter i:nth-child(3) { animation-delay: .16s; }
-@keyframes sputter { to { transform: translate(-45px,-34px) scale(1.6); opacity: 0; } }
-.trek-miss-weather { position: absolute; inset: 0; z-index: 4; background: linear-gradient(rgba(45,53,77,.34), transparent 70%); animation: miss-weather 1.7s ease both; }
-.trek-miss-weather i { position: absolute; top: 58%; left: 35%; width: 4px; height: 34px; border-radius: 3px; background: rgba(203,225,242,.75); rotate: 16deg; animation: rough-hit .6s linear infinite; }
-.trek-miss-weather i:nth-child(2) { left: 54%; animation-delay: -.2s; }.trek-miss-weather i:nth-child(3) { left: 72%; animation-delay: -.4s; }
-.miss-space i { width: 26px; height: 18px; border-radius: 50%; background: #8b8596; rotate: 25deg; }
-.miss-ocean i, .miss-underwater i { height: 5px; width: 70px; border-radius: 50%; background: rgba(220,250,255,.7); }
-@keyframes miss-weather { 0%,100% { opacity: 0; } 20%,72% { opacity: 1; } }
-@keyframes rough-hit { to { transform: translate(-28px,42px); opacity: 0; } }
-.trek-time-tint { position: absolute; inset: 0; z-index: 7; mix-blend-mode: multiply; pointer-events: none; transition: background 1.2s; }
-.phase-dawn .trek-time-tint { background: rgba(255,174,126,.08); }.phase-dusk .trek-time-tint { background: rgba(109,64,127,.17); }.phase-night .trek-time-tint { background: rgba(19,25,62,.3); }
-.biome-space .trek-time-tint, .biome-city .trek-time-tint, .biome-underwater .trek-time-tint { background: transparent; }
-.heat-cold .trek-time-tint { background: rgba(101,116,139,.28); }
-.trek-paused *, .trek-paused *::before, .trek-paused *::after { animation-play-state: paused !important; }
-
-/* one larger question, no detached context line */
 .question {
   margin: 0;
   max-width: 31ch;
@@ -2105,24 +1791,32 @@ button {
 .card.dense .question { font-size: clamp(18px, 4.8vw, 23px); }
 
 @media (min-width: 760px) {
-  .trekker-wrap { left: 38%; bottom: max(55px, 7vh); width: clamp(230px, 25vw, 320px); }
-  .trek-celebration { left: 38%; }
-  .trek-sputter { left: calc(38% - 135px); }
-  .trek-props { height: 29%; }
   .question { font-size: clamp(24px, 2.3vw, 31px); max-width: 34ch; }
   .card.dense .question { font-size: clamp(21px, 2vw, 27px); }
 }
 
 @media (max-height: 640px) {
-  .trekker-wrap { bottom: 31px; width: 150px; }
-  .trek-route-label { display: none; }
-  .question { font-size: 18px; }
+  :root { --card-h: clamp(236px, 39svh, 250px); }
+  .question, .card.dense .question { font-size: 18px; }
+  .question-context { font-size: 14px; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .trek-world *, .trek-world *::before, .trek-world *::after {
-    animation: none !important;
-    transition-duration: .01ms !important;
+@media (min-height: 641px) and (max-width: 420px) {
+  :root { --card-h: clamp(260px, 35svh, 300px); }
+  .question { font-size: clamp(19px, 5vw, 21px); }
+  .card.dense .question { font-size: 18px; }
+}
+
+@media (max-height: 450px) and (min-aspect-ratio: 6/5) {
+  :root { --card-top: 50px; --card-h: min(76svh, 248px); }
+  .stage { right: 40%; padding-inline: 8px; }
+  .slide { padding-inline: 8px; }
+  .dock {
+    --col: 100%;
+    left: 60%;
+    top: max(54px, 23svh);
+    max-height: calc(100svh - max(54px, 23svh));
+    overflow-y: auto;
   }
-  .trek-speed-lines, .trek-celebration, .trek-sputter, .trek-miss-weather { display: none; }
+  .under { flex-wrap: wrap; }
 }

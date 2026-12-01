@@ -32,12 +32,12 @@ const client = new OpenAI(); // reads OPENAI_API_KEY from the environment
  * filled in by the answer (or question + answer when there is no blank).
  * This is the semantic "what is this card about" signal used for retrieval and dedup.
  */
-export function embeddingInput(card: { question: string; answer: string }): string {
+export function embeddingInput(card: { context: string; question: string; answer: string }): string {
   const hasBlank = /_{3,}/.test(card.question);
   const filled = hasBlank
     ? card.question.replace(/_{3,}/, card.answer)
     : `${card.question} ${card.answer}`;
-  return filled;
+  return `${card.context} ${filled}`;
 }
 
 /** Raw provider embeddings (full dimension), in the same order as `texts`. */

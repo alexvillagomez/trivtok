@@ -1,7 +1,9 @@
 [
   {
+    "sourceKey": "bcdf4c5ed369aa670c6be0d1a9dfc81d",
     "topic": "music",
     "subtopic": "pop stars",
+    "context": "At the first MTV Video Music Awards, she performed in a wedding dress.",
     "question": "Which singer, nicknamed the Queen of Pop, had a 1984 hit titled Like a Virgin?",
     "answer": "Madonna",
     "aliases": [
@@ -9,12 +11,14 @@
       "Madonna Louise Ciccone"
     ],
     "fact": "Madonna's song Like a Virgin was written by two other songwriters, Billy Steinberg and Tom Kelly.",
-    "difficulty": 0.1
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "a6a3ee6ed34b3a3364fdff70f03b4001",
     "topic": "music",
     "subtopic": "pop stars",
-    "question": "Which singer released the 1982 album Thriller?",
+    "context": "In the music video with the dancing zombies",
+    "question": "Which pop star sings the title track from his 1982 album Thriller?",
     "answer": "Michael Jackson",
     "aliases": [
       "Jackson",
@@ -22,22 +26,26 @@
       "Michael Joseph Jackson"
     ],
     "fact": "The Thriller music video was added to the U.S. National Film Registry in 2009 as culturally significant.",
-    "difficulty": 0.15
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "a523138bd4325c5e4806254ebd187cb3",
     "topic": "music",
     "subtopic": "pop stars",
+    "context": "After winning Eurovision with Waterloo, the quartet became an international hit.",
     "question": "Which Swedish group had a 1976 hit with Dancing Queen?",
     "answer": "ABBA",
     "aliases": [
       "Abba"
     ],
     "fact": "ABBA's name is built from the first letters of the four members' first names: Agnetha, Bjorn, Benny and Anni-Frid.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "4e9028fead4990a44a406b352856771e",
     "topic": "music",
     "subtopic": "pop stars",
+    "context": "A school hallway became the setting for the singer's breakout music video.",
     "question": "Which pop singer, called the Princess of Pop, had the 1998 hit Baby One More Time?",
     "answer": "Britney Spears",
     "aliases": [
@@ -45,12 +53,14 @@
       "Britney"
     ],
     "fact": "Britney Spears was on the Mickey Mouse Club as a child, alongside future stars like Justin Timberlake and Christina Aguilera.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "2daa5f4ce28dd179b80d15c84e5f3d57",
     "topic": "music",
     "subtopic": "pop stars",
-    "question": "Which singer released the solo album Lemonade in 2016?",
+    "context": "After her years in the group Destiny's Child",
+    "question": "Which singer released the 2016 visual album Lemonade?",
     "answer": "Beyoncé",
     "aliases": [
       "Beyonce",
@@ -58,22 +68,26 @@
       "Beyoncé Knowles"
     ],
     "fact": "Lemonade arrived with almost no warning and came with a companion film that aired on HBO the same night.",
-    "difficulty": 0.45
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "2045fc77e623a5b948b2fea7d6d4daba",
     "topic": "music",
     "subtopic": "pop stars",
+    "context": "A Minneapolis musician played a character called the Kid in the film.",
     "question": "Which artist starred in the 1984 film Purple Rain?",
     "answer": "Prince",
     "aliases": [
       "Prince Rogers Nelson"
     ],
     "fact": "The movie Purple Rain won the Academy Award for Best Original Song Score in 1985.",
-    "difficulty": 0.5
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "bcc923d24c7a9ba8cd331c500c597d66",
     "topic": "music",
     "subtopic": "pop stars",
+    "context": "Just Dance and Poker Face both appeared on her first album.",
     "question": "Which singer's 2008 debut album was called The Fame?",
     "answer": "Lady Gaga",
     "aliases": [
@@ -81,11 +95,13 @@
       "Stefani Germanotta"
     ],
     "fact": "Lady Gaga studied at New York University's Tisch School of the Arts before leaving to pursue music full time.",
-    "difficulty": 0.45
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "29a82b0d6cfcfe07bc42a1e1f5f9ff18",
     "topic": "music",
     "subtopic": "pop stars",
+    "context": "The singer of Umbrella built a beauty brand using her family name.",
     "question": "Which pop singer founded the makeup brand Fenty Beauty?",
     "answer": "Rihanna",
     "aliases": [
@@ -93,22 +109,26 @@
       "Robyn Fenty"
     ],
     "fact": "Fenty Beauty launched in 2017 with 40 foundation shades, a wide range that was rare for makeup brands at the time.",
-    "difficulty": 0.55
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "b1a815f558ca1cfe124e0d4d76b812c1",
     "topic": "music",
     "subtopic": "pop stars",
+    "context": "Before Rhythm Nation, a singer collaborated with producers Jimmy Jam and Terry Lewis.",
     "question": "Which singer released the 1986 album Control, produced by Jam and Lewis?",
     "answer": "Janet Jackson",
     "aliases": [
       "Janet"
     ],
     "fact": "Janet Jackson was born in Gary, Indiana, the same hometown as the Jackson 5.",
-    "difficulty": 0.7
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "0f37df68c6c002d8e737618630a5f691",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "In a film set in Detroit, a young MC enters rap battles as B-Rabbit.",
     "question": "Which rapper starred in the 2002 film 8 Mile?",
     "answer": "Eminem",
     "aliases": [
@@ -116,11 +136,13 @@
       "Slim Shady"
     ],
     "fact": "Eminem won the Academy Award for Best Original Song for Lose Yourself, from the 8 Mile soundtrack, in 2003.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "51782f2d5feae7d58acf693f8f9d1f4d",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "DJ Kool Herc's parties on Sedgwick Avenue are part of hip-hop's origin story.",
     "question": "Which New York borough is widely considered the birthplace of hip-hop?",
     "answer": "Bronx",
     "aliases": [
@@ -128,11 +150,13 @@
       "South Bronx"
     ],
     "fact": "DJ Kool Herc's August 1973 block party in the Bronx is often cited as the start of hip-hop.",
-    "difficulty": 0.2
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "fc52239754e39ebcbee878089924a5c8",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "Three New York rappers teamed up with Aerosmith for the track.",
     "question": "Which rap group's 1986 album Raising Hell featured a remake of Walk This Way?",
     "answer": "Run DMC",
     "aliases": [
@@ -141,11 +165,13 @@
       "RUN DMC"
     ],
     "fact": "The Walk This Way collaboration with Aerosmith reached the top ten on the Billboard Hot 100 in 1986.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "c59ddd4eee1244a41bd5d933de827ee1",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "California Love appears on a West Coast rapper's 1996 double album.",
     "question": "Which rapper released the double album All Eyez on Me in 1996?",
     "answer": "Tupac Shakur",
     "aliases": [
@@ -154,11 +180,13 @@
       "Shakur"
     ],
     "fact": "Tupac's album The Don Killuminati was released under the name Makaveli, a nod to the Renaissance political writer Machiavelli.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "9fe5b32ab06d78a6d8daec4bfcd47c09",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "The Chicago artist had previously made The College Dropout and Graduation.",
     "question": "Which producer-rapper released the 2013 album Yeezus?",
     "answer": "Kanye West",
     "aliases": [
@@ -167,11 +195,13 @@
       "West"
     ],
     "fact": "Kanye West's Through the Wire was recorded with his jaw still wired shut after the 2002 car accident.",
-    "difficulty": 0.6
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "605d0125783132c0dece37a99921855d",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "Before his solo career, the producer was a member of N.W.A.",
     "question": "Which producer released the 1992 album The Chronic, which made G-funk mainstream?",
     "answer": "Dr Dre",
     "aliases": [
@@ -181,11 +211,13 @@
       "Andre Romelle Young"
     ],
     "fact": "The Chronic's 1992 release made Snoop Dogg, who guests on the album, a star almost overnight.",
-    "difficulty": 0.55
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "55fb250fe3977a1179a39992e35931f8",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "The Brooklyn rapper debuted with the album Reasonable Doubt.",
     "question": "Which rapper co-founded the record label Roc-A-Fella in the 1990s?",
     "answer": "Jay Z",
     "aliases": [
@@ -195,11 +227,13 @@
       "Shawn Carter"
     ],
     "fact": "Jay-Z's debut album Reasonable Doubt came out in 1996 and is now widely considered a hip-hop classic.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "3bd7b0a9031f7619d49f566a1cb922b5",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "The Brooklyn rapper's debut included Juicy and Big Poppa.",
     "question": "Which rapper released the 1994 debut album Ready to Die?",
     "answer": "Notorious BIG",
     "aliases": [
@@ -209,11 +243,13 @@
       "Christopher Wallace"
     ],
     "fact": "Life After Death came out about two weeks after the Notorious BIG was killed in 1997, and it went on to sell millions.",
-    "difficulty": 0.8
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "26cca8799d8c0a49f643466eeda8fdda",
     "topic": "music",
     "subtopic": "hip-hop and rap",
+    "context": "An early rap single used the bass groove from Chic's Good Times.",
     "question": "Which group's 1979 single Rapper's Delight was among the first rap hits?",
     "answer": "Sugarhill Gang",
     "aliases": [
@@ -221,11 +257,13 @@
       "Sugarhill"
     ],
     "fact": "Rapper's Delight's bassline came from Chic's disco hit Good Times, which Nile Rodgers and Bernard Edwards wrote.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "cb801d01d5f7612003f2494eb990ed35",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "The recording features a solo voice, acoustic guitar, and string quartet.",
     "question": "Which Beatle wrote the song Yesterday?",
     "answer": "Paul McCartney",
     "aliases": [
@@ -234,11 +272,13 @@
       "Macca"
     ],
     "fact": "Yesterday was first sung with placeholder words, 'scrambled eggs,' before McCartney wrote the real lyrics.",
-    "difficulty": 0.15
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "93711e90a757571da4ac8f718876665b",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "At Graceland in Memphis",
     "question": "Which singer was nicknamed the King of Rock and Roll?",
     "answer": "Elvis Presley",
     "aliases": [
@@ -246,11 +286,13 @@
       "Presley"
     ],
     "fact": "Elvis's first recording was a gift for his mother in 1953, made for a few dollars at a Memphis studio.",
-    "difficulty": 0.2
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "0e48315480c5b127c32f7f1dbf9e161a",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "Before the British band formed, a Chicago bluesman recorded Rollin' Stone.",
     "question": "The Rolling Stones took their name from a song by which blues singer?",
     "answer": "Muddy Waters",
     "aliases": [
@@ -258,11 +300,13 @@
       "McKinley Morganfield"
     ],
     "fact": "Mick Jagger and Keith Richards reconnected at a Dartford train station in 1961, after being schoolmates as children.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "dbd3a0d2ee8e146d934f705751dee893",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "The singer co-wrote Under Pressure with David Bowie.",
     "question": "Which Queen frontman was born on the island of Zanzibar?",
     "answer": "Freddie Mercury",
     "aliases": [
@@ -271,32 +315,39 @@
       "Farrokh Bulsara"
     ],
     "fact": "Freddie Mercury's Bohemian Rhapsody spent nine weeks at number one in the UK in 1975.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "6007ef195bdc5c494178e988dbf9ab4f",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "Kurt Cobain sang and played guitar on Smells Like Teen Spirit.",
     "question": "Which grunge band released the 1991 album Nevermind?",
     "answer": "Nirvana",
     "aliases": [],
     "fact": "The Nevermind cover shows a naked baby swimming after a dollar bill on a fishing hook.",
-    "difficulty": 0.45
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "300ca851a74a663e4298d15bbfd74806",
     "topic": "music",
-    "subtopic": "rock legends",
-    "question": "Which Led Zeppelin drummer died in 1980 at just 32 years old?",
-    "answer": "John Bonham",
+    "subtopic": "musical instruments",
+    "context": "Behind a rock band's drum kit",
+    "question": "What name is given to the metal discs a drummer strikes for a crash or a splash?",
+    "answer": "Cymbals",
     "aliases": [
-      "Bonham",
-      "Bonzo"
+      "Cymbal",
+      "Crash cymbal",
+      "Crash cymbals"
     ],
-    "fact": "The thunderous drum sound on When the Levee Breaks was recorded in the stairwell of a country house, Headley Grange.",
-    "difficulty": 0.7
+    "fact": "A hi-hat pairs two cymbals on a stand so a drummer can bring them together using a foot pedal.",
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "b90dc12577ec4a6c556da7dc40712e8f",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "At Woodstock, a guitarist turned the national anthem into a solo for electric guitar.",
     "question": "Which guitarist played a distorted version of The Star-Spangled Banner in 1969?",
     "answer": "Jimi Hendrix",
     "aliases": [
@@ -304,22 +355,26 @@
       "Jimi"
     ],
     "fact": "Hendrix didn't take the stage until Monday morning, after the festival had fallen far behind schedule.",
-    "difficulty": 0.75
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "3b5cd559a1c4d1a630fea7794eae13ae",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "A beam of light passes through a glass prism on the album's cover.",
     "question": "Which British band released the 1973 album The Dark Side of the Moon?",
     "answer": "Pink Floyd",
     "aliases": [
       "Floyd"
     ],
     "fact": "The ticking clocks on Time and the cash registers on Money were recorded from real sounds, not synthesizers.",
-    "difficulty": 0.85
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "c607f6f781de43f6f9877e5a32cb2b12",
     "topic": "music",
     "subtopic": "rock legends",
+    "context": "The Birmingham band recorded Paranoid before its frontman went solo.",
     "question": "Which Black Sabbath singer was nicknamed the Prince of Darkness?",
     "answer": "Ozzy Osbourne",
     "aliases": [
@@ -328,11 +383,13 @@
       "John Osbourne"
     ],
     "fact": "Ozzy Osbourne bit the head off a live bat at a 1982 show in Des Moines, believing it was a rubber toy.",
-    "difficulty": 0.7
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "218cfce7a9c0b4d4546cc04f37383b96",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "A famous opening in C minor sounds like short-short-short-long.",
     "question": "Which composer wrote the Fifth Symphony, which opens with a four-note motif?",
     "answer": "Beethoven",
     "aliases": [
@@ -340,11 +397,13 @@
       "Ludwig"
     ],
     "fact": "Beethoven could not hear the audience's applause at the 1824 premiere of his Ninth Symphony, so a singer turned him around to see it.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "d7b33cddb071b720ddccbef3889ab5c8",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "The Salzburg-born prodigy went on to write The Magic Flute.",
     "question": "Which Austrian child prodigy wrote his first symphony at age eight?",
     "answer": "Mozart",
     "aliases": [
@@ -353,11 +412,13 @@
       "Amadeus"
     ],
     "fact": "Mozart's unfinished Requiem was finished by a student after his death in 1791, and the final parts remain debated.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "a4d4ab3e35057f0e061d0f7ed0816700",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "In eighteenth-century Germany, a church musician also composed for the keyboard and orchestra.",
     "question": "Which German Baroque composer wrote the Brandenburg Concertos?",
     "answer": "Bach",
     "aliases": [
@@ -365,11 +426,13 @@
       "JS Bach"
     ],
     "fact": "Johann Sebastian Bach fathered around twenty children, and several of his sons became well-known composers themselves.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "c3a0dddeccd75febbc31ffdfb118284d",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "Audiences hear the Dance of the Sugar Plum Fairy during the ballet.",
     "question": "Which Russian composer wrote the ballet The Nutcracker?",
     "answer": "Tchaikovsky",
     "aliases": [
@@ -379,11 +442,13 @@
       "Peter Tchaikovsky"
     ],
     "fact": "The Nutcracker premiered in 1892 as a double bill, and the ballet was not an immediate hit with critics.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "0da282096d8c876bd1c78a4a20f2f1b2",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "One violin concerto depicts spring birdsong, another a summer storm.",
     "question": "Which Italian Baroque composer wrote the violin concertos The Four Seasons?",
     "answer": "Vivaldi",
     "aliases": [
@@ -391,11 +456,13 @@
       "Antonio"
     ],
     "fact": "Vivaldi was a priest, and he was nicknamed the Red Priest because of his red hair.",
-    "difficulty": 0.55
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "56cf929f6f4467d40782b0001a703376",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "A Hungarian virtuoso drew enormous crowds on his nineteenth-century concert tours.",
     "question": "Which pianist composed the Hungarian Rhapsodies?",
     "answer": "Liszt",
     "aliases": [
@@ -403,11 +470,13 @@
       "Ferenc Liszt"
     ],
     "fact": "Liszt's daughter Cosima later left her first husband to marry the composer Richard Wagner.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "d49058ff9e65a702082752e5136a82b6",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "In World War II, musicians performed the symphony in their besieged home city.",
     "question": "Which composer's Seventh Symphony is nicknamed the Leningrad?",
     "answer": "Shostakovich",
     "aliases": [
@@ -418,19 +487,25 @@
     "difficulty": 0.8
   },
   {
+    "sourceKey": "196a2d3f2761f735648b6c16f5231637",
     "topic": "music",
     "subtopic": "classical composers",
-    "question": "Which Italian composer wrote the opera Lucia di Lammermoor?",
-    "answer": "Donizetti",
+    "context": "Before an orchestra concert begins",
+    "question": "Who stands facing the musicians and uses gestures to keep the sections playing together?",
+    "answer": "Conductor",
     "aliases": [
-      "Gaetano Donizetti"
+      "Orchestra conductor",
+      "The conductor",
+      "Maestro"
     ],
-    "fact": "Gaetano Donizetti wrote dozens of operas but died in 1848 at just 50, after his health declined.",
-    "difficulty": 0.9
+    "fact": "A conductor can ask one section to play more softly with a hand gesture while the other hand keeps time.",
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "55f47b754c4246809784b998994803b1",
     "topic": "music",
     "subtopic": "classical composers",
+    "context": "In eighteenth-century Austrian concert halls",
     "question": "Which Austrian composer is often called the Father of the Symphony?",
     "answer": "Haydn",
     "aliases": [
@@ -438,11 +513,13 @@
       "Franz Joseph Haydn"
     ],
     "fact": "Haydn wrote 104 symphonies, and his Surprise Symphony has a sudden loud chord meant to wake dozing audiences.",
-    "difficulty": 0.85
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "e418eeddc5a2746fe8f98032c809bd03",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "Count both white and black keys, from the lowest bass note to the highest treble.",
     "question": "How many keys does a standard full-size piano have?",
     "answer": "88",
     "aliases": [
@@ -450,11 +527,13 @@
       "eighty eight"
     ],
     "fact": "A piano's 88 keys cover seven and a third octaves, so the layout repeats every twelve keys.",
-    "difficulty": 0.1
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f04408f19adb005e97fc5535ee509446",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "At a first guitar lesson",
     "question": "How many strings does a standard acoustic guitar have?",
     "answer": "Six",
     "aliases": [
@@ -462,55 +541,65 @@
       "six strings"
     ],
     "fact": "A guitar's strings are tuned E, A, D, G, B, E from low to high, and the thickest is the low E.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "7a6b263ca9e0bddb7731d3aa5dd04eab",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "In an orchestra, players in one section strike, shake, or scrape their instruments.",
     "question": "Which instrument family includes the snare drum, cymbals and timpani?",
     "answer": "Percussion",
     "aliases": [
       "Percussion instruments"
     ],
     "fact": "Timpani are kettledrums, and players can tune them to exact pitches by adjusting the tension of the drumhead.",
-    "difficulty": 0.25
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "e9257aacb30eaffc5fca437799bec558",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "In an orchestra, the violin's open strings are tuned to G, D, A, and E.",
     "question": "How many strings does a standard violin have?",
     "answer": "Four",
     "aliases": [
       "4"
     ],
     "fact": "A violin's four strings are tuned in perfect fifths, G, D, A and E, from low to high.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "b76748be866910a1f19de862ee1d2228",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "In a jazz band, a player buzzes their lips into a metal mouthpiece.",
     "question": "Which brass instrument, famously played by Louis Armstrong, has three valves?",
     "answer": "Trumpet",
     "aliases": [
       "Trumpets"
     ],
     "fact": "Louis Armstrong was nicknamed Satchmo, and he became one of the most influential trumpet players in jazz history.",
-    "difficulty": 0.45
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "d3a522dad40604f4f35d70940e3de283",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "The jazz instrument is usually brass-colored, but a single reed makes the sound.",
     "question": "Which jazz staple was patented in 1846 by a Belgian instrument maker?",
     "answer": "Saxophone",
     "aliases": [
       "Sax"
     ],
     "fact": "Adolphe Sax also invented the saxhorn family, a set of brass instruments that became popular in military bands.",
-    "difficulty": 0.5
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "c81ad5bc72552459997006e26fb8e108",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "In an orchestra, the player plucks strings stretched across a large triangular frame.",
     "question": "Which orchestral instrument has 47 strings and seven foot pedals?",
     "answer": "Harp",
     "aliases": [
@@ -518,44 +607,52 @@
       "Concert harp"
     ],
     "fact": "Each of a harp's pedals shifts the pitch of its strings by a half step, so harpists can change key mid-song.",
-    "difficulty": 0.7
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "21289770d1eaf04f709a40313db3366c",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "Moving a hand near an antenna changes the pitch of an eerie electronic tone.",
     "question": "Which instrument is played without physical contact?",
     "answer": "Theremin",
     "aliases": [
       "Thereminvox"
     ],
     "fact": "The Beach Boys' Good Vibrations features a theremin, and it helped make the eerie instrument famous in pop music.",
-    "difficulty": 0.8
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "decbe509aa41b782164a6d1386b4e9b2",
     "topic": "music",
     "subtopic": "musical instruments",
+    "context": "Ravi Shankar helped introduce the long-necked string instrument to Western audiences.",
     "question": "Which Indian instrument did George Harrison famously play on Norwegian Wood?",
     "answer": "Sitar",
     "aliases": [
       "Sitars"
     ],
     "fact": "George Harrison learned the sitar from Ravi Shankar, who later performed with him at the 1971 Concert for Bangladesh.",
-    "difficulty": 0.85
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "f42d847e835bf3bbfbe355ece7416e02",
     "topic": "music",
     "subtopic": "famous albums and songs",
-    "question": "Which Queen song became a headbanging anthem in the 1992 film Wayne's World?",
+    "context": "In the car singalong scene in Wayne's World",
+    "question": "Which Queen song sends the passengers into a fit of headbanging?",
     "answer": "Bohemian Rhapsody",
     "aliases": [
       "Rhapsody"
     ],
     "fact": "Bohemian Rhapsody went back to number one in the UK in 1991, shortly after Freddie Mercury's death.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "ff4c7e183d07cb57359cd98c2497acce",
     "topic": "music",
     "subtopic": "famous albums and songs",
+    "context": "A fictional band introduces itself on the record's opening track.",
     "question": "Which 1967 Beatles album's cover shows the band in colorful military-style jackets?",
     "answer": "Sgt Pepper",
     "aliases": [
@@ -565,42 +662,53 @@
       "Lonely Hearts Club Band"
     ],
     "fact": "The Sgt Pepper cover crowd includes Marlon Brando, Bob Dylan and dozens of other famous figures.",
-    "difficulty": 0.25
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "4cf1cad94698e6c4d359bd26f8467a8e",
     "topic": "music",
     "subtopic": "famous albums and songs",
+    "context": "The band recorded Go Your Own Way while several relationships within the group were unraveling.",
     "question": "Which 1977 Fleetwood Mac album includes the hit Dreams?",
     "answer": "Rumours",
     "aliases": [
       "Rumors"
     ],
     "fact": "Rumours has sold tens of millions of copies and is one of the best-selling albums ever made.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "7b8c8a50968370f1af3437fa8b57d3a9",
     "topic": "music",
     "subtopic": "famous albums and songs",
+    "context": "The lyrics describe a barber, a banker, and a fireman in a familiar neighborhood.",
     "question": "Which 1967 Beatles single is named after a Liverpool street?",
     "answer": "Penny Lane",
     "aliases": [
       "Penny"
     ],
     "fact": "The Strawberry Fields Forever and Penny Lane double A-side was released in February 1967 and was left off the Sgt Pepper album.",
-    "difficulty": 0.55
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "ab6cf079b01c138e87330ec768dc7ca4",
     "topic": "music",
     "subtopic": "famous albums and songs",
-    "question": "Which 1980 Bob Marley album closes with Redemption Song?",
-    "answer": "Uprising",
-    "aliases": [],
-    "fact": "Bob Marley died of cancer in May 1981, roughly a year after releasing Uprising.",
-    "difficulty": 0.5
+    "context": "At a sing-along",
+    "question": "What do you call the repeated part of a pop song that usually follows each verse?",
+    "answer": "Chorus",
+    "aliases": [
+      "Refrain",
+      "The chorus"
+    ],
+    "fact": "Some pop songs start with the chorus, letting listeners hear the main hook before the first verse.",
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "910157a7523f153673902193405c6c8b",
     "topic": "music",
     "subtopic": "famous albums and songs",
+    "context": "The British singer named several albums after her age when she worked on them.",
     "question": "Which Adele album, featuring Rolling in the Deep, is named after a number?",
     "answer": "21",
     "aliases": [
@@ -608,42 +716,50 @@
       "twenty one"
     ],
     "fact": "Adele's album 21 won the Grammy for Album of the Year in 2012.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "8045015bb28cd0c4d54a8bbe0e54f842",
     "topic": "music",
     "subtopic": "famous albums and songs",
+    "context": "A Motown singer wrote from the perspective of a soldier coming home.",
     "question": "Which 1971 Marvin Gaye album explored war, poverty and the environment?",
     "answer": "What's Going On",
     "aliases": [
       "Whats Going On"
     ],
     "fact": "Motown's Berry Gordy initially refused to release What's Going On, and it became one of the label's most celebrated records.",
-    "difficulty": 0.65
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "39aa17f10f197bdecb536624a463dfca",
     "topic": "music",
     "subtopic": "famous albums and songs",
+    "context": "John Coltrane and Bill Evans both play on the record, which opens with So What.",
     "question": "Which 1959 Miles Davis album is widely regarded as one of jazz's greatest?",
     "answer": "Kind of Blue",
     "aliases": [],
     "fact": "Kind of Blue was recorded in just two sessions in 1959, and much of it was captured in one or two takes.",
-    "difficulty": 0.75
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "4efffa4ce1c2cfaa42819eeaeb8ecf80",
     "topic": "music",
     "subtopic": "famous albums and songs",
+    "context": "The title refers to a road linking Dylan's native Minnesota with the Mississippi Delta.",
     "question": "Which 1965 Bob Dylan album includes the song Like a Rolling Stone?",
     "answer": "Highway 61 Revisited",
     "aliases": [
       "Highway 61"
     ],
     "fact": "Highway 61 Revisited's title refers to U.S. Highway 61, a famous blues highway running south toward Mississippi and Louisiana.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "1a08ebde74d1022719614b1f1999a21f",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "The seven-member group from South Korea calls its fans ARMY.",
     "question": "Which K-pop boy band released the English-language hit Dynamite?",
     "answer": "BTS",
     "aliases": [
@@ -652,33 +768,39 @@
       "Bangtan"
     ],
     "fact": "BTS stands for Bangtan Sonyeondan, which is often translated as Bulletproof Boy Scouts.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "7d522d4fdb6273c8776682309a62486f",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "The video featured a horse-riding dance and scenes set in an upscale Seoul district.",
     "question": "What 2012 song by Psy became a worldwide dance craze?",
     "answer": "Gangnam Style",
     "aliases": [
       "Gangnam"
     ],
     "fact": "Gangnam Style became the first YouTube video to reach one billion views, in December 2012.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "74e593791e3fca0e03bbf5bd78a3428b",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "Jennie, Jisoo, Rosé, and Lisa perform together as a K-pop quartet.",
     "question": "Which girl group is known for the song 'Ddu-Du Ddu-Du'?",
     "answer": "Blackpink",
     "aliases": [
       "Black Pink"
     ],
     "fact": "Blackpink debuted in 2016 with the single Boombayah, and their first EP was called Square One.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "1a63c97ca19df18f879a52f1a96423b1",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "The Korean group's original nine-member lineup danced in brightly colored jeans in the video.",
     "question": "Which girl group released the 2009 song Gee?",
     "answer": "Girls Generation",
     "aliases": [
@@ -687,11 +809,13 @@
       "So Nyeo Shi Dae"
     ],
     "fact": "The group's nickname SNSD comes from So Nyeo Shi Dae, the Korean title for Girls' Generation.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "14f7f5baaa2ba78044c3b0545aca6b3a",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "The term describes pop music associated with acts such as BTS and Blackpink.",
     "question": "What does the K in K-pop stand for?",
     "answer": "Korean",
     "aliases": [
@@ -699,11 +823,13 @@
       "South Korean"
     ],
     "fact": "Some K-pop trainees spend up to a decade in training, often living in dorm-style housing run by their agency.",
-    "difficulty": 0.2
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "8569c659e101a039f23e19f60cf8a258",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "G-Dragon and Taeyang were members of the group.",
     "question": "Which five-member boy band released the 2012 hit Fantastic Baby?",
     "answer": "BIGBANG",
     "aliases": [
@@ -711,55 +837,65 @@
       "Bigbang"
     ],
     "fact": "Several BIGBANG members trained at YG Entertainment, the same agency that later launched Blackpink.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "64387ed99f937e57242c811896ba26e0",
     "topic": "music",
     "subtopic": "K-pop",
-    "question": "Which K-pop agency, founded in 1995 by Lee Soo-man, is one of Korea's largest?",
-    "answer": "SM Entertainment",
+    "context": "At a performance by a group like BTS",
+    "question": "What do you call a coordinated routine of dance steps planned for the performers?",
+    "answer": "Choreography",
     "aliases": [
-      "SM",
-      "SM Ent"
+      "Dance choreography",
+      "Dance routine"
     ],
-    "fact": "H.O.T., SM's first big idol group, was formed from its trainees.",
-    "difficulty": 0.75
+    "fact": "K-pop groups often release dance practice videos with a fixed camera so fans can see the entire formation.",
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "2d509eb82eb5bab4729287ffa726529a",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "The group formed on the show Sixteen, and its fans are called Once.",
     "question": "Which girl group released the 2016 hit Cheer Up?",
     "answer": "TWICE",
     "aliases": [
       "Twice"
     ],
     "fact": "TWICE's members were chosen on the 2015 reality show Sixteen, which was a survival competition for trainees.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "76ed21753848196fb6fb5179ae4f5134",
     "topic": "music",
-    "subtopic": "K-pop",
-    "question": "What is the name of the agency founded by Park Jin-young in 1997?",
-    "answer": "JYP Entertainment",
+    "subtopic": "musical instruments",
+    "context": "In a recording studio",
+    "question": "What handheld device turns a singer's voice into an electrical signal?",
+    "answer": "Microphone",
     "aliases": [
-      "JYP",
-      "JYP Ent"
+      "Mic",
+      "Mike"
     ],
-    "fact": "JYP Entertainment is one of the so-called Big Three K-pop agencies, alongside SM and YG Entertainment.",
-    "difficulty": 0.7
+    "fact": "Singers sometimes record through a pop filter to soften the burst of air from sounds like p and b.",
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "720358a3596988776ecf50362ea793e7",
     "topic": "music",
     "subtopic": "K-pop",
+    "context": "South Korea's capital is divided by the Han River.",
     "question": "In which South Korean capital are most K-pop agencies based?",
     "answer": "Seoul",
     "aliases": [],
     "fact": "Seoul's Gangnam district became famous worldwide after Psy's 2012 hit Gangnam Style spread around the globe.",
-    "difficulty": 0.3
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "8da84a105633bca7bfe31eef482e358d",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "Before Whitney Houston recorded it, the songwriter released her own country version.",
     "question": "Which country singer wrote the song I Will Always Love You?",
     "answer": "Dolly Parton",
     "aliases": [
@@ -767,11 +903,13 @@
       "Parton"
     ],
     "fact": "Dolly Parton wrote I Will Always Love You as a farewell to her former musical partner, Porter Wagoner.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "1d9ce4c2aefa61643701eee6d13791b2",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "The singer performed Folsom Prison Blues in front of incarcerated audiences.",
     "question": "Which singer was nicknamed the Man in Black?",
     "answer": "Johnny Cash",
     "aliases": [
@@ -779,11 +917,13 @@
       "Johnny"
     ],
     "fact": "Johnny Cash's 1968 live album At Folsom Prison became a major hit and remains one of his best-known records.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "f10c9908acf69e29ca5227bb8c8638bc",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "A songwriter from Minnesota became a voice of the 1960s folk revival.",
     "question": "Which folk singer wrote the song Blowin' in the Wind?",
     "answer": "Bob Dylan",
     "aliases": [
@@ -792,11 +932,13 @@
       "Bob Zimmerman"
     ],
     "fact": "Bob Dylan was born Robert Zimmerman and reportedly took his stage name from the Welsh poet Dylan Thomas.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "5c1c1fb73b4606b35ff9dac6230f2ee5",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "The American folk singer traveled during the Dust Bowl years.",
     "question": "Which folk singer wrote This Land Is Your Land?",
     "answer": "Woody Guthrie",
     "aliases": [
@@ -804,11 +946,13 @@
       "Woodrow Wilson Guthrie"
     ],
     "fact": "This Land Is Your Land began as a sarcastic reply to Irving Berlin's God Bless America.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "0a0049d9f122c8d5e3b3c9a650593706",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "The Alabama-born singer also recorded I'm So Lonesome I Could Cry.",
     "question": "Which honky-tonk singer recorded Your Cheatin' Heart and Hey, Good Lookin'?",
     "answer": "Hank Williams",
     "aliases": [
@@ -816,11 +960,13 @@
       "Williams"
     ],
     "fact": "Hank Williams died on New Year's Day 1953 at age 29, after only a few years of major hits.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "e9b13783b162654864b9e0784cf1fbc9",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "She grew up in Butcher Hollow, Kentucky, a place she describes in the song.",
     "question": "Which country singer wrote the autobiographical song Coal Miner's Daughter?",
     "answer": "Loretta Lynn",
     "aliases": [
@@ -828,11 +974,13 @@
       "Loretta"
     ],
     "fact": "Loretta Lynn's life story became the 1980 film Coal Miner's Daughter, and Sissy Spacek won an Oscar for playing her.",
-    "difficulty": 0.55
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "70ae8da471a6dde317088e2978697d9e",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "The same pair of singers recorded The Sound of Silence.",
     "question": "Which folk duo recorded the 1966 version of Scarborough Fair?",
     "answer": "Simon and Garfunkel",
     "aliases": [
@@ -840,22 +988,26 @@
       "Simon Garfunkel"
     ],
     "fact": "Scarborough Fair is a centuries-old English ballad, and it was also heard in the 1967 film The Graduate.",
-    "difficulty": 0.7
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "5568f2bc2163f7f478e1734de9bec7ae",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "Shane MacGowan sang opposite Kirsty MacColl on the track.",
     "question": "Which band's 1987 Christmas song Fairytale of New York features Kirsty MacColl?",
     "answer": "The Pogues",
     "aliases": [
       "Pogues"
     ],
     "fact": "Kirsty MacColl, who sang the duet, died in a 2000 accident in Mexico.",
-    "difficulty": 0.8
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "c88402af2009ffc8e7cd151dd03bd2a8",
     "topic": "music",
     "subtopic": "country and folk",
+    "context": "She also recorded Walkin' After Midnight before her career was cut short by a plane crash.",
     "question": "Which country singer had a 1961 hit with Crazy, written by Willie Nelson?",
     "answer": "Patsy Cline",
     "aliases": [
@@ -863,22 +1015,26 @@
       "Cline"
     ],
     "fact": "Patsy Cline died in a 1963 plane crash at age 30, a few years after her hit songs made her a star.",
-    "difficulty": 0.3
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "272a613437d0fad7c464c62c8a866664",
     "topic": "music",
     "subtopic": "music history and genres",
+    "context": "Brass bands and street parades helped the music develop in the Mississippi River delta.",
     "question": "In which Louisiana city did jazz take shape in the late 1800s and early 1900s?",
     "answer": "New Orleans",
     "aliases": [
       "NOLA"
     ],
     "fact": "New Orleans jazz funerals still feature brass bands playing upbeat tunes on the walk to the cemetery.",
-    "difficulty": 0.1
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "4fdfba4e438de804b969350cefa79c5b",
     "topic": "music",
     "subtopic": "music history and genres",
+    "context": "Delta musicians often paired a solo voice with slide guitar.",
     "question": "Which genre from the Mississippi Delta typically uses a 12-bar chord pattern?",
     "answer": "Blues",
     "aliases": [
@@ -886,31 +1042,39 @@
       "The Blues"
     ],
     "fact": "The 12-bar blues pattern is so common that countless rock, pop and country songs still use its chord changes.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "0f3f8b9f81f7aba5979bcb4deab36136",
     "topic": "music",
     "subtopic": "music history and genres",
-    "question": "Which 1955 Bill Haley hit is often called the first rock and roll smash?",
-    "answer": "Rock Around the Clock",
-    "aliases": [],
-    "fact": "Rock Around the Clock was used as the opening theme of the 1955 film Blackboard Jungle.",
-    "difficulty": 0.4
+    "context": "At a party where the guests take turns singing",
+    "question": "What is singing along to backing tracks while lyrics appear on a screen called?",
+    "answer": "Karaoke",
+    "aliases": [
+      "Karaoke singing"
+    ],
+    "fact": "The Japanese name karaoke combines a word for empty with a shortened form of orchestra.",
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "b69209461608bcb3d95ea11a89018b8e",
     "topic": "music",
     "subtopic": "music history and genres",
+    "context": "Travolta played a Brooklyn dancer moving to songs by the Bee Gees.",
     "question": "Which film starring John Travolta helped make disco a national craze in 1977?",
     "answer": "Saturday Night Fever",
     "aliases": [
       "Saturday Night"
     ],
     "fact": "The Bee Gees wrote and performed much of the Saturday Night Fever soundtrack, which sold tens of millions of copies.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "1962927f342a97f6fdff8e8a49b96030",
     "topic": "music",
     "subtopic": "music history and genres",
+    "context": "The band grew out of the punk scene on London's King's Road.",
     "question": "The Sex Pistols, the punk band behind God Save the Queen, came from which country?",
     "answer": "England",
     "aliases": [
@@ -919,22 +1083,26 @@
       "Britain"
     ],
     "fact": "The Sex Pistols' only studio album, Never Mind the Bollocks, came out in 1977.",
-    "difficulty": 0.55
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "8e617ed259e8027f5009791a2a688be1",
     "topic": "music",
     "subtopic": "music history and genres",
+    "context": "Bob Marley and the Wailers took a Jamaican sound to an international audience.",
     "question": "Which Jamaican genre developed from ska and rocksteady, known for its offbeat guitar skank?",
     "answer": "Reggae",
     "aliases": [
       "Reggae music"
     ],
     "fact": "Bob Marley's band The Wailers helped spread reggae around the world in the 1970s.",
-    "difficulty": 0.7
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f74c6d00067eca40b5640710e1265069",
     "topic": "music",
     "subtopic": "music history and genres",
+    "context": "Berry Gordy's record company was nicknamed for its hometown's car industry.",
     "question": "Which city was home to the record label Motown, founded in 1959?",
     "answer": "Detroit",
     "aliases": [
@@ -942,85 +1110,101 @@
       "Motor City"
     ],
     "fact": "Berry Gordy started Motown with a family loan of about 800 dollars, and it grew into one of America's biggest labels.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "b3ba0fb64e878ba8dd3b3bf5b5cc507e",
     "topic": "music",
     "subtopic": "music history and genres",
-    "question": "Which early rock star died in that crash alongside Ritchie Valens?",
+    "context": "A small plane crash in 1959 became known as the Day the Music Died.",
+    "question": "Which singer of Peggy Sue died alongside Ritchie Valens and the Big Bopper?",
     "answer": "Buddy Holly",
     "aliases": [
       "Holly",
       "Buddy"
     ],
     "fact": "Don McLean's song American Pie called the 1959 crash The Day the Music Died.",
-    "difficulty": 0.85
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "2500e7d42e5c17f37b6b7f7c48a001dd",
     "topic": "music",
     "subtopic": "music history and genres",
+    "context": "The composer also wrote the operas Aida and Rigoletto.",
     "question": "Which Italian composer wrote the opera La Traviata?",
     "answer": "Verdi",
     "aliases": [
       "Giuseppe Verdi"
     ],
     "fact": "La Traviata means The Fallen Woman in Italian, and its 1853 premiere was a notorious flop.",
-    "difficulty": 0.7
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "253f4b1d53d1e914b0305cb79a824135",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "On a piano, each step from a key to its nearest neighbor is a semitone.",
     "question": "How many distinct semitone steps fit inside one octave in Western music?",
     "answer": "12",
     "aliases": [
       "twelve"
     ],
     "fact": "The 12 notes of the chromatic scale each sit one half step apart, from one note to the next.",
-    "difficulty": 0.1
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "a075b4883cc04edc9eca3a8d3f6048dd",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "In the Western musical alphabet",
     "question": "After G, which letter names the next note in the cycle?",
     "answer": "A",
     "aliases": [],
     "fact": "The A above middle C vibrates at 440 hertz, which orchestras use as their standard tuning pitch.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "f0667a6617e78b9288b16b5e8ade4f07",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "Printed sheet music often uses Italian words to indicate speed.",
     "question": "Which Italian tempo marking means very fast?",
     "answer": "Presto",
     "aliases": [],
     "fact": "The word tempo is Italian for time, which is why musicians talk about keeping good time.",
-    "difficulty": 0.35
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "21f23fa859b70f1e69a30d6d6c0feef9",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "Ballroom dancers count out a repeating pattern with a strong first beat.",
     "question": "How many beats are in each measure of a standard waltz?",
     "answer": "Three",
     "aliases": [
       "3"
     ],
     "fact": "Johann Strauss II's The Blue Danube waltz is considered an unofficial national anthem of Austria.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "e414f595dd3436b0144af0acc00d29d8",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "Play one C and the next higher C on a piano.",
     "question": "What interval spans eight notes on a scale and doubles a pitch's frequency?",
     "answer": "Octave",
     "aliases": [
       "Octaves"
     ],
     "fact": "Every octave up doubles a note's frequency, so A at 440 hertz becomes A at 880 hertz one octave higher.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "b0749c46c14d64158b168601869092fb",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "In sheet music, noteheads sit both on the lines and in the spaces.",
     "question": "What do musicians call the set of five horizontal lines that notes are written on?",
     "answer": "Staff",
     "aliases": [
@@ -1028,35 +1212,39 @@
       "Staves"
     ],
     "fact": "Early medieval notation used fewer lines, and the modern five-line staff developed gradually.",
-    "difficulty": 0.55
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f40cfeb80b5970bbcd81a263143eb84b",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "A widening hairpin on sheet music tells a performer to change volume.",
     "question": "Which Italian marking tells players to gradually get louder?",
     "answer": "Crescendo",
     "aliases": [
       "Cresc"
     ],
     "fact": "The opposite marking, diminuendo, means gradually getting quieter, and both are shown as hairpin symbols.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "7fc68e068f40e1a0becb1036500994ca",
     "topic": "music",
-    "subtopic": "music theory basics",
-    "question": "Which Austrian composer developed the twelve-tone technique?",
-    "answer": "Schoenberg",
+    "subtopic": "festivals, awards and records",
+    "context": "A singer finishes the last song, but the audience keeps clapping.",
+    "question": "What is the extra performance an artist returns to give at the end of a concert called?",
+    "answer": "Encore",
     "aliases": [
-      "Arnold Schoenberg",
-      "Schonberg",
-      "Arnold Schonberg"
+      "An encore"
     ],
-    "fact": "Schoenberg's students Alban Berg and Anton Webern expanded his twelve-tone method in their own compositions.",
-    "difficulty": 0.85
+    "fact": "The word encore comes from the French word for again, a request audiences could shout after a performance.",
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "57d7fe6dfe3057429f6c93bd5db93bb7",
     "topic": "music",
     "subtopic": "music theory basics",
+    "context": "A conductor may spread out the final beats as a piece approaches its last chord.",
     "question": "What does the Italian marking ritardando tell a musician to do?",
     "answer": "Slowing down",
     "aliases": [
@@ -1064,11 +1252,13 @@
       "Slowing"
     ],
     "fact": "Ritardando is often abbreviated rit. in printed scores, and it can make a phrase feel like it is gently ending.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "8efbdbb9715d91f6db9ae1946ad74ee5",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "The Recording Academy's winners take home little gold gramophones.",
     "question": "What is the name of the major American awards show for recorded music?",
     "answer": "Grammy",
     "aliases": [
@@ -1076,22 +1266,26 @@
       "Grammy Awards"
     ],
     "fact": "The Grammy trophy is a small gramophone statue, a nod to the early record players that first played music.",
-    "difficulty": 0.15
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "74972f29193cb966551c2598d25f11bd",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "The desert festival became famous for performances beneath rows of California palm trees.",
     "question": "Which music festival is held each spring in Indio, California?",
     "answer": "Coachella",
     "aliases": [
       "Coachella Valley Music and Arts Festival"
     ],
     "fact": "Coachella launched in 1999, and its biggest tent is called the Sahara, a nod to the desert setting.",
-    "difficulty": 0.2
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "8153895a37087a71a5ac3a8ad8e3198c",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "Hundreds of thousands gathered in upstate New York to hear artists including Jimi Hendrix.",
     "question": "Which 1969 festival took place on a dairy farm in Bethel, New York?",
     "answer": "Woodstock",
     "aliases": [
@@ -1099,72 +1293,1430 @@
       "Woodstock Music and Art Fair"
     ],
     "fact": "Woodstock's organizers expected around 50,000 people, but roughly 400,000 showed up.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f88608c7a9d27dbd68eaa4000758239b",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "During the British Invasion of the 1960s",
     "question": "Which British band's 1964 Ed Sullivan Show appearance drew about 73 million viewers?",
     "answer": "The Beatles",
     "aliases": [
       "Beatles"
     ],
     "fact": "The Beatles' Ed Sullivan appearance is often credited with kicking off Beatlemania in the United States.",
-    "difficulty": 0.4
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "b13074a15b8b63a4d1bfcc8c37d14aa3",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "A pyramid-shaped stage stands on a farm in Somerset.",
     "question": "Which huge festival is held on Worthy Farm near Pilton, England?",
     "answer": "Glastonbury",
     "aliases": [
       "Glastonbury Festival"
     ],
     "fact": "Glastonbury began in 1970 as a small event and has grown into one of the world's largest music festivals.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "b5997ef9416891c2f455b68f2b710d42",
     "topic": "music",
     "subtopic": "festivals, awards and records",
-    "question": "Which country won the very first Eurovision Song Contest in 1956?",
-    "answer": "Switzerland",
+    "context": "At a music festival, two singers share the stage.",
+    "question": "What do you call a piece performed by two singers together?",
+    "answer": "Duet",
     "aliases": [
-      "Swiss"
+      "A duet",
+      "Duets"
     ],
-    "fact": "The first Eurovision had seven countries, and its winning song, Refrain, was sung in French.",
-    "difficulty": 0.55
+    "fact": "In a duet the voices can take turns, sing in harmony, or even portray characters arguing with each other.",
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "bd925c46c3d2d37ced68310af6d089d5",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "Before it settled in Chicago, the alternative music festival toured from city to city.",
     "question": "Which traveling festival was founded in 1991 by Perry Farrell of Jane's Addiction?",
     "answer": "Lollapalooza",
     "aliases": [
       "Lolla"
     ],
     "fact": "Lollapalooza began as Jane's Addiction's farewell tour in 1991, before growing into an annual festival in Chicago.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "b6d0c5e0e6a1fd2752c1997ad8a60250",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "At the Sambadrome, costumed dancers and floats compete before packed grandstands.",
     "question": "Which Brazilian city is famous for its samba parades during Carnival?",
     "answer": "Rio de Janeiro",
     "aliases": [
       "Rio"
     ],
     "fact": "Rio's Carnival parades take place in the Sambadrome, a purpose-built stadium designed by architect Oscar Niemeyer.",
-    "difficulty": 0.5
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "c4f588170916630924910fe0ccc12fe6",
     "topic": "music",
     "subtopic": "festivals, awards and records",
+    "context": "South by Southwest brings music showcases to streets near the Texas State Capitol.",
     "question": "In which Texas city is the SXSW music festival held each spring?",
     "answer": "Austin",
     "aliases": [
       "Austin Texas"
     ],
     "fact": "SXSW began in 1987 as a small music conference and now includes film and interactive technology too.",
-    "difficulty": 0.4
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "e8d9e94c2ad019f5b94fa27c8a97cc4d",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "Shake It Off marked a country singer's move into full-scale pop.",
+    "question": "Which singer-songwriter released the 2014 album 1989?",
+    "answer": "Taylor Swift",
+    "aliases": [
+      "Swift",
+      "Taylor Alison Swift"
+    ],
+    "fact": "The album's title nods to both Swift's birth year and the glossy pop sounds of the late 1980s.",
+    "difficulty": 0.1
+  },
+  {
+    "sourceKey": "d0bb93f204dbf4cff181de48dc3912bb",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "A red-haired guitarist from England has named albums after mathematical symbols.",
+    "question": "Which English singer's debut album included The A Team?",
+    "answer": "Ed Sheeran",
+    "aliases": [
+      "Sheeran",
+      "Edward Sheeran",
+      "Edward Christopher Sheeran"
+    ],
+    "fact": "The album was titled with a plus sign, beginning a run of mathematically named studio albums.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "3be678bae144db5a236e413aaaf268ce",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "Before her English-language hits, the singer made Spanish-language albums such as Pies Descalzos.",
+    "question": "Which Colombian singer had the 2006 hit Hips Don't Lie?",
+    "answer": "Shakira",
+    "aliases": [
+      "Shakira Mebarak",
+      "Shakira Isabel Mebarak Ripoll"
+    ],
+    "fact": "Before her English-language breakthrough, she had already released four Spanish-language studio albums.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "567152ca0c54fa20e6237604d2bb64ee",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "James Cameron's film ends with a sweeping ballad over the credits.",
+    "question": "Which Canadian singer recorded My Heart Will Go On for Titanic?",
+    "answer": "Celine Dion",
+    "aliases": [
+      "Celine Dion",
+      "Celine Marie Claudette Dion"
+    ],
+    "fact": "Dion reportedly recorded the famous demo in a single take while composer James Horner played piano.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "39ce1e833b4b494403d461ca70a0d8d9",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "The candy-colored video imagined California as a giant board game.",
+    "question": "Which singer teamed up with Snoop Dogg on California Gurls?",
+    "answer": "Katy Perry",
+    "aliases": [
+      "Perry",
+      "Katheryn Hudson",
+      "Katheryn Elizabeth Hudson"
+    ],
+    "fact": "The candy-coated video takes place in a board-game world called Candyfornia.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "9c1f84c763922f2092619a8ea2118eb4",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "The singer of Grenade opened the halftime performance behind a drum kit.",
+    "question": "Which singer headlined the 2014 Super Bowl halftime show with the Red Hot Chili Peppers?",
+    "answer": "Bruno Mars",
+    "aliases": [
+      "Mars",
+      "Peter Hernandez",
+      "Peter Gene Hernandez"
+    ],
+    "fact": "His father nicknamed him Bruno because the toddler reminded him of wrestler Bruno Sammartino.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "6f443aca3c069127883f0ade645fccd3",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "A young dancer in a blond wig appeared in the hit song's video.",
+    "question": "Which Australian singer recorded Chandelier?",
+    "answer": "Sia",
+    "aliases": [
+      "Sia Furler",
+      "Sia Kate Isobelle Furler"
+    ],
+    "fact": "Dancer Maddie Ziegler was eleven when she starred in the song's striking music video.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "ff25156002d133be774a8ed0169504ca",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "Long before Believe, she performed I Got You Babe with Sonny Bono.",
+    "question": "Which singer earned the nickname Goddess of Pop after decades of reinvention?",
+    "answer": "Cher",
+    "aliases": [
+      "Cherilyn Sarkisian",
+      "Cherilyn LaPiere"
+    ],
+    "fact": "Her 1998 hit Believe helped popularize Auto-Tune as an obvious vocal effect rather than invisible correction.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "e78c287cbe1ab7c122e672f0ac86a1c1",
+    "topic": "music",
+    "subtopic": "pop stars",
+    "context": "Don't Start Now and Levitating both appeared on the British singer's second album.",
+    "question": "Which British-Albanian singer released the 2020 disco-pop album Future Nostalgia?",
+    "answer": "Dua Lipa",
+    "aliases": [
+      "Dua"
+    ],
+    "fact": "Her first name means love in Albanian, and she once disliked having such an unusual name.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "89bafeb0ef102514d71c4cfbe04bdcef",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "In 2018, a hip-hop album called DAMN. won the Pulitzer Prize for Music.",
+    "question": "Which Compton rapper made the prizewinning album?",
+    "answer": "Kendrick Lamar",
+    "aliases": [
+      "Lamar",
+      "Kendrick Lamar Duckworth",
+      "K-Dot"
+    ],
+    "fact": "The Pulitzer board honored his 2017 album DAMN. for its rhythmic and vernacular authenticity.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "bc00b9202bfa7fb9a35e1459e79d850a",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "The Atlanta duo split their double album into Speakerboxxx and The Love Below.",
+    "question": "Which duo recorded the 2003 hip-hop hit Hey Ya?",
+    "answer": "Outkast",
+    "aliases": [
+      "OutKast",
+      "Andre 3000 and Big Boi",
+      "Big Boi and Andre 3000"
+    ],
+    "fact": "The song's famous instruction to shake a Polaroid picture was not recommended by the camera company.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "0d728ab4f8a7bfbabc5a9651f45f550e",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "She rapped on Work It and directed attention to inventive hip-hop videos.",
+    "question": "Who became the first female rapper inducted into the Songwriters Hall of Fame?",
+    "answer": "Missy Elliott",
+    "aliases": [
+      "Missy Misdemeanor Elliott",
+      "Melissa Elliott",
+      "Melissa Arnette Elliott"
+    ],
+    "fact": "Her futuristic videos frequently paired playful costumes with visual effects directed by Dave Meyers.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "fab554f8c9a8a078140bbfdd7b4a4d2b",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "New York State of Mind appears on the debut by a rapper from Queensbridge.",
+    "question": "Which rapper's 1994 debut album was titled Illmatic?",
+    "answer": "Nas",
+    "aliases": [
+      "Nasir Jones",
+      "Nasir bin Olu Dara Jones"
+    ],
+    "fact": "The album's cover superimposes a childhood photograph of him over New York housing projects.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "aa9eacd7c56e256571149fd6f16fa85d",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "Cheryl James and Sandra Denton rapped alongside DJ Spinderella.",
+    "question": "Which trio had the 1986 rap hit Push It?",
+    "answer": "Salt-N-Pepa",
+    "aliases": [
+      "Salt and Pepa"
+    ],
+    "fact": "Push It began as a B-side before radio play turned it into an international hit.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "2448173d768938c82c1735c8833be806",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "The group's recordings often feature Chuck D trading lines with Flavor Flav.",
+    "question": "Which group recorded the politically charged 1989 anthem Fight the Power?",
+    "answer": "Public Enemy",
+    "aliases": [
+      "PE"
+    ],
+    "fact": "Spike Lee commissioned the song for his film Do the Right Thing.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "b36598c96e2e3a9cde4efcd1c5021d66",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "The former Fugees member sang and rapped on Doo Wop (That Thing).",
+    "question": "Which rapper and singer made the 1998 solo album The Miseducation?",
+    "answer": "Lauryn Hill",
+    "aliases": [
+      "Hill",
+      "Lauryn Noelle Hill",
+      "L Boogie"
+    ],
+    "fact": "The album's classroom interludes feature children discussing their ideas about love.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "626211646a6c34d14472064f50eae5cd",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "The DJ's backing group was known as the Furious Five.",
+    "question": "Which pioneering DJ led the group behind The Message in 1982?",
+    "answer": "Grandmaster Flash",
+    "aliases": [
+      "Joseph Saddler",
+      "Flash"
+    ],
+    "fact": "He developed a crayon-marking technique to locate breaks quickly on spinning vinyl records.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "4e014331961dca889c88ccff250bd63e",
+    "topic": "music",
+    "subtopic": "hip-hop and rap",
+    "context": "Fight for Your Right appears on the trio's debut album.",
+    "question": "Which New York trio named a 1986 album Licensed to Ill?",
+    "answer": "Beastie Boys",
+    "aliases": [
+      "The Beastie Boys"
+    ],
+    "fact": "They began as a hardcore punk band before becoming hip-hop stars.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "132c57044bfe7892f2b73d671ab7038d",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "In Mick Jagger's rock band",
+    "question": "Which band uses a red tongue-and-lips logo?",
+    "answer": "The Rolling Stones",
+    "aliases": [
+      "Stones"
+    ],
+    "fact": "Designer John Pasche created the logo in 1970 after meeting Mick Jagger.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "dde70d2c410b02672d3fa8dc7c12518b",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "He performed in glitter and red hair during a 1970s glam-rock phase.",
+    "question": "Which shape-shifting rock star created the character Ziggy Stardust?",
+    "answer": "David Bowie",
+    "aliases": [
+      "Bowie",
+      "David Jones",
+      "David Robert Jones"
+    ],
+    "fact": "He retired the flame-haired character onstage in 1973, surprising even members of his own band.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "29880aabfc3256d047031aea0053d4b5",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "Angus Young often played guitar onstage wearing a school uniform.",
+    "question": "Which Australian band recorded Back in Black?",
+    "answer": "AC/DC",
+    "aliases": [],
+    "fact": "The album's black cover honored former lead singer Bon Scott, who died months before recording began.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "2915372616b7f75599e38c4c96c4fff3",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "Pete Townshend wrote much of the music for an opera about a pinball player.",
+    "question": "Which British band performed the rock opera Tommy?",
+    "answer": "The Who",
+    "aliases": [
+      "Who"
+    ],
+    "fact": "Tommy follows a fictional pinball champion and later became a film and a Broadway musical.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "8ba362bb5af29134ac7ba33041845ca5",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "The band included Stevie Nicks, Lindsey Buckingham, and Christine McVie.",
+    "question": "Which band recorded the famously turbulent 1977 album Rumours?",
+    "answer": "Fleetwood Mac",
+    "aliases": [],
+    "fact": "Relationship breakups within the band supplied much of the album's emotional fuel.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "1a036211a85d085cf3d37a361060caf7",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "The cover of Horses shows the singer photographed by Robert Mapplethorpe.",
+    "question": "Which singer was crowned the Godmother of Punk after the album Horses?",
+    "answer": "Patti Smith",
+    "aliases": [
+      "Patricia Smith",
+      "Patricia Lee Smith"
+    ],
+    "fact": "Before recording music, she performed poetry and worked at a Manhattan bookstore.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "697c887a576261766b7fbd61344c9e5c",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "The band featured Geddy Lee on bass and Neil Peart on drums.",
+    "question": "Which Canadian trio recorded the science-fiction concept album 2112?",
+    "answer": "Rush",
+    "aliases": [],
+    "fact": "The band's drummer Neil Peart also wrote many of its elaborate lyrics.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "aa0833bc9d6e763b597940bba38fcfa5",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "The musicians all adopted the same surname onstage at New York's CBGB club.",
+    "question": "Which New York punk band counted Joey, Johnny, Dee Dee and Tommy as members?",
+    "answer": "Ramones",
+    "aliases": [
+      "The Ramones"
+    ],
+    "fact": "The original members adopted a shared surname, although none of them were brothers.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "504702e685ca4c270a6c18bf1297f47b",
+    "topic": "music",
+    "subtopic": "rock legends",
+    "context": "The band's debut opens with Welcome to the Jungle.",
+    "question": "Which Los Angeles band released Appetite for Destruction in 1987?",
+    "answer": "Guns N' Roses",
+    "aliases": [
+      "Guns and Roses",
+      "Guns N Roses",
+      "GNR"
+    ],
+    "fact": "Its debut album initially sold slowly before Sweet Child o' Mine became a hit.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "435f1af730298bd606d5c80a5bdf0c20",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "In the English-language oratorio Messiah, a huge chorus closes the second part.",
+    "question": "Which composer wrote the Hallelujah chorus in Messiah?",
+    "answer": "Handel",
+    "aliases": [
+      "George Handel",
+      "George Frideric Handel",
+      "Georg Friedrich Handel"
+    ],
+    "fact": "Messiah was composed in roughly three weeks and premiered in Dublin in 1742.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "e7ea8c995e13484d0fe059d3c3596c92",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "He moved from Poland to Paris and wrote almost exclusively for the piano.",
+    "question": "Which Polish-born composer is especially famous for piano nocturnes?",
+    "answer": "Chopin",
+    "aliases": [
+      "Frederic Chopin",
+      "Fryderyk Chopin",
+      "Frederic Francois Chopin"
+    ],
+    "fact": "His heart was preserved in a jar and taken to Warsaw after his death in Paris.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "3a028acf704367d59423d20b0c9782ae",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "The piano piece takes its French title from moonlight.",
+    "question": "Which French composer wrote Clair de lune?",
+    "answer": "Debussy",
+    "aliases": [
+      "Claude Debussy",
+      "Achille-Claude Debussy"
+    ],
+    "fact": "The title means moonlight and comes from a poem by Paul Verlaine.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "40b90a1f2c2e8e8928ef511ece55233d",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "The Ballets Russes premiered the work in Paris in 1913.",
+    "question": "Which composer wrote the ballet The Rite of Spring?",
+    "answer": "Stravinsky",
+    "aliases": [
+      "Igor Stravinsky",
+      "Igor Fyodorovich Stravinsky"
+    ],
+    "fact": "Its 1913 premiere caused a famously noisy audience disturbance, though historians debate whether it truly qualified as a riot.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "7af2a8d5337c7ff2a9d242a8bfeeb6dd",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "The cycle includes a famous passage known as the Ride of the Valkyries.",
+    "question": "Which composer created the four-opera cycle The Ring of the Nibelung?",
+    "answer": "Wagner",
+    "aliases": [
+      "Richard Wagner",
+      "Wilhelm Richard Wagner"
+    ],
+    "fact": "A complete performance of the cycle takes about fifteen hours across four evenings.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "f5e5141e9f5f430f495cb40e94570836",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "The same snare-drum rhythm repeats as more and more orchestral instruments join in.",
+    "question": "Which French composer wrote the hypnotically repetitive orchestral work Bolero?",
+    "answer": "Ravel",
+    "aliases": [
+      "Maurice Ravel",
+      "Joseph Maurice Ravel"
+    ],
+    "fact": "The piece repeats its melody while the orchestra grows steadily louder and more colorful.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "9b7ad5c3c871420ffa92214f1516a8c0",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "At the keyboard",
+    "question": "Which instrument uses felt-covered hammers to strike strings when a player presses black and white keys?",
+    "answer": "Piano",
+    "aliases": [
+      "Grand piano",
+      "Acoustic piano",
+      "Pianoforte"
+    ],
+    "fact": "On a grand piano, the long strings for low notes are one reason the case curves outward on one side.",
+    "difficulty": 0.12
+  },
+  {
+    "sourceKey": "c9e240f5fc9fa229c181c544df38288a",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "The pianist performed across Europe while also composing a piano concerto and chamber music.",
+    "question": "Which pianist and composer married Robert Schumann in 1840?",
+    "answer": "Clara Schumann",
+    "aliases": [
+      "Clara Wieck",
+      "Clara Josephine Schumann"
+    ],
+    "fact": "She maintained a six-decade concert career and helped establish the modern piano recital.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "45dae3a5673222c19f86672b92da3353",
+    "topic": "music",
+    "subtopic": "classical composers",
+    "context": "At the start of a performance",
+    "question": "What is a group of musicians including strings, woodwinds, brass, and percussion called?",
+    "answer": "Orchestra",
+    "aliases": [
+      "Symphony orchestra",
+      "Philharmonic orchestra"
+    ],
+    "fact": "Before a concert begins, the musicians usually tune to an A played by the oboe.",
+    "difficulty": 0.16
+  },
+  {
+    "sourceKey": "a396fea919b31de51a00e0940979b48a",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "Portuguese immigrants helped bring a little plucked instrument to Hawaii.",
+    "question": "Which small four-string instrument is strongly associated with Hawaii?",
+    "answer": "Ukulele",
+    "aliases": [
+      "Uke"
+    ],
+    "fact": "Portuguese immigrants introduced small guitar-like instruments that inspired its Hawaiian development in the 1800s.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "6be344e0b31d2a11b555bd334e80a781",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "In the orchestra's string section",
+    "question": "Which large string instrument is played seated between the knees?",
+    "answer": "Cello",
+    "aliases": [
+      "Violoncello"
+    ],
+    "fact": "A cello's endpin supports its weight on the floor while the player bows or plucks.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "c5098f431b41b0b6b5c106ca39c98311",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "At a Highland parade, a steady drone sounds beneath the melody.",
+    "question": "Which Scottish instrument uses an air-filled bag and multiple pipes?",
+    "answer": "Bagpipes",
+    "aliases": [
+      "Bagpipe",
+      "Great Highland Bagpipe",
+      "Great Highland Bagpipes"
+    ],
+    "fact": "The player keeps sound continuous by squeezing stored air while taking another breath.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "12c70c9d350d27d7537877dc86adba86",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "As the player's arms move apart and together, a set of bellows opens and closes.",
+    "question": "Which keyboard instrument is squeezed to push air through metal reeds?",
+    "answer": "Accordion",
+    "aliases": [
+      "Piano accordion",
+      "Button accordion"
+    ],
+    "fact": "Its folding bellows make it look like a musical sandwich being dramatically compressed.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "03fb2ab5844e0ddc60190120a45b026d",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "At the start of a concert, a clear A rings out before the other instruments join in.",
+    "question": "Which double-reed woodwind gives the orchestra its tuning note?",
+    "answer": "Oboe",
+    "aliases": [],
+    "fact": "Its penetrating tone remains easy to hear while an orchestra tunes before a performance.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "923b5df38c32fe511401bb34fbcbb44b",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "A percussionist strikes rows of pitched wooden bars with mallets.",
+    "question": "Which wooden percussion instrument has tuned bars arranged like a keyboard?",
+    "answer": "Xylophone",
+    "aliases": [
+      "Concert xylophone"
+    ],
+    "fact": "Its name comes from Greek words meaning wood and sound.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "0d756854a49878783fca1f235919219a",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "Circular breathing can sustain the instrument's distinctive drone.",
+    "question": "Which long wind instrument is traditionally played by Aboriginal Australians?",
+    "answer": "Didgeridoo",
+    "aliases": [
+      "Didjeridu",
+      "Yidaki"
+    ],
+    "fact": "Traditional instruments are often made from eucalyptus branches naturally hollowed by termites.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "9972be442ab37ddb36e6a1d1c09cf98a",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "The largest member of a standard orchestral woodwind section plays low, reedy notes.",
+    "question": "Which low double-reed instrument has a folded tube and a curved metal bocal?",
+    "answer": "Bassoon",
+    "aliases": [],
+    "fact": "Uncoiled, its long wooden bore would stretch roughly two and a half meters.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "878ff40d8e41460a5c880fa8781efa2a",
+    "topic": "music",
+    "subtopic": "musical instruments",
+    "context": "A player shakes a handle in each hand to mark out the rhythm.",
+    "question": "Which pair of gourd-like hand rattles is prominent in many Latin music styles?",
+    "answer": "Maracas",
+    "aliases": [
+      "Maraca"
+    ],
+    "fact": "Players can create sharp accents or rolling textures by changing wrist motion.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "a7dd10cbfff049388d19a34f2500a8f9",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "The Eagles' 1970s hit ends with a long duet between two electric guitars.",
+    "question": "Which Eagles song shares its title with their 1976 album about an eerie place to stay?",
+    "answer": "Hotel California",
+    "aliases": [
+      "The Hotel California"
+    ],
+    "fact": "The famous closing guitar duel was played by Don Felder and Joe Walsh.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "e10d8fcdd52c8ad465df33780dce72ed",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "A 1980s Toto hit calls up images of Kilimanjaro and the Serengeti.",
+    "question": "Which song by Toto takes its title from a continent?",
+    "answer": "Africa",
+    "aliases": [
+      "Africa by Toto"
+    ],
+    "fact": "Its studio recording layered percussion, synthesizers and a looping rhythm track assembled by the band.",
+    "difficulty": 0.26
+  },
+  {
+    "sourceKey": "41dc67b9d4aa99c65533812966f8cd87",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "The chorus repeats a woman's first name like an urgent appeal.",
+    "question": "Which Dolly Parton song pleads with a red-haired woman not to steal her man?",
+    "answer": "Jolene",
+    "aliases": [],
+    "fact": "Parton said the name came from a young fan, while the story drew on a bank teller's flirting.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "83d43e900ad369cf7a3a08cb7cd08745",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "The record paired Simon's songwriting with South African musicians and vocal harmonies.",
+    "question": "Which Paul Simon album features You Can Call Me Al?",
+    "answer": "Graceland",
+    "aliases": [],
+    "fact": "The album blended American songwriting with performances by South African musicians including Ladysmith Black Mambazo.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "882eafad760e2372197652d2a12174e6",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "The 1971 album by a Canadian songwriter also includes California and Carey.",
+    "question": "Which Joni Mitchell album includes River and A Case of You?",
+    "answer": "Blue",
+    "aliases": [
+      "Blue album"
+    ],
+    "fact": "Its unusually personal songwriting helped make it a touchstone for generations of singer-songwriters.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "c747d40cb56d0fa3ac672085937bb3b6",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "The Clash put a photograph of a bassist smashing his instrument on the sleeve.",
+    "question": "Which punk album opens with its title track and ends with Train in Vain?",
+    "answer": "London Calling",
+    "aliases": [],
+    "fact": "The cover photograph deliberately echoes the typography and layout of Elvis Presley's debut album.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "ba5086b213a555b1caaa87c0dc89af5b",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "The saxophonist Paul Desmond wrote the piece for Dave Brubeck's quartet.",
+    "question": "Which instrumental jazz hit by the Dave Brubeck Quartet uses an unusual five-beat meter?",
+    "answer": "Take Five",
+    "aliases": [
+      "Take 5"
+    ],
+    "fact": "Saxophonist Paul Desmond composed it, although Brubeck's name usually gets top billing.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "a86946048b2d12bf6c87d437ab6a712a",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "A 1967 Hendrix single opens with a jagged, distorted guitar riff.",
+    "question": "Which Hendrix song released in 1967 pairs a color with a word for a misty atmosphere?",
+    "answer": "Purple Haze",
+    "aliases": [],
+    "fact": "The lyric has inspired a famous mondegreen involving kissing an unspecified guy.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "3651c5c70a818fe02e67888604b929cb",
+    "topic": "music",
+    "subtopic": "famous albums and songs",
+    "context": "In Nirvana's music video set in a school gym",
+    "question": "Which Nevermind single helped bring grunge into the mainstream?",
+    "answer": "Smells Like Teen Spirit",
+    "aliases": [
+      "Teen Spirit"
+    ],
+    "fact": "Its title came from graffiti that Kurt Cobain initially misunderstood as a revolutionary slogan.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "098451c99b5e9fa835857b35b2edc2f8",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "Bobby and B.I were members of the group when the track became a hit.",
+    "question": "Which K-pop group released the 2018 hit Love Scenario?",
+    "answer": "iKON",
+    "aliases": [],
+    "fact": "The song became so popular with children that some schools reportedly discouraged students from singing it repeatedly.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "6e17d1f47701079b72baa0e7e699f2e5",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "Fans of South Korea's seven-member boy band use a collective name.",
+    "question": "What is the official fandom name for BTS supporters?",
+    "answer": "ARMY",
+    "aliases": [
+      "BTS Army",
+      "Adorable Representative MC for Youth"
+    ],
+    "fact": "The official name was announced in 2013 and is often stylized in all capital letters.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "87708ad74ab95a508c1a1979adbb04a4",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "A South Korean pop soloist played the manager of a supernatural hotel.",
+    "question": "Which singer starred in Hotel del Luna and recorded the hit Good Day?",
+    "answer": "IU",
+    "aliases": [
+      "Lee Ji-eun"
+    ],
+    "fact": "Her stage name was designed to suggest that music brings people together.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "30f7ec51dc23b8c3d4bce68d93f85dfe",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "The group debuted with Korean and Mandarin performance units.",
+    "question": "Which K-pop group followed its debut with the album XOXO and the hit Growl?",
+    "answer": "EXO",
+    "aliases": [
+      "Exo"
+    ],
+    "fact": "The song's video was designed to resemble one continuous camera take inside a warehouse.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "b148ff20efae8e5f865b53a37f407f3d",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "Before a group's first release",
+    "question": "What word means the first official appearance or recording by a new pop act?",
+    "answer": "Debut",
+    "aliases": [
+      "Debut release",
+      "Début"
+    ],
+    "fact": "K-pop labels often introduce future members through performances and videos before the group's official debut.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "fc7b798d42d507f8ea2a4a22c09333cd",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "The South Korean group also recorded Nobody, with a dance inspired by earlier pop eras.",
+    "question": "Which girl group recorded the 2007 retro-inspired hit Tell Me?",
+    "answer": "Wonder Girls",
+    "aliases": [
+      "The Wonder Girls"
+    ],
+    "fact": "Its simple dance inspired a wave of fan-made videos across South Korea.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "b0f0291d8e49cdff969023408f2fc6d4",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "Before the single became a dance hit, the group debuted with a large rotating lineup.",
+    "question": "Which boy band released Sorry, Sorry in 2009?",
+    "answer": "Super Junior",
+    "aliases": [
+      "SuJu",
+      "SJ"
+    ],
+    "fact": "The song's hand-rubbing choreography became one of the era's most imitated K-pop dances.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "5ecad312acd38f15c06a824825211c25",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "Irene, Seulgi, Wendy, Joy, and Yeri make up the lineup.",
+    "question": "Which five-member girl group released the quirky 2017 song Red Flavor?",
+    "answer": "Red Velvet",
+    "aliases": [
+      "RV"
+    ],
+    "fact": "Its music video assigns each member a different fruit for a bright summer theme.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "4020b54e7d2f6f57ebde1fa5d0b87773",
+    "topic": "music",
+    "subtopic": "K-pop",
+    "context": "Taemin made his debut as the youngest member of the group.",
+    "question": "Which group debuted with Replay in 2008 and later released Ring Ding Dong?",
+    "answer": "SHINee",
+    "aliases": [
+      "Shinee"
+    ],
+    "fact": "The group's name combines shine with an invented suffix meaning a person receiving light.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "72f89eaa2405660767781ad4021dbe3d",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "The country singer often performed with long braids and a well-worn guitar named Trigger.",
+    "question": "Which country singer wrote On the Road Again?",
+    "answer": "Willie Nelson",
+    "aliases": [
+      "Nelson",
+      "Willie Hugh Nelson"
+    ],
+    "fact": "His famously battered guitar Trigger is named after Roy Rogers's horse.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "03ea0cc77418db23842281b9ddf79870",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "The chorus of the 1971 recording calls West Virginia home.",
+    "question": "Which singer recorded Take Me Home, Country Roads?",
+    "answer": "John Denver",
+    "aliases": [
+      "Denver",
+      "Henry John Deutschendorf Jr",
+      "Henry John Deutschendorf"
+    ],
+    "fact": "The writers began the song while driving through Maryland, not West Virginia.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "1c53a9ff2a0c6ecc1b414e319d8599bc",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "A folk singer led the civil rights crowd in We Shall Overcome.",
+    "question": "Which singer of Diamonds & Rust also performed at the 1963 March on Washington?",
+    "answer": "Joan Baez",
+    "aliases": [
+      "Baez",
+      "Joan Chandos Baez"
+    ],
+    "fact": "Her clear soprano carried traditional ballads and civil-rights anthems to huge audiences.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "998d9c58689776dc9b691ba1a74b927e",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "Her songwriting ranged from Both Sides, Now to Big Yellow Taxi.",
+    "question": "Which Canadian songwriter recorded the album Blue in 1971?",
+    "answer": "Joni Mitchell",
+    "aliases": [
+      "Mitchell",
+      "Roberta Joan Mitchell",
+      "Joni Anderson"
+    ],
+    "fact": "She developed alternate guitar tunings partly to compensate for weakness caused by childhood polio.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "ee3780aece737a6fdd73ff53c566cae6",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "He co-wrote the song while performing with the folk group the Weavers.",
+    "question": "Which folk musician wrote If I Had a Hammer with Lee Hays?",
+    "answer": "Pete Seeger",
+    "aliases": [
+      "Seeger",
+      "Peter Seeger"
+    ],
+    "fact": "His long-necked banjo bore a message inviting listeners to surround hate and force it to surrender.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "cb87eb2bfb18a7b25a46753d3b31846c",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "In country music, the Friends in Low Places singer briefly created a fictional rock persona.",
+    "question": "Which country star's alter ego Chris Gaines released a pop-rock album in 1999?",
+    "answer": "Garth Brooks",
+    "aliases": [
+      "Brooks",
+      "Troyal Garth Brooks"
+    ],
+    "fact": "The elaborate side project included a wig, soul patch and fictional biography.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "09b751857fd66125b26d2d07827dd217",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "A.P., Sara, and Maybelle were among the earliest stars of recorded country music.",
+    "question": "Which singing family made the 1928 recording Wildwood Flower famous?",
+    "answer": "The Carter Family",
+    "aliases": [
+      "Carter Family"
+    ],
+    "fact": "Maybelle Carter's influential guitar style carried melody on the bass strings while her fingers brushed rhythm.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "f06156f108c7c6197f41ab86dd145b79",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "Around a country campfire",
+    "question": "What six-string instrument do musicians typically strum to accompany a campfire song?",
+    "answer": "Guitar",
+    "aliases": [
+      "Acoustic guitar",
+      "An acoustic guitar"
+    ],
+    "fact": "An acoustic guitar's hollow body helps amplify the vibrations from its strings without an electric amplifier.",
+    "difficulty": 0.1
+  },
+  {
+    "sourceKey": "99ec880f58239c145aa6c5afa22638be",
+    "topic": "music",
+    "subtopic": "country and folk",
+    "context": "Willie Nelson and Merle Haggard later had a hit with the outlaw ballad.",
+    "question": "Which Texas songwriter composed Pancho and Lefty?",
+    "answer": "Townes Van Zandt",
+    "aliases": [
+      "Townes",
+      "John Townes Van Zandt"
+    ],
+    "fact": "He joked that his famous outlaw ballad had arrived through him rather than being deliberately written.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "372f8194b555f1326df65dd7957b0892",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "Mahalia Jackson sang sacred music in a tradition built on powerful voices and choirs.",
+    "question": "Which vocal genre grew from African American church traditions?",
+    "answer": "Gospel",
+    "aliases": [
+      "Gospel music"
+    ],
+    "fact": "Its call-and-response patterns strongly influenced soul, rhythm and blues, and rock singing.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "149813ad274651a325c934c0e968a0ef",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "The Skatalites helped establish the fast, horn-driven Jamaican sound.",
+    "question": "Which Jamaican genre preceded reggae and features a brisk offbeat rhythm?",
+    "answer": "Ska",
+    "aliases": [
+      "Ska music"
+    ],
+    "fact": "A later British revival mixed Jamaican rhythms with punk energy and checkerboard fashion.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "41261d0d1c087763b00943fa4e4dd2f2",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "In 1940s jazz clubs, small groups played complex tunes and rapid improvisations.",
+    "question": "Which fast jazz style was pioneered by Charlie Parker and Dizzy Gillespie?",
+    "answer": "Bebop",
+    "aliases": [
+      "Bop"
+    ],
+    "fact": "Its tricky melodies and rapid chord changes shifted jazz toward attentive listening rather than social dancing.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "78cfc20a906b5d6d9b828ba0551f703c",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "At a record store",
+    "question": "What material gives the familiar name to the grooved records played on a turntable?",
+    "answer": "Vinyl",
+    "aliases": [
+      "Vinyl plastic",
+      "PVC",
+      "Polyvinyl chloride"
+    ],
+    "fact": "A record player follows one long spiral groove inward as the disc turns beneath the needle.",
+    "difficulty": 0.18
+  },
+  {
+    "sourceKey": "7efe3c893d48aa201594c0aa1ff61430",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "In Louisiana, an accordion and a metal rubboard often lead the dance band.",
+    "question": "Which Louisiana genre blends French dance music with Black Creole traditions?",
+    "answer": "Zydeco",
+    "aliases": [
+      "Zydeco music"
+    ],
+    "fact": "Accordion and the metal washboard-like frottior give the style its instantly recognizable drive.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "d8fc5ff1dd14a3833a8dfefa5a2b8b09",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "Bill Monroe's string band helped shape the fast acoustic style.",
+    "question": "Which Appalachian genre showcases banjo, fiddle and close vocal harmony?",
+    "answer": "Bluegrass",
+    "aliases": [
+      "Bluegrass music"
+    ],
+    "fact": "The genre took its name from Bill Monroe's band, the Blue Grass Boys.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "7e5425b8bc8ac94b7ff35d8677f9dc11",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "In Andalusia, hand claps can keep time with a dancer's heels.",
+    "question": "Which Spanish art form combines singing, guitar and percussive dance?",
+    "answer": "Flamenco",
+    "aliases": [
+      "Flamenco music"
+    ],
+    "fact": "Handclaps called palmas provide intricate rhythmic accompaniment alongside footwork and guitar.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "b0feb5179570473156e902e92a05ea09",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "Distorted guitars and flannel shirts became associated with Seattle's early-1990s scene.",
+    "question": "Which heavy guitar genre emerged around Seattle with bands like Pearl Jam and Soundgarden?",
+    "answer": "Grunge",
+    "aliases": [
+      "Grunge rock"
+    ],
+    "fact": "Its thrift-store fashion partly reflected musicians dressing practically for the rainy Pacific Northwest.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "5033b9da1b84a4505b4f5d7a899c4f20",
+    "topic": "music",
+    "subtopic": "music history and genres",
+    "context": "Black Sabbath and Judas Priest helped establish the sound.",
+    "question": "Which guitar-driven genre takes its two-word name from a class of dense materials?",
+    "answer": "Heavy metal",
+    "aliases": [
+      "Metal",
+      "Heavy metal music"
+    ],
+    "fact": "The phrase appears in Born to Be Wild, though its exact role in naming the genre remains debated.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "0ea8715c1430a3a5c3dfc2858ab85618",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "In sheet music, piano means soft, and its opposite has an Italian name too.",
+    "question": "Which Italian dynamic marking tells musicians to play loudly?",
+    "answer": "Forte",
+    "aliases": [
+      "F",
+      "Forté"
+    ],
+    "fact": "Its symbol is a lowercase italic letter f, and two f's indicate an even louder sound.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "a9951ab46173a679b5021041c6aaac06",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "Violin music is usually written with this curled symbol at the left of the staff.",
+    "question": "Which clef is commonly used for high notes and resembles a curled letter G?",
+    "answer": "Treble clef",
+    "aliases": [
+      "G clef",
+      "Treble"
+    ],
+    "fact": "Its curl circles the staff's second line, identifying that line as the note G.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "4b6e413601164ad765a71cf34586e313",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "In Western harmony",
+    "question": "What kind of triad do you get by lowering the third of a major triad?",
+    "answer": "Minor",
+    "aliases": [
+      "Minor key",
+      "Minor chord"
+    ],
+    "fact": "The emotional effect is a convention, not a universal law; context can make minor music energetic or playful.",
+    "difficulty": 0.38
+  },
+  {
+    "sourceKey": "df959ddacc7e46d4453b7a051ae5a1f1",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "A harpist might ripple through a chord from the lowest pitch to the highest.",
+    "question": "What is a chord called when its notes are played one after another?",
+    "answer": "Arpeggio",
+    "aliases": [
+      "Broken chord"
+    ],
+    "fact": "The term comes from an Italian phrase meaning to play in the manner of a harp.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "17c05ce6d00b7e96ecd02b44acbb8c52",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "In jazz and funk, accents sometimes fall where the listener least expects them.",
+    "question": "What rhythmic technique emphasizes normally weak beats or offbeats?",
+    "answer": "Syncopation",
+    "aliases": [
+      "Syncopated rhythm"
+    ],
+    "fact": "It creates a playful push-and-pull by surprising the listener about where accents will land.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "8babbd4b314067c8b27444809a6d0c06",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "The conductor holds the ensemble on a note before giving the signal to move on.",
+    "question": "Which eye-shaped musical symbol extends a note beyond its written duration?",
+    "answer": "Fermata",
+    "aliases": [
+      "Pause mark"
+    ],
+    "fact": "The symbol can stretch a note or a rest, usually at the performer's discretion.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "14497ab2c47885f81ba2c11a36ff957a",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "A scale can use fewer notes than a standard seven-note major scale.",
+    "question": "What term describes a scale with five notes per octave?",
+    "answer": "Pentatonic",
+    "aliases": [
+      "Pentatonic scale"
+    ],
+    "fact": "Versions appear in musical traditions worldwide, from folk melodies to blues improvisation.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "2024003447157eee03803af3deab9aca",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "At the start of written music, a group of signs can appear just after the clef.",
+    "question": "What written symbols at a staff's beginning indicate which pitches are sharp or flat?",
+    "answer": "Key signature",
+    "aliases": [
+      "Key signatures"
+    ],
+    "fact": "Its placement saves composers from writing the same accidentals beside every affected note.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "83c41938ffccf4e03f11cfac55ceeda0",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "In a classical score, this marking signals a brisk pace, typically quicker than andante.",
+    "question": "Which Italian tempo marking means fast, lively and cheerful?",
+    "answer": "Allegro",
+    "aliases": [],
+    "fact": "Classical symphonies often use this brisk tempo for energetic first or final movements.",
+    "difficulty": 0.59
+  },
+  {
+    "sourceKey": "96d62e8f6a2b7f0c0ab2650000cfb358",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "Queen performed a celebrated twenty-minute set at Wembley Stadium during the event.",
+    "question": "Which 1985 benefit concert was staged simultaneously in London and Philadelphia?",
+    "answer": "Live Aid",
+    "aliases": [
+      "LiveAid"
+    ],
+    "fact": "Queen's compact Wembley Stadium set became one of the concert's most celebrated performances.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "7cc9e7c5786b40379d5fb700f2a3919c",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "A glass pyramid houses a music museum on the shore of Lake Erie.",
+    "question": "Which Cleveland institution honors musicians at an annual induction ceremony?",
+    "answer": "Rock Hall",
+    "aliases": [
+      "Rock Hall of Fame",
+      "Rock and Roll Hall of Fame",
+      "Rock & Roll Hall of Fame"
+    ],
+    "fact": "Architect I. M. Pei designed its glass pyramid building on the shore of Lake Erie.",
+    "difficulty": 0.48
+  },
+  {
+    "sourceKey": "b0e6a078a66c6e0b8bd5804b3de155c3",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "Before Woodstock, a California concert film captured performances by Hendrix and Janis Joplin.",
+    "question": "Which California festival hosted Jimi Hendrix burning his guitar in 1967?",
+    "answer": "Monterey Pop Festival",
+    "aliases": [
+      "Monterey Pop",
+      "Monterey International Pop Festival"
+    ],
+    "fact": "The three-day event also introduced many American listeners to Janis Joplin and The Who.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "d93a7dad743fd0c6eed0a0956eb3c11a",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "A drummer sets the speed before the rest of the band comes in.",
+    "question": "What musical term means how fast a song is played?",
+    "answer": "Tempo",
+    "aliases": [
+      "The tempo"
+    ],
+    "fact": "A metronome marks tempo in beats per minute, so a setting of 60 produces one beat each second.",
+    "difficulty": 0.17
+  },
+  {
+    "sourceKey": "ed0cc91f89f0425dd1e9bd26b1c079ba",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "Festivalgoers camp on a farm near Manchester, Tennessee.",
+    "question": "Which Tennessee festival takes its name from a slang word meaning really good?",
+    "answer": "Bonnaroo",
+    "aliases": [
+      "Bonnaroo Music and Arts Festival"
+    ],
+    "fact": "The name was borrowed from a Dr. John album whose title celebrates New Orleans musical spirit.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "4c96735ae7b0e3e0d8d792a1d9408b3a",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "Lake Geneva provides the backdrop for concerts in Switzerland's French-speaking region.",
+    "question": "Which Swiss festival founded in 1967 became famous for lakeside jazz performances?",
+    "answer": "Montreux Jazz Festival",
+    "aliases": [
+      "Montreux"
+    ],
+    "fact": "Deep Purple's Smoke on the Water recounts a casino fire witnessed during the festival.",
+    "difficulty": 0.8
+  },
+  {
+    "sourceKey": "2c6d1427e61ce76cb11ca4c7c4ffd404",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "An annual shortlist places debut artists alongside established British and Irish musicians.",
+    "question": "Which British award honors one outstanding album released in the United Kingdom or Ireland?",
+    "answer": "Mercury Prize",
+    "aliases": [
+      "Mercury Music Prize"
+    ],
+    "fact": "The prize deliberately compares albums across genres, putting pop, jazz, folk and experimental music together.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "01ed2a8c2d1eae7d6b2cd140243dcfe5",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "A Rhode Island audience heard Dylan backed by an electric band.",
+    "question": "At which 1965 festival did Bob Dylan famously perform an electric set?",
+    "answer": "Newport Folk Festival",
+    "aliases": [
+      "Newport",
+      "Newport Folk"
+    ],
+    "fact": "The set's volume, brevity and electric instruments fueled decades of argument about the audience's boos.",
+    "difficulty": 0.69
+  },
+  {
+    "sourceKey": "f052722ad6aef4640e6fa1bea751fcba",
+    "topic": "music",
+    "subtopic": "music theory basics",
+    "context": "At a vocal group's concert",
+    "question": "What Italian term describes singing without instrumental accompaniment?",
+    "answer": "A cappella",
+    "aliases": [
+      "Acapella",
+      "Acappella",
+      "A capella"
+    ],
+    "fact": "In some a cappella groups, singers imitate percussion or bass lines while the other voices carry the melody.",
+    "difficulty": 0.22
+  },
+  {
+    "sourceKey": "64d9cb9adab9407b3a85bc77d2227005",
+    "topic": "music",
+    "subtopic": "festivals, awards and records",
+    "context": "Each year a temporary community called Black Rock City takes shape in Nevada.",
+    "question": "Which desert gathering culminates in the burning of a giant wooden effigy?",
+    "answer": "Burning Man",
+    "aliases": [
+      "Burningman"
+    ],
+    "fact": "The event began on a San Francisco beach before moving to Nevada's Black Rock Desert.",
+    "difficulty": 0.48
   }
 ]

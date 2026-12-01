@@ -45,7 +45,7 @@ function rng(seed: number) {
 
 async function run(tx: any) {
   await tx.unsafe("create schema rebuild_check; set local search_path = rebuild_check, public;");
-  for (const f of ["0001_schema", "0002_rec_math", "0003_next_question", "0004_question_format_and_cold_start"]) {
+  for (const f of ["0001_schema", "0002_rec_math", "0003_next_question", "0004_question_format_and_cold_start", "0006_context_and_starter_pool"]) {
     await tx.unsafe(await readFile(`supabase/migrations/${f}.sql`, "utf8"));
   }
 
@@ -57,8 +57,8 @@ async function run(tx: any) {
     for (let j = 0; j < 10; j++) {
       const e = Array.from({ length: 64 }, (_, d) => (d === ti * 4 ? 1 : 0) + (rand() - 0.5) * 0.3);
       await tx`
-        insert into questions (topic_id, question, answer, aliases, fact, difficulty, embedding)
-        values (${t}, ${`In ${t}, question ${j} is ___`}, ${`ans${j}`}, ${["alt"]}::text[],
+        insert into questions (source_key, topic_id, context, question, answer, aliases, fact, difficulty, embedding)
+        values (${String(j)}, ${t}, ${`Exploring ${t}`}, ${`In ${t}, question ${j} is ___`}, ${`ans${j}`}, ${["alt"]}::text[],
                 ${`fact ${t} ${j}`}, ${0.1 + 0.08 * j}, ${vec(normalize(e))}::vector)`;
     }
   }
@@ -67,7 +67,7 @@ async function run(tx: any) {
            (select topic_id, avg(embedding) as a from questions group by topic_id) c where c.topic_id = t.id`;
 
   type Card = {
-    question_id: string; topic_id: string; topic_label: string; question: string;
+    question_id: string; topic_id: string; topic_label: string; question: string; context: string; prompt: string;
     answer: string; aliases: string[]; fact: string; difficulty: number; impression_id: string;
     mode: string; interest_count: number;
   };
@@ -147,6 +147,8 @@ async function run(tx: any) {
   await tx`insert into users (id, auth_id, ability_mean, ability_variance)
            values (${cold}, ${uuid()}, rec_arr_to_vec(array_fill(0.0, array[64])), rec_arr_to_vec(array_fill(5.0, array[64])))`;
   const coldCard = await next(cold, uuid());
+  ok(coldCard.difficulty <= 0.25, "first card comes from the familiar pool");
+  ok(!!coldCard.prompt && coldCard.context.startsWith("Exploring"), "card carries its authored introduction and ask");
   ok(coldCard.mode === "cold" && coldCard.interest_count === 0, "signed-in, no interests: mode 'cold'");
 
   // ---- (c) signed-in with starting interests ------------------------------------------

@@ -1,0 +1,489 @@
+.journey {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  isolation: isolate;
+  pointer-events: none;
+  background: var(--horizon);
+}
+.journey-view {
+  display: block;
+}
+.journey .sky-top {
+  stop-color: var(--zenith);
+}
+.journey .sky-bottom {
+  stop-color: var(--horizon);
+}
+.journey .ridge-peak {
+  stop-color: var(--peak-light);
+}
+.journey .ridge-base {
+  stop-color: var(--far);
+}
+.journey .ground-top {
+  stop-color: var(--earth);
+}
+.journey .ground-bottom {
+  stop-color: var(--deep);
+}
+.journey stop {
+  transition: stop-color 3.8s ease;
+}
+.journey [data-far],
+.journey [data-mid],
+#peak-set path {
+  transition: fill 3.8s ease;
+}
+.journey [data-lip],
+.journey [data-strata] {
+  transition: stroke 3.8s ease;
+}
+.scene-clouds {
+  opacity: 0.67;
+}
+.moonlit .scene-clouds,
+.biome-city .scene-clouds {
+  opacity: 0.12;
+}
+.sun-or-moon,
+.ringed-world,
+.scene-stars,
+.scene-clouds,
+.water-light,
+.flying-birds,
+.swimming-fish {
+  transition: opacity 3.7s ease;
+}
+.ringed-world,
+.scene-stars,
+.water-light,
+.swimming-fish {
+  opacity: 0;
+}
+.biome-space .sun-or-moon,
+.biome-underwater .sun-or-moon,
+.biome-city .sun-or-moon,
+.biome-space .scene-clouds,
+.biome-underwater .scene-clouds {
+  opacity: 0;
+}
+.biome-space .ringed-world,
+.biome-space .scene-stars,
+.biome-underwater .swimming-fish {
+  opacity: 1;
+}
+.moonlit .scene-stars,
+.biome-city .scene-stars {
+  opacity: 0.68;
+}
+.biome-underwater .water-light {
+  opacity: 0.14;
+}
+.water-light path {
+  animation: light-current 11s ease-in-out infinite alternate;
+}
+@keyframes light-current {
+  from {
+    transform: skewX(-3deg);
+  }
+  to {
+    transform: skewX(4deg) translateX(24px);
+  }
+}
+.mill-sails {
+  animation: mill-turn 10s linear infinite;
+}
+@keyframes mill-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.flying-birds {
+  opacity: 0.85;
+}
+.biome-space .flying-birds,
+.biome-underwater .flying-birds,
+.biome-city .flying-birds {
+  opacity: 0;
+}
+.flock,
+.school {
+  transform-box: view-box;
+  animation: flock-cross 39s linear -16s infinite;
+}
+@keyframes flock-cross {
+  0% {
+    transform: translate(-12%, 38%);
+  }
+  52% {
+    transform: translate(53%, 24%);
+  }
+  100% {
+    transform: translate(110%, 35%);
+  }
+}
+.bird-wings {
+  animation: birdbeat 0.8s ease-in-out infinite alternate;
+}
+@keyframes birdbeat {
+  to {
+    transform: scaleY(-0.45);
+  }
+}
+.school {
+  animation: school-cross 21s linear -9s infinite;
+}
+@keyframes school-cross {
+  0% {
+    transform: translate(-18%, 68%);
+  }
+  46% {
+    transform: translate(49%, 62%);
+  }
+  100% {
+    transform: translate(110%, 73%);
+  }
+}
+.drive-dust circle {
+  animation: dust-trail 0.8s ease-out infinite;
+}
+@keyframes dust-trail {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    transform: translate(-23px, -8px);
+    opacity: 0;
+  }
+}
+.car-shell {
+  animation: suspension 0.6s ease-in-out infinite alternate;
+}
+.prop-engine {
+  opacity: 0;
+  transition: opacity 1.5s;
+}
+:is(.biome-sky, .biome-ocean, .biome-underwater) .prop-engine {
+  opacity: 1;
+}
+.prop-blades {
+  animation: propeller 0.23s linear infinite;
+}
+@keyframes propeller {
+  50% {
+    transform: scaleY(-1);
+  }
+}
+.prop-wake circle {
+  animation: bubble-wake 1.28s ease-out infinite;
+}
+@keyframes bubble-wake {
+  from {
+    opacity: 0.8;
+  }
+  to {
+    transform: translate(-48px, -14px);
+    opacity: 0;
+  }
+}
+@keyframes suspension {
+  to {
+    transform: translateY(-1.5px);
+  }
+}
+.flight-wings,
+.diving,
+.rockets {
+  opacity: 0;
+  transition:
+    opacity 1.5s ease,
+    transform 1.6s ease;
+}
+.flight-wings,
+.diving {
+  transform: translateY(-7px) scaleY(0.88);
+}
+.rockets {
+  transform: translateX(10px);
+}
+.biome-sky .flight-wings,
+.biome-space .flight-wings,
+.biome-space .rockets,
+.boosted .rockets,
+.biome-underwater .diving,
+.biome-ocean .diving {
+  opacity: 1;
+  transform: none;
+}
+.biome-underwater .rockets,
+.biome-ocean .rockets {
+  opacity: 0;
+}
+.exhaust-flame {
+  transform-origin: 25px 85px;
+  animation: flame-thrust 0.18s ease-in-out infinite alternate;
+}
+@keyframes flame-thrust {
+  to {
+    transform: scale(0.74, 0.84);
+  }
+}
+.axle-shadow,
+.drive-dust,
+.wheel-tuck {
+  transition:
+    opacity 1.5s ease,
+    transform 1.6s ease;
+}
+:is(.biome-sky, .biome-space, .biome-underwater, .biome-ocean) .wheel-tuck {
+  transform: translateY(-10px) scale(0.53);
+  opacity: 0.78;
+}
+:is(.biome-sky, .biome-space, .biome-underwater, .biome-ocean) :is(.axle-shadow, .drive-dust) {
+  opacity: 0;
+}
+.rig-reaction.correct {
+  animation: trek-hop 0.85s cubic-bezier(0.34, 0.66, 0.46, 1);
+}
+.rig-reaction.wrong {
+  animation: trek-jolt 0.55s ease;
+}
+.rig-reaction.miss {
+  animation: trek-brake 0.95s ease;
+}
+@keyframes trek-hop {
+  33% {
+    transform: translate(0, -26px) rotate(-9deg);
+  }
+  70% {
+    transform: translate(0, -11px) rotate(4deg);
+  }
+}
+@keyframes trek-jolt {
+  25% {
+    transform: translate(-5px, 1px) rotate(-4deg);
+  }
+  62% {
+    transform: translate(2px, 0) rotate(2deg);
+  }
+}
+@keyframes trek-brake {
+  35% {
+    transform: translate(-9px, 2px) rotate(4deg);
+  }
+  70% {
+    transform: translate(-5px, 1px);
+  }
+}
+.trail-sparks circle {
+  animation: trek-spark 0.75s ease-out both;
+}
+@keyframes trek-spark {
+  to {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 0;
+  }
+}
+.biome-air {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity 2.5s;
+}
+.biome-air i {
+  position: absolute;
+  top: -3%;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fff9db;
+  opacity: 0.75;
+  animation: snow-drift 11s linear infinite;
+}
+.biome-snow .biome-air,
+.biome-underwater .biome-air,
+.biome-jungle .biome-air {
+  opacity: 0.75;
+}
+@keyframes snow-drift {
+  to {
+    transform: translate(-50px, 108vh);
+  }
+}
+.biome-underwater .biome-air i {
+  top: auto;
+  bottom: -3%;
+  width: 8px;
+  height: 8px;
+  background: none;
+  border: 1px solid #bcf0de;
+  animation: bubble-drift 11s linear infinite;
+}
+@keyframes bubble-drift {
+  45% {
+    transform: translate(18px, -48vh);
+  }
+  to {
+    transform: translate(-9px, -108vh);
+  }
+}
+.biome-jungle .biome-air i {
+  top: 73%;
+  background: #f9e6a0;
+  box-shadow: 0 0 7px #fff0a4;
+  animation: firefly-drift 6s ease-in-out infinite alternate;
+}
+@keyframes firefly-drift {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  55% {
+    opacity: 0.85;
+  }
+  to {
+    transform: translate(32px, -49px);
+    opacity: 0.25;
+  }
+}
+.journey-label {
+  position: absolute;
+  bottom: max(13px, env(safe-area-inset-bottom));
+  left: clamp(18px, 3vw, 54px);
+  color: #fff9e3;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 800;
+  text-shadow: 0 1px 4px #3a4845;
+}
+.journey-label span {
+  display: block;
+  width: 17px;
+  height: 1.5px;
+  background: currentColor;
+}
+.journey.paused *,
+.journey.paused *::before {
+  animation-play-state: paused !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .trail-sparks,
+  .drive-dust,
+  .biome-air {
+    display: none;
+  }
+}
+
+.deep-sky {
+  opacity: 0;
+  transition: opacity 3.7s ease;
+}
+.biome-space .deep-sky {
+  opacity: 1;
+}
+.comet {
+  animation: comet-pass 14s linear infinite;
+}
+@keyframes comet-pass {
+  0%,
+  81%,
+  90%,
+  100% {
+    opacity: 0;
+  }
+  82% {
+    opacity: 0.85;
+    transform: translate(280px, -90px);
+  }
+  89% {
+    opacity: 0;
+    transform: translate(-145px, 104px);
+  }
+}
+[data-treeline] {
+  transition:
+    opacity 3s,
+    fill 3.8s;
+}
+:is(.biome-space, .biome-underwater, .biome-sky, .biome-desert, .biome-ocean, .biome-city) [data-treeline] {
+  opacity: 0;
+}
+.flock {
+  transform: translate(71%, 35%);
+}
+.school {
+  transform: translate(70%, 65%);
+}
+#land-oak path:nth-child(3) {
+  fill: var(--season-glow);
+}
+.biome-space .rig-reaction.correct,
+.biome-sky .rig-reaction.correct {
+  transform-origin: 0 -50px;
+  animation: barrel-roll 1.05s cubic-bezier(0.36, 0.64, 0.45, 1);
+}
+@keyframes barrel-roll {
+  38% {
+    transform: translate(14px, -20px) rotate(-96deg);
+  }
+  76% {
+    transform: translate(22px, -15px) rotate(-320deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+.biome-underwater .trail-sparks circle {
+  fill: transparent;
+  stroke: #baf4df;
+  stroke-width: 1.5px;
+}
+.motor-cough circle {
+  animation: engine-puff 0.6s ease-out both;
+}
+@keyframes engine-puff {
+  0% {
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-25px, -12px);
+  }
+}
+.crosswind {
+  animation: gust 1s ease-out both;
+}
+@keyframes gust {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.85;
+    transform: translate(23px, 0);
+  }
+  90% {
+    transform: translate(-60px, 12px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .comet,
+  .crosswind,
+  .motor-cough {
+    display: none;
+  }
+}

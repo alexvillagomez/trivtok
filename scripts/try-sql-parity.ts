@@ -9,7 +9,7 @@ import {
 } from "../lib/rec/difficulty";
 import { engagementSignal } from "../lib/rec/update";
 import { momentumDecay, momentumStep } from "../lib/rec/interest";
-import { effectiveTargetP } from "../lib/rec/coldStart";
+import { effectiveTargetP, starterDifficultyCeiling } from "../lib/rec/coldStart";
 import {
   likeAdjustment,
   interestActivation,
@@ -73,6 +73,10 @@ async function main() {
       )?.[0];
       if (!coldStartFunction) throw new Error("rec_effective_target_p not found in migration 0004");
       await tx.unsafe(coldStartFunction);
+      const migration6 = await readFile("supabase/migrations/0006_context_and_starter_pool.sql", "utf8");
+      const ceiling = migration6.match(/create or replace function rec_starter_ceiling[\s\S]*?\$\$;/)?.[0];
+      if (!ceiling) throw new Error("rec_starter_ceiling missing");
+      await tx.unsafe(ceiling);
       await run(tx);
       throw ROLLBACK; // never commit
     });
@@ -125,7 +129,7 @@ async function run(tx: any) {
     const [row] = await tx<
       {
         p: number; f: number; g: number; nd: number; nm: number[]; nv: number[];
-        la: number; ac: number; ep: number; md: number; mu: number; et: number;
+        la: number; ac: number; ep: number; md: number; mu: number; et: number; ceiling: number;
       }[]
     >`
       with a as (
@@ -146,7 +150,8 @@ async function run(tx: any) {
         rec_explore_prob(${skipRate}::float8, ${likeRate}::float8, ${exploreLevel}::float8) as ep,
         rec_momentum_decay(${momPrev}::float8, ${momDt}::float8)                     as md,
         rec_momentum(${momPrev}::float8, ${momDt}::float8, ${momEng}::float8)        as mu,
-        rec_effective_target_p(${targetP}::float8, ${answeredCards}::int)             as et
+        rec_effective_target_p(${targetP}::float8, ${answeredCards}::int)             as et,
+        rec_starter_ceiling(${answeredCards}::int) as ceiling
       from a, u`;
 
     check(`pCorrect[${k}]`, pCorrect(ability, e, d), row.p);
@@ -162,6 +167,7 @@ async function run(tx: any) {
     );
     check(`momentumDecay[${k}]`, momentumDecay(momPrev, momDt), row.md);
     check(`momentumStep[${k}]`, momentumStep(momPrev, momDt, momEng), row.mu);
+    check(`starterDifficultyCeiling[${k}]`, starterDifficultyCeiling(answeredCards), row.ceiling);
     check(`effectiveTargetP[${k}]`, effectiveTargetP(targetP, answeredCards), row.et);
     const tsA = updateAbility(ability, e, d, correct);
     checkVec(`updateAbility.mean[${k}]`, tsA.mean, row.nm);

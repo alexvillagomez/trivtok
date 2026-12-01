@@ -1,130 +1,155 @@
 [
   {
+    "sourceKey": "b6a349b70a6fb2ed981015cc71e6f034",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "Which long-running manga and anime series follows a boy ninja who hosts a sealed fox spirit?",
+    "context": "At the Hidden Leaf Village's ninja academy",
+    "question": "Which orange-clad boy dreams of becoming the village leader?",
     "answer": "Naruto Uzumaki",
     "aliases": [
       "Naruto",
       "Uzumaki"
     ],
-    "fact": "Naruto is named after the whirlpools of the Naruto Strait in Japan, a fitting name for a loud, swirling hero.",
+    "fact": "The spiral fish cake often served in ramen is called narutomaki, echoing the hero's name and his favorite food.",
     "difficulty": 0.12
   },
   {
+    "sourceKey": "2642bb500b05dfb1d5cc31abe054493f",
     "topic": "anime",
     "subtopic": "Naruto",
+    "context": "In Naruto",
     "question": "What title is given to the leader of the Hidden Leaf Village?",
     "answer": "Hokage",
     "aliases": [],
     "fact": "The word Hokage is written with kanji meaning fire and shadow, a poetic title for a village's protector.",
-    "difficulty": 0.45
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "e0ad37da0ef282fdb8017456c3307eab",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "What is the name of Naruto's brooding rival and teammate?",
+    "context": "In Naruto",
+    "question": "Which dark-haired teammate becomes Naruto's fiercest rival?",
     "answer": "Sasuke Uchiha",
     "aliases": [
       "Sasuke",
       "Uchiha"
     ],
     "fact": "The Uchiha clan's emblem is a red-and-white fan, and the family name is often read as house of the fan.",
-    "difficulty": 0.52
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "85c9adc5ed36051dad751f9054d16a32",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "What is the name of the nine-tailed fox sealed inside Naruto?",
+    "context": "In Naruto",
+    "question": "What is the name of the nine-tailed fox sealed inside the young ninja?",
     "answer": "Kurama",
     "aliases": [
       "Kyuubi",
       "Kyubi"
     ],
     "fact": "The fox's name, Kurama, is shared with a mountain temple north of Kyoto, a famous place of pilgrimage.",
-    "difficulty": 0.3
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "2531d9b1f465f1418e5ea80a0863b08a",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "Which legendary ninja mentors Naruto during much of the original series?",
+    "context": "In Naruto, a toad-summoning hermit takes a young ninja under his wing.",
+    "question": "Who teaches Naruto the Rasengan?",
     "answer": "Jiraiya",
     "aliases": [
       "Jiraya"
     ],
     "fact": "Jiraiya's name comes from a legendary folklore hero who could summon giant toads, and he summons toads too.",
-    "difficulty": 0.72
+    "difficulty": 0.68
   },
   {
+    "sourceKey": "562d80ca0cdac146e260c9bf1c9a5ded",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "Who serves as Team 7's first jonin leader?",
+    "context": "In Naruto",
+    "question": "Which masked ninja with a famously covered eye first leads Team 7?",
     "answer": "Kakashi Hatake",
     "aliases": [
       "Kakashi",
       "Hatake"
     ],
     "fact": "Kakashi's Sharingan eye came from his dead teammate Obito, who gave him one of his own eyes.",
-    "difficulty": 0.82
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "fc5f9701f91f74d75dad4e8f28604f7b",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "Which character is most closely associated with the phrase 'What a drag' and strategic genius?",
-    "answer": "Shikamaru Nara",
+    "context": "In Naruto",
+    "question": "What noodle soup does Naruto love to order at Ichiraku?",
+    "answer": "Ramen",
     "aliases": [
-      "Shikamaru",
-      "Nara"
+      "Ramen noodles",
+      "Tonkotsu ramen",
+      "Miso ramen"
     ],
-    "fact": "Shikamaru loves shogi, and his clan's Shadow Possession technique controls an enemy by stretching his shadow.",
-    "difficulty": 0.58
+    "fact": "A spiral-patterned slice of fish cake called narutomaki often sits on top of a bowl.",
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "103f01c7ad7f7e0425ee84fde43f5cbe",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "What is the name of Naruto's home ninja village?",
+    "context": "In Naruto",
+    "question": "What is Naruto's home village called?",
     "answer": "Konoha",
     "aliases": [
       "Konohagakure"
     ],
     "fact": "Konoha is a Japanese word meaning tree leaves, a fitting name for a village whose symbol is a leaf.",
-    "difficulty": 0.36
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "eb378810a5773d4635d769988db9393f",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "What is the name of Naruto's signature technique that creates many copies of himself?",
+    "context": "At the start of Naruto",
+    "question": "What technique lets the young ninja fight alongside copies of himself?",
     "answer": "Shadow Clone Jutsu",
     "aliases": [
       "Shadow Clone",
       "Kage Bunshin"
     ],
     "fact": "When a shadow clone disappears, its memories flow back to the original, which makes clone training surprisingly efficient.",
-    "difficulty": 0.33
+    "difficulty": 0.34
   },
   {
+    "sourceKey": "facf9d206bd5d5cc318674573d2263ed",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "What is the name of Sasuke's older brother, a ninja prodigy?",
+    "context": "In Naruto",
+    "question": "What is the name of Sasuke's older brother?",
     "answer": "Itachi Uchiha",
     "aliases": [
       "Itachi"
     ],
     "fact": "Itachi's name is written with the kanji for weasel, a fitting name for a stealthy, secretive ninja.",
-    "difficulty": 0.7
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "ff5349041dacfe680cf949c526fd76c8",
     "topic": "anime",
     "subtopic": "Naruto",
-    "question": "What is the name of the life energy ninjas shape into jutsu?",
+    "context": "In Naruto",
+    "question": "What energy do ninjas channel to perform their techniques?",
     "answer": "Chakra",
     "aliases": [],
     "fact": "Chakra is a Sanskrit word meaning wheel or circle, a concept drawn from Indian spiritual traditions.",
-    "difficulty": 0.4
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "0ea5bce8fbb1dd4a7b873a480d5405ac",
     "topic": "anime",
     "subtopic": "One Piece",
+    "context": "In One Piece",
     "question": "What is the name of the pirate who leads the Straw Hat crew?",
     "answer": "Monkey D. Luffy",
     "aliases": [
@@ -133,24 +158,28 @@
       "Monkey D Luffy"
     ],
     "fact": "Eating a Devil Fruit grants a special power, but it also makes the eater sink like a stone in the sea.",
-    "difficulty": 0.08
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "b75810438c3270bcd2653c918d31bcc4",
     "topic": "anime",
     "subtopic": "One Piece",
-    "question": "What is the name of Luffy's crew of misfit pirates?",
+    "context": "In One Piece",
+    "question": "What crew takes its name from Luffy's favorite hat?",
     "answer": "Straw Hat Pirates",
     "aliases": [
       "Straw Hats",
       "Straw Hat Crew"
     ],
     "fact": "Luffy's straw hat was a gift from the red-haired pirate Shanks, and he promised to return it someday.",
-    "difficulty": 0.18
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "04acca2ef9bcbcd9c167311decf94dd6",
     "topic": "anime",
     "subtopic": "One Piece",
-    "question": "In One Piece, what is the name of the green-haired swordsman who always gets lost?",
+    "context": "In One Piece",
+    "question": "Which green-haired swordsman fights with three swords and often gets lost?",
     "answer": "Roronoa Zoro",
     "aliases": [
       "Zoro"
@@ -159,110 +188,131 @@
     "difficulty": 0.4
   },
   {
+    "sourceKey": "df623924b69743eafcee3d0cdeea8ba4",
     "topic": "anime",
     "subtopic": "One Piece",
-    "question": "What is the name of the crew's navigator, who loves money and maps?",
+    "context": "Aboard Luffy's ship in One Piece",
+    "question": "Which navigator dreams of drawing a map of the whole world?",
     "answer": "Nami",
     "aliases": [],
     "fact": "Nami's name means wave in Japanese, a fitting name for a navigator who spends her life at sea.",
-    "difficulty": 0.36
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "35c4305fde7770b0efc81d8dbe1b2df1",
     "topic": "anime",
     "subtopic": "One Piece",
-    "question": "In One Piece, what is the name of the legendary Pirate King whose treasure everyone chases?",
+    "context": "At the start of One Piece",
+    "question": "Which Pirate King's execution sets off the hunt for his treasure?",
     "answer": "Gol D. Roger",
     "aliases": [
       "Roger",
       "Gold Roger"
     ],
     "fact": "Roger's last words told the world his treasure was somewhere on the Grand Line, launching the Great Age of Pirates.",
-    "difficulty": 0.38
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "601f359fab4db0eb9ef3fbfca2145e50",
     "topic": "anime",
     "subtopic": "One Piece",
-    "question": "What is the name of the crew's reindeer doctor?",
+    "context": "In One Piece, a Devil Fruit gives one animal the power of speech.",
+    "question": "Which reindeer serves as the crew's doctor?",
     "answer": "Tony Tony Chopper",
     "aliases": [
       "Chopper",
       "Tony Chopper"
     ],
     "fact": "Chopper's Devil Fruit is the Human-Human Fruit, which lets him switch between animal and human forms.",
-    "difficulty": 0.28
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "ebe1091d45e69d30aa93625436724063",
     "topic": "anime",
     "subtopic": "One Piece",
-    "question": "What is the name of Luffy's grandfather, a legendary Marine hero?",
-    "answer": "Monkey D. Garp",
+    "context": "In One Piece, Shanks makes a promise to a young Luffy.",
+    "question": "What piece of headwear does Shanks leave in Luffy's care?",
+    "answer": "Straw hat",
     "aliases": [
-      "Garp"
+      "Hat",
+      "A straw hat"
     ],
-    "fact": "Garp's famous nickname is the Fist of Love, a title that fits his bone-rattling punches.",
-    "difficulty": 0.75
+    "fact": "Luffy wears it with a red band and promises to return it when he becomes a great pirate.",
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "aaf875d3063e0a41d32a4a9094ebe816",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "Gohan is the son of which main hero?",
+    "context": "In Dragon Ball Z",
+    "question": "Which orange-clad martial artist is Gohan's father?",
     "answer": "Goku",
     "aliases": [
       "Son Goku",
       "Kakarot"
     ],
     "fact": "Dragon Ball was loosely inspired by the Chinese classic Journey to the West, and Goku is based on the Monkey King.",
-    "difficulty": 0.08
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "f4d205465cabc49735f925ecddfd04f8",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "How many Dragon Balls are normally needed to summon Shenron?",
+    "context": "In Dragon Ball",
+    "question": "How many of Earth's wish-granting orbs summon Shenron?",
     "answer": "Seven",
     "aliases": [
       "7"
     ],
     "fact": "After a wish is granted, the orbs turn to stone and scatter across the planet, so they must be gathered again.",
-    "difficulty": 0.15
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "7d659a1603a9e0dfbc4d3ed3ef17c7d4",
     "topic": "anime",
     "subtopic": "Dragon Ball",
+    "context": "In Dragon Ball Z",
     "question": "Which character is introduced as the proud prince of the Saiyans?",
     "answer": "Vegeta",
     "aliases": [
       "Prince Vegeta"
     ],
     "fact": "Vegeta was meant to be a short-term villain, but he became one of the franchise's most beloved characters.",
-    "difficulty": 0.4
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "a8504a3395c6ade519e122764e2e97a9",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "What is the name of Goku's notorious villain, the galactic emperor?",
+    "context": "In Dragon Ball Z, the heroes face an emperor on Namek.",
+    "question": "Which villain fights Goku as the planet begins to break apart?",
     "answer": "Frieza",
     "aliases": [
       "Freeza"
     ],
     "fact": "Frieza's golden final form is one of the series' most famous transformations, reached during his brutal battle on Namek.",
-    "difficulty": 0.52
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "668c1586db363bb4d7b1bf1d0d514fb6",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "Which green-skinned former villain who mentors Gohan spent the Saiyan saga training Gohan, turning a reluctant boy into a fierce fighter?",
+    "context": "In Dragon Ball Z",
+    "question": "Which green-skinned former rival of Goku trains young Gohan?",
     "answer": "Piccolo",
     "aliases": [
       "Piccolo Jr",
       "Piccolo Jr."
     ],
     "fact": "Piccolo spent the Saiyan saga training Gohan, turning a reluctant boy into a fierce fighter.",
-    "difficulty": 0.7
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "23cba396c759e5c14ff22bc96f924a66",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "Who is the jinchuriki of the Four-Tails who challenges Naruto during the war?",
+    "context": "At Kame House in Dragon Ball",
+    "question": "Which sunglasses-wearing martial arts teacher trains both Goku and Krillin?",
     "answer": "Master Roshi",
     "aliases": [
       "Roshi",
@@ -270,64 +320,79 @@
       "Kamesennin"
     ],
     "fact": "Roshi's beach house is called Kame House, which means turtle house in Japanese.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "fc5ac627538a49aff1f79a97c051d9d2",
     "topic": "anime",
     "subtopic": "Dragon Ball",
+    "context": "In Dragon Ball Z",
     "question": "What is the name of Goku's eldest son, the studious half-Saiyan?",
     "answer": "Gohan",
     "aliases": [
       "Son Gohan"
     ],
     "fact": "Gohan shares his name with Goku's adoptive grandfather, which makes the Son family tree a little confusing.",
-    "difficulty": 0.36
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "7be34cab903a742ad47807bdf700179f",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "Which blue-haired inventor founded Capsule Corporation?",
+    "context": "At the start of Dragon Ball",
+    "question": "Which blue-haired inventor sets out with Goku to collect the wish-granting orbs?",
     "answer": "Bulma",
     "aliases": [],
     "fact": "Bulma's Capsule Corporation makes capsules that expand into houses, cars and even hovercraft when thrown on the ground.",
-    "difficulty": 0.22
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "262f9e6484b9dfa7df8f1bb36330d7d4",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "What is the name of the faraway green planet where the heroes race to collect the Dragon Balls?",
-    "answer": "Namek",
+    "context": "In Dragon Ball Z",
+    "question": "What color does Goku's hair turn the first time he becomes a Super Saiyan?",
+    "answer": "Gold",
     "aliases": [
-      "Planet Namek"
+      "Golden",
+      "Yellow",
+      "Blond",
+      "Blonde"
     ],
-    "fact": "Namek's native race can regrow severed limbs, which makes its fighters surprisingly hard to finish off.",
-    "difficulty": 0.48
+    "fact": "Goku first transforms during his confrontation with Frieza on Namek.",
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "2c95d0ac96e4dea278bacd27ef0a9267",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "In Dragon Ball, what is the name of the Saiyan who claims to be Goku's older brother?",
+    "context": "In Dragon Ball Z",
+    "question": "Which Saiyan arrives on Earth claiming to be Goku's older brother?",
     "answer": "Raditz",
     "aliases": [],
     "fact": "Raditz's arrival is when Goku first learns he is a Saiyan from Planet Vegeta, and the series' whole backstory unfolds.",
-    "difficulty": 0.66
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "22f82af1eeaab40afb11dae93dc9f102",
     "topic": "anime",
     "subtopic": "Dragon Ball",
-    "question": "What is the name of the magical flying cloud Goku rides?",
+    "context": "In Dragon Ball, only the pure of heart can ride it.",
+    "question": "What is Goku's magical flying cloud called?",
     "answer": "Flying Nimbus",
     "aliases": [
       "Nimbus",
       "Nimbus Cloud"
     ],
     "fact": "The Flying Nimbus's Japanese name is Kintoun, a Journey to the West reference meaning somersault cloud.",
-    "difficulty": 0.3
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "bbe12616a84a4da1713c97ac6e498e56",
     "topic": "anime",
     "subtopic": "Attack on Titan",
-    "question": "What is the name of the young protagonist who vows to kill the Titans?",
+    "context": "In Attack on Titan",
+    "question": "Which boy joins the military after the fall of Wall Maria?",
     "answer": "Eren Yeager",
     "aliases": [
       "Eren",
@@ -335,12 +400,14 @@
       "Jaeger"
     ],
     "fact": "The manga Shingeki no Kyojin ran from 2009 to 2021, and it became one of the most widely read manga of its era.",
-    "difficulty": 0.1
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "758882b66a3bb3973398b9b6b507c6e4",
     "topic": "anime",
     "subtopic": "Attack on Titan",
-    "question": "What is the name of the gear the Survey Corps uses to swing between buildings?",
+    "context": "In Attack on Titan, soldiers anchor cables to buildings and trees.",
+    "question": "What gear lets the Survey Corps swing through the air?",
     "answer": "3D Maneuver Gear",
     "aliases": [
       "ODM Gear",
@@ -348,12 +415,14 @@
       "ODM"
     ],
     "fact": "The gear is officially called Omni-Directional Mobility gear, which fans abbreviate as ODM.",
-    "difficulty": 0.4
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "7bdf62149c00d40f346cf48d76c558ee",
     "topic": "anime",
     "subtopic": "Attack on Titan",
-    "question": "Which legendary soldier, humanity's strongest is famously obsessed with cleanliness, and the series uses his spotless tidiness as a running joke?",
+    "context": "In Attack on Titan",
+    "question": "Which famously tidy Survey Corps captain is called humanity's strongest soldier?",
     "answer": "Levi Ackerman",
     "aliases": [
       "Levi",
@@ -361,163 +430,194 @@
       "Rivaille"
     ],
     "fact": "Levi is famously obsessed with cleanliness, and the series uses his spotless tidiness as a running joke.",
-    "difficulty": 0.45
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "c354e4a75a72b7fefd9e5c125422c21e",
     "topic": "anime",
     "subtopic": "Attack on Titan",
+    "context": "In Attack on Titan",
     "question": "What is the name of Eren's adopted sister with the red scarf?",
     "answer": "Mikasa Ackerman",
     "aliases": [
       "Mikasa"
     ],
     "fact": "The red scarf Mikasa wears was a gift from Eren, and she keeps it wrapped around her neck throughout the series.",
-    "difficulty": 0.25
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "9de653d09c89254009011187aeb8a48e",
     "topic": "anime",
     "subtopic": "Attack on Titan",
-    "question": "In the Japanese title, the word kyojin translates to what in English?",
+    "context": "Attack on Titan is called Shingeki no Kyojin in Japanese.",
+    "question": "What does the Japanese word kyojin mean?",
     "answer": "Giant",
     "aliases": [
       "Giants"
     ],
     "fact": "Kyojin is written with kanji meaning huge and person, so it literally means a huge person.",
-    "difficulty": 0.66
+    "difficulty": 0.68
   },
   {
+    "sourceKey": "53a905b64d886c0bb2747a66d941a35f",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "In Studio Ghibli, what is the name of the giant, furry forest spirit in the 1988 film?",
+    "context": "Two sisters move to the countryside in a Hayao Miyazaki film.",
+    "question": "What is the name of the giant, furry forest spirit they meet?",
     "answer": "Totoro",
     "aliases": [],
     "fact": "The Ghibli Museum in Mitaka has a giant Catbus that visitors can climb aboard, a nod to this film.",
-    "difficulty": 0.08
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "7fb08d8bf275a032fbb1b75d756b6fab",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "Which Ghibli film won the Academy Award for Best Animated Feature after its 2001 release?",
+    "context": "Chihiro goes to work in a bathhouse for spirits.",
+    "question": "Which Hayao Miyazaki film follows her search for her parents?",
     "answer": "Spirited Away",
     "aliases": [
       "Sen to Chihiro"
     ],
     "fact": "It was the first anime film ever to win the Academy Award for Best Animated Feature, in 2003.",
-    "difficulty": 0.2
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "12f91bb2357de3788af0bf0d0ea05d25",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "What is the name of the Ghibli co-founder who directed Grave of the Fireflies?",
-    "answer": "Isao Takahata",
+    "context": "In Kiki's Delivery Service",
+    "question": "What does Kiki ride through the sky as she delivers packages?",
+    "answer": "Broomstick",
     "aliases": [
-      "Takahata"
+      "Broom",
+      "Flying broom",
+      "Witch's broom"
     ],
-    "fact": "Grave of the Fireflies came out in 1988 on a double bill with My Neighbor Totoro, a famously sad pairing.",
-    "difficulty": 0.42
+    "fact": "Kiki moves to a seaside town with her talking black cat, Jiji.",
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "ecc06b8c8fbf40c44cfb706d84d75a7b",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
+    "context": "In Kiki's Delivery Service",
     "question": "What is the name of Kiki's talking black cat companion?",
     "answer": "Jiji",
     "aliases": [],
     "fact": "Kirsten Dunst voiced Kiki in Disney's English dub of the film, released in 2003.",
-    "difficulty": 0.5
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "ee9905ccd1b3efd9e4843679cc1751f9",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "Which film combines environmental collapse, insect ecology, and a princess from a poison forest?",
+    "context": "In Hayao Miyazaki's 1984 fantasy",
+    "question": "Which princess of the Valley of the Wind tries to protect the giant insects called Ohmu?",
     "answer": "Nausicaä",
     "aliases": [
       "Nausicaa",
       "Nausicaä of the Valley of the Wind"
     ],
     "fact": "Nausicaä was released in 1984, a year before Studio Ghibli was founded, and it is widely seen as the spark for the studio.",
-    "difficulty": 0.68
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "1d430b0aed66ba34263ceee04347cbb2",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "Which Ghibli film was Miyazaki's first major feature after retiring, before returning again later?",
+    "context": "Hayao Miyazaki drew on the life of engineer Jiro Horikoshi.",
+    "question": "Which 2013 animated film follows a young Japanese airplane designer?",
     "answer": "The Wind Rises",
     "aliases": [
       "Wind Rises",
       "Kaze Tachinu"
     ],
     "fact": "The title comes from a line by the poet Paul Valéry about the wind rising and the need to try to live.",
-    "difficulty": 0.78
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "801b9cfc80f2b9198c61dc306844a6e0",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "What is the name of the vain wizard who owns the moving castle?",
+    "context": "In a Studio Ghibli film, Sophie is cursed to look like an old woman.",
+    "question": "Which wizard invites her into his traveling home?",
     "answer": "Howl",
     "aliases": [],
     "fact": "The castle runs on Calcifer, a fire demon bound to its hearth, whose contract with the wizard is a central plot point.",
-    "difficulty": 0.58
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "32234ff73adf9c64cffb1c2ba039e5bf",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "In Studio Ghibli, what is the title of the 2013 film about a girl from a bamboo stalk?",
-    "answer": "Princess Kaguya",
+    "context": "Early in Spirited Away, Chihiro's parents help themselves to a spirit's feast.",
+    "question": "What animals do her parents turn into?",
+    "answer": "Pigs",
     "aliases": [
-      "The Tale of Princess Kaguya",
-      "Kaguya-hime",
-      "Kaguya"
+      "Pig",
+      "Hogs"
     ],
-    "fact": "Its delicate animation was painted to look like ink and watercolor sketches, and it earned an Oscar nomination in 2015.",
-    "difficulty": 0.85
+    "fact": "Chihiro later finds work at a bathhouse while trying to free her parents.",
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "f2f43ac6552e3eec570d815bdc363d90",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "Which film features a boy and girl who descend into a hidden floating castle?",
+    "context": "In Studio Ghibli's first feature film",
+    "question": "What floating kingdom do Sheeta and Pazu set out to find?",
     "answer": "Laputa",
     "aliases": [
       "Castle in the Sky",
       "Laputa Castle in the Sky"
     ],
     "fact": "Laputa's name comes from Jonathan Swift's Gulliver's Travels, where a flying island bears the same name.",
-    "difficulty": 0.68
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "5f9d73fe68c446a9ed4c34fe4c7418dc",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "Which film features a pig pilot in a red plane over the Adriatic?",
+    "context": "In Hayao Miyazaki's animated adventure over the Adriatic",
+    "question": "What is the nickname of the pig pilot who flies a red seaplane?",
     "answer": "Porco Rosso",
     "aliases": [
       "Porco",
       "Marco Pagot"
     ],
     "fact": "Porco Rosso means red pig in Italian, a fitting name for a pilot cursed with a pig's head.",
-    "difficulty": 0.5
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "49b1697f4755eee50a5c0d1a9bd031a5",
     "topic": "anime",
     "subtopic": "Studio Ghibli",
-    "question": "Which film follows a boy who befriends a fish girl during a coastal storm?",
+    "context": "In a seaside fantasy directed by Hayao Miyazaki",
+    "question": "What is the name of the little fish who wants to become human?",
     "answer": "Ponyo",
     "aliases": [
       "Gake no Ue no Ponyo"
     ],
     "fact": "The waves in Ponyo were hand-drawn frame by frame, which gives its ocean scenes a fluid, watery look.",
-    "difficulty": 0.25
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "425ea8ba6067795716b6413e3575b9dc",
     "topic": "anime",
     "subtopic": "Pokemon anime",
+    "context": "At the start of the Pokémon anime",
     "question": "What is the name of the yellow electric Pokémon that is Ash Ketchum's partner?",
     "answer": "Pikachu",
     "aliases": [],
     "fact": "Pikachu's name is thought to come from Japanese sound words: pika for a sparkle and chu for a mouse's squeak.",
-    "difficulty": 0.06
+    "difficulty": 0.05
   },
   {
+    "sourceKey": "1eb169b9a09426078bc418b6cfbcdbe3",
     "topic": "anime",
     "subtopic": "Pokemon anime",
+    "context": "In Pokémon",
     "question": "What is the name of the red-and-white capsule trainers throw to catch Pokémon?",
     "answer": "Poké Ball",
     "aliases": [
@@ -526,23 +626,27 @@
       "Pokéball"
     ],
     "fact": "Pokémon's Japanese name is Poketto Monsutā, meaning pocket monsters, which is where the Poké in Poké Ball comes from.",
-    "difficulty": 0.18
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "6f86ae4b05783d1799897bf5a76a4cce",
     "topic": "anime",
     "subtopic": "Pokemon anime",
+    "context": "In Pokémon",
     "question": "What is the name of the handheld encyclopedia that identifies Pokémon in the anime?",
     "answer": "Pokédex",
     "aliases": [
       "Pokedex"
     ],
     "fact": "The Pokédex first appeared in the 1996 Red and Green games, long before the anime made it famous.",
-    "difficulty": 0.36
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "7f143082466436386d925b37b3221d1e",
     "topic": "anime",
     "subtopic": "Pokemon anime",
-    "question": "What is the name of Ash's cocky rival who is always trying to beat him?",
+    "context": "In the original Pokémon anime",
+    "question": "Which rival from Pallet Town is Professor Oak's grandson?",
     "answer": "Gary Oak",
     "aliases": [
       "Gary",
@@ -553,151 +657,178 @@
     "difficulty": 0.6
   },
   {
+    "sourceKey": "bc99b438a2498b0702ba723b97b2f098",
     "topic": "anime",
     "subtopic": "Demon Slayer",
-    "question": "What is the name of the boy who becomes a demon slayer to save his sister?",
+    "context": "In Demon Slayer",
+    "question": "Which boy joins the Demon Slayer Corps after his sister Nezuko is transformed?",
     "answer": "Tanjiro Kamado",
     "aliases": [
       "Tanjiro",
       "Kamado"
     ],
     "fact": "Nezuko wears a bamboo muzzle that Tanjiro gave her, and the anime is animated by the studio ufotable.",
-    "difficulty": 0.12
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "4703be716e8e198c7a597f69a983d2c5",
     "topic": "anime",
     "subtopic": "Demon Slayer",
-    "question": "In Demon Slayer, what is the name of the cheerful Flame Hashira?",
+    "context": "In Demon Slayer: Mugen Train",
+    "question": "Which cheerful Flame Hashira defends the passengers?",
     "answer": "Kyojuro Rengoku",
     "aliases": [
       "Rengoku",
       "Kyojuro"
     ],
     "fact": "Hashira means pillar in Japanese, and the Demon Slayer Corps' top swordsmen are called that.",
-    "difficulty": 0.45
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "c9d4175204c0741d9f7f649fd4868fac",
     "topic": "anime",
     "subtopic": "Demon Slayer",
-    "question": "What is the name of the breathing style that Tanjiro learns first?",
+    "context": "In Demon Slayer, Tanjiro trains under Sakonji Urokodaki.",
+    "question": "Which breathing style does he learn first?",
     "answer": "Water Breathing",
     "aliases": [
       "Water"
     ],
     "fact": "The series has ten main breathing styles, and the original Sun Breathing is the rarest and most powerful of all.",
-    "difficulty": 0.55
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "88cd8e86200808e8eac9a41b1dd15aeb",
     "topic": "anime",
     "subtopic": "Demon Slayer",
-    "question": "In Demon Slayer, what is the name of the cowardly swordsman who fights best while asleep?",
+    "context": "In Demon Slayer",
+    "question": "Which fearful swordsman uses a thunder technique while asleep?",
     "answer": "Zenitsu Agatsuma",
     "aliases": [
       "Zenitsu",
       "Agatsuma"
     ],
     "fact": "Zenitsu's signature attack, Thunderclap and Flash, is one of the fastest moves in the whole series.",
-    "difficulty": 0.6
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "eab012fcc56a930077eb0693966e1357",
     "topic": "anime",
     "subtopic": "Demon Slayer",
-    "question": "In Demon Slayer, what is the name of the boar-masked swordsman who fights with two blades?",
+    "context": "In Demon Slayer",
+    "question": "Which boar-masked swordsman fights with two serrated blades?",
     "answer": "Inosuke Hashibira",
     "aliases": [
       "Inosuke"
     ],
     "fact": "Inosuke's fighting style is called Beast Breathing, a wild form that breaks from the standard breathing styles.",
-    "difficulty": 0.72
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "a001c570d77a84696608077d9c597343",
     "topic": "anime",
     "subtopic": "Demon Slayer",
-    "question": "What is the name of the special metal blade forged for Demon Slayer swordsmen?",
-    "answer": "Nichirin blade",
+    "context": "In Demon Slayer, Tanjiro carries a wooden box on his back.",
+    "question": "How is Nezuko related to Tanjiro?",
+    "answer": "Sister",
     "aliases": [
-      "Nichirin",
-      "Nichirin sword"
+      "His sister",
+      "Younger sister",
+      "Little sister"
     ],
-    "fact": "A Demon Slayer sword is forged in a secret mountain village of swordsmiths, a setting that later became its own story arc.",
-    "difficulty": 0.66
+    "fact": "The box protects Nezuko from sunlight while the siblings travel together.",
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "35992279789c2722167b76d96683131f",
     "topic": "anime",
     "subtopic": "Jujutsu Kaisen",
-    "question": "What is the name of the student who swallows the cursed finger?",
+    "context": "At the start of Jujutsu Kaisen",
+    "question": "Which student swallows a cursed finger to save his friends?",
     "answer": "Yuji Itadori",
     "aliases": [
       "Yuji",
       "Itadori"
     ],
     "fact": "Jujutsu Kaisen's anime is produced by MAPPA, the same studio that animated the final season of Attack on Titan.",
-    "difficulty": 0.15
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "adb78d8e46284fc87d872bf2ffd33d83",
     "topic": "anime",
     "subtopic": "Jujutsu Kaisen",
-    "question": "In Jujutsu Kaisen, what is the name of the blindfolded sorcerer, the strongest alive?",
+    "context": "In Jujutsu Kaisen",
+    "question": "Which blindfolded teacher at Tokyo Jujutsu High wields the Limitless technique?",
     "answer": "Satoru Gojo",
     "aliases": [
       "Gojo",
       "Gojou"
     ],
     "fact": "Gojo's blindfold hides his Six Eyes, a rare gift that lets him perceive cursed energy with unusual clarity.",
-    "difficulty": 0.25
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "6ff3c6af2310ded6d53492be6fcea78f",
     "topic": "anime",
     "subtopic": "Jujutsu Kaisen",
-    "question": "In Jujutsu Kaisen, what is the name of the quiet sorcerer with a shadow-based technique?",
+    "context": "In Jujutsu Kaisen",
+    "question": "Which student summons spirit animals with the Ten Shadows Technique?",
     "answer": "Megumi Fushiguro",
     "aliases": [
       "Megumi",
       "Fushiguro"
     ],
     "fact": "Megumi's Ten Shadows technique lets him summon shikigami, including the Divine Dogs.",
-    "difficulty": 0.45
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "bf310e65b69e054f37088e4030781025",
     "topic": "anime",
     "subtopic": "Jujutsu Kaisen",
-    "question": "In Jujutsu Kaisen, what is the name of the bold sorcerer whose attacks use nails?",
+    "context": "In Jujutsu Kaisen",
+    "question": "Which hammer-wielding student uses nails in her Straw Doll Technique?",
     "answer": "Nobara Kugisaki",
     "aliases": [
       "Nobara",
       "Kugisaki"
     ],
     "fact": "Nobara's Straw Doll Technique works by hammering nails into a doll, and the target suffers the same damage.",
-    "difficulty": 0.66
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "6da17bf57e2f39aba5f5374c914df4d3",
     "topic": "anime",
     "subtopic": "Jujutsu Kaisen",
-    "question": "In Jujutsu Kaisen, what is the name of the exhausted, tie-wearing sorcerer?",
+    "context": "In Jujutsu Kaisen",
+    "question": "Which former salaryman wears a spotted tie and uses the Ratio Technique?",
     "answer": "Kento Nanami",
     "aliases": [
       "Nanami",
       "Kento"
     ],
     "fact": "Nanami's Ratio Technique strikes a cursed spirit at its weak point, which sits at a seven-to-three ratio.",
-    "difficulty": 0.75
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "e388bf75fce48bc78584d2d991a2ba0b",
     "topic": "anime",
     "subtopic": "Jujutsu Kaisen",
-    "question": "In Jujutsu Kaisen, what is the name of the ancient curse split into twenty fingers?",
+    "context": "In Jujutsu Kaisen",
+    "question": "Whose power is preserved in twenty cursed fingers?",
     "answer": "Ryomen Sukuna",
     "aliases": [
       "Sukuna",
       "Ryomen"
     ],
     "fact": "This curse is known as the King of Curses, and its scattered fingers drive much of the series' plot.",
-    "difficulty": 0.85
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "65da98319a7342f3b63b48ecc85bd71c",
     "topic": "anime",
     "subtopic": "My Hero Academia",
-    "question": "Which powerless boy who dreams of heroism is a mocking nickname meaning roughly useless, which his rival Bakugo uses to belittle him?",
+    "context": "In My Hero Academia",
+    "question": "Which boy inherits One For All after growing up without a superpower?",
     "answer": "Izuku Midoriya",
     "aliases": [
       "Midoriya",
@@ -705,24 +836,28 @@
       "Deku"
     ],
     "fact": "Deku is a mocking nickname meaning roughly useless, which his rival Bakugo uses to belittle him.",
-    "difficulty": 0.1
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "289e7b0f91134cc00bcb7fb37e1fb235",
     "topic": "anime",
     "subtopic": "My Hero Academia",
-    "question": "In My Hero Academia, what is the name of the symbol-of-peace hero who passes on his power?",
+    "context": "In My Hero Academia",
+    "question": "Which smiling hero passes his power to Izuku Midoriya?",
     "answer": "All Might",
     "aliases": [
       "Toshinori Yagi",
       "Yagi"
     ],
     "fact": "All Might's skinny true form is Toshinori Yagi, a secret he hides from the public.",
-    "difficulty": 0.2
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "0fea8212ceb22456e200b3b16e381bf7",
     "topic": "anime",
     "subtopic": "My Hero Academia",
-    "question": "In My Hero Academia, what is the name of the explosive, short-tempered rival of Izuku?",
+    "context": "In My Hero Academia",
+    "question": "Which hot-tempered rival of Izuku can produce explosions from his hands?",
     "answer": "Katsuki Bakugo",
     "aliases": [
       "Bakugo",
@@ -730,35 +865,41 @@
       "Katsuki"
     ],
     "fact": "Izuku calls him Kacchan, a childhood nickname that stuck through their whole friendship.",
-    "difficulty": 0.4
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "d16efbde16ece0eb5412ed86991cb063",
     "topic": "anime",
     "subtopic": "My Hero Academia",
-    "question": "In My Hero Academia, what is the term for the unique abilities people are born with?",
+    "context": "In My Hero Academia",
+    "question": "What are the individual superpowers that most people are born with called?",
     "answer": "Quirks",
     "aliases": [
       "Quirk"
     ],
     "fact": "The Japanese word for a quirk is kosei, meaning individuality or personality, which fits perfectly.",
-    "difficulty": 0.48
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "6f65357ccb6d29debabc15a491ae716a",
     "topic": "anime",
     "subtopic": "My Hero Academia",
-    "question": "In My Hero Academia, what is the real name of the scarf-wearing homeroom teacher, hero Eraserhead?",
+    "context": "In My Hero Academia",
+    "question": "What is the real name of the teacher who fights under the name Eraser Head?",
     "answer": "Shota Aizawa",
     "aliases": [
       "Aizawa",
       "Shota"
     ],
     "fact": "Aizawa's quirk, Erasure, cancels other people's quirks when he makes eye contact with them.",
-    "difficulty": 0.75
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "74725115362b03c91624cd564a013df0",
     "topic": "anime",
     "subtopic": "My Hero Academia",
-    "question": "In My Hero Academia, what is the name of the stoic student with fire and ice powers?",
+    "context": "In My Hero Academia",
+    "question": "Which student can generate ice with one side of his body and fire with the other?",
     "answer": "Shoto Todoroki",
     "aliases": [
       "Todoroki",
@@ -766,12 +907,14 @@
       "Shoto"
     ],
     "fact": "Todoroki's father, Endeavor, is one of the strongest heroes in the series and a fiery top-ranked pro.",
-    "difficulty": 0.7
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "278d77bc38ee4e562b433e039b807726",
     "topic": "anime",
     "subtopic": "My Hero Academia",
-    "question": "What school does Midoriya attend?",
+    "context": "In My Hero Academia",
+    "question": "Which school admits Midoriya to its hero course?",
     "answer": "U.A. High School",
     "aliases": [
       "UA High School",
@@ -779,12 +922,14 @@
       "UA"
     ],
     "fact": "The phrase Plus Ultra, Latin for further beyond, is the motto of the hero school in this series.",
-    "difficulty": 0.25
+    "difficulty": 0.68
   },
   {
+    "sourceKey": "e3dce783d268124d63518001f1a37e79",
     "topic": "anime",
     "subtopic": "Death Note",
-    "question": "Which travels faster through empty space?",
+    "context": "In Death Note",
+    "question": "Which student starts punishing criminals after finding a supernatural notebook?",
     "answer": "Light Yagami",
     "aliases": [
       "Light",
@@ -793,21 +938,25 @@
       "Raito"
     ],
     "fact": "Death Note ran in Weekly Shonen Jump from 2003 to 2006, written by Tsugumi Ohba and drawn by Takeshi Obata.",
-    "difficulty": 0.15
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "d47803d37aea0b4e01a3ffd90993e64c",
     "topic": "anime",
     "subtopic": "Death Note",
-    "question": "Which bored shinigami who drops the Death Note eats apples and can see a human's name and lifespan only by trading half of his remaining lifespan?",
+    "context": "In Death Note",
+    "question": "Which apple-loving shinigami drops the notebook that Light finds?",
     "answer": "Ryuk",
     "aliases": [],
-    "fact": "Ryuk eats apples and can see a human's name and lifespan only by trading half of his remaining lifespan.",
-    "difficulty": 0.25
+    "fact": "Ryuk treats apples as a favorite snack, and Light uses them to bargain for his help.",
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "aefd8f5585ca974d2dffa8ac9ecc7ae4",
     "topic": "anime",
     "subtopic": "Death Note",
-    "question": "In Death Note, what is the name of the eccentric detective who hunts Kira?",
+    "context": "In Death Note",
+    "question": "Which eccentric detective takes on the case against Kira?",
     "answer": "L Lawliet",
     "aliases": [
       "L",
@@ -815,60 +964,72 @@
       "Ryuzaki"
     ],
     "fact": "L's crouched sitting posture goes with a huge appetite for sweets, including plenty of sugar cubes.",
-    "difficulty": 0.45
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "512fbaed2a0bd3d7fb8bc1606c71303b",
     "topic": "anime",
     "subtopic": "Death Note",
-    "question": "What is the name of the orphanage that raised L and trained his successors?",
-    "answer": "Wammy's House",
+    "context": "In Death Note",
+    "question": "What must Light write in the notebook to kill a particular person?",
+    "answer": "Their name",
     "aliases": [
-      "Wammy's",
-      "Wammy House",
-      "Wammys House"
+      "Name",
+      "A name",
+      "The person's name",
+      "Full name",
+      "Victim's name",
+      "Person's name"
     ],
-    "fact": "Both of L's successors, Near and Mello, were trained at this orphanage to take over his detective work.",
-    "difficulty": 0.8
+    "fact": "The notebook also requires its user to picture the intended person's face.",
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "9a87806b994a017848768a16f9b5fcd2",
     "topic": "anime",
     "subtopic": "Death Note",
-    "question": "What is the name of the pale, puzzle-loving boy competing to succeed L?",
+    "context": "In the final chapters of Death Note",
+    "question": "Which white-haired, puzzle-loving boy takes over L's investigation?",
     "answer": "Near",
     "aliases": [
       "Nate River",
       "Nate"
     ],
     "fact": "Near's real name is Nate River, and he is known for building intricate puzzles and playing with toys.",
-    "difficulty": 0.78
+    "difficulty": 0.82
   },
   {
+    "sourceKey": "da972a351a034780db3733cf4f974553",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "Which Kalos companion is Ash's childhood acquaintance and a Pokémon performer?",
+    "context": "In the magical-girl series featuring Tuxedo Mask",
+    "question": "What is the Japanese civilian name of the heroine who fights with the Sailor Guardians?",
     "answer": "Usagi Tsukino",
     "aliases": [
       "Usagi",
       "Tsukino",
-      "Sailor Moon",
       "Serena"
     ],
     "fact": "Usagi was renamed Serena in the early English dub, one of many name changes that came with the 1990s version.",
-    "difficulty": 0.1
+    "difficulty": 0.56
   },
   {
+    "sourceKey": "54dbc177f89b8c183eae8f6c4bb369d5",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "In Sailor Moon and classic anime, what is the name of the robotic cat from the future with the magic pocket?",
+    "context": "In the adventures of Nobita Nobi",
+    "question": "Which blue robot cat from the future keeps gadgets in a pocket?",
     "answer": "Doraemon",
     "aliases": [],
     "fact": "Doraemon's magic pocket is said to be four-dimensional, and the manga began in 1969 and became a huge hit.",
-    "difficulty": 0.12
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "1e7577f635122a1ddc70684863157ad1",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "In Sailor Moon and classic anime, what is the name of the jet-booted robot boy from the 1950s?",
+    "context": "In Osamu Tezuka's classic manga and anime",
+    "question": "Which robot boy has jet engines in his legs?",
     "answer": "Astro Boy",
     "aliases": [
       "Astro",
@@ -876,101 +1037,118 @@
       "Mighty Atom"
     ],
     "fact": "Astro Boy's Japanese name is Tetsuwan Atom, and his manga debuted in 1952 before his anime followed.",
-    "difficulty": 0.35
-  },
-  {
-    "topic": "anime",
-    "subtopic": "Sailor Moon and classic anime",
-    "question": "Which anime is centered on bounty-hunting space travelers Spike Spiegel and Jet Black?",
-    "answer": "Bebop",
-    "aliases": [
-      "Cowboy Bebop"
-    ],
-    "fact": "Yoko Kanno composed the Cowboy Bebop soundtrack, and its jazz and blues tracks became a classic of anime music.",
     "difficulty": 0.4
   },
   {
+    "sourceKey": "8575519076300836c1e2b3fe7a5d62b5",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "In Sailor Moon and classic anime, what is the name of the cyborg agent in Ghost in the Shell?",
+    "context": "The opening credits play to the brassy jazz theme “Tank!”",
+    "question": "Which anime follows bounty hunters Spike Spiegel and Jet Black through space?",
+    "answer": "Cowboy Bebop",
+    "aliases": [
+      "Bebop"
+    ],
+    "fact": "Yoko Kanno composed the Cowboy Bebop soundtrack, and its jazz and blues tracks became a classic of anime music.",
+    "difficulty": 0.49
+  },
+  {
+    "sourceKey": "89741c17cfd8514058c19c1f1826d08f",
+    "topic": "anime",
+    "subtopic": "Sailor Moon and classic anime",
+    "context": "In Ghost in the Shell",
+    "question": "What is the name of the cyborg major who leads Section 9 in the field?",
     "answer": "Motoko Kusanagi",
     "aliases": [
       "Kusanagi",
       "Motoko"
     ],
     "fact": "The 1995 film Ghost in the Shell influenced the Wachowskis' The Matrix, which borrowed its look and themes.",
-    "difficulty": 0.67
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "3214726f0c11d8f3c8a9707bc58fef2d",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "In Sailor Moon and classic anime, what is the name of the biker who gains psychic powers after an accident?",
+    "context": "In Akira",
+    "question": "Which teenager gains destructive psychic powers after a motorcycle accident?",
     "answer": "Tetsuo Shima",
     "aliases": [
       "Tetsuo"
     ],
     "fact": "The 1988 film's motorcycle chase and its ruined Neo-Tokyo are among anime's most imitated images.",
-    "difficulty": 0.7
+    "difficulty": 0.82
   },
   {
+    "sourceKey": "f4694e8a916956d0a87237c09ceacdf3",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "Which girl who becomes the Clow Card captor first ran in the magazine Nakayoshi, and it became a hit in both manga and anime?",
+    "context": "In CLAMP's magical-girl series",
+    "question": "Which elementary school student accidentally releases the magical Clow Cards?",
     "answer": "Sakura Kinomoto",
     "aliases": [
       "Sakura",
-      "Kinomoto",
-      "Cardcaptor Sakura"
+      "Kinomoto"
     ],
     "fact": "Cardcaptor Sakura first ran in the magazine Nakayoshi, and it became a hit in both manga and anime.",
-    "difficulty": 0.8
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "f01035115697d99d5e9aa0ca8244b86d",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "Which martial artist who turns into a girl with cold water 1/2 was created by Rumiko Takahashi, who also made InuYasha and Urusei Yatsura?",
+    "context": "In Rumiko Takahashi's martial arts comedy",
+    "question": "Which young fighter turns into a girl when splashed with cold water?",
     "answer": "Ranma Saotome",
     "aliases": [
       "Ranma"
     ],
     "fact": "Ranma 1/2 was created by Rumiko Takahashi, who also made InuYasha and Urusei Yatsura.",
-    "difficulty": 0.5
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "f12951146255e279adafc7ad94103275",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "In Sailor Moon and classic anime, what is the name of the talking black cat who guides Usagi?",
+    "context": "In Sailor Moon",
+    "question": "What is the name of Usagi's talking black cat?",
     "answer": "Luna",
     "aliases": [],
     "fact": "The Sailor Moon anime began in 1992 and helped spark a whole wave of magical girl shows afterward.",
-    "difficulty": 0.45
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "94a088f4b2be2dd57403060828762175",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "What is the name of Speed Racer's high-tech race car?",
+    "context": "In the original Speed Racer anime",
+    "question": "What is the name of Speed's white race car with the red M on its hood?",
     "answer": "Mach 5",
     "aliases": [
       "Mach Five"
     ],
     "fact": "The Japanese original of Speed Racer was called Mach GoGoGo, and it began airing in 1967.",
-    "difficulty": 0.45
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "edb1c78a2c37c4eca64d40e5c2893fd1",
     "topic": "anime",
     "subtopic": "Sailor Moon and classic anime",
-    "question": "In Sailor Moon and classic anime, what is the term for the giant robots in the 1979 franchise?",
+    "context": "In the original Gundam series",
+    "question": "What two-word term describes the piloted giant robots used in battle?",
     "answer": "Mobile Suit",
     "aliases": [
       "Mobile Suits"
     ],
     "fact": "Gundam's 1979 TV series is credited with launching the real-robot genre, where mechs are realistic war machines.",
-    "difficulty": 0.45
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "6edf35d8945eaba7e7d4910ccdc83425",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
-    "question": "In English, the Japanese word manga simply means what kind of printed stories?",
+    "context": "In Japanese publishing",
+    "question": "Manga tells stories in sequences of drawn panels. What is the usual English term for the medium?",
     "answer": "Comics",
     "aliases": [
       "Comic",
@@ -978,12 +1156,14 @@
       "Comic book"
     ],
     "fact": "The word manga spread after a famous 1814 sketchbook by Katsushika Hokusai, creator of The Great Wave.",
-    "difficulty": 0.15
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "e7129fac8df2acec9d8a233a8d3cfb7a",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
-    "question": "In Manga terms and creators, what is the name of the weekly magazine that serialized Naruto and One Piece?",
+    "context": "Naruto and One Piece first appeared a chapter at a time.",
+    "question": "Which Japanese weekly manga magazine serialized both series?",
     "answer": "Weekly Shonen Jump",
     "aliases": [
       "Shonen Jump",
@@ -991,90 +1171,107 @@
       "Jump"
     ],
     "fact": "The magazine's circulation peaked at over six million copies a week in the mid-1990s.",
-    "difficulty": 0.22
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "5ef8b9a7de026fe53db139db5b0d6400",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "Japanese publishers group many manga magazines by readership.",
     "question": "What is the Japanese word for manga aimed at teenage boys?",
     "answer": "Shonen",
     "aliases": [
       "Shounen"
     ],
     "fact": "The word literally means boy in Japanese, and the category gives its name to a famous weekly magazine.",
-    "difficulty": 0.25
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "b250eecc47b36fa4f8876f84c33fba6a",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
-    "question": "In which direction do most manga pages read?",
+    "context": "When opening a manga printed in its original Japanese layout",
+    "question": "In which direction do you read the panels across a page?",
     "answer": "Right to left",
     "aliases": [
       "Right-to-left",
       "RTL"
     ],
     "fact": "Because manga is read backward from English books, a Japanese volume's back cover is the front for English readers.",
-    "difficulty": 0.42
+    "difficulty": 0.18
   },
   {
+    "sourceKey": "3b8a2cbd60b4ebc577898e12db8b4dc3",
     "topic": "anime",
-    "subtopic": "Manga terms and creators",
-    "question": "What term describes a collected, bound paperback volume of a manga series?",
-    "answer": "Tankobon",
+    "subtopic": "Pokemon anime",
+    "context": "In the original Pokémon anime",
+    "question": "Which trainer from Pallet Town travels with Pikachu?",
+    "answer": "Ash Ketchum",
     "aliases": [
-      "Tankōbon",
-      "Tankobo"
+      "Ash",
+      "Satoshi",
+      "Ketchum"
     ],
-    "fact": "This bound volume often includes author notes and bonus pages that never ran in the magazine.",
-    "difficulty": 0.68
+    "fact": "Ash gets Pikachu from Professor Oak after arriving late to choose a first partner.",
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "4d20e8a28c8b2e275659f3bd8e846a8f",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "The artist also drew Dr. Slump.",
     "question": "What is the name of the manga artist who created Dragon Ball?",
     "answer": "Akira Toriyama",
     "aliases": [
       "Toriyama"
     ],
     "fact": "The artist also designed the iconic Slime monster for the Dragon Quest video game series.",
-    "difficulty": 0.25
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "3fe817340caf2d93807afda61fe96471",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "The pirate adventure began as a weekly manga in 1997.",
     "question": "What is the name of the manga artist behind One Piece?",
     "answer": "Eiichiro Oda",
     "aliases": [
       "Oda"
     ],
     "fact": "One Piece is one of the best-selling manga of all time, with over 400 million copies in print.",
-    "difficulty": 0.4
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "a2758d300f14a806baae1df6cc880635",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "The ninja series centers on the Hidden Leaf Village.",
     "question": "What is the name of the manga author who created Naruto?",
     "answer": "Masashi Kishimoto",
     "aliases": [
       "Kishimoto"
     ],
     "fact": "Naruto's manga ended in 2014 with 72 volumes, and the franchise later continued in the sequel Boruto.",
-    "difficulty": 0.45
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "26fdae026dbc48fa6580bf2461af1588",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
-    "question": "Who is the cartoonist widely called the God of Manga?",
+    "context": "He created Astro Boy and Black Jack.",
+    "question": "Which Japanese cartoonist earned the nickname “God of Manga”?",
     "answer": "Osamu Tezuka",
     "aliases": [
       "Tezuka"
     ],
     "fact": "Tezuka's big-eyed character style became a template for generations of manga and anime artists.",
-    "difficulty": 0.72
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "e01dc104bc4873a4221be0b46a1f6870",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "Fruits Basket and Sailor Moon originally appeared in magazines for this readership.",
     "question": "What is the Japanese word for manga aimed at teenage girls?",
     "answer": "Shojo",
     "aliases": [
@@ -1082,70 +1279,84 @@
       "Shōjo"
     ],
     "fact": "The word means young girl, and the category is behind many of manga's most famous romance stories.",
-    "difficulty": 0.55
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "3b7d01230c4ef8b82a5e2ee45bbc79a3",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "Japanese publishers group some manga magazines by adult readership.",
     "question": "What Japanese term describes manga aimed at adult men, such as Berserk?",
     "answer": "Seinen",
     "aliases": [
       "Seinen manga"
     ],
     "fact": "The word means young man, and the category often covers darker, more mature stories than shonen.",
-    "difficulty": 0.65
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "b664d569ed90d4817884c30c7cb24df2",
     "topic": "anime",
-    "subtopic": "Manga terms and creators",
-    "question": "Who is the manga artist behind YuYu Hakusho and Hunter x Hunter?",
-    "answer": "Yoshihiro Togashi",
+    "subtopic": "Pokemon anime",
+    "context": "In Pokémon",
+    "question": "Which talking cat Pokémon helps Jessie and James try to catch Pikachu?",
+    "answer": "Meowth",
     "aliases": [
-      "Togashi"
+      "Team Rocket's Meowth"
     ],
-    "fact": "Togashi is famous for long, unplanned hiatuses, and Hunter x Hunter has paused several times during its run.",
-    "difficulty": 0.82
+    "fact": "Most Pokémon communicate through cries, but this member of Team Rocket taught himself human speech.",
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "6e9044695e68eb685884278e62460e0a",
     "topic": "anime",
-    "subtopic": "Manga terms and creators",
-    "question": "Who is the manga artist who created the samurai comedy Gintama?",
-    "answer": "Hideaki Sorachi",
+    "subtopic": "Studio Ghibli",
+    "context": "In My Neighbor Totoro",
+    "question": "What animal is the grinning many-legged bus shaped like?",
+    "answer": "Cat",
     "aliases": [
-      "Sorachi"
+      "A cat",
+      "Catbus",
+      "Cat bus"
     ],
-    "fact": "Gintama ran in Weekly Shonen Jump for more than a decade and became famous for loud, parody-filled humor.",
-    "difficulty": 0.9
+    "fact": "The bus's glowing eyes act as headlights on its nighttime routes.",
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "21ffaad290a9d8f83da8bab61d098fb8",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "The same artists also created Magic Knight Rayearth.",
     "question": "What is the name of the all-female manga group behind Cardcaptor Sakura?",
     "answer": "CLAMP",
     "aliases": [],
     "fact": "CLAMP is a group of four women who draw together, and the collective has been active since the late 1980s.",
-    "difficulty": 0.7
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "d714839be27a0d7f37ab83463183ebda",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
+    "context": "The series follows Ichigo Kurosaki as he becomes a Soul Reaper.",
     "question": "What is the name of the manga artist who created Bleach?",
     "answer": "Tite Kubo",
     "aliases": [
       "Kubo"
     ],
     "fact": "Bleach ran in Weekly Shonen Jump from 2001 to 2016, one of the magazine's longest-running hits of its era.",
-    "difficulty": 0.5
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "44a7f0b2f5dd9a046ec6c61d93f56a66",
     "topic": "anime",
     "subtopic": "Manga terms and creators",
-    "question": "Who created the basketball manga Slam Dunk?",
-    "answer": "Takehiko Inoue",
+    "context": "Japanese pop culture includes manga in print and cartoons on screen.",
+    "question": "What Japanese word is used in English for animated films and shows from Japan?",
+    "answer": "Anime",
     "aliases": [
-      "Inoue"
+      "Japanese animation"
     ],
-    "fact": "Slam Dunk ran in Weekly Shonen Jump from 1990 to 1996, and it is one of the best-selling sports manga ever.",
-    "difficulty": 0.68
+    "fact": "A manga can be adapted into an animated series, as happened with Dragon Ball.",
+    "difficulty": 0.12
   }
 ]

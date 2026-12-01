@@ -54,6 +54,7 @@ CONCEPTS.forEach((concept, ci) => {
     bank.push({
       id,
       topicId: concept,
+      context: concept,
       question: `${concept} question ${j}?`,
       answer: "a",
       aliases: [],
@@ -111,7 +112,7 @@ for (let step = 0; step < STEPS; step++) {
     pool = bank.slice();
   }
 
-  const selection = selectNextQuestion(priority.vector, ability, pool, { rand });
+  const selection = selectNextQuestion(priority.vector, ability, pool, { rand, answeredCards: step });
   const q = selection.chosen;
   seen.add(q.id);
   const concept = questionConcept.get(q.id)!;

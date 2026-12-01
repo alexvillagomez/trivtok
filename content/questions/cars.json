@@ -1,52 +1,62 @@
 [
   {
+    "sourceKey": "ecd01c5fa24eb3c960e816ec68aaca45",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Which Italian sports carmaker uses a prancing horse as its logo?",
+    "context": "On the nose of a red Italian sports car",
+    "question": "Which carmaker uses a black prancing horse on a yellow shield?",
     "answer": "Ferrari",
     "aliases": [],
     "fact": "Almost every Ferrari road car has been built in Maranello, a small town in northern Italy, rather than in a big industrial city.",
-    "difficulty": 0.1
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "74c4e6cbd32b6017dca52ab193b0bf73",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Which Milan carmaker uses a serpent on its badge?",
+    "context": "One Milanese badge puts a serpent beside a red cross.",
+    "question": "Which carmaker wears that badge on its Giulia sedan?",
     "answer": "Alfa Romeo",
     "aliases": [
       "Alfa",
       "Alfa-Romeo"
     ],
     "fact": "Alfa stands for Anonima Lombarda Fabbrica Automobili, and the serpent is an old Milanese emblem tied to the Visconti family.",
-    "difficulty": 0.65
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "c0a8b44c993c7f91274e04800d40f698",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Which General Motors brand is famous for its gold bowtie badge?",
+    "context": "On a Silverado pickup or a Corvette sports car",
+    "question": "Which General Motors brand uses a bowtie badge?",
     "answer": "Chevrolet",
     "aliases": [
       "Chevy"
     ],
     "fact": "Chevrolet was founded in 1911 by Swiss-born racing driver Louis Chevrolet and William Durant, who had already founded General Motors.",
-    "difficulty": 0.15
+    "difficulty": 0.41
   },
   {
+    "sourceKey": "28af990a46dea2e82d791fd878f750fa",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Which German carmaker's name literally means 'people's car'?",
+    "context": "Its best-known models include the Golf and Beetle.",
+    "question": "Which German carmaker's name means people's car?",
     "answer": "Volkswagen",
     "aliases": [
       "VW",
       "Volkswagen AG"
     ],
     "fact": "Volkswagen's name dates from 1937, and its logo places a V over a W.",
-    "difficulty": 0.15
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "d608b6725b6770e02981121f25de9b20",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Subaru's name is the Japanese word for which star cluster?",
+    "context": "Subaru's badge shows six stars from a real cluster in Taurus.",
+    "question": "What is that star cluster called?",
     "answer": "Pleiades",
     "aliases": [
       "Pleiad",
@@ -54,92 +64,108 @@
       "Seven Sisters"
     ],
     "fact": "Under dark skies the Pleiades look like a tight cluster of six or seven stars, and the cluster has been known since ancient times.",
-    "difficulty": 0.55
+    "difficulty": 0.82
   },
   {
+    "sourceKey": "87bc1e63065a481e30f52a7540c31f7a",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Rolls-Royce's radiator figure is called the Spirit of what?",
+    "context": "A winged figure leans forward on the hood of a Rolls-Royce.",
+    "question": "Its official name is the Spirit of ___.",
     "answer": "Ecstasy",
     "aliases": [
       "Spirit of Ecstasy"
     ],
     "fact": "The Spirit of Ecstasy is spring-mounted, so it folds back into the radiator if someone tries to pull it off the car.",
-    "difficulty": 0.45
+    "difficulty": 0.85
   },
   {
+    "sourceKey": "5f72b101e260382ffb8d1b77526e038e",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Which Japanese carmaker, founded in 1920, began as a cork manufacturer?",
+    "context": "In Hiroshima, a cork company later moved into carmaking.",
+    "question": "Which Japanese company went on to make the MX-5 Miata?",
     "answer": "Mazda",
     "aliases": [
       "Mazda Motor"
     ],
     "fact": "Mazda started in 1920 as Toyo Cork Kogyo, and its first vehicle was a three-wheeled truck rather than a car.",
-    "difficulty": 0.7
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "1c7e93acc0d9d89f6cdc29c78e6710f4",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "The trident on Maserati's badge is taken from a statue of which sea god in Bologna?",
+    "context": "Maserati's badge was inspired by a fountain in Bologna.",
+    "question": "Which Roman god wields the trident on the statue?",
     "answer": "Neptune",
     "aliases": [
       "Poseidon"
     ],
     "fact": "The Maserati brothers were from Bologna, and the Fountain of Neptune there is one of the city's best-known landmarks.",
-    "difficulty": 0.8
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "e17e512fb7850d9c34885d8f23092473",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Which South Korean carmaker's name means 'rising from Asia'?",
+    "context": "The Soul and Sportage are two of its models.",
+    "question": "Which three-letter Korean carmaker makes both?",
     "answer": "Kia",
     "aliases": [
       "Kia Motors",
       "KIA Motors"
     ],
     "fact": "Kia began in 1944 making bicycles, later built motorcycles, and started producing cars in the 1970s.",
-    "difficulty": 0.5
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "4d8a412fc16774a918bf9b885dbbe2d7",
     "topic": "cars",
     "subtopic": "car brands and logos",
-    "question": "Which South Korean carmaker's name is the Korean word for 'modern'?",
+    "context": "The Elantra and Sonata share a slanted H badge.",
+    "question": "Which South Korean automaker makes them?",
     "answer": "Hyundai",
     "aliases": [
       "Hyundai Motor",
       "Hyundai Motors"
     ],
     "fact": "Hyundai began in 1947 as a construction company and only started making cars in the late 1960s, through a deal with Ford.",
-    "difficulty": 0.3
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "f202f3fe6dd3d439ae674af8e1d84498",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "Henry Ford's affordable 1908 car, which put America on wheels, was called the ___.",
+    "context": "In the early days of Ford",
+    "question": "What was the lettered name of Ford's affordable 1908 car?",
     "answer": "Model T",
     "aliases": [
       "T",
       "Tin Lizzie"
     ],
     "fact": "About 15 million Model Ts were built, and it held the record for most-produced car until the Volkswagen Beetle passed it.",
-    "difficulty": 0.15
+    "difficulty": 0.45
   },
   {
+    "sourceKey": "fe8d1ea57a2cb0a303d27e082b256d0e",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "What is the name of Ford's sporty car launched in 1964, named after a wild horse?",
+    "context": "On the grille of a sporty Ford, a horse is shown running.",
+    "question": "Which model, first sold in 1964, bears that emblem?",
     "answer": "Mustang",
     "aliases": [
       "Ford Mustang"
     ],
     "fact": "Ford's team reportedly named the Mustang after the P-51 Mustang fighter plane of World War II.",
-    "difficulty": 0.2
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "f93f57a30406573973698322875f858e",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "Volkswagen's famous rounded car, first built in the 1930s, is simply called the ___.",
+    "context": "Among classic Volkswagen designs",
+    "question": "Which rounded Volkswagen gets its name from a type of insect?",
     "answer": "Beetle",
     "aliases": [
       "Bug",
@@ -147,159 +173,201 @@
       "Volkswagen Beetle"
     ],
     "fact": "The Beetle was built for over six decades, and the last one rolled off a production line in Mexico in 2003.",
-    "difficulty": 0.25
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "ea678d413ef440c7306194c9a77000d4",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "Porsche's rear-engined sports car was first called the 901 before being renamed the ___?",
+    "context": "Porsche originally unveiled its rear-engined sports car as the 901.",
+    "question": "What three-digit name did it use for production?",
     "answer": "911",
     "aliases": [
       "Porsche 911"
     ],
     "fact": "Peugeot held rights to three-digit model names with a middle zero, so Porsche's 901 had to be renamed 911.",
-    "difficulty": 0.45
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "7c547a0c87e156a5db2cc1591da1c428",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "The name of the Jeep is said to come from the initials G.P., short for what?",
-    "answer": "General Purpose",
+    "context": "In a Jeep on a rough mountain trail",
+    "question": "What two-word term describes driving on ground away from paved roads?",
+    "answer": "Off-roading",
     "aliases": [
-      "General-Purpose",
-      "General Purpose Vehicle"
+      "Off roading",
+      "Offroad driving",
+      "Off-road driving",
+      "Offroad",
+      "Off road"
     ],
-    "fact": "Jeep is one of the few car names that became an everyday word, and people now use it to describe any rugged off-road SUV.",
-    "difficulty": 0.45
+    "fact": "Trail tires often have deep grooves that can find traction on loose ground.",
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "9b8b135a662d9583b7a2a03df65cffbf",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "Ford's Le Mans-winning racer of the 1960s was named GT followed by what number?",
+    "context": "Ford took on Ferrari at Le Mans in the 1960s.",
+    "question": "What number follows GT in the name of Ford's winning racer?",
     "answer": "40",
     "aliases": [
       "Forty"
     ],
     "fact": "The GT40 won the 24 Hours of Le Mans four years in a row, from 1966 through 1969.",
-    "difficulty": 0.65
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "89ed32870d72f2f4ebdfa64470e60180",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "What is the name of Lamborghini's 1970s wedge-shaped supercar?",
+    "context": "Scissor doors swung upward on a wedge-shaped Lamborghini of the 1970s.",
+    "question": "What was the name of that famous supercar?",
     "answer": "Countach",
     "aliases": [
       "Lamborghini Countach"
     ],
     "fact": "The Countach's name is a Piedmontese exclamation of amazement, and Marcello Gandini's wedge design influenced supercars for decades.",
-    "difficulty": 0.66
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "e4d4aadb5094f55cdc8c766cd6c2dc88",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "Which British engineer designed the original 1959 Mini?",
+    "context": "A small British car packed its engine sideways to free up room inside.",
+    "question": "Which engineer designed the original Mini?",
     "answer": "Alec Issigonis",
     "aliases": [
       "Issigonis",
       "Sir Alec Issigonis"
     ],
     "fact": "The Mini was in production for over four decades, from 1959 until 2000, and its transverse engine layout became a standard for small cars.",
-    "difficulty": 0.75
+    "difficulty": 0.88
   },
   {
+    "sourceKey": "2faee54f72e4a822a78175efb29781eb",
     "topic": "cars",
     "subtopic": "famous models",
-    "question": "Toyota's Corolla gets its name from the Latin word for what?",
+    "context": "Toyota gave several sedans names associated with royalty.",
+    "question": "Corolla is Latin for a small wreath or what royal headpiece?",
     "answer": "Crown",
     "aliases": [
       "Little crown",
       "Small crown"
     ],
     "fact": "The Corolla first went on sale in 1966, and it has been one of the most-produced car nameplates in history.",
-    "difficulty": 0.5
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "2c1e9d5a2a85ea980672e1a208fe4abe",
     "topic": "cars",
-    "subtopic": "famous models",
-    "question": "Bugatti's 2005 hypercar honors which French racer who won Le Mans in 1939?",
-    "answer": "Pierre Veyron",
+    "subtopic": "engines and parts",
+    "context": "Behind the wheel of a car with a manual gearbox",
+    "question": "What lever does the driver move to select first, second or third?",
+    "answer": "Gearshift",
     "aliases": [
-      "Veyron"
+      "Gear shift",
+      "Gear stick",
+      "Gear lever",
+      "Shifter",
+      "Shift lever",
+      "Stick shift"
     ],
-    "fact": "The Veyron's W16 engine has sixteen cylinders arranged as two narrow V8 banks, effectively two engines joined into one.",
-    "difficulty": 0.7
+    "fact": "Some cars place the gear selector on the steering column instead of between the front seats.",
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "b1940b5e741ab83f9460268aba0caa92",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "What was the name of Nicolas Cugnot's 1769 steam-powered vehicle, a heavy French cart?",
-    "answer": "Fardier",
+    "context": "Before drivers filled up with gasoline, some cars heated water in boilers.",
+    "question": "What expanding vapor powered those early engines?",
+    "answer": "Steam",
     "aliases": [
-      "Fardier a vapeur",
-      "Fardier à vapeur"
+      "Water vapor",
+      "Water vapour"
     ],
-    "fact": "Cugnot's steam vehicle was so heavy and hard to steer that it reportedly crashed into a wall during a demonstration in Paris.",
-    "difficulty": 0.66
+    "fact": "Some early steam cars needed time to heat their boilers before a driver could set off.",
+    "difficulty": 0.3
   },
   {
+    "sourceKey": "b841fbc505fc53a45470ba54b423d90d",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "Bertha Benz's 1888 road trip started in Mannheim and ended in which town?",
-    "answer": "Pforzheim",
-    "aliases": [],
-    "fact": "Bertha reportedly fixed a broken fuel line with a hairpin and a garter, and her trip is now cited as the first long-distance drive.",
-    "difficulty": 0.66
+    "context": "Before electric starters, drivers had to get a car's engine turning by hand.",
+    "question": "What handle did drivers turn at the front of an early car?",
+    "answer": "Crank",
+    "aliases": [
+      "Hand crank",
+      "Starting handle",
+      "Starting crank",
+      "Crank handle"
+    ],
+    "fact": "An electric starter did away with a task that could be especially hard on a cold morning.",
+    "difficulty": 0.29
   },
   {
+    "sourceKey": "f67651432729e9a72054739eddf70bf9",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "Which engineer, Charles ___, invented the electric starter that Cadillac used in 1912?",
+    "context": "An early Cadillac let drivers avoid turning a hand crank.",
+    "question": "Which inventor, first name Charles, developed its electric starter?",
     "answer": "Kettering",
     "aliases": [
       "Charles Kettering",
       "Charles F. Kettering"
     ],
     "fact": "The electric self-starter made cars far safer to start, reducing the risk of injuries from hand-crank kickback.",
-    "difficulty": 0.45
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "4bbec20e02175fa6553a42355f25f97c",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "Which engineer, Ferdinand ___, designed the Volkswagen Beetle?",
+    "context": "Before his family made sports cars, Ferdinand helped design the Volkswagen Beetle.",
+    "question": "What was the engineer's surname?",
     "answer": "Porsche",
     "aliases": [
       "Dr. Porsche",
       "Ferdinand Porsche"
     ],
     "fact": "The first car to carry the Porsche name, the 356, appeared in 1948, built in Austria before production moved to Stuttgart.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "737c4d2ca68052dd4783c9e31e990d88",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "Which automaker launched the Prius, the first mass-produced hybrid car?",
+    "context": "The Prius became a familiar sight among early gasoline-electric hybrids.",
+    "question": "Which Japanese automaker introduced it?",
     "answer": "Toyota",
     "aliases": [
       "Toyota Motor"
     ],
     "fact": "Prius is the Latin word for 'to go before' or 'precede', a name that fits a car meant to lead the way.",
-    "difficulty": 0.32
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "fe869fd110f339ae115ec9899fa4c10f",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "What was the name of Henry Ford's first car, a simple four-wheeled machine built in 1896?",
-    "answer": "Quadricycle",
+    "context": "Instead of staying at one workstation, a car body moves past successive crews.",
+    "question": "What production line did Ford famously introduce for carmaking in 1913?",
+    "answer": "Assembly line",
     "aliases": [
-      "Quadracycle"
+      "Moving assembly line",
+      "Assembly"
     ],
-    "fact": "Ford reportedly had to knock out part of his shed's brick wall to get the finished machine out, a story still told in Detroit.",
-    "difficulty": 0.85
+    "fact": "A moving line brought the partly built car to each worker in turn.",
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "b98d5401864ec474426ebf11b0c0e234",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "Which president, a former general, signed the 1956 Interstate Highway Act?",
+    "context": "A former Allied commander became US president before the interstate system took shape.",
+    "question": "Which president signed the Federal-Aid Highway Act of 1956?",
     "answer": "Eisenhower",
     "aliases": [
       "Dwight Eisenhower",
@@ -307,24 +375,28 @@
       "Ike"
     ],
     "fact": "Interstate numbers run east-west with even numbers and north-south with odd ones, a system designed so drivers can navigate easily.",
-    "difficulty": 0.5
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "59aaf93c2305b8249fd4c8079c21252e",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "The four-stroke engine is often called the ___ cycle, after its German inventor.",
+    "context": "Intake, compression, power and exhaust make up four strokes.",
+    "question": "Which German engineer's surname names the ideal cycle of a spark-ignition engine?",
     "answer": "Otto",
     "aliases": [
       "Otto cycle",
       "Nikolaus Otto"
     ],
     "fact": "The four strokes are intake, compression, power and exhaust, and nearly every gasoline car engine still runs on this cycle.",
-    "difficulty": 0.66
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "be28c68ead350375ca54d41b71df2b3e",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "The word 'automobile' mixes the Greek 'auto' with a Latin root meaning what?",
+    "context": "Greek auto means self in the word automobile.",
+    "question": "What does the Latin root of the second half mean?",
     "answer": "Movable",
     "aliases": [
       "Moving",
@@ -332,83 +404,97 @@
       "Mobilis"
     ],
     "fact": "English borrowed the word automobile from French, and it spread quickly as self-propelled cars appeared in the late 1800s.",
-    "difficulty": 0.45
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "a739b3a170be87d45b761de982fcb343",
     "topic": "cars",
     "subtopic": "car history",
-    "question": "Ford's moving assembly line for its famous 1908 car first ran at which Detroit-area plant?",
-    "answer": "Highland Park",
+    "context": "On a factory floor, a car gets its outer finish before its trim is attached.",
+    "question": "What gives the body panels their final color?",
+    "answer": "Paint",
     "aliases": [
-      "Highland Park plant",
-      "Highland Park factory"
+      "Car paint",
+      "Automotive paint"
     ],
-    "fact": "Moving assembly cut the time to build one car from over twelve hours to about ninety-three minutes, reshaping all of manufacturing.",
-    "difficulty": 0.68
+    "fact": "A clear top coat protects the colored layer beneath it and adds shine.",
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "a7db793ac075802e2e233ec062b7e929",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "The metal tray bolted to the bottom of an engine to store its lubricant is the ___.",
+    "context": "Beneath a conventional engine",
+    "question": "What shallow metal reservoir collects the oil after it drains through the engine?",
     "answer": "Oil pan",
     "aliases": [
       "Sump",
       "Oil sump"
     ],
     "fact": "Some race cars use a dry sump system, pumping oil from a separate tank so the engine keeps running on steep corners and hills.",
-    "difficulty": 0.3
+    "difficulty": 0.61
   },
   {
+    "sourceKey": "27b35d1f7d0a5c6810df93ba792e4739",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Which front-mounted part releases an engine's heat using circulating coolant?",
+    "context": "Air flows through a finned component near the front grille.",
+    "question": "Which part cools the liquid circulating through an engine?",
     "answer": "Radiator",
     "aliases": [
       "Rad",
       "Car radiator"
     ],
     "fact": "Water-cooled engines can run above 100 degrees Celsius without boiling, because the cooling system is pressurized.",
-    "difficulty": 0.15
+    "difficulty": 0.44
   },
   {
+    "sourceKey": "3fdcb7eca5aaf8584759839402423d55",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Which part slides up and down inside each cylinder, connected by a connecting rod?",
+    "context": "Inside a combustion engine",
+    "question": "Which part travels up and down inside each cylinder?",
     "answer": "Piston",
     "aliases": [
       "Pistons"
     ],
     "fact": "A typical engine's pistons can cycle up and down thousands of times a minute, so they are built to handle extreme wear and heat.",
-    "difficulty": 0.3
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "663a92da9935737c4a851c402d059a6d",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Which rotating shaft at the bottom of an engine converts up-and-down motion into spin?",
+    "context": "Pistons move up and down, but the wheels need rotation.",
+    "question": "Which shaft receives that motion through the connecting rods?",
     "answer": "Crankshaft",
     "aliases": [
       "Crank",
       "Crank shaft"
     ],
     "fact": "Crankshafts are carefully balanced with counterweights, because even a small imbalance can cause severe vibration at high revs.",
-    "difficulty": 0.45
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "14f8c801b668eb47bfbe3305f7404f01",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Which device uses exhaust gas to spin a compressor that forces extra air into an engine?",
+    "context": "Some engines use their own exhaust to draw in more fresh air.",
+    "question": "What device links an exhaust-driven turbine to a compressor?",
     "answer": "Turbocharger",
     "aliases": [
       "Turbo",
       "Turbo charger"
     ],
     "fact": "The idea was patented in the early 1900s by Swiss engineer Alfred Buchi, who designed a turbo for engines.",
-    "difficulty": 0.5
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "9c3f5cc7fec795deabc925f4996b53e6",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Porsche and Subaru favor a horizontally opposed engine, commonly called a ___ engine?",
+    "context": "Porsche and Subaru both use engines with cylinders on opposite sides.",
+    "question": "What fighting nickname describes pistons that move like opposing fists?",
     "answer": "Boxer",
     "aliases": [
       "Flat",
@@ -418,35 +504,41 @@
       "Boxer engine"
     ],
     "fact": "A boxer engine's pistons move toward and away from each other, which keeps its weight low and helps the car corner smoothly.",
-    "difficulty": 0.65
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "ce2bdae420f9596b3bed29852f620ba9",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "The part that clamps the brake pads onto the spinning disc is called the ___.",
+    "context": "On a disc brake",
+    "question": "Which part squeezes the pads against the spinning disc?",
     "answer": "Caliper",
     "aliases": [
       "Brake caliper",
       "Calipers"
     ],
     "fact": "Racing brake discs can glow orange-red under heavy braking, showing just how much heat the friction has to dump.",
-    "difficulty": 0.4
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "ee0a290a267f36870f6348892f37e6b9",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Which pedal disconnects the engine from the gearbox so the driver can shift?",
+    "context": "Beneath the driver's feet in a manual car",
+    "question": "Which pedal disconnects the engine from the gearbox during a shift?",
     "answer": "Clutch",
     "aliases": [
       "Clutch pedal"
     ],
     "fact": "A clutch's friction plates wear down over time, which is why they eventually need replacing on a manual car.",
-    "difficulty": 0.25
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "2c4411075633972e8c49c04d47935971",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Which exhaust box uses precious metals to turn harmful gases into less harmful ones?",
+    "context": "Hot exhaust passes through a honeycomb coated with precious metals.",
+    "question": "Which exhaust component helps convert pollutants into less harmful gases?",
     "answer": "Catalytic converter",
     "aliases": [
       "Catalytic converters",
@@ -454,141 +546,169 @@
       "Cat"
     ],
     "fact": "Catalytic converters contain platinum, palladium and rhodium, which is why thieves sometimes target them to steal the metals.",
-    "difficulty": 0.5
+    "difficulty": 0.67
   },
   {
+    "sourceKey": "bf2fa4376061724bb085077752efbe3b",
     "topic": "cars",
     "subtopic": "engines and parts",
-    "question": "Which gear assembly lets the wheels on one axle spin at different speeds in corners?",
+    "context": "In a corner, the outside wheels travel farther than the inside wheels.",
+    "question": "Which gear assembly allows the two wheels on one axle to turn at different speeds?",
     "answer": "Differential",
     "aliases": [
       "Diff",
       "Differential gear"
     ],
     "fact": "Race cars often use locking differentials that link both driven wheels, giving more traction out of corners.",
-    "difficulty": 0.4
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "eac4e38ca9a2ebe3c92bbdda9fd1912e",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "The Italian Grand Prix is held at which historic circuit near Milan?",
+    "context": "Near Milan, Formula One drivers race in a royal park.",
+    "question": "Which circuit is the traditional home of the Italian Grand Prix?",
     "answer": "Monza",
     "aliases": [
       "Autodromo Nazionale Monza",
       "Monza Circuit"
     ],
     "fact": "The Monza circuit opened in 1922 inside a royal park, and it is one of the oldest purpose-built circuits still running.",
-    "difficulty": 0.2
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "538786a504b5d3d4e884645ed66615c2",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "Which French endurance race lasts 24 hours and is held each June?",
+    "context": "In France, several drivers can share one car through a full day and night.",
+    "question": "What famous 24-hour endurance race takes its name from its host city?",
     "answer": "Le Mans",
     "aliases": [
       "24 Hours of Le Mans",
       "Le Mans 24"
     ],
     "fact": "The first 24 Hours of Le Mans was held in 1923, making it one of the oldest endurance races still held today.",
-    "difficulty": 0.3
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "62912eb210dc8a37aeadeb4cec8ac53c",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "The Daytona 500 is held in which US state?",
+    "context": "At the start of NASCAR's Daytona 500",
+    "question": "Which US state hosts the race?",
     "answer": "Florida",
     "aliases": [
       "FL"
     ],
     "fact": "Daytona International Speedway opened in 1959 on the site of old beach racing, when drivers once raced cars along the sand.",
-    "difficulty": 0.2
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "0602f947b81b3dc653f2c7b560dc22b0",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "The checkered flag signals that the race is what?",
-    "answer": "Over",
+    "context": "A marshal waves a black-and-white pattern as the leader crosses the line.",
+    "question": "What does a checkered flag mean for the race?",
+    "answer": "Finished",
     "aliases": [
-      "Finished",
       "Finish",
-      "Ended"
+      "The finish",
+      "Race over",
+      "Over",
+      "Ended",
+      "It's over",
+      "The end"
     ],
-    "fact": "Drivers see flags on posts around the track, and a waved black flag can order a single driver straight into the pits.",
-    "difficulty": 0.2
+    "fact": "A starter waves the checkered flag for each car as it completes its final lap.",
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "182ef14aa53d83f035b33463f367f650",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "What shape of track does the Indianapolis 500 run on?",
+    "context": "At Indianapolis Motor Speedway",
+    "question": "What general shape is the track used for the Indianapolis 500?",
     "answer": "Oval",
     "aliases": [
       "Oval track",
-      "Speedway"
+      "An oval"
     ],
     "fact": "The Indianapolis 500 was first held in 1911, and it is one of the oldest major motorsport events still running on its original site.",
-    "difficulty": 0.5
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "011dd444e26a93cde3f670a7a810e974",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "The rotary engine that powered Japan's 1991 Le Mans winner is named after which German inventor?",
+    "context": "Mazda won Le Mans in 1991 using a rotary engine.",
+    "question": "Which engineer's surname names that engine design?",
     "answer": "Wankel",
     "aliases": [
       "Felix Wankel"
     ],
     "fact": "Mazda's 787B used four rotors, and it remains the only rotary-engined car to win the 24 Hours of Le Mans.",
-    "difficulty": 0.66
+    "difficulty": 0.88
   },
   {
+    "sourceKey": "2f50532b56e0ce1dd5b94e6114bfb771",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "Which British carmaker, founded by Colin Chapman, is known for ultra-light cars?",
+    "context": "Colin Chapman's sports cars included the Elise and Esprit.",
+    "question": "Which British carmaker did he found?",
     "answer": "Lotus",
     "aliases": [
       "Lotus Cars",
       "Team Lotus"
     ],
     "fact": "Chapman's famous motto was 'simplify, then add lightness,' a philosophy attributed to him that shaped Lotus designs.",
-    "difficulty": 0.5
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "f5e7fe259400b4e98bf474fd721da454",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "Which Argentine driver won five Formula One world titles in the 1950s?",
+    "context": "An Argentine driver known as El Maestro raced for several Formula One teams.",
+    "question": "Who won five world championships during the 1950s?",
     "answer": "Fangio",
     "aliases": [
       "Juan Manuel Fangio",
       "Manuel Fangio"
     ],
     "fact": "Fangio's five titles came in just eight seasons, and he won them with four different teams in that decade.",
-    "difficulty": 0.65
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "5afa691c8fcc4c2fb0bceb05b99c0c31",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "Which NASCAR legend, nicknamed 'The King', won seven Cup titles?",
+    "context": "His NASCAR cars were often blue and carried the number 43.",
+    "question": "Which seven-time Cup champion was nicknamed The King?",
     "answer": "Richard Petty",
     "aliases": [
       "Petty"
     ],
     "fact": "Richard Petty won 200 races and seven championships, and his father Lee was also an early NASCAR driver.",
-    "difficulty": 0.5
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "a3d1b601e76291676d559e7abb42f470",
     "topic": "cars",
     "subtopic": "Formula 1, NASCAR and Le Mans",
-    "question": "What is the name of the long straight at Le Mans where cars hit their top speeds?",
+    "context": "At the Circuit de la Sarthe, two chicanes now divide a very fast road section.",
+    "question": "What English name is used for the long straight at Le Mans?",
     "answer": "Mulsanne Straight",
     "aliases": [
       "Mulsanne"
     ],
     "fact": "Chicanes were added to the Mulsanne Straight to slow cars down, a reminder of how fast the circuit once was.",
-    "difficulty": 0.85
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "c798c23b8c178dac8364f2743087b22a",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "What car model did Doc Brown turn into a time machine?",
+    "context": "In Back to the Future",
+    "question": "Which stainless-steel car did Doc Brown turn into a time machine?",
     "answer": "DeLorean",
     "aliases": [
       "DMC DeLorean",
@@ -596,71 +716,82 @@
       "DMC-12"
     ],
     "fact": "The DeLorean's body panels were made of brushed stainless steel, which is why the car was sold unpainted.",
-    "difficulty": 0.1
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "a7332fc7c2173b422cba4d6cff168d15",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "What is the name of Disney's sentient racing Beetle with the number 53 on its side?",
+    "context": "In Disney's The Love Bug",
+    "question": "What is the name of the racing Volkswagen with number 53 on its doors?",
     "answer": "Herbie",
     "aliases": [
-      "Herbie the Love Bug",
-      "The Love Bug"
+      "Herbie the Love Bug"
     ],
     "fact": "Herbie appeared in films from 1968 to 2005, making the little car one of Disney's most enduring movie stars.",
-    "difficulty": 0.15
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "fe350a89035709ddbc4cc1647a124a7a",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "The villains' car in Bullitt's chase was a Dodge what?",
+    "context": "In the San Francisco car chase in Bullitt",
+    "question": "Which Dodge model do the villains drive against Steve McQueen's Mustang?",
     "answer": "Charger",
     "aliases": [
       "Dodge Charger"
     ],
     "fact": "The hero's car was a 1968 Mustang GT 390 fastback, and the chase is still widely studied by film fans.",
-    "difficulty": 0.32
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "250a8a368342957eaec2272f9bc6acbc",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "Which actor plays Dominic Toretto, the crew leader of the Fast franchise?",
+    "context": "In The Fast and the Furious",
+    "question": "Which actor plays Dominic Toretto?",
     "answer": "Vin Diesel",
     "aliases": [
       "Diesel",
       "Vin"
     ],
     "fact": "Dom's car in the first film is a 1970 R/T muscle car, a model that became a franchise staple.",
-    "difficulty": 0.5
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "579d36303d3478126e8d51827eb510f6",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "What is the name of the Ghostbusters team's converted Cadillac?",
+    "context": "In Ghostbusters, the team buys an old Cadillac ambulance.",
+    "question": "What name appears on the license plate of their converted car?",
     "answer": "Ecto-1",
     "aliases": [
       "Ecto 1",
       "Ecto"
     ],
     "fact": "The Ecto-1 was built on a 1959 Cadillac ambulance body, and it is one of the most recognizable movie vehicles ever made.",
-    "difficulty": 0.55
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "79594e412267e3daa1959bda5c090cf6",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "The Mad Max Interceptor was modified from which Australian-built Ford model?",
+    "context": "In the original Australian Mad Max films",
+    "question": "Which Ford model was the basis of Max's black Interceptor?",
     "answer": "Falcon",
     "aliases": [
       "Ford Falcon",
       "XB Falcon"
     ],
     "fact": "The Interceptor was built on a Ford Falcon V8, and it became one of cinema's most recognizable police cars.",
-    "difficulty": 0.6
+    "difficulty": 0.85
   },
   {
+    "sourceKey": "f01ffb3ef03e67128feae2639b82fb1d",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "KITT, the talking car in Knight Rider, was based on which Pontiac model?",
+    "context": "In the TV series Knight Rider",
+    "question": "Which Pontiac model became Michael Knight's talking car, KITT?",
     "answer": "Trans Am",
     "aliases": [
       "Firebird Trans Am",
@@ -668,59 +799,69 @@
       "Firebird"
     ],
     "fact": "KITT's voice was provided by actor William Daniels, who later became famous as the stern teacher Mr. Feeny on Boy Meets World.",
-    "difficulty": 0.7
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "f66b1130916dc43d26c5f1ab6f9699c8",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "What is the name of the red race car hero of Pixar's Cars?",
+    "context": "In Pixar's Cars",
+    "question": "What is the name of the red rookie racer with number 95?",
     "answer": "Lightning McQueen",
     "aliases": [
       "McQueen",
       "Lightning"
     ],
     "fact": "Lightning McQueen's name nods to actor Steve McQueen, a real-life racer who starred in the 1971 film Le Mans.",
-    "difficulty": 0.1
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "19db3b5f8153e6d3dc49de97c8cbbeb6",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "Which Aston Martin model did Bond use in the 1964 film Goldfinger?",
+    "context": "In Goldfinger, James Bond receives a silver Aston Martin with an ejector seat.",
+    "question": "Which Aston Martin model is it?",
     "answer": "DB5",
     "aliases": [
       "Aston Martin DB5",
       "DB 5"
     ],
     "fact": "Bond's Aston Martin DB5 returned in Skyfall, showing that a car from the 1960s could still carry a 007 story decades later.",
-    "difficulty": 0.45
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "24a30d02a7f0774f52f6d2337a76af68",
     "topic": "cars",
     "subtopic": "cars in movies and TV",
-    "question": "The white muscle car in Vanishing Point is a Dodge what?",
+    "context": "In the 1971 road movie Vanishing Point",
+    "question": "Which white Dodge muscle car does Kowalski drive toward San Francisco?",
     "answer": "Challenger",
     "aliases": [
       "Dodge Challenger",
       "Challenger R/T"
     ],
     "fact": "Vanishing Point's nonstop highway chase has made its white car a cult icon among muscle car fans.",
-    "difficulty": 0.8
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "b861d4d66b523882a507f585bd2d41dc",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "Which electric carmaker, named after a famous inventor, makes the Model S?",
+    "context": "On an electric car with a T-shaped badge",
+    "question": "Which automaker makes the Model S?",
     "answer": "Tesla",
     "aliases": [
       "Tesla Motors"
     ],
     "fact": "The company is named after Nikola Tesla, the engineer who pioneered alternating current, the electricity system used in most homes.",
-    "difficulty": 0.15
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "a20b5631afa6d72295b40d5294128050",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "What is the lightweight metal at the heart of most modern EV batteries?",
+    "context": "Inside a rechargeable electric-car battery",
+    "question": "Which lightweight metal gives the most common battery family its name?",
     "answer": "Lithium",
     "aliases": [
       "Lithium-ion",
@@ -728,24 +869,28 @@
       "Li"
     ],
     "fact": "Lithium is the lightest metal, and it is so reactive that it is stored in mineral oil to keep it from reacting with air.",
-    "difficulty": 0.3
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "42040d1b36c5a5b82357ab1ad5f9bc47",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "Which Japanese automaker built the Leaf, an early mass-market electric car?",
+    "context": "The Leaf went on sale in 2010 as a mass-market electric hatchback.",
+    "question": "Which Japanese automaker built it?",
     "answer": "Nissan",
     "aliases": [
       "Nissan Motor",
       "Nissan Motors"
     ],
     "fact": "The Leaf name is often explained as a backronym for Leading, Environmentally friendly, Affordable, Family car.",
-    "difficulty": 0.35
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "e2d41b3a9e4c3e48f8c0e66f13440e09",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "What term describes recovering braking energy by running the motor as a generator?",
+    "context": "Slowing an electric car can send energy back into its battery.",
+    "question": "What is that form of braking called?",
     "answer": "Regenerative braking",
     "aliases": [
       "Regen braking",
@@ -753,59 +898,70 @@
       "Regenerative brakes"
     ],
     "fact": "Regenerative braking can recapture a meaningful share of the energy a car uses, which is why EVs do well in stop-and-go traffic.",
-    "difficulty": 0.45
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "60752fcd3d283f500a817abfd2112454",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "What English phrase does the Chinese EV maker BYD stand for?",
+    "context": "A slogan appeared across the back of some BYD electric cars.",
+    "question": "What three English words does BYD use to spell out its brand?",
     "answer": "Build Your Dreams",
     "aliases": [
       "Build Your Dream"
     ],
     "fact": "BYD was founded in 1995 as a rechargeable battery maker, and it began building cars only years later.",
-    "difficulty": 0.6
-  },
-  {
-    "topic": "cars",
-    "subtopic": "electric vehicles",
-    "question": "What was the name of GM's 1990s electric two-seater leased to Californian drivers?",
-    "answer": "EV1",
-    "aliases": [
-      "GM EV1",
-      "General Motors EV1"
-    ],
-    "fact": "GM recalled and crushed most of its EV1 fleet in the early 2000s, a story told in the documentary Who Killed the Electric Car?",
-    "difficulty": 0.7
-  },
-  {
-    "topic": "cars",
-    "subtopic": "electric vehicles",
-    "question": "Which motor design, invented by Nikola Tesla, lacks permanent magnets in its rotor?",
-    "answer": "Induction",
-    "aliases": [
-      "Induction motor",
-      "AC induction",
-      "AC induction motor"
-    ],
-    "fact": "The induction motor is simple and rugged, and it drives a huge share of industrial machinery worldwide.",
     "difficulty": 0.8
   },
   {
+    "sourceKey": "4fb59ab10b69652a1e4a6505966b9ed8",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "Toyota's Mirai runs on a fuel cell that uses which lightest gas?",
+    "context": "An electric car is parked with a cable running from its socket to a wall unit.",
+    "question": "What part of the car stores energy while it is plugged in?",
+    "answer": "Battery",
+    "aliases": [
+      "Battery pack",
+      "Traction battery",
+      "Batteries"
+    ],
+    "fact": "An electric car's main battery pack contains many individual cells.",
+    "difficulty": 0.13
+  },
+  {
+    "sourceKey": "43b89e2991935c9d2b69b0ef3ef01240",
+    "topic": "cars",
+    "subtopic": "electric vehicles",
+    "context": "At a public electric-car charging station",
+    "question": "What device connects the charging cable to the car's socket?",
+    "answer": "Plug",
+    "aliases": [
+      "Charging plug",
+      "Charging connector",
+      "Connector"
+    ],
+    "fact": "Charging connectors can carry power and also exchange information between the vehicle and the station.",
+    "difficulty": 0.23
+  },
+  {
+    "sourceKey": "39be5471548be9ccf1b741f1cb0f1255",
+    "topic": "cars",
+    "subtopic": "electric vehicles",
+    "context": "The Toyota Mirai produces electricity in a fuel cell.",
+    "question": "What gas, the lightest element, fills its tanks?",
     "answer": "Hydrogen",
     "aliases": [
       "H2"
     ],
     "fact": "A hydrogen fuel-cell car's only tailpipe emission is water, because the hydrogen reacts with oxygen from the air to make electricity.",
-    "difficulty": 0.3
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "163a279932b20f13467b4635efee3a1b",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "Most EV battery packs are mounted in which part of the car, beneath the cabin?",
+    "context": "Many battery-electric cars keep their heaviest component low for stability.",
+    "question": "Which part of the cabin sits immediately above the battery pack?",
     "answer": "Floor",
     "aliases": [
       "Underfloor",
@@ -813,77 +969,92 @@
       "Floor pan"
     ],
     "fact": "Placing the battery low in the floor gives EVs a low center of gravity, which helps them handle better than many heavier cars.",
-    "difficulty": 0.4
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "28aa016f7bc3cfd571d3d0bcc2be2ee5",
     "topic": "cars",
     "subtopic": "electric vehicles",
-    "question": "What acronym names Europe's standard lab test for official EV range and fuel economy?",
-    "answer": "WLTP",
+    "context": "A dashboard estimates that an electric car can travel 200 more miles.",
+    "question": "What is the term for the distance it can travel on one full charge?",
+    "answer": "Range",
     "aliases": [
-      "WLTP test"
+      "Driving range",
+      "Battery range",
+      "Electric range"
     ],
-    "fact": "WLTP replaced older European tests in 2017, and it uses faster driving profiles that more closely match real-world driving.",
-    "difficulty": 0.8
+    "fact": "Cold weather and highway speed can both change how far a car travels on a charge.",
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "dec0a307f5ce335632be869832afccd4",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Toyota, Honda and Nissan are all carmakers from which country?",
+    "context": "The headquarters of Toyota, Honda and Nissan are in the same country.",
+    "question": "Which country is home to all three?",
     "answer": "Japan",
     "aliases": [
       "Japanese"
     ],
     "fact": "Honda began by building motorized bicycles with small war-surplus engines before it ever made a car.",
-    "difficulty": 0.2
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "9dd802795555e6c6c70f42bc8973dd1a",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Mercedes-Benz and Porsche are both headquartered in which German city?",
+    "context": "In southwestern Germany, museums celebrate both Porsche and Mercedes-Benz.",
+    "question": "Which city is home to both manufacturers?",
     "answer": "Stuttgart",
     "aliases": [],
     "fact": "Mercedes-Benz traces its roots to Karl Benz and Gottlieb Daimler, two German pioneers of the very first gasoline cars.",
-    "difficulty": 0.3
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "cc3ecbecb156a9366f76933717e28b95",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Lamborghini's factory in Sant'Agata is near which Italian city, the region's capital?",
+    "context": "Lamborghini's factory is in the Emilia-Romagna region of Italy.",
+    "question": "Which regional capital is near its factory in Sant'Agata?",
     "answer": "Bologna",
     "aliases": [
       "Bologna, Italy"
     ],
     "fact": "Lamborghini and Ferrari have factories roughly an hour apart, so supercar fans can visit both in a single day trip.",
-    "difficulty": 0.45
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "87ab9366912e151df7b3fe429acedfa8",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Volvo began in 1927 as a subsidiary of which Swedish ball-bearing company?",
-    "answer": "SKF",
+    "context": "Volvo started building cars in Gothenburg.",
+    "question": "Which Scandinavian country is Volvo's original home?",
+    "answer": "Sweden",
     "aliases": [
-      "AB SKF",
-      "SKF Group"
+      "Sverige"
     ],
-    "fact": "Volvo's name is Latin for 'I roll,' a fitting motto for a company whose parent made the rolling parts that drive machines.",
-    "difficulty": 0.55
+    "fact": "Volvo's first production car rolled out of its Gothenburg factory in 1927.",
+    "difficulty": 0.35
   },
   {
+    "sourceKey": "ff0ecb379a3204bc5de62afeb51b27b9",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Which Czech carmaker began in 1895 as a bicycle maker called Laurin & Klement?",
+    "context": "A bicycle workshop in Bohemia grew into the maker of the Octavia.",
+    "question": "Which Czech carmaker started as Laurin and Klement?",
     "answer": "Skoda",
     "aliases": [
       "Skoda Auto"
     ],
     "fact": "Skoda's name comes from the Skoda Works industrial group that bought the carmaker in 1925, long after its bicycle origins.",
-    "difficulty": 0.5
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "e9da413c7a7b80370dd23f59c753e919",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "The Swedish carmaker Saab began as a maker of what kind of vehicle?",
+    "context": "The Swedish company Saab had an aeronautical business before it built cars.",
+    "question": "What sort of vehicles did it originally manufacture?",
     "answer": "Aircraft",
     "aliases": [
       "Airplanes",
@@ -892,170 +1063,204 @@
       "Aeroplanes"
     ],
     "fact": "Saab is short for Svenska Aeroplan AB, and its first car, the 92, appeared in 1949.",
-    "difficulty": 0.65
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "5181282c3c771c103fdf03927f4386bd",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Which British luxury brand uses a winged B as its badge?",
+    "context": "On a British luxury car's badge, wings flank a letter B.",
+    "question": "Which company makes the Continental GT?",
     "answer": "Bentley",
     "aliases": [
       "Bentley Motors"
     ],
     "fact": "W.O. Bentley's team won the 24 Hours of Le Mans five times between 1924 and 1930, earning the nickname 'Bentley Boys.'",
-    "difficulty": 0.5
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "f11d1de8848c5cebe6fb562b3abafdd3",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Before founding Lancia in 1906, Vincenzo Lancia worked for which Turin carmaker?",
-    "answer": "Fiat",
+    "context": "Ferrari, Fiat and Lamborghini all began in the same European country.",
+    "question": "Which country is home to all three brands?",
+    "answer": "Italy",
     "aliases": [
-      "FIAT"
+      "Italia"
     ],
-    "fact": "Lancia's Stratos rally car won the World Rally Championship for manufacturers three years running in the 1970s.",
-    "difficulty": 0.7
+    "fact": "Northern Italy's Emilia-Romagna region is sometimes called Motor Valley because of its concentration of carmakers.",
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "225bb92ad212cc7d4bee61cdcc366ce2",
     "topic": "cars",
     "subtopic": "where car brands come from",
-    "question": "Nissan's earlier export brand, named after three investors' initials, was called what?",
+    "context": "The 240Z was once sold under a different badge than today's Nissan Z.",
+    "question": "What export brand did Nissan use?",
     "answer": "Datsun",
     "aliases": [
       "Datson"
     ],
     "fact": "The Datsun name was said to mean 'son of DAT', and the brand was eventually phased out in favor of the Nissan name.",
-    "difficulty": 0.6
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "ce54c1256647c8b9a3f117747ca56465",
     "topic": "cars",
-    "subtopic": "where car brands come from",
-    "question": "Which Modena coachbuilder shaped the body of Ferrari's 250 GTO?",
-    "answer": "Scaglietti",
+    "subtopic": "engines and parts",
+    "context": "On a car assembled from parts made in different factories",
+    "question": "What four round rubber parts usually touch the road?",
+    "answer": "Tires",
     "aliases": [
-      "Sergio Scaglietti"
+      "Tyres",
+      "Tire",
+      "Tyre"
     ],
-    "fact": "Ferrari built the 250 GTO to win its class at Le Mans, and only a few dozen were ever made.",
-    "difficulty": 0.85
+    "fact": "The grooves in road tires give water a path away from the contact area.",
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "71fb2dc9d8720b5b1be6339ccd38f5db",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "Lamborghini's mid-engined 1966 supercar is named after a family of fighting-bull breeders; what is its name?",
+    "context": "A 1966 Lamborghini helped popularize the mid-engine layout for road cars.",
+    "question": "Which supercar took its name from a Spanish family that bred fighting bulls?",
     "answer": "Miura",
     "aliases": [
       "Lamborghini Miura"
     ],
     "fact": "The Miura's transverse mid-engine layout became a template for generations of supercars, from Ferrari to McLaren.",
-    "difficulty": 0.4
+    "difficulty": 0.87
   },
   {
+    "sourceKey": "0e7be2deb9733598f80d58864b592fbc",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "Ferrari's 1987 supercar, built to mark the company's fortieth birthday, is called the ___?",
+    "context": "Ferrari marked its fortieth anniversary with a twin-turbo supercar.",
+    "question": "What short model name combined a letter with the anniversary number?",
     "answer": "F40",
     "aliases": [
       "Ferrari F40",
       "F 40"
     ],
     "fact": "The F40 had no power steering, traction control or stability aids, making it famously raw to drive.",
-    "difficulty": 0.3
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "76a8aaa6d7c196594f2ac9d6ef837d32",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "Which small Italian workshop built the Huayra and Zonda supercars?",
+    "context": "The Zonda and Huayra came from the same small Italian workshop.",
+    "question": "Which supercar maker did Horacio found and name after himself?",
     "answer": "Pagani",
     "aliases": [
       "Pagani Automobili"
     ],
     "fact": "Founder Horacio Pagani once worked at Lamborghini before starting his own company, which he named after himself.",
-    "difficulty": 0.55
+    "difficulty": 0.84
   },
   {
+    "sourceKey": "b738c6dcd491bc149eb62b09eb9cfe8d",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "Bugatti's hypercar is named after which Monaco racer who won the 1931 Monaco Grand Prix?",
+    "context": "A Bugatti hypercar shares its name with a Monégasque racing driver.",
+    "question": "What was the surname of Louis, winner of the 1931 Monaco Grand Prix?",
     "answer": "Chiron",
     "aliases": [
       "Louis Chiron"
     ],
     "fact": "Louis Chiron raced for decades, and he remained competitive in Formula One and sports car racing into the 1950s.",
-    "difficulty": 0.65
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "079bc43703ea1f3134aa19877b19cc4b",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "The McLaren F1's V12 engine was supplied by which German automaker?",
+    "context": "The 1990s McLaren F1 used a V12 built outside Britain.",
+    "question": "Which Munich-based automaker supplied its engine?",
     "answer": "BMW",
     "aliases": [
       "Bayerische Motoren Werke",
       "B.M.W."
     ],
     "fact": "The McLaren F1 has a central driver seat flanked by two passenger seats set slightly back, a layout unique among road cars.",
-    "difficulty": 0.7
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "86448785e805afb457546de5b2b1ab64",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "The hypercar maker Koenigsegg is based in which Scandinavian country?",
+    "context": "Koenigsegg builds its hypercars at Ängelholm.",
+    "question": "Which Scandinavian country is home to the company?",
     "answer": "Sweden",
     "aliases": [
       "Swedish"
     ],
     "fact": "Koenigsegg's Regera hybrid uses a direct-drive system with no traditional gearbox, sending power straight to the wheels.",
-    "difficulty": 0.34
+    "difficulty": 0.68
   },
   {
+    "sourceKey": "445ea3f5f55f6aa04ae9b23ccf63dc78",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "What is the name of Aston Martin's limited-run supercar, named for its production count?",
+    "context": "Aston Martin planned just 77 examples of a flagship V12 sports car.",
+    "question": "What hyphenated model name reflected that production run?",
     "answer": "One-77",
     "aliases": [
       "One77",
       "One 77"
     ],
     "fact": "Only 77 One-77 coupes were built, and its body was made largely of carbon fiber.",
-    "difficulty": 0.6
+    "difficulty": 0.89
   },
   {
+    "sourceKey": "8491caa6b55daddba20aaa94ffb1a325",
     "topic": "cars",
-    "subtopic": "supercars",
-    "question": "Which engineer, Gian Paolo ___, helped engineer Lamborghini's Miura?",
-    "answer": "Dallara",
+    "subtopic": "driving terms and road rules",
+    "context": "Before a sports car goes faster, its engine needs more power.",
+    "question": "Which pedal does the driver press to speed up?",
+    "answer": "Accelerator",
     "aliases": [
-      "Gian Paolo Dallara"
+      "Gas pedal",
+      "Accelerator pedal",
+      "Gas",
+      "Throttle"
     ],
-    "fact": "Dallara's company later built chassis for IndyCar races, and it still supplies that series' racing cars today.",
-    "difficulty": 0.85
+    "fact": "In many modern cars the accelerator sends an electronic signal instead of pulling a throttle cable.",
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "703158a0237c997bb871b17fa8a28dc1",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "Bugatti's historic factory in Molsheim is in which European country?",
+    "context": "Bugatti's historic home is Molsheim in the Alsace region.",
+    "question": "Which European country contains Molsheim?",
     "answer": "France",
     "aliases": [
       "French"
     ],
     "fact": "The Molsheim region changed hands between Germany and France several times, so the Bugatti factory has lived under both flags.",
-    "difficulty": 0.34
+    "difficulty": 0.67
   },
   {
+    "sourceKey": "941393fb4e5a7bc08a195baed389cfa3",
     "topic": "cars",
     "subtopic": "supercars",
-    "question": "Ferrari's 288 GTO was built to qualify for which international rally category?",
-    "answer": "Group B",
+    "context": "On a race car, streamlined panels limit the air pushing against it.",
+    "question": "What four-letter word do engineers use for air resistance?",
+    "answer": "Drag",
     "aliases": [
-      "Group-B",
-      "Gruppe B"
+      "Aerodynamic drag"
     ],
-    "fact": "Group B rally cars were so powerful and dangerous that the category was scrapped after 1986, following serious accidents.",
-    "difficulty": 0.9
+    "fact": "Wind tunnels let designers compare different body shapes under controlled conditions.",
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "e310daffeb740756c7956c6a93390efb",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "On British roads, which side of the road do drivers keep to?",
+    "context": "On a two-way street in London",
+    "question": "Which side of the road do drivers keep to?",
     "answer": "Left",
     "aliases": [
       "Left side",
@@ -1063,12 +1268,14 @@
       "Left hand"
     ],
     "fact": "Japan, Australia and the UK all drive on the left, a habit that many countries inherited from British rules.",
-    "difficulty": 0.1
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "5da4c599b92111f5476f4ad78a482796",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "Speed limit signs in the United States use which unit of speed?",
+    "context": "On a US speed-limit sign",
+    "question": "What units does the posted number use?",
     "answer": "mph",
     "aliases": [
       "MPH",
@@ -1076,23 +1283,27 @@
       "miles an hour"
     ],
     "fact": "Most countries post speed limits in kilometers per hour, while the US and UK still use miles per hour on their signs.",
-    "difficulty": 0.15
+    "difficulty": 0.25
   },
   {
+    "sourceKey": "331c830fd6046710c7ed797b45b05421",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "On most roads, what does a triangular sign with a red border usually mean?",
+    "context": "In the UK Highway Code, an upright red triangle encloses a symbol.",
+    "question": "What general message does that sign shape convey?",
     "answer": "Warning",
     "aliases": [
       "Caution"
     ],
     "fact": "A red-bordered triangle pointing down means yield in most countries, the opposite orientation of the warning triangle.",
-    "difficulty": 0.3
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "73a7ccd0708f65ee0192a665af1ae408",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "In UK roundabouts, traffic flows around the center in which direction?",
+    "context": "At a roundabout in the United Kingdom",
+    "question": "In which direction does traffic circulate around the central island?",
     "answer": "Clockwise",
     "aliases": [
       "Clock-wise",
@@ -1102,57 +1313,65 @@
     "difficulty": 0.5
   },
   {
+    "sourceKey": "8d8d25ecae8f8bb00805c4735b01fd72",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "In motorsport, what is the name for the front spot on the grid won in qualifying?",
+    "context": "After qualifying in Formula One",
+    "question": "What single word names the first starting position on the grid?",
     "answer": "Pole",
     "aliases": [
       "Pole position"
     ],
     "fact": "Starting from pole gives a driver a clean line into the first corner, which is why qualifying matters so much in racing.",
-    "difficulty": 0.55
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "162b51c8ca6ebc924444b698671358a5",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "What term describes a very sharp U-shaped bend on a road?",
+    "context": "On a steep mountain road",
+    "question": "What term describes a tight bend that almost reverses the direction of travel?",
     "answer": "Hairpin",
     "aliases": [
       "Hairpin bend",
       "Hairpin turn"
     ],
     "fact": "The Stelvio Pass in Italy has dozens of hairpin bends stacked up a mountainside, making it a favorite of car and motorcycle enthusiasts.",
-    "difficulty": 0.7
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "788d6aff65c4adc6c603cb961b9342df",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "British learner drivers must display a plate with which letter?",
+    "context": "In Britain a learner driver's plate has a red character on white.",
+    "question": "Which letter appears on the plate?",
     "answer": "L",
     "aliases": [
       "L plate",
       "L-plate"
     ],
-    "fact": "British learner drivers may only drive with a supervisor who is at least 21 and has held a full license for three years.",
-    "difficulty": 0.5
+    "fact": "The L must be visible to other road users at both the front and rear of the vehicle.",
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "5b786dcc8b5960e5df0dcf10e9603e9c",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "Sweden's 1967 switch to driving on the right was called 'Dagen ___'.",
-    "answer": "H",
+    "context": "At a standard traffic light, green means go when the way is clear.",
+    "question": "Which color tells a driver to stop?",
+    "answer": "Red",
     "aliases": [
-      "H-Day",
-      "H day",
-      "Dag H"
+      "Red light"
     ],
-    "fact": "Sweden made the switch on a single Sunday in September 1967, after years of planning and a public information campaign.",
-    "difficulty": 0.7
+    "fact": "The first traffic signals borrowed colors that railway operators already used.",
+    "difficulty": 0.05
   },
   {
+    "sourceKey": "da997f1e110bcc601a356db5dbdb7f8e",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "What is the full name of the car safety system that keeps wheels from locking?",
+    "context": "During hard braking, a safety system can rapidly pulse the brake pressure.",
+    "question": "What is the full name of the system that prevents a car's wheels from locking?",
     "answer": "Anti-lock braking system",
     "aliases": [
       "ABS",
@@ -1161,15 +1380,17 @@
       "Anti lock braking system"
     ],
     "fact": "ABS was adapted from aircraft anti-skid systems, and Mercedes-Benz and Bosch were early pioneers of the car version.",
-    "difficulty": 0.5
+    "difficulty": 0.63
   },
   {
+    "sourceKey": "bea1a8a162e71cc424e556bdd0ebf590",
     "topic": "cars",
     "subtopic": "driving terms and road rules",
-    "question": "What term describes the innermost point of a racing corner?",
+    "context": "A racing driver aims to clip one particular point near the inside of a bend.",
+    "question": "What is that point in a corner called?",
     "answer": "Apex",
     "aliases": [],
     "fact": "Good drivers often clip the inside curb at the apex to carry more speed out of a corner, though they must balance the risk.",
-    "difficulty": 0.75
+    "difficulty": 0.69
   }
 ]

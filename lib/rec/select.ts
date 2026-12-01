@@ -3,6 +3,7 @@ import { difficultyFactor, pCorrect, TARGET_P } from "./difficulty";
 import { sampleIndex, softmax } from "./math";
 import { globalLikeRate, likeRating } from "./rating";
 import { retrieveCandidates } from "./retrieve";
+import { starterDifficultyCeiling } from "./coldStart";
 
 // Step 5 — turn candidates into the next question. Three factors, combined as a
 // WEIGHTED GEOMETRIC MEAN (a weighted sum of logs), then softmax + sample:
@@ -64,13 +65,14 @@ export function selectNextQuestion(
   priority: Embedding,
   ability: Ability,
   questions: Question[],
-  opts: { params?: Partial<SelectionParams>; rand?: () => number } = {},
+  opts: { params?: Partial<SelectionParams>; rand?: () => number; answeredCards?: number } = {},
 ): SelectionResult {
   const params = { ...DEFAULT_SELECTION, ...opts.params };
   const rand = opts.rand ?? Math.random;
-  const globalMean = globalLikeRate(questions);
-
-  const candidates = retrieveCandidates(priority, questions, params.k);
+  const ceiling = opts.answeredCards === undefined ? 1 : starterDifficultyCeiling(opts.answeredCards);
+  const familiar = questions.filter((q) => (q.authoredDifficulty ?? q.difficulty) <= ceiling);
+  const candidates = retrieveCandidates(priority, familiar.length ? familiar : questions, params.k);
+  const globalMean = globalLikeRate(candidates.map((c) => c.question));
 
   const partial = candidates.map((c) => {
     const p = pCorrect(ability, c.question.embedding, c.question.difficulty);

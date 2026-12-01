@@ -1,165 +1,195 @@
 [
   {
+    "sourceKey": "59af12e3b624e447714fc3c2b43bac4d",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "What group of warm-blooded animals that feed their young milk includes humans, dolphins and bats?",
+    "context": "From a bat cave to a nursery",
+    "question": "What group of warm-blooded animals feeds its young milk?",
     "answer": "Mammals",
     "aliases": [
       "Mammal"
     ],
     "fact": "Echidnas and platypuses are mammals that lay eggs, yet they still feed their hatchlings milk.",
-    "difficulty": 0.1
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "e6a228382884b5ac166d893bf05705a6",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "Which animal is the tallest land animal, with a long neck and spotted coat?",
+    "context": "On the African savanna",
+    "question": "Which spotted animal is tall enough to browse the tops of acacia trees?",
     "answer": "Giraffe",
     "aliases": [
       "Giraffes"
     ],
     "fact": "A giraffe has only about seven neck bones, the same number as most mammals, but each can be about 10 inches long.",
-    "difficulty": 0.15
+    "difficulty": 0.06
   },
   {
+    "sourceKey": "91640c3909df96b8d304ad3654e50592",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "In which country are kangaroos and koalas native?",
+    "context": "Kangaroos and koalas are marsupials.",
+    "question": "Which country is home to wild populations of both?",
     "answer": "Australia",
     "aliases": [
       "Oz"
     ],
     "fact": "Koalas sleep as much as 18 to 22 hours a day, because eucalyptus leaves give them very little energy.",
-    "difficulty": 0.1
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "9c052c8a7086d1781458abcb1cb91a58",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "What is the name for a lion's social group?",
+    "context": "In a lion family",
+    "question": "What do we call a social group of lions?",
     "answer": "Pride",
     "aliases": [
       "Prides"
     ],
     "fact": "A lion pride is mostly related females, while the males that take over often team up as brothers or cousins.",
-    "difficulty": 0.4
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "babd09e583d3b91c143f1441510215a7",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "Which egg-laying Australian mammal has a flat bill and senses prey using electricity?",
+    "context": "Along the creeks of eastern Australia",
+    "question": "Which egg-laying mammal searches the streambed with a ducklike bill?",
     "answer": "Platypus",
     "aliases": [
       "Duck-billed platypus",
       "Platypuses"
     ],
     "fact": "Male platypuses have venom spurs on their back ankles, a rare trait among mammals.",
-    "difficulty": 0.5
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "f36a6c2f45c8cdac9dd69089e87b0791",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "Which big cat is the fastest land animal over short sprints?",
+    "context": "A sprint across open grassland",
+    "question": "Which spotted big cat is the fastest runner on land?",
     "answer": "Cheetah",
     "aliases": [
       "Cheetahs"
     ],
     "fact": "A cheetah's claws do not retract fully, so they act like cleats that grip the ground while it runs.",
-    "difficulty": 0.4
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "3815c69587f9e946a6a1e9442371a884",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "Which mammal is the only one capable of true, powered flight?",
+    "context": "Among mammals, gliding is fairly common.",
+    "question": "Which mammal can actually power its flight by flapping its wings?",
     "answer": "Bat",
     "aliases": [
       "Bats"
     ],
     "fact": "Bat wings are essentially hands, with the finger bones stretched inside a thin membrane of skin.",
-    "difficulty": 0.5
+    "difficulty": 0.18
   },
   {
+    "sourceKey": "be38a03c520d9ab77a98f16fc7ae6e3f",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "What is the world's largest living rodent, found in South American wetlands?",
+    "context": "On the banks of a South American river",
+    "question": "Which guinea pig relative is the largest living rodent?",
     "answer": "Capybara",
     "aliases": [
       "Capybaras",
       "Capibara"
     ],
     "fact": "Capybaras have partly webbed feet and can stay underwater for several minutes while they swim.",
-    "difficulty": 0.75
+    "difficulty": 0.39
   },
   {
+    "sourceKey": "9472f18f94b2cb2d0112950c9f79dc2a",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "Which rare Madagascar primate taps wood with a long middle finger to find grubs?",
+    "context": "In Madagascar, one nocturnal lemur listens for insects beneath bark.",
+    "question": "Which primate fishes out grubs with an exceptionally long middle finger?",
     "answer": "Aye-aye",
     "aliases": [
       "Aye aye",
       "Ayeaye"
     ],
     "fact": "Some Malagasy people long believed aye-ayes were bad omens, so many were killed on sight.",
-    "difficulty": 0.85
+    "difficulty": 0.84
   },
   {
+    "sourceKey": "8c4361e1702f59eed29a475f74e2ea81",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "What carnivorous marsupial, found only on an Australian island, is famous for its screeching?",
+    "context": "In the eucalyptus forests of Tasmania",
+    "question": "Which meat-eating marsupial makes a notoriously fierce screech?",
     "answer": "Tasmanian devil",
     "aliases": [
       "Tasmanian devils"
     ],
     "fact": "Tasmanian devils can eat nearly all of an animal, including bones and fur, leaving very little behind.",
-    "difficulty": 0.55
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "f7dc1383977c50d9f9cdfa7eceb5d0f2",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "Which black-and-white flightless bird includes the deep-diving emperor species?",
+    "context": "In an Antarctic colony",
+    "question": "What kind of flightless bird is the emperor?",
     "answer": "Penguin",
     "aliases": [
       "Penguins"
     ],
     "fact": "Emperor penguins can dive more than 500 meters deep and stay underwater for over 15 minutes.",
-    "difficulty": 0.1
+    "difficulty": 0.09
   },
   {
+    "sourceKey": "5e159fac874057ec79829c728d7e70fe",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "Which flightless bird is the largest living bird today?",
+    "context": "On the grasslands of Africa",
+    "question": "Which flightless bird is the largest living bird?",
     "answer": "Ostrich",
     "aliases": [
       "Ostriches"
     ],
     "fact": "One ostrich egg holds about as much as two dozen chicken eggs.",
-    "difficulty": 0.15
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "8618bde12b3e13ce696fa0f05ea5cbfb",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "What tiny nectar-feeding bird can hover and fly backward?",
+    "context": "Beside a garden nectar feeder",
+    "question": "Which tiny bird can hover in place and fly backward?",
     "answer": "Hummingbird",
     "aliases": [
       "Hummingbirds"
     ],
     "fact": "The bee hummingbird, the world's smallest bird, weighs less than a US penny.",
-    "difficulty": 0.2
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "780d0f821bd24e304695aa720e2c835a",
     "topic": "animals",
     "subtopic": "dogs, cats and horses",
-    "question": "What is the name for a baby horse?",
+    "context": "In a stable",
+    "question": "What is a young horse of either sex called?",
     "answer": "Foal",
     "aliases": [
       "Foals"
     ],
     "fact": "A newborn foal can usually stand and walk within an hour or two of being born.",
-    "difficulty": 0.25
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "0c14a02acd55da7b8ec7cb5830e70619",
     "topic": "animals",
     "subtopic": "dogs, cats and horses",
-    "question": "What large, shaggy American cat breed takes its name from the state of Maine?",
+    "context": "A native cat breed of New England",
+    "question": "Which shaggy domestic breed takes its name from the northeasternmost US state?",
     "answer": "Maine Coon",
     "aliases": [
       "Maine coon",
@@ -167,48 +197,56 @@
       "Maine Coons"
     ],
     "fact": "Some male Maine coons weigh over 10 kilograms, making them among the heaviest domestic cats.",
-    "difficulty": 0.4
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "eb79b7cbc742a9d1ea64fd4ab2b8d645",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "Which seabird has the largest wingspan of any living bird?",
+    "context": "Over the Southern Ocean, a seabird rides wind for hours.",
+    "question": "Which seabird species has the widest wingspan of any living bird?",
     "answer": "Wandering albatross",
     "aliases": [
       "Albatross",
       "Wandering albatrosses"
     ],
     "fact": "Some wandering albatrosses stay at sea for years at a time and land only to breed.",
-    "difficulty": 0.45
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "9ac5e96a2b5acbab0ba7a4fec5244af6",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "Which parrot is famous for being flightless?",
+    "context": "On New Zealand's forest floor",
+    "question": "Which heavy green parrot walks and climbs but cannot fly?",
     "answer": "Kakapo",
     "aliases": [
       "Owl parrot",
       "Kakapos"
     ],
     "fact": "Male kakapos attract mates with a low booming call, and they are among the heaviest parrots alive.",
-    "difficulty": 0.7
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "1f08133f8dd252f270e558b26f497481",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "What tropical bird has chicks with two claws on each wing?",
+    "context": "In the river forests of South America, one bird ferments leaves in its crop.",
+    "question": "Which bird's chicks have two climbing claws on each wing?",
     "answer": "Hoatzin",
     "aliases": [
       "Hoactzin",
       "Stinkbird"
     ],
     "fact": "Hoatzin chicks use the claws on their wings to climb back into the nest when they fall out.",
-    "difficulty": 0.8
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "0ea2f87458a96a3e8315e488c854fd51",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "What Australian bird is named for its lyre-shaped tail?",
+    "context": "In Australian forests, a remarkable mimic fans its tail during courtship.",
+    "question": "Which songbird's tail resembles a stringed instrument?",
     "answer": "Lyrebird",
     "aliases": [
       "Lyre bird",
@@ -216,59 +254,69 @@
       "Lyrebirds"
     ],
     "fact": "Male superb lyrebirds have been recorded copying chainsaws, camera shutters and car alarms with startling accuracy.",
-    "difficulty": 0.85
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "05d06f3156551e3a6bfcf0dde1449bdf",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "Which dangerous forest bird has a bony crest and dagger-like claws?",
+    "context": "In tropical forests of New Guinea and northern Australia",
+    "question": "Which large flightless bird has a helmetlike crest and a sharp inner claw?",
     "answer": "Cassowary",
     "aliases": [
       "Cassowaries"
     ],
     "fact": "A cassowary's inner toe carries a dagger-like claw that can grow up to about 12 centimeters long.",
-    "difficulty": 0.5
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "c3fa6f3beae5c42a23800f18e55552a7",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "What bird is named after its two-note call and lays eggs in other birds' nests?",
+    "context": "In European folklore, its call marks the arrival of spring.",
+    "question": "Which bird with a two-note call lays eggs in other birds' nests?",
     "answer": "Cuckoo",
     "aliases": [
       "Cuckoos",
       "Common cuckoo"
     ],
     "fact": "Some cuckoo chicks push the host's eggs out of the nest, so they get all the food to themselves.",
-    "difficulty": 0.6
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "ac559f3faf8f4aa61b147dd5844b3acf",
     "topic": "animals",
     "subtopic": "dogs, cats and horses",
-    "question": "What elegant, long-haired sighthound breed was developed in Russia to hunt wolves?",
+    "context": "On the estates of the Russian aristocracy",
+    "question": "Which long-haired sighthound was bred to hunt wolves?",
     "answer": "Borzoi",
     "aliases": [
       "Borzois",
       "Russian wolfhound"
     ],
     "fact": "The borzoi's name is the Russian word for swift, and these dogs can reach high speeds in short bursts.",
-    "difficulty": 0.7
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "9a20c7bfdb30009e089ad82d8fcf0aa4",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "What kind of bird builds decorated display structures called bowers?",
+    "context": "In Australia and New Guinea, some males arrange colorful objects to attract mates.",
+    "question": "What kind of bird builds a courtship display resembling a decorated hut?",
     "answer": "Bowerbird",
     "aliases": [
       "Bowerbirds",
       "Bower bird"
     ],
     "fact": "Male satin bowerbirds prefer blue objects for decorating their bowers and will collect blue items for display.",
-    "difficulty": 0.8
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "f44683d9f45eca892d7f4b292fc180f1",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "Which small orange-and-white reef fish lives among sea anemones?",
+    "context": "In a tropical coral reef",
+    "question": "Which small, orange-and-white fish shelters among anemone tentacles?",
     "answer": "Clownfish",
     "aliases": [
       "Clown fish",
@@ -278,54 +326,64 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "97a138119884f9b6fa18d08bdaf949b8",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "How many hearts does an octopus have?",
+    "context": "An octopus pumps blood separately to its gills and its body.",
+    "question": "How many hearts does an octopus have in total?",
     "answer": "Three",
     "aliases": [
       "3"
     ],
     "fact": "An octopus's main heart pumps blood to the body, while two smaller gill hearts push it through the gills.",
-    "difficulty": 0.15
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "2f7675fb290ac7f4d416ab6f0a146da8",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "Which sea mammal, a close relative of whales, is famous for leaping and riding alongside boats?",
+    "context": "Alongside the bow of a moving boat",
+    "question": "Which beaked marine mammal is known for surfing the waves in pods?",
     "answer": "Dolphin",
     "aliases": [
       "Dolphins"
     ],
     "fact": "Bottlenose dolphins use signature whistles, a personal sound that works like a name for each individual.",
-    "difficulty": 0.2
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "2dcf8443b78a456ca44ca05f30d128c9",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "Which marine mammal wraps itself in kelp and sometimes holds hands with others while sleeping?",
+    "context": "In a Pacific kelp forest",
+    "question": "Which furry marine mammal sometimes holds paws with a neighbor while resting?",
     "answer": "Sea otter",
     "aliases": [
       "Sea otters",
       "Otter"
     ],
     "fact": "Sea otters have the densest fur of any animal, with up to a million hairs packed into each square inch.",
-    "difficulty": 0.4
+    "difficulty": 0.3
   },
   {
+    "sourceKey": "48455ab5cf864fc5f7d812f98be59aac",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "What is the largest animal known to have ever lived on Earth?",
+    "context": "Among the baleen whales",
+    "question": "Which species is the largest animal known to have lived on Earth?",
     "answer": "Blue whale",
     "aliases": [
       "Blue whales"
     ],
     "fact": "A blue whale's heart can be the size of a small car, and its tongue can weigh as much as an elephant.",
-    "difficulty": 0.45
+    "difficulty": 0.16
   },
   {
+    "sourceKey": "e70da28a76e77337b52b3d28f986cac0",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "What is the more accurate name for a five-armed echinoderm, which is not a fish?",
+    "context": "In a tide pool, a colorful echinoderm crawls on tiny tube feet.",
+    "question": "What two-word name describes this usually five-armed animal?",
     "answer": "Sea star",
     "aliases": [
       "Sea stars",
@@ -333,48 +391,56 @@
       "Starfishes"
     ],
     "fact": "Many sea star species can regrow lost arms, and some can regenerate an entire new body from a single arm.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "27b41fc0c78f4b5995fbbf1494850015",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "What reef crustacean has the fastest punch in the animal kingdom?",
+    "context": "On coral reefs, even a snail's shell offers little protection from one hunter.",
+    "question": "Which crustacean smashes shells with spring-loaded clubs?",
     "answer": "Mantis shrimp",
     "aliases": [
       "Mantis shrimps",
       "Mantis"
     ],
     "fact": "A mantis shrimp's club can accelerate fast enough to create bubbles that collapse with a flash of light and a bang.",
-    "difficulty": 0.7
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "78f5c147d16d3d5caf52e4e59372e14a",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "What deep-sea fish dangles a glowing lure from its head?",
+    "context": "Far below the sunlit ocean",
+    "question": "Which fish draws prey close using a glowing lure on its head?",
     "answer": "Anglerfish",
     "aliases": [
       "Angler fish",
       "Anglerfishes"
     ],
     "fact": "Male deep-sea anglerfish can fuse permanently onto a female's body and eventually lose most of their organs.",
-    "difficulty": 0.8
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "494b8470432ec525ec3d60654759fd84",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "Which answer can survive long periods without food and still reproduce, which makes them hard for Caribbean reefs to control?",
+    "context": "An Indo-Pacific predator has spread onto Caribbean reefs.",
+    "question": "Which striped invasive fish has fanlike fins and venomous spines?",
     "answer": "Lionfish",
     "aliases": [
       "Lion fish",
       "Lionfishes"
     ],
     "fact": "Lionfish can survive long periods without food and still reproduce, which makes them hard for Caribbean reefs to control.",
-    "difficulty": 0.85
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "ae9f4e00e8d694afca2d94c487642c32",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "How many legs does every adult insect have?",
+    "context": "Insects have a pair of legs on each segment of their thorax.",
+    "question": "How many legs does a typical adult insect have?",
     "answer": "Six",
     "aliases": [
       "6"
@@ -383,21 +449,25 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "c612eae853812e03cddf0321734a493e",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What figure-eight dance do honeybees perform to show others where flowers are?",
+    "context": "Back at the hive, a forager signals a food source.",
+    "question": "What is the figure-eight dance honeybees use to give directions?",
     "answer": "Waggle dance",
     "aliases": [
       "Waggle",
       "Waggle dances"
     ],
     "fact": "The angle of a honeybee's waggle run relative to vertical shows nestmates the direction of food relative to the sun.",
-    "difficulty": 0.2
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "fb91ce44df7812c63282cd4c261e3938",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "Which common spotted garden beetle is often red with black dots?",
+    "context": "Among the aphids on a rosebush",
+    "question": "Which small garden beetle is often bright red with black spots?",
     "answer": "Ladybug",
     "aliases": [
       "Ladybugs",
@@ -406,129 +476,151 @@
       "Lady beetle"
     ],
     "fact": "A single ladybug larva can eat hundreds of aphids before it becomes an adult.",
-    "difficulty": 0.25
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "ca916b84a6b5ef44d91c71fdf1e12166",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What is the word for living light, the chemical glow fireflies produce?",
+    "context": "A firefly lights up without getting hot.",
+    "question": "What is the term for light produced chemically by a living organism?",
     "answer": "Bioluminescence",
     "aliases": [
       "Bioluminescent"
     ],
     "fact": "Firefly light produces almost no heat, unlike a traditional incandescent bulb, which wastes most of its energy as heat.",
-    "difficulty": 0.4
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "e535f42791be4be279df0695b5b94381",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What insect forms swarms that can cross entire continents and devour crops?",
+    "context": "Across dry grasslands after rains",
+    "question": "Which grasshopper can form vast migrating swarms that devour crops?",
     "answer": "Locust",
     "aliases": [
       "Locusts",
       "Desert locust"
     ],
     "fact": "A single desert locust swarm can contain billions of insects and eat as much food in a day as tens of thousands of people.",
-    "difficulty": 0.45
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "75b791e96c3f8fda1cf75f815c7ed500",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What loud insects spend up to 17 years underground before emerging together?",
+    "context": "An American summer chorus can follow years of silence.",
+    "question": "Which loud insects have broods that emerge after 13 or 17 years underground?",
     "answer": "Cicada",
     "aliases": [
       "Cicadas",
       "Periodical cicada"
     ],
     "fact": "Periodical cicadas emerge in such huge numbers that predators cannot eat them all, a strategy called predator satiation.",
-    "difficulty": 0.5
+    "difficulty": 0.41
   },
   {
+    "sourceKey": "d76a7efaf44153a92fcb3630f505bc1a",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What social insects build towering mounds and are often mistaken for ants?",
+    "context": "Some African grasslands are dotted with tall earthen towers.",
+    "question": "Which colony-living insects build those mounds and feed on plant material?",
     "answer": "Termite",
     "aliases": [
       "Termites"
     ],
     "fact": "A famous Zimbabwean office building copied termite mound ventilation to stay cool without air conditioning.",
-    "difficulty": 0.55
+    "difficulty": 0.42
   },
   {
+    "sourceKey": "dfc5b24466263cbddeb90857f0f9cf54",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "Which insect group, with hard forewings, is the most species-rich group of animals on Earth?",
+    "context": "Ladybugs and weevils belong to the same insect order.",
+    "question": "What common name do members of that hard-winged group share?",
     "answer": "Beetle",
     "aliases": [
       "Beetles",
       "Coleoptera"
     ],
     "fact": "Beetles make up roughly a quarter of all described animal species, so about one in four known animals is a beetle.",
-    "difficulty": 0.75
+    "difficulty": 0.41
   },
   {
+    "sourceKey": "9d424bc09cc3d994a17718764ed8382c",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What rainforest ant has the most painful sting on the Schmidt pain scale?",
+    "context": "Justin Schmidt compared painful insect stings on a four-point scale.",
+    "question": "Which tropical ant's sting is famously likened to a gunshot?",
     "answer": "Bullet ant",
     "aliases": [
       "Bullet ants",
       "Conga ant"
     ],
     "fact": "Entomologist Justin Schmidt tested hundreds of insect stings on himself to build his famous pain index.",
-    "difficulty": 0.85
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "cc0e371563fa6c7fc54c8e351d9d0aad",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What is the scientific name for the order containing butterflies and moths?",
+    "context": "Biologists group butterflies and moths by their scale-covered wings.",
+    "question": "What is the scientific name of their order?",
     "answer": "Lepidoptera",
     "aliases": [
       "Lepidopteran",
       "Lepidopterans"
     ],
     "fact": "The colorful patterns on butterfly wings come from tiny overlapping scales, each one a flattened, modified hair.",
-    "difficulty": 0.9
+    "difficulty": 0.89
   },
   {
+    "sourceKey": "6777939b9fadd78973362738dd1c2303",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What lizard is famous for its color-changing skin and extra-long, sticky tongue?",
+    "context": "Among tree-dwelling lizards",
+    "question": "Which one has swiveling eyes, a long sticky tongue and color-changing skin?",
     "answer": "Chameleon",
     "aliases": [
       "Chameleons"
     ],
     "fact": "A chameleon's tongue can shoot out to about twice its body length in a fraction of a second to snag insects.",
-    "difficulty": 0.1
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "8e1ff75d10324e34429326db501fdae4",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What is the name for a young frog that has gills and a tail?",
+    "context": "In a pond full of frogspawn",
+    "question": "What is a newly hatched frog with gills and a tail called?",
     "answer": "Tadpole",
     "aliases": [
       "Tadpoles",
       "Polliwog"
     ],
     "fact": "Tadpoles of the paradoxical frog are much bigger than the adult frogs they grow into, sometimes around 25 centimeters long.",
-    "difficulty": 0.15
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "f50c5f640498e6d3a5a516de743bff28",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "Which crocodilian has a broad, U-shaped snout and mostly lives in the southeastern United States?",
+    "context": "In the freshwater swamps of the southeastern United States",
+    "question": "Which crocodilian typically has a broad, rounded snout?",
     "answer": "Alligator",
     "aliases": [
       "Alligators",
       "Gator"
     ],
     "fact": "Alligators can survive icy winters by keeping only their nostrils above the water and slowing their heartbeat dramatically.",
-    "difficulty": 0.4
+    "difficulty": 0.3
   },
   {
+    "sourceKey": "171fccc4b5bfbb41595bdcf27a7a7ef9",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What is the largest living lizard, named after an Indonesian island?",
+    "context": "On a handful of Indonesian islands",
+    "question": "What is the largest living lizard?",
     "answer": "Komodo dragon",
     "aliases": [
       "Komodo",
@@ -536,36 +628,42 @@
       "Komodo monitor"
     ],
     "fact": "Komodo dragons can smell carrion from several kilometers away, using their forked tongues to sample the air.",
-    "difficulty": 0.5
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "9a0d7b09e7658e0a718cc20efabe6bf0",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What Mexican salamander can regrow limbs and keeps juvenile features as an adult?",
+    "context": "In Mexico City's Xochimilco canals",
+    "question": "Which salamander retains its feathery external gills into adulthood?",
     "answer": "Axolotl",
     "aliases": [
       "Axolotls",
       "Mexican walking fish"
     ],
     "fact": "Axolotls can regrow limbs, parts of their heart, and sections of their brain, which makes them valuable to scientists.",
-    "difficulty": 0.55
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "96545d3d9cf8d418703f673924bb7ad4",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What venomous lizard of the American Southwest is named after a river in Arizona?",
+    "context": "In the deserts of Arizona",
+    "question": "Which stout, beaded-looking venomous lizard takes its name from a local river?",
     "answer": "Gila monster",
     "aliases": [
       "Gila",
       "Gila monsters"
     ],
     "fact": "Gila monsters can survive for months between meals by living off the fat stored in their tails.",
-    "difficulty": 0.7
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "2face96ef8c2e3f1ad46f1255e61d16c",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What brightly colored frog family is named for the darts that hunters coated with its skin toxins?",
+    "context": "In Central and South American rainforests",
+    "question": "What common name links brightly colored frogs to the hunting projectiles once coated with their toxins?",
     "answer": "Poison dart frog",
     "aliases": [
       "Poison frog",
@@ -573,23 +671,27 @@
       "Poison-dart frog"
     ],
     "fact": "A single golden poison dart frog carries enough toxin to kill about ten adult humans.",
-    "difficulty": 0.8
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "284b7ea6f041c9acf17b4994ed06613e",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What New Zealand reptile is nicknamed a living fossil?",
+    "context": "On islands off New Zealand, an ancient reptile lineage survives.",
+    "question": "Which spiny-backed reptile looks like a lizard but belongs to a different order?",
     "answer": "Tuatara",
     "aliases": [
       "Tuataras"
     ],
     "fact": "Tuatara have a third eye on top of their head, a light-sensing organ that is covered by scales in adults.",
-    "difficulty": 0.85
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "bdef20d8a6617ca89b40bc702a9da5a3",
     "topic": "animals",
     "subtopic": "dogs, cats and horses",
-    "question": "Which breed is named for its long, low body and was developed to pursue quarry into burrows?",
+    "context": "Among German hunting dogs",
+    "question": "Which short-legged, long-bodied breed was developed to follow badgers into burrows?",
     "answer": "Dachshund",
     "aliases": [
       "Dachshunds",
@@ -597,12 +699,14 @@
       "Wiener dog"
     ],
     "fact": "Dachshunds were bred to follow badgers into their underground burrows, a job that needed both courage and short legs.",
-    "difficulty": 0.1
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "458d4b523a5852b29fe29e8a223f1acd",
     "topic": "animals",
     "subtopic": "dogs, cats and horses",
-    "question": "What hairless cat breed shares its name with an Egyptian monument?",
+    "context": "At a cat show",
+    "question": "Which nearly hairless breed shares its name, with a different spelling, with an Egyptian monument?",
     "answer": "Sphynx",
     "aliases": [
       "Sphinx",
@@ -610,92 +714,108 @@
       "Sphinx cat"
     ],
     "fact": "Sphynx cats are not truly hairless, and their skin often feels warm and suede-like to the touch.",
-    "difficulty": 0.15
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "75ce5b0c2cd6f5f1c53cb15e5f494c15",
     "topic": "animals",
     "subtopic": "dogs, cats and horses",
-    "question": "What unit, equal to four inches, is used to measure a horse's height?",
+    "context": "A horse is measured from the ground to its withers.",
+    "question": "What traditional unit equals four inches?",
     "answer": "Hands",
     "aliases": [
       "Hand"
     ],
     "fact": "The unit comes from the width of a human hand, so a 16-hand horse stands about 5.3 feet tall at the withers.",
-    "difficulty": 0.2
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "a5676ed3e2c17d34cd0a564502846955",
     "topic": "animals",
     "subtopic": "animal records",
-    "question": "What is the largest fish in the world, a spotted filter feeder?",
+    "context": "In warm seas, plankton feeds a spotted giant.",
+    "question": "What is the world's largest living fish?",
     "answer": "Whale shark",
     "aliases": [
       "Whale sharks"
     ],
     "fact": "Each whale shark has a unique spot pattern, so researchers identify individuals from photos much like fingerprints.",
-    "difficulty": 0.3
+    "difficulty": 0.4
   },
   {
+    "sourceKey": "c983675cd785ee9962cf38aeeae36169",
     "topic": "animals",
     "subtopic": "animal records",
-    "question": "Which bird of prey is the fastest animal on Earth in a hunting dive?",
+    "context": "In a steep hunting dive called a stoop",
+    "question": "Which falcon is the fastest animal ever measured in flight?",
     "answer": "Peregrine falcon",
     "aliases": [
       "Peregrine",
       "Peregrine falcons"
     ],
     "fact": "Peregrine falcons have been clocked diving at over 300 kilometers per hour, making them the fastest animals on record.",
-    "difficulty": 0.2
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "af741d6d0ea994972033ec06dc14ce41",
     "topic": "animals",
     "subtopic": "baby animal and group names",
-    "question": "What is a baby kangaroo called?",
+    "context": "In a kangaroo's pouch",
+    "question": "What do Australians call a baby kangaroo?",
     "answer": "Joey",
     "aliases": [
       "Joeys"
     ],
     "fact": "A newborn kangaroo joey is only about the size of a jelly bean when it first climbs into its mother's pouch.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "aaa4ddfa0731f85f03e255841b18debd",
     "topic": "animals",
     "subtopic": "endangered and extinct species",
-    "question": "Which flightless bird of Mauritius became extinct in the late 1600s?",
+    "context": "On the Indian Ocean island of Mauritius",
+    "question": "Which famously extinct flightless bird disappeared in the 1600s?",
     "answer": "Dodo",
     "aliases": [
       "Dodos"
     ],
     "fact": "The dodo's closest living relative is the Nicobar pigeon, a colorful bird from islands in the Indian Ocean.",
-    "difficulty": 0.2
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "20ce02a73de36d522838a23b7eb95c21",
     "topic": "animals",
     "subtopic": "habitats and ecosystems",
-    "question": "What reef system off Australia's northeast coast is the largest coral reef system on Earth?",
+    "context": "Off the Queensland coast",
+    "question": "What is the name of the world's largest coral reef system?",
     "answer": "Great Barrier Reef",
     "aliases": [
       "Barrier Reef",
       "GBR"
     ],
     "fact": "The Great Barrier Reef is made of nearly 3,000 individual reefs and can be seen from low Earth orbit.",
-    "difficulty": 0.25
+    "difficulty": 0.3
   },
   {
+    "sourceKey": "c819525361eab82f610dcd72ded34368",
     "topic": "animals",
     "subtopic": "animal behavior",
-    "question": "What is the name for a deep winter sleep that slows the body to save energy?",
+    "context": "When winter makes food scarce",
+    "question": "What is the prolonged state in which animals such as marmots slow their body functions to conserve energy?",
     "answer": "Hibernation",
     "aliases": [
       "Hibernate",
       "Hibernating"
     ],
     "fact": "Arctic ground squirrels can let their body temperature fall below freezing during hibernation and then warm back up.",
-    "difficulty": 0.25
+    "difficulty": 0.18
   },
   {
+    "sourceKey": "e074922a6f9bbc2a4fdd704df0db75f6",
     "topic": "animals",
     "subtopic": "animal records",
-    "question": "What South American spider holds the record for largest spider by body mass?",
+    "context": "On the forest floor of northern South America",
+    "question": "Which giant tarantula is named for a biblical giant and supposed avian prey?",
     "answer": "Goliath birdeater",
     "aliases": [
       "Goliath bird-eating spider",
@@ -704,23 +824,27 @@
       "Goliath"
     ],
     "fact": "Goliath birdeaters can weigh about 150 grams, yet they mostly eat insects, frogs and lizards rather than birds.",
-    "difficulty": 0.8
+    "difficulty": 0.89
   },
   {
+    "sourceKey": "3ce60123c69e103e8b5df6d62287f4dd",
     "topic": "animals",
     "subtopic": "animal records",
-    "question": "Which deep-sea animal has the largest eyes of any known animal, about the size of a dinner plate?",
+    "context": "Legends of the kraken may owe something to real deep-ocean animals.",
+    "question": "Which enormous squid of the genus Architeuthis has eyes roughly the size of dinner plates?",
     "answer": "Giant squid",
     "aliases": [
       "Giant squids"
     ],
-    "fact": "A giant squid's eyes can reach about 27 centimeters across, the largest eyes of any known animal.",
-    "difficulty": 0.66
+    "fact": "A giant squid's huge eyes can pick up faint traces of light in the deep ocean.",
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "2d60c8ded54f0ea9dd79ff4c95b28c38",
     "topic": "animals",
     "subtopic": "animal records",
-    "question": "Which shellfish species holds the record for the longest-living individual animal?",
+    "context": "Scientists counted annual rings in the shell of a North Atlantic clam nicknamed Ming.",
+    "question": "Which species was estimated to have lived for over 500 years?",
     "answer": "Ocean quahog",
     "aliases": [
       "Quahog",
@@ -728,12 +852,14 @@
       "Ocean quahogs"
     ],
     "fact": "One ocean quahog nicknamed Ming was counted at about 507 years old, so it was alive when Shakespeare was writing.",
-    "difficulty": 0.45
+    "difficulty": 0.89
   },
   {
+    "sourceKey": "821a5f96e4f3bc2599b71037b5c50ae1",
     "topic": "animals",
     "subtopic": "animal behavior",
-    "question": "Which North American marsupial gave its name to the phrase 'playing dead'?",
+    "context": "In North American backyards",
+    "question": "Which marsupial can go limp in an involuntary response to danger?",
     "answer": "Opossum",
     "aliases": [
       "Possum",
@@ -744,21 +870,25 @@
     "difficulty": 0.45
   },
   {
+    "sourceKey": "9e7639077355c6d0a725677c21d02e3b",
     "topic": "animals",
     "subtopic": "animal behavior",
-    "question": "What word describes an animal's color and pattern that help it blend into its surroundings?",
+    "context": "A stick insect can be hard to spot on a twig.",
+    "question": "What is the term for blending into one's surroundings?",
     "answer": "Camouflage",
     "aliases": [
       "Camo",
       "Camouflaged"
     ],
     "fact": "Cuttlefish can change skin color and texture in less than a second, matching sand, rock or seaweed almost instantly.",
-    "difficulty": 0.12
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "a810ea483e8a27a10f4dc96716ad4e54",
     "topic": "animals",
     "subtopic": "animal behavior",
-    "question": "Which ants grow fungus gardens by cutting and carrying leaf pieces into their nests?",
+    "context": "On rainforest trails, columns of ants carry green scraps overhead.",
+    "question": "Which ants use pieces of vegetation to grow fungus for food?",
     "answer": "Leafcutter ants",
     "aliases": [
       "Leafcutter ant",
@@ -766,80 +896,94 @@
       "Leafcutters"
     ],
     "fact": "Leafcutter ants do not eat the leaves themselves; they use them as compost to grow fungus that feeds the colony.",
-    "difficulty": 0.55
+    "difficulty": 0.5
   },
   {
+    "sourceKey": "2653c0271d0a7b65ff2be99f528e633e",
     "topic": "animals",
     "subtopic": "habitats and ecosystems",
-    "question": "What is the largest hot desert in the world, located in North Africa?",
+    "context": "Across much of North Africa",
+    "question": "What is the world's largest hot desert?",
     "answer": "Sahara",
     "aliases": [
       "Sahara Desert"
     ],
     "fact": "Thousands of years ago, the Sahara was green, with lakes where hippos and crocodiles lived.",
-    "difficulty": 0.35
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "cafd52209bceff5bd387f355d091ec6b",
     "topic": "animals",
     "subtopic": "habitats and ecosystems",
-    "question": "Which river-named rainforest is the largest tropical forest on Earth?",
+    "context": "In tropical South America",
+    "question": "Which river gives its name to the world's largest tropical rainforest?",
     "answer": "Amazon",
     "aliases": [
       "Amazon rainforest",
       "Amazonia"
     ],
     "fact": "The Amazon River dumps so much fresh water into the Atlantic that the plume can be detected over 150 kilometers offshore.",
-    "difficulty": 0.35
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "3b10bbeb16ea61b6b18d28aced5337c7",
     "topic": "animals",
     "subtopic": "habitats and ecosystems",
-    "question": "What term describes a community of living things interacting with their physical environment?",
+    "context": "A pond includes fish, plants, water and mud.",
+    "question": "What term describes a community of organisms together with its physical environment?",
     "answer": "Ecosystem",
     "aliases": [
       "Ecosystems",
       "Ecological system"
     ],
     "fact": "A single gram of healthy soil can contain billions of bacteria, and many soil organisms have never been named.",
-    "difficulty": 0.3
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "fac764d0f5c42baea88bfcef05eb71d6",
     "topic": "animals",
     "subtopic": "habitats and ecosystems",
-    "question": "What term describes a species whose loss would dramatically reshape its whole ecosystem?",
+    "context": "Without sea otters, urchins can strip a kelp forest bare.",
+    "question": "What term describes an organism with a disproportionately large effect on its ecosystem?",
     "answer": "Keystone species",
     "aliases": [
       "Keystone"
     ],
     "fact": "Sea otters are a classic example: when their numbers fall, sea urchins overgraze kelp forests and turn them into barren seafloor.",
-    "difficulty": 0.5
+    "difficulty": 0.67
   },
   {
+    "sourceKey": "5c2d938d0ca624801d48373c99ab6013",
     "topic": "animals",
     "subtopic": "baby animal and group names",
-    "question": "What is the name for a baby swan?",
+    "context": "On a lake, a gray youngster follows a pair of swans.",
+    "question": "What is a baby swan called?",
     "answer": "Cygnet",
     "aliases": [
       "Cygnets"
     ],
     "fact": "Baby swans often ride on their parents' backs for protection, and they stay with the family for months.",
-    "difficulty": 0.15
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "7d3335957c1a58323d56b035e666b05a",
     "topic": "animals",
     "subtopic": "baby animal and group names",
-    "question": "What is the name for a baby hedgehog?",
+    "context": "In a European hedgerow",
+    "question": "What diminutive name is given to a baby hedgehog?",
     "answer": "Hoglet",
     "aliases": [
       "Hoglets"
     ],
     "fact": "Hoglets are born with soft spines that harden over the first few days, and they nurse on milk for about a month.",
-    "difficulty": 0.5
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "a9ecf5c54584a6a24f1a1d918a802815",
     "topic": "animals",
     "subtopic": "baby animal and group names",
-    "question": "What is the collective name for a group of crows?",
+    "context": "In traditional English names for groups of birds",
+    "question": "What grim word can describe a flock of crows?",
     "answer": "Murder",
     "aliases": [
       "Murders"
@@ -848,42 +992,50 @@
     "difficulty": 0.45
   },
   {
+    "sourceKey": "6d85583aa498b62324cd73a56634e6b2",
     "topic": "animals",
     "subtopic": "baby animal and group names",
-    "question": "What is the collective name for a group of owls?",
+    "context": "In the fanciful English tradition of naming groups of animals",
+    "question": "What legislative term can describe a group of owls?",
     "answer": "Parliament",
     "aliases": [
       "Parliaments"
     ],
     "fact": "A group of flamingos is called a flamboyance, a name that fits their dramatic pink plumage.",
-    "difficulty": 0.55
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "7b4ad95b12d8177028e1a16b6978e74a",
     "topic": "animals",
     "subtopic": "baby animal and group names",
-    "question": "What is the collective noun for a group of ravens?",
+    "context": "Traditional collective nouns often give birds human traits.",
+    "question": "What word meaning a lack of kindness can describe a group of ravens?",
     "answer": "Unkindness",
     "aliases": [
       "Unkindnesses"
     ],
     "fact": "Ravens can plan ahead for future needs, a skill once thought to belong only to great apes.",
-    "difficulty": 0.7
+    "difficulty": 0.84
   },
   {
+    "sourceKey": "3e01d0005c34e98d115abe1bf89e4cd9",
     "topic": "animals",
     "subtopic": "endangered and extinct species",
-    "question": "Which once-abundant North American bird went extinct after its last captive member died in 1914?",
+    "context": "Huge flocks once darkened North American skies.",
+    "question": "Which pigeon went extinct when Martha died at Cincinnati Zoo in 1914?",
     "answer": "Passenger pigeon",
     "aliases": [
       "Passenger pigeons"
     ],
     "fact": "Passenger pigeon flocks once darkened the sky for days, and the last known bird, named Martha, died at a Cincinnati zoo in 1914.",
-    "difficulty": 0.65
+    "difficulty": 0.68
   },
   {
+    "sourceKey": "1e2d0d7509faed08303107c3d40bbd35",
     "topic": "animals",
     "subtopic": "endangered and extinct species",
-    "question": "What is the largest tiger subspecies, found in the Russian Far East?",
+    "context": "In snowy forests of the Russian Far East",
+    "question": "Which tiger population is named for a river on the border with China?",
     "answer": "Amur tiger",
     "aliases": [
       "Amur",
@@ -891,115 +1043,135 @@
       "Siberian"
     ],
     "fact": "Amur tigers grow a thick, pale winter coat, which helps them survive the bitterly cold forests where they live.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "881d29944ed5e0494181636895caaa31",
     "topic": "animals",
     "subtopic": "endangered and extinct species",
-    "question": "Which white-headed raptor, a US national symbol, was nearly wiped out by the pesticide DDT?",
+    "context": "On the Great Seal of the United States",
+    "question": "Which white-headed bird of prey recovered after restrictions on DDT?",
     "answer": "Bald eagle",
     "aliases": [
       "Bald eagles"
     ],
     "fact": "Bald eagles were removed from the U.S. endangered species list in 2007 after a long recovery.",
-    "difficulty": 0.35
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "852d6133c39f47344ad70fd2b6ed968d",
     "topic": "animals",
     "subtopic": "endangered and extinct species",
-    "question": "What giant flightless bird of New Zealand was hunted to extinction after humans arrived?",
+    "context": "Before human settlement, New Zealand had giant grazing birds.",
+    "question": "What name is given to those extinct wingless birds?",
     "answer": "Moa",
     "aliases": [
       "Moas",
       "Giant moa"
     ],
     "fact": "Moa had no wings at all, and they were ratites, closely related to kiwis, emus and ostriches.",
-    "difficulty": 0.66
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "5143a645cc5ae303dbbe1a58cda893ad",
     "topic": "animals",
     "subtopic": "animal behavior",
-    "question": "What term describes animal societies with a single breeding queen and many sterile workers?",
+    "context": "Honeybees divide reproduction and labor among different castes.",
+    "question": "What adjective describes societies with cooperative brood care, overlapping generations and reproductive division of labor?",
     "answer": "Eusocial",
     "aliases": [
       "Eusociality"
     ],
     "fact": "Naked mole-rats are among the few mammals to live like ant colonies, with a single breeding queen and workers who dig tunnels.",
-    "difficulty": 0.75
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "857349f5914130c3c7089871b225bd5f",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "What Arctic whale is famous for its long spiral tusk?",
+    "context": "Beneath Arctic sea ice",
+    "question": "Which whale grows a spiral tusk from an upper tooth?",
     "answer": "Narwhal",
     "aliases": [
       "Narwhals"
     ],
     "fact": "A narwhal's tusk is actually an elongated canine tooth that can grow up to about three meters long.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "e06960b4ad643da1a24aff85c81f170d",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "What ancient, lobe-finned fish was thought extinct for millions of years until 1938?",
+    "context": "In 1938, a South African museum curator examined an unusual blue fish.",
+    "question": "Which lobe-finned fish belonged to a lineage then known only from fossils?",
     "answer": "Coelacanth",
     "aliases": [
       "Coelacanths"
     ],
     "fact": "Coelacanths have a hinge in their skull that lets them open their mouths unusually wide.",
-    "difficulty": 0.8
+    "difficulty": 0.85
   },
   {
+    "sourceKey": "f6e0e1ad116e119b60d49a293705404e",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "Which eight-armed sea animal is famous for escaping from aquarium tanks?",
+    "context": "An aquarium lid can pose little challenge for a clever mollusk.",
+    "question": "Which eight-armed animal is famous for escaping its tank?",
     "answer": "Octopus",
     "aliases": [
       "Octopuses",
       "Octopi"
     ],
     "fact": "About two-thirds of an octopus's neurons are in its arms, which can taste and act partly on their own.",
-    "difficulty": 0.35
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "d1469ab9aa50248cbcc8c766b8dfef2b",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "What slow-moving rainforest animal spends most of its life hanging from branches?",
+    "context": "High in the canopy of Central and South America",
+    "question": "Which slow-moving mammal hangs from branches with long curved claws?",
     "answer": "Sloth",
     "aliases": [
       "Sloths"
     ],
     "fact": "Sloths climb down to the forest floor only about once a week, to go to the toilet.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "2db96f64e7b3ed7b5b1943e6a2fede54",
     "topic": "animals",
     "subtopic": "dogs, cats and horses",
-    "question": "Which small Welsh herding dog has a fox-like face and a very low body?",
+    "context": "In Welsh farming country",
+    "question": "Which short-legged herding dog comes in Pembroke and Cardigan varieties?",
     "answer": "Corgi",
     "aliases": [
       "Corgis",
       "Pembroke Welsh corgi"
     ],
     "fact": "Corgis were bred to herd cattle, and their low height helped them dodge kicks from the livestock they moved.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "e6ee62967ce9d785ea7b20e10179e71e",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "What flightless New Zealand bird has nostrils at the very tip of its long bill?",
+    "context": "On a New Zealand forest floor after dark",
+    "question": "Which flightless bird finds prey using nostrils near the tip of its bill?",
     "answer": "Kiwi",
     "aliases": [
       "Kiwis",
       "Brown kiwi"
     ],
     "fact": "A kiwi's egg can weigh about 20 percent of the female's body weight, a huge egg relative to the bird.",
-    "difficulty": 0.65
+    "difficulty": 0.51
   },
   {
+    "sourceKey": "079ccfe17d7fe4627beeb23ccf8e371a",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "What social insect makes honey and lives in colonies with a single queen?",
+    "context": "In a beekeeper's hive",
+    "question": "Which social insect turns nectar into a food it stores in wax cells?",
     "answer": "Honeybee",
     "aliases": [
       "Honey bee",
@@ -1007,12 +1179,14 @@
       "Honey bees"
     ],
     "fact": "A honeybee's wings beat roughly 200 times per second, which creates the buzzing sound you hear.",
-    "difficulty": 0.15
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "1883596dbf5cf9f1a50b7b55f2c0c0fd",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "Which insect is famous for a long migration to Mexico?",
+    "context": "Each autumn in eastern North America",
+    "question": "Which orange-and-black butterfly migrates to mountain forests in Mexico?",
     "answer": "Monarch butterfly",
     "aliases": [
       "Monarch",
@@ -1020,12 +1194,14 @@
       "Monarch butterflies"
     ],
     "fact": "The generation that migrates south lives about eight months, far longer than the summer generations that live only weeks.",
-    "difficulty": 0.45
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "2450db8c4b375fb5d9b5730da071d8e0",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What is the largest living sea turtle species?",
+    "context": "At sea, one turtle can chase jellyfish into very deep water.",
+    "question": "Which giant sea turtle has a leathery shell instead of hard plates?",
     "answer": "Leatherback",
     "aliases": [
       "Leatherback turtle",
@@ -1033,46 +1209,54 @@
       "Leatherbacks"
     ],
     "fact": "Leatherback turtles have been recorded diving more than 1,000 meters deep, among the deepest dives of any reptile.",
-    "difficulty": 0.4
+    "difficulty": 0.68
   },
   {
+    "sourceKey": "837485cd99860d981b857e5e79b72f9f",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "What tiny nocturnal primate has eyes that are bigger than its brain?",
+    "context": "On Southeast Asian islands, a tiny primate hunts insects at night.",
+    "question": "Which long-fingered primate has enormous eyes fixed in their sockets?",
     "answer": "Tarsier",
     "aliases": [
       "Tarsiers"
     ],
     "fact": "A tarsier's name comes from its elongated tarsus, the long ankle bones that power its astonishing leaps.",
-    "difficulty": 0.7
+    "difficulty": 0.84
   },
   {
+    "sourceKey": "8e4e8c27fb2bee78fa2558d134929b5e",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What Australian snake has the most toxic venom of any land snake?",
+    "context": "Australia's semi-arid interior is home to a relative of the coastal taipan.",
+    "question": "Which snake, named for where it lives, hunts rodents in cracks in dry soil?",
     "answer": "Inland taipan",
     "aliases": [
       "Inland taipans",
       "Fierce snake"
     ],
-    "fact": "A single inland taipan bite carries enough venom to kill around 100 adult men, though these snakes are shy.",
+    "fact": "Inland taipans feed mainly on small mammals in the dry grasslands of central Australia.",
     "difficulty": 0.85
   },
   {
+    "sourceKey": "333040eadf5b4dbd7db8961f6db75c1b",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "Which insect order, whose name means toothed, includes dragonflies and damselflies?",
+    "context": "Entomologists group dragonflies and damselflies together.",
+    "question": "What is the name of their order, from a Greek word for tooth?",
     "answer": "Odonata",
     "aliases": [
       "Odonates"
     ],
     "fact": "Dragonfly nymphs can spend years underwater hunting before they climb out, split their skin, and emerge as flying adults.",
-    "difficulty": 0.8
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "24d14199d04db278e130082b8216dcc8",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "Which large semi-aquatic African mammal is the closest living relative of whales?",
+    "context": "Whales have a surprising relative among African river animals.",
+    "question": "Which large hoofed mammal is their closest living land-dwelling relative?",
     "answer": "Hippopotamus",
     "aliases": [
       "Hippo",
@@ -1080,102 +1264,116 @@
       "Hippopotami"
     ],
     "fact": "Hippos produce a red-tinted fluid that acts as a natural sunscreen and has antibacterial properties.",
-    "difficulty": 0.66
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "010ca0f5a5d4d9573408e9e7294d23cc",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "What clown-faced seabird nests in burrows?",
+    "context": "In a North Atlantic nesting colony",
+    "question": "Which burrow-nesting seabird has a large, brightly striped bill?",
     "answer": "Puffin",
     "aliases": [
       "Puffins",
       "Atlantic puffin"
     ],
     "fact": "Puffins can carry more than ten small fish crosswise in their bills at once.",
-    "difficulty": 0.25
+    "difficulty": 0.43
   },
   {
+    "sourceKey": "c5358667a22c68dc9c948072b7b91db0",
     "topic": "animals",
     "subtopic": "animal behavior",
-    "question": "What small desert mongoose often stands upright on guard for its group?",
+    "context": "On a lookout post in southern Africa",
+    "question": "Which small mongoose takes turns standing upright to watch for predators?",
     "answer": "Meerkat",
     "aliases": [
       "Meerkats",
       "Suricate"
     ],
     "fact": "Meerkat parents teach pups to handle scorpions by bringing them prey with the stingers removed.",
-    "difficulty": 0.4
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "f3f93c586e0daffd3fcad16286ea67fa",
     "topic": "animals",
     "subtopic": "ocean life",
-    "question": "Which whale holds the deepest recorded dive of any mammal, near 3,000 meters?",
+    "context": "A tagged whale descended nearly three kilometers off California.",
+    "question": "Which whale species, named for a French naturalist, made the record-setting dive?",
     "answer": "Cuvier's beaked whale",
     "aliases": [
       "Cuvier's whale",
-      "Beaked whale",
       "Cuvier"
     ],
     "fact": "Cuvier's beaked whales have been recorded diving nearly 3,000 meters deep and staying submerged for more than two hours.",
-    "difficulty": 0.75
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "dac4ce7f032ff82081a9bb7fa9b1eb14",
     "topic": "animals",
     "subtopic": "insects and bugs",
-    "question": "Which stinging insect builds papery nests from chewed-up wood fibers?",
+    "context": "Under the eaves, a colony builds a gray hanging nest.",
+    "question": "What kind of stinging insect makes that papery material from wood fibers?",
     "answer": "Wasp",
     "aliases": [
       "Wasps"
     ],
     "fact": "Paper wasps can recognize individual wasp faces from their markings, a skill scientists have documented in recent years.",
-    "difficulty": 0.5
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "cfd44b8e9a3136c4bb1500888bdab69b",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "Which lizard of Central American rainforests can run across water on its hind legs?",
+    "context": "Near streams in Central America",
+    "question": "Which lizard nicknamed the Jesus Christ lizard can sprint across water?",
     "answer": "Basilisk",
     "aliases": [
       "Basilisk lizard",
       "Basilisk lizards"
     ],
     "fact": "Basilisk lizards run across water in short bursts, slapping the surface with their large feet to create air pockets.",
-    "difficulty": 0.45
+    "difficulty": 0.78
   },
   {
+    "sourceKey": "6dedd03eb288b4c0ae53f99d73a86d7f",
     "topic": "animals",
     "subtopic": "reptiles and amphibians",
-    "question": "What frog of North American forests can survive being frozen solid?",
+    "context": "Under leaf litter during a North American winter",
+    "question": "Which brown frog tolerates freezing in parts of its body?",
     "answer": "Wood frog",
     "aliases": [
       "Wood frogs"
     ],
     "fact": "Wood frogs stop breathing and their heart stops beating during deep winter freezing, then restart when they thaw.",
-    "difficulty": 0.45
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "5263efa9e1f8ba059598d050fd1bb38e",
     "topic": "animals",
     "subtopic": "mammals",
-    "question": "What is the largest living member of the deer family?",
+    "context": "In the boreal forests of North America",
+    "question": "Which member of the deer family has broad, palmate antlers and is the largest living deer?",
     "answer": "Moose",
     "aliases": [
       "Eurasian elk",
       "Mooses"
     ],
     "fact": "Moose antlers can span more than 1.8 meters across, and males shed and regrow them every year.",
-    "difficulty": 0.25
+    "difficulty": 0.35
   },
   {
+    "sourceKey": "8dbd3068b6ce91d3b44122382a49e2bf",
     "topic": "animals",
     "subtopic": "birds",
-    "question": "Which bird with extravagant tail feathers is India's national bird?",
+    "context": "In a courtship display, a bird fans feathers patterned with colorful eyes.",
+    "question": "What do we call the male of India's national bird?",
     "answer": "Peacock",
     "aliases": [
-      "Peafowl",
-      "Indian peafowl",
-      "Peacocks"
+      "Peacocks",
+      "Indian peacock"
     ],
-    "fact": "A peacock's feather blues come from tiny structures that scatter light, not from any blue pigment in the feather.",
-    "difficulty": 0.4
+    "fact": "The colorful feathers in the male's display actually grow from his back, just above the tail.",
+    "difficulty": 0.29
   }
 ]

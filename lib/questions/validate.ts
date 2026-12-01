@@ -4,8 +4,10 @@ import { mentionsAnswer, normalizeAnswer } from "../answer";
 // checker and importer run exactly the same rules.
 
 export type AuthoredQuestion = {
+  sourceKey?: string;
   topic: string;
   subtopic?: string;
+  context: string;
   question: string;
   answer: string;
   aliases: string[];
@@ -36,7 +38,12 @@ export function validateQuestion(q: AuthoredQuestion, expectedTopic?: string): I
   if (typeof q.topic !== "string" || !q.topic) err("topic is missing");
   else if (expectedTopic && q.topic !== expectedTopic) err(`topic "${q.topic}" should be "${expectedTopic}"`);
 
-  // The anchor and ask live together so every card stands alone.
+  if (q.sourceKey !== undefined && (typeof q.sourceKey !== "string" || !/^[a-zA-Z0-9_-]{1,64}$/.test(q.sourceKey))) err("invalid sourceKey");
+  if (typeof q.context !== "string" || !q.context.trim()) err("context is missing");
+  else {
+    if (q.context.length > 160 || words(q.context) > 26) err("context exceeds 26 words or 160 characters");
+    if (q.context.includes("___") || q.context.trim().endsWith("?")) err("context must introduce the question");
+  }
   if (typeof q.question !== "string" || !q.question.trim()) err("question is missing");
   else {
     const n = words(q.question);
@@ -58,14 +65,15 @@ export function validateQuestion(q: AuthoredQuestion, expectedTopic?: string): I
         q.question,
       );
     if (vagueReference) {
-      err("question contains a vague reference; include the subject inside the question");
+      warn("check that the introductory line clearly identifies the referenced subject");
     }
   }
 
   if (typeof q.answer !== "string" || !normalizeAnswer(q.answer)) err("answer is missing");
   else {
     const n = words(q.answer);
-    if (n > 4) err(`answer too long (${n} words, max 4)`);
+    const hasShortForm = Array.isArray(q.aliases) && q.aliases.some(a => typeof a === "string" && words(a) > 0 && words(a) <= 4);
+    if (n > 4 && !hasShortForm) err("long display answer needs a typeable alias of four words or fewer");
     else if (n > 2) warn(`answer is ${n} words; make sure the short forms people type are aliases`);
     if (q.answer.length > 40) err(`answer too long (${q.answer.length} chars, max 40)`);
   }
@@ -81,6 +89,9 @@ export function validateQuestion(q: AuthoredQuestion, expectedTopic?: string): I
     const aliases = q.aliases.filter((a) => typeof a === "string");
     if (mentionsAnswer(q.question, q.answer, aliases)) {
       err("question gives away the answer (it contains the answer or an alias)");
+    }
+    if (typeof q.context === "string" && mentionsAnswer(q.context, q.answer, aliases)) {
+      err("context gives away the answer (it contains the answer or an alias)");
     }
   }
 
@@ -104,9 +115,12 @@ export function validateBatch(qs: AuthoredQuestion[]): { index: number; issue: I
   const out: { index: number; issue: Issue }[] = [];
   const questions = new Map<string, number>();
   const answers = new Map<string, number>();
+  const keys = new Set<string>();
   qs.forEach((q, i) => {
     if (!q || typeof q.question !== "string" || typeof q.answer !== "string") return;
-    const qk = normalizeAnswer(q.question);
+    if (q.sourceKey && keys.has(q.sourceKey)) out.push({ index: i, issue: { level: "error", message: "duplicate sourceKey" } });
+    if (q.sourceKey) keys.add(q.sourceKey);
+    const qk = normalizeAnswer(`${q.context ?? ""} ${q.question}`);
     const seenQuestion = questions.get(qk);
     if (seenQuestion !== undefined) {
       out.push({ index: i, issue: { level: "error", message: `duplicate of #${seenQuestion}` } });

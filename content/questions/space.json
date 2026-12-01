@@ -1,333 +1,398 @@
 [
   {
+    "sourceKey": "b56b921fc008b7197132908dbc248e39",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "What enormous storm has swirled in Jupiter's atmosphere for centuries?",
+    "context": "On the face of Jupiter",
+    "question": "What is the vast oval storm visible in the planet's southern hemisphere called?",
     "answer": "Great Red Spot",
     "aliases": [
       "The Great Red Spot",
       "GRS"
     ],
     "fact": "The Great Red Spot is wider than Earth, although observations show that the storm has been shrinking.",
-    "difficulty": 0.15
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "28ccd9f3c4fc812f6f1244a48f7fbc53",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "Which planet is known as the Red Planet?",
+    "context": "Seen from Earth, our next-door neighbor looks rusty.",
+    "question": "Which world is nicknamed the Red Planet?",
     "answer": "Mars",
     "aliases": [],
     "fact": "Mars is home to dust storms so large they can cover the entire planet, sometimes lasting for weeks.",
-    "difficulty": 0.12
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "786d4de86e960b33c301c30896c543a7",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "Which planet is the largest in our solar system?",
+    "context": "Among the eight planets orbiting the Sun",
+    "question": "Which planet is the largest?",
     "answer": "Jupiter",
     "aliases": [],
     "fact": "Jupiter is so massive that it holds more than twice the mass of all the other planets combined.",
-    "difficulty": 0.12
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "26a67ce7694ff29cbe8bdf57c950c92f",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "Which planet is famous for its rings?",
+    "context": "Through a small telescope",
+    "question": "Which planet is best known for its broad, bright rings?",
     "answer": "Saturn",
     "aliases": [],
     "fact": "Saturn's rings are mostly water ice, made of countless particles from dust grains to boulders, each orbiting the planet.",
-    "difficulty": 0.2
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "0434162b85d07d24dc2259d92e188383",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "Which planet has a day longer than its year?",
+    "context": "On one rocky planet, a rotation takes 243 Earth days.",
+    "question": "Which planet spins more slowly than it orbits the Sun?",
     "answer": "Venus",
     "aliases": [],
     "fact": "One day on Venus lasts about 243 Earth days, while its year is only about 225, so the planet rotates very slowly.",
-    "difficulty": 0.45
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "087db0fd6b3015ec86cdd895639f010e",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "Which planet is farthest from the Sun among the eight planets?",
+    "context": "Traveling outward beyond Uranus",
+    "question": "Which of the eight planets comes last?",
     "answer": "Neptune",
     "aliases": [],
     "fact": "Neptune was the first planet found through mathematical prediction, and it orbits about thirty times farther from the Sun than Earth.",
-    "difficulty": 0.4
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "b93c6430b6cb0cc891cb8cc1d3268fac",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "Which planet is tipped over on its side?",
+    "context": "Among the outer planets",
+    "question": "Which ice giant rotates almost on its side?",
     "answer": "Uranus",
     "aliases": [],
     "fact": "Uranus is tilted about 98 degrees, so each of its seasons lasts about 21 Earth years.",
-    "difficulty": 0.5
+    "difficulty": 0.44
   },
   {
+    "sourceKey": "488aac5c8657d117309a9928fab2926d",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "Which rocky planet is the largest?",
+    "context": "The inner solar system has four rocky planets.",
+    "question": "Which of the four is largest?",
     "answer": "Earth",
     "aliases": [
       "the Earth",
       "Terra"
     ],
     "fact": "Earth is the densest planet in the solar system, with an average density of about 5.5 grams per cubic centimeter.",
-    "difficulty": 0.4
+    "difficulty": 0.24
   },
   {
+    "sourceKey": "9077c6ee1573cfabb6ea2d8181166983",
     "topic": "space",
     "subtopic": "the planets",
-    "question": "What category was Pluto moved into in 2006?",
+    "context": "Astronomers revised their classification of Pluto in 2006.",
+    "question": "What two-word category does Pluto now belong to?",
     "answer": "Dwarf planet",
     "aliases": [
       "dwarf planets",
       "dwarf"
     ],
     "fact": "Pluto's bright, heart-shaped plain, named Sputnik Planitia, is made largely of frozen nitrogen.",
-    "difficulty": 0.5
+    "difficulty": 0.35
   },
   {
+    "sourceKey": "4f89146c912ed5481f797eded4eb189f",
     "topic": "space",
     "subtopic": "moons",
-    "question": "What is Earth's natural satellite called?",
+    "context": "Orbiting our home planet",
+    "question": "What is Earth's only natural satellite called?",
     "answer": "Moon",
     "aliases": [
       "the Moon",
       "Luna"
     ],
     "fact": "The Moon is drifting away from Earth by about 3.8 centimeters a year, roughly as fast as fingernails grow.",
-    "difficulty": 0.1
+    "difficulty": 0.07
   },
   {
+    "sourceKey": "15a39ba7283691332c86840c3e11afa1",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which Jupiter moon is the most volcanically active body in the solar system?",
+    "context": "Jupiter's gravity stretches and squeezes its innermost large moon.",
+    "question": "Which moon is covered in active volcanoes?",
     "answer": "Io",
     "aliases": [],
     "fact": "Io's volcanoes are so powerful that they hurl sulfur plumes hundreds of kilometers into space.",
-    "difficulty": 0.4
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "fbc91a34412a50c3037712a93ad72068",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which Saturn moon has a dense atmosphere and methane lakes?",
+    "context": "On one of Saturn's moons, liquid methane falls as rain.",
+    "question": "Which of Saturn's moons is its largest?",
     "answer": "Titan",
     "aliases": [],
     "fact": "Titan has lakes and rivers of liquid methane and ethane, the only other world with stable liquid on its surface.",
-    "difficulty": 0.3
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "e1467bda8d0f41fcf540c181fc0f01a5",
     "topic": "space",
     "subtopic": "moons",
-    "question": "What is the name of the larger of Mars's two moons?",
+    "context": "Mars has two small moons named for fear and terror.",
+    "question": "Which is larger and orbits closer to Mars?",
     "answer": "Phobos",
     "aliases": [],
     "fact": "Phobos orbits so closely that it is slowly spiraling inward and will eventually crash into or break apart on Mars.",
-    "difficulty": 0.3
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "37617e112920db65879a3189b7b3f631",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which small icy moon of Saturn shoots water-vapor jets from its south pole?",
+    "context": "The Cassini spacecraft saw plumes erupting from stripes near a moon's south pole.",
+    "question": "Which small icy moon of Saturn produced the plumes?",
     "answer": "Enceladus",
     "aliases": [],
     "fact": "Enceladus's geysers erupt from long cracks called tiger stripes, and the spray helps feed Saturn's E ring.",
-    "difficulty": 0.45
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "bfc37a32f2a1277f910d13c7aef04865",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which of Jupiter's moons is being described?",
+    "context": "Beyond Io, a cracked ice shell hides a probable ocean.",
+    "question": "Which moon of Jupiter is the target of NASA's Clipper mission?",
     "answer": "Europa",
     "aliases": [],
     "fact": "Europa's icy surface has very few impact craters, because fresh ice keeps covering the old damage.",
-    "difficulty": 0.5
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "842ae7a6f4a7ffe100ea28583a59bfae",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which largest moon of Neptune travels backward around its planet?",
+    "context": "Most large moons orbit in the direction their planets spin.",
+    "question": "Which large moon goes the opposite way around Neptune?",
     "answer": "Triton",
     "aliases": [],
     "fact": "Triton is slowly spiraling toward Neptune and is expected to be torn apart in a few billion years.",
-    "difficulty": 0.55
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "55abb01fb30b01b49e8fa8b262a7f565",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which moon of Uranus has cliffs taller than Mount Everest?",
+    "context": "Voyager 2 photographed a patchwork landscape and the Verona Rupes cliff in 1986.",
+    "question": "Which small moon of Uranus was it?",
     "answer": "Miranda",
     "aliases": [],
     "fact": "The cliff Verona Rupes on Miranda is about twenty kilometers high, more than twice the height of Mount Everest.",
-    "difficulty": 0.7
+    "difficulty": 0.88
   },
   {
+    "sourceKey": "143f299b9c90c1ef956ef94190a89385",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which spongy-looking moon of Saturn tumbles chaotically?",
-    "answer": "Hyperion",
-    "aliases": [],
-    "fact": "Hyperion tumbles chaotically instead of spinning steadily, so its orientation cannot be predicted for long.",
-    "difficulty": 0.8
+    "context": "Every month, sunlight illuminates different portions of the Moon that we can see.",
+    "question": "What phase shows the entire near side as a bright circle?",
+    "answer": "Full moon",
+    "aliases": [
+      "Full"
+    ],
+    "fact": "A full Moon rises around sunset because it sits opposite the Sun in Earth's sky.",
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "8b5aac767f3667a4461482529eb9fbf7",
     "topic": "space",
     "subtopic": "moons",
-    "question": "Which largest moon of Jupiter is bigger than Mercury?",
+    "context": "On a scale drawing, Mercury would be smaller than one of Jupiter's moons.",
+    "question": "Which moon is the largest in the solar system?",
     "answer": "Ganymede",
     "aliases": [],
     "fact": "Ganymede is the only moon known to generate its own magnetic field, powered by a churning liquid iron core.",
-    "difficulty": 0.3
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "c6cf3e8183d43407447022f5d17f4e30",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "What do we call the star at the center of our solar system?",
+    "context": "At the center of our solar system",
+    "question": "Which star supplies Earth's daylight?",
     "answer": "Sun",
     "aliases": [
       "the Sun",
       "Sol"
     ],
     "fact": "Sunlight takes about eight minutes to travel roughly 150 million kilometers from the Sun to Earth.",
-    "difficulty": 0.08
+    "difficulty": 0.05
   },
   {
+    "sourceKey": "f6c0d2f49bf5f7b89d850c604d04b9bf",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "Which element makes up most of the Sun?",
+    "context": "Deep inside the Sun, fusion turns one element into helium.",
+    "question": "What is the Sun's most abundant element?",
     "answer": "Hydrogen",
     "aliases": [
       "H"
     ],
     "fact": "About three quarters of the Sun's mass is hydrogen, and nearly all the rest is helium.",
-    "difficulty": 0.3
+    "difficulty": 0.32
   },
   {
+    "sourceKey": "58073888397ce1cc42be19c6432593e4",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "Which nearest star is too faint to see with the naked eye, even though it is our closest stellar neighbor?",
+    "context": "The Alpha Centauri system includes a faint red dwarf.",
+    "question": "Which member is the nearest star to the Sun?",
     "answer": "Proxima Centauri",
     "aliases": [
       "Proxima",
       "Proxima Cen"
     ],
     "fact": "Proxima Centauri is too faint to see with the naked eye, even though it is our closest stellar neighbor.",
-    "difficulty": 0.33
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "4abc83240c20fad2094d7785a80cd13c",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "What is the swollen late stage of a Sun-like star's life called?",
+    "context": "A Sun-like star expands as its core runs low on hydrogen.",
+    "question": "What two-word name describes the swollen, cooler star?",
     "answer": "Red giant",
     "aliases": [
       "red giants",
       "giant star"
     ],
     "fact": "In a few billion years the Sun may swell so much that it engulfs Mercury and Venus, and possibly Earth.",
-    "difficulty": 0.4
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "ca181464affcaf5fc444626d4577719a",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "Which streaming-and-creator platform co-founded by Standard's team became a home for ad-free educational creators like many from YouTube essay culture?",
+    "context": "In Orion's sword, young stars form in a vast cloud.",
+    "question": "What is the general term for a cloud of gas and dust in space?",
     "answer": "Nebula",
     "aliases": [
       "Nebulae"
     ],
     "fact": "The Orion Nebula, about 1,300 light-years away, is a star nursery visible to the naked eye as a fuzzy patch.",
-    "difficulty": 0.5
+    "difficulty": 0.46
   },
   {
+    "sourceKey": "7bd9ec77acc8d6786ea7fda30ce5e7ab",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "Which star dimmed dramatically in 2019 and 2020, puzzling astronomers around the world?",
+    "context": "At Orion's shoulder, a reddish supergiant briefly became much fainter.",
+    "question": "Which star experienced the Great Dimming in 2019 and 2020?",
     "answer": "Betelgeuse",
     "aliases": [
       "Alpha Orionis"
     ],
     "fact": "Betelgeuse dimmed dramatically in 2019 and 2020, puzzling astronomers around the world.",
-    "difficulty": 0.45
+    "difficulty": 0.74
   },
   {
+    "sourceKey": "4cd1262e9ed8540919cf14c01a78cc7a",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "Which diagram plots stars by luminosity and surface temperature?",
-    "answer": "Hertzsprung-Russell",
+    "context": "Like distant points of light in the night sky, the Sun shines by fusing atoms in its core.",
+    "question": "What kind of astronomical object is the Sun?",
+    "answer": "Star",
     "aliases": [
-      "Hertzsprung-Russell diagram",
-      "Hertzsprung Russell",
-      "H-R diagram",
-      "HR diagram"
+      "A star",
+      "Yellow dwarf",
+      "Main sequence star"
     ],
-    "fact": "Ejnar Hertzsprung and Henry Norris Russell developed it independently in the early 1910s.",
-    "difficulty": 0.65
+    "fact": "The Sun looks much bigger than the other stars because it is so much closer to Earth.",
+    "difficulty": 0.08
   },
   {
+    "sourceKey": "0332796b13133f9d8c2e9cddeb8fe6e3",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "What are dense spinning stellar remnants whose beams appear as regular pulses called?",
+    "context": "A beam from a spinning stellar remnant sweeps past us like a lighthouse.",
+    "question": "What do astronomers call a neutron star detected by its regular pulses?",
     "answer": "Pulsar",
     "aliases": [
       "Pulsars"
     ],
     "fact": "The first pulsar was found in 1967 by graduate student Jocelyn Bell Burnell, who briefly nicknamed its signal LGM-1, for Little Green Men.",
-    "difficulty": 0.75
+    "difficulty": 0.68
   },
   {
+    "sourceKey": "9f4f9665393226df4c4baf20bfdb2ad0",
     "topic": "space",
     "subtopic": "the Sun and stars",
-    "question": "Which brightest star B, the white dwarf companion, is so dense that a teaspoon of its material would weigh several tons on Earth?",
+    "context": "Look in Canis Major, the constellation of the Great Dog.",
+    "question": "Which star is the brightest in Earth's night sky?",
     "answer": "Sirius",
     "aliases": [
       "Dog Star",
       "Alpha Canis Majoris"
     ],
     "fact": "Sirius B, the white dwarf companion, is so dense that a teaspoon of its material would weigh several tons on Earth.",
-    "difficulty": 0.7
+    "difficulty": 0.54
   },
   {
+    "sourceKey": "58032f67c8576289fbd3c163869ca0cf",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "What is the name of our home galaxy?",
+    "context": "Seen on a dark night, our galaxy forms a pale band overhead.",
+    "question": "What is our home galaxy called?",
     "answer": "Milky Way",
     "aliases": [
       "the Milky Way",
       "Milkyway"
     ],
     "fact": "Light from one edge of the Milky Way takes about 100,000 years to reach the other side of the galaxy.",
-    "difficulty": 0.1
+    "difficulty": 0.14
   },
   {
+    "sourceKey": "748144a7762f0be039600de0e7fb54c8",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "What is the name of the nearest large galaxy to the Milky Way?",
+    "context": "On a clear autumn night in the north, a faint oval can be seen beyond our galaxy.",
+    "question": "What is the nearest large spiral galaxy to the Milky Way?",
     "answer": "Andromeda",
     "aliases": [
       "Andromeda Galaxy",
       "M31"
     ],
     "fact": "Andromeda and the Milky Way are on a collision course and are expected to merge in about four and a half billion years.",
-    "difficulty": 0.25
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "876feacbe827c5dca842a746db1f06a0",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "What name is given to the event thought to have begun the universe?",
+    "context": "Distant galaxies appear to be moving apart, and space is filled with a faint microwave glow.",
+    "question": "What two-word model traces the expanding universe back to a hot, dense early state?",
     "answer": "Big Bang",
     "aliases": [
       "the Big Bang",
       "Big Bang theory"
     ],
     "fact": "The name was coined mockingly by astronomer Fred Hoyle, who did not believe in the idea.",
-    "difficulty": 0.4
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "0e5d25b4abebd3cdb7560e0477c75068",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "Which value describes the universe's present rate of expansion?",
+    "context": "More distant galaxies generally recede faster.",
+    "question": "What constant relates a galaxy's distance to its recession speed today?",
     "answer": "Hubble constant",
     "aliases": [
       "Hubble parameter",
@@ -335,34 +400,40 @@
       "H0"
     ],
     "fact": "Different methods currently give conflicting measurements of the Hubble constant, a puzzle called the Hubble tension.",
-    "difficulty": 0.65
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "479acb783190d6acd66d20d7f612bf8b",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "What is the name of the small family of galaxies that includes the Milky Way?",
+    "context": "The Milky Way and Andromeda have dozens of smaller galactic neighbors.",
+    "question": "What two-word name describes their family of galaxies?",
     "answer": "Local Group",
     "aliases": [
       "Local Galaxy Group"
     ],
     "fact": "The Local Group is dominated by two giant spirals, the Milky Way and Andromeda, which are heading toward each other.",
-    "difficulty": 0.5
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "f8bfde286721c294c042171062d12ef4",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "Vera Rubin's astronomical research demonstrated evidence for the existence of which cosmic phenomenon?",
+    "context": "Stars near the edges of galaxies orbit faster than visible matter alone predicts.",
+    "question": "What unseen form of matter helps explain Vera Rubin's observations?",
     "answer": "Dark matter",
     "aliases": [
       "dark matter"
     ],
     "fact": "Dark matter is thought to make up about 85 percent of all the matter in the universe, yet it has never been seen directly.",
-    "difficulty": 0.55
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "a6ea15dafa3532b704bb75bff3ef5baf",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "What are the enormous, nearly empty regions between galaxy filaments called?",
+    "context": "On the largest scales, galaxies trace a cosmic web.",
+    "question": "What are the vast, sparsely populated regions between the filaments called?",
     "answer": "Voids",
     "aliases": [
       "Void",
@@ -370,34 +441,40 @@
       "Cosmic void"
     ],
     "fact": "The Bootes Void is so large that the entire Milky Way would fit inside it with plenty of room to spare.",
-    "difficulty": 0.7
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "11341fc3f5006f388b93919ecb18a553",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "What is the stretching of distant galaxies' light toward longer wavelengths called?",
+    "context": "Light from a receding galaxy gets stretched.",
+    "question": "What is the name for the shift toward longer wavelengths?",
     "answer": "Redshift",
     "aliases": [
       "Red shift",
       "Cosmological redshift"
     ],
     "fact": "The light from the most distant galaxies is stretched so far that it arrives as infrared rather than visible colors.",
-    "difficulty": 0.65
+    "difficulty": 0.57
   },
   {
+    "sourceKey": "87ea58c6380fe58f58558c0cddf4d71a",
     "topic": "space",
     "subtopic": "galaxies and the universe",
-    "question": "Which astronomical object or mission makes up roughly two thirds of the universe's total energy, yet no one knows what it actually is?",
+    "context": "Distant supernovae showed that cosmic expansion is speeding up.",
+    "question": "What name do astronomers give the unknown cause of that acceleration?",
     "answer": "Dark energy",
     "aliases": [
       "dark energy"
     ],
     "fact": "Dark energy makes up roughly two thirds of the universe's total energy, yet no one knows what it actually is.",
-    "difficulty": 0.85
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "38a384da48278e55de46362a68520577",
     "topic": "space",
     "subtopic": "the Moon landings",
+    "context": "During Apollo 11 in July 1969",
     "question": "Who was the first person to step onto the Moon?",
     "answer": "Neil Armstrong",
     "aliases": [
@@ -405,36 +482,42 @@
       "Neil Alden Armstrong"
     ],
     "fact": "With no wind or rain on the Moon, the footprints from the Apollo 11 landing may survive for millions of years.",
-    "difficulty": 0.08
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "5024622ba533075599f779e26f0df05a",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "What is the surname of the astronaut who stayed in orbit?",
-    "answer": "Collins",
+    "context": "During Apollo 11, Armstrong and Aldrin descended to the lunar surface.",
+    "question": "Who stayed in lunar orbit aboard Columbia?",
+    "answer": "Michael Collins",
     "aliases": [
-      "Michael Collins",
+      "Collins",
       "Mike Collins"
     ],
     "fact": "Michael Collins circled the far side of the Moon alone, out of radio contact with Earth for about an hour each orbit.",
-    "difficulty": 0.3
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "0fe0490e8372d5dda6671b57a208679d",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "What is two strokes under par on a hole called?",
+    "context": "Apollo 11 had separate craft for the trip home and the landing.",
+    "question": "What was the call sign of its lunar module?",
     "answer": "Eagle",
     "aliases": [
       "Eagle lunar module",
       "Lunar Module Eagle"
     ],
-    "fact": "When Eagle touched down, its descent engine had only seconds of fuel left, a famously close call.",
-    "difficulty": 0.2
+    "fact": "The mission patch showed a bird descending toward the lunar surface with an olive branch in its talons.",
+    "difficulty": 0.55
   },
   {
+    "sourceKey": "8695650b475438839a5e807a790d4cca",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "Which Apollo mission survived an oxygen-tank explosion before returning safely to Earth?",
+    "context": "On the way to the Moon in 1970, three astronauts had to abandon their landing.",
+    "question": "Which Apollo mission was crippled by an oxygen-tank explosion?",
     "answer": "Apollo 13",
     "aliases": [
       "Apollo Thirteen",
@@ -444,21 +527,25 @@
     "difficulty": 0.45
   },
   {
+    "sourceKey": "05a488577f48cba931ee1ac7e652e7fb",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "Who was the last person to walk on the Moon?",
+    "context": "The final Apollo moonwalk took place in December 1972.",
+    "question": "Which Apollo 17 commander was last to step back into the lunar module?",
     "answer": "Eugene Cernan",
     "aliases": [
       "Gene Cernan",
       "Cernan"
     ],
     "fact": "The initials TDC, for his daughter Tracy, were left in the lunar dust, and they may remain there for a very long time.",
-    "difficulty": 0.55
+    "difficulty": 0.84
   },
   {
+    "sourceKey": "d5cd246a64ab67bb19c59e5bf4add5f2",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "What battery-powered vehicle let later Apollo astronauts drive across the Moon?",
+    "context": "Apollo 15 astronauts could explore farther from their landing site.",
+    "question": "What battery-powered vehicle did they drive across the Moon?",
     "answer": "Lunar Rover",
     "aliases": [
       "Rover",
@@ -467,73 +554,83 @@
       "Lunar Roving Vehicle"
     ],
     "fact": "The rover's wheels were woven wire mesh, designed to keep the vehicle rolling over soft and dusty lunar ground.",
-    "difficulty": 0.55
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "65f14461bed0908ff95aa59547dd9871",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "What is the name of the base where the first crewed landing happened?",
+    "context": "After landing, Apollo 11's crew used a new call sign for their landing site.",
+    "question": "What two-word name did Armstrong radio to Houston?",
     "answer": "Tranquility Base",
     "aliases": [
-      "Tranquility",
       "Tranquillity Base",
-      "Sea of Tranquility"
+      "Tranquility"
     ],
     "fact": "Neil Armstrong flew the Eagle manually past a boulder field to reach a smoother spot than the one originally planned.",
-    "difficulty": 0.65
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "c49adf4296cd3d67bcba9911d6926c5a",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "How many Apollo missions landed astronauts on the Moon?",
+    "context": "From Apollo 11 through Apollo 17",
+    "question": "How many Apollo missions actually landed astronauts on the Moon?",
     "answer": "Six",
     "aliases": [
       "6"
     ],
     "fact": "Only twelve people have ever walked on the Moon, and all of them flew on these six landing missions.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "5abd1aab199285437ab92e73ccecd269",
     "topic": "space",
     "subtopic": "the Moon landings",
-    "question": "Who was the commander of the Apollo 12 mission?",
-    "answer": "Pete Conrad",
+    "context": "Apollo astronauts left bootprints in fine lunar dust.",
+    "question": "What everyday weather phenomenon, caused by moving air, is absent on the Moon and cannot blow away the prints?",
+    "answer": "Wind",
     "aliases": [
-      "Conrad",
-      "Charles Conrad",
-      "Charles Pete Conrad"
+      "The wind",
+      "Wind erosion"
     ],
-    "fact": "Pete Conrad was the third person to walk on the Moon, and he stood only about five feet six inches tall.",
-    "difficulty": 0.8
+    "fact": "Micrometeorite impacts slowly disturb the lunar surface, so even undisturbed bootprints will eventually fade.",
+    "difficulty": 0.22
   },
   {
+    "sourceKey": "9350cd35b1254f1da4ff57a2a2139dbd",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Who became the first person in space by orbiting Earth in 1961?",
+    "context": "A Soviet cosmonaut rode Vostok 1 into orbit in 1961.",
+    "question": "Who was the first person in space?",
     "answer": "Yuri Gagarin",
     "aliases": [
       "Gagarin",
       "Yuri"
     ],
     "fact": "Gagarin's flight lasted only 108 minutes, and a crater on the Moon's far side now bears his name.",
-    "difficulty": 0.12
+    "difficulty": 0.53
   },
   {
+    "sourceKey": "447c0bf6d5e43700b6919f9d8c4c23ac",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Who became the first woman in space aboard Vostok 6 in 1963?",
+    "context": "A former parachutist flew alone aboard Vostok 6 in 1963.",
+    "question": "Who was the first woman in space?",
     "answer": "Valentina Tereshkova",
     "aliases": [
       "Tereshkova",
       "Valentina"
     ],
     "fact": "Tereshkova's solo flight lasted nearly three days, and no other woman flew in space for almost two decades.",
-    "difficulty": 0.25
+    "difficulty": 0.77
   },
   {
+    "sourceKey": "c0fec6294f83f14bc6e948fb583e9125",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Who was the second person to walk on the Moon?",
+    "context": "Neil Armstrong stepped out of Apollo 11's lunar module first.",
+    "question": "Who followed him onto the Moon?",
     "answer": "Buzz Aldrin",
     "aliases": [
       "Aldrin",
@@ -541,35 +638,41 @@
       "Edwin Buzz Aldrin"
     ],
     "fact": "In 1969 Buzz Aldrin privately took communion on the Moon, sipping wine and eating bread from a small kit.",
-    "difficulty": 0.3
+    "difficulty": 0.37
   },
   {
+    "sourceKey": "773f6703e87f6d6a27a34052a9d088bb",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Who became the first American to orbit Earth in 1962?",
+    "context": "The capsule Friendship 7 circled Earth three times in 1962.",
+    "question": "Who was the first American to orbit Earth?",
     "answer": "John Glenn",
     "aliases": [
       "Glenn",
       "John Herschel Glenn"
     ],
     "fact": "Glenn returned to space in 1998 at age 77, becoming the oldest person ever to fly in space.",
-    "difficulty": 0.33
+    "difficulty": 0.64
   },
   {
+    "sourceKey": "989df7bafdcfa95b5f4a7ba20892c9c5",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Who became the first American woman in space aboard Challenger in 1983?",
+    "context": "In 1983, NASA launched a physicist aboard the shuttle Challenger.",
+    "question": "Who was the first American woman in space?",
     "answer": "Sally Ride",
     "aliases": [
       "Ride"
     ],
     "fact": "After leaving NASA, Sally Ride co-wrote several children's science books and encouraged young girls to study science.",
-    "difficulty": 0.45
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "79dcc51bace745b052bcc07fb284b589",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Who performed history's first spacewalk in 1965?",
+    "context": "A Soviet cosmonaut floated out of Voskhod 2 on a tether.",
+    "question": "Who made the first spacewalk in 1965?",
     "answer": "Alexei Leonov",
     "aliases": [
       "Leonov",
@@ -577,49 +680,56 @@
       "Aleksei Leonov"
     ],
     "fact": "Leonov's spacesuit swelled in the vacuum so much that he could barely fit back through the airlock and had to vent air.",
-    "difficulty": 0.5
+    "difficulty": 0.87
   },
   {
+    "sourceKey": "387b86fad5e7b88d7288eaec6c121511",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Which Apollo 17 crew member was the first professional geologist to walk on the Moon?",
-    "answer": "Harrison Schmitt",
+    "context": "Outside a spacecraft, an astronaut needs oxygen and protection from the vacuum.",
+    "question": "What wearable outfit provides that protection during a spacewalk?",
+    "answer": "Spacesuit",
     "aliases": [
-      "Jack Schmitt",
-      "Schmitt",
-      "Harrison Hagan Schmitt"
+      "Space suit",
+      "EVA suit"
     ],
-    "fact": "Geologist Harrison Schmitt spotted bright orange soil on the Moon, which turned out to be volcanic glass beads.",
-    "difficulty": 0.7
+    "fact": "A spacewalk suit carries a small life-support system on its back.",
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "107271408b64040037ec773d239e0bae",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "Who became the first African American to fly in space in 1983?",
+    "context": "Known as Guy, a US Air Force pilot launched aboard Challenger in 1983.",
+    "question": "Who was the first African American in space?",
     "answer": "Guion Bluford",
     "aliases": [
       "Bluford",
       "Guion Stewart Bluford"
     ],
     "fact": "Guion Bluford earned a doctorate in aerospace engineering before flying on several space shuttle missions.",
-    "difficulty": 0.8
+    "difficulty": 0.85
   },
   {
+    "sourceKey": "44a1ef007be498e57f4340ba390fc038",
     "topic": "space",
     "subtopic": "astronauts",
-    "question": "What is the name of China's first astronaut?",
+    "context": "China sent Shenzhou 5 into orbit in 2003.",
+    "question": "Who flew aboard it as China's first astronaut?",
     "answer": "Yang Liwei",
     "aliases": [
       "Liwei Yang",
       "Yang"
     ],
     "fact": "Yang Liwei's Shenzhou 5 flight circled Earth fourteen times over about twenty-one hours.",
-    "difficulty": 0.7
+    "difficulty": 0.88
   },
   {
+    "sourceKey": "e7280453c179ff55db2abdc8a9b4c382",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which telescope was designed to be repaired in orbit, and astronauts visited it several times to upgrade it?",
+    "context": "After launch in 1990, an optical flaw left its first images blurry.",
+    "question": "Which famous space telescope did shuttle astronauts repair?",
     "answer": "Hubble",
     "aliases": [
       "Hubble Space Telescope",
@@ -627,12 +737,14 @@
       "Hubble telescope"
     ],
     "fact": "The Hubble Space Telescope was designed to be repaired in orbit, and astronauts visited it several times to upgrade it.",
-    "difficulty": 0.15
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "4e5bbd3cbd0c463f218b7b0d62a5abac",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which telescope, launched in late 2021 telescope's golden mirror is made of 18 hexagonal segments, and its sunshield is roughly the size of a tennis court?",
+    "context": "A telescope launched in 2021 unfolded its mirrors in space.",
+    "question": "Which infrared observatory has a gold-colored, segmented primary mirror?",
     "answer": "James Webb Space Telescope",
     "aliases": [
       "Webb",
@@ -643,86 +755,98 @@
       "Webb Space Telescope"
     ],
     "fact": "The Webb telescope's golden mirror is made of 18 hexagonal segments, and its sunshield is roughly the size of a tennis court.",
-    "difficulty": 0.4
+    "difficulty": 0.47
   },
   {
+    "sourceKey": "0de1193d7484972bb308ff4eda401add",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which space telescope found thousands of exoplanets by measuring dips in starlight?",
+    "context": "A planet crossing its star blocks a little starlight.",
+    "question": "Which NASA telescope used those dips to discover thousands of exoplanets?",
     "answer": "Kepler",
     "aliases": [
       "Kepler Space Telescope",
       "Kepler telescope"
     ],
     "fact": "Kepler found planets by spotting tiny dips in starlight when a planet crossed in front of its star.",
-    "difficulty": 0.45
+    "difficulty": 0.7
   },
   {
+    "sourceKey": "efb98cd9d74de2c030777dc4214c26de",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which orbiting observatory studies the universe in X-rays?",
+    "context": "One of NASA's Great Observatories was named for physicist Subrahmanyan Chandrasekhar.",
+    "question": "Which orbiting observatory sees the universe in X-rays?",
     "answer": "Chandra",
     "aliases": [
       "Chandra X-ray Observatory",
       "Chandra Observatory"
     ],
     "fact": "Chandra's mirrors are polished so smoothly that they can focus X-rays only when the rays strike at shallow, grazing angles.",
-    "difficulty": 0.65
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "89e6fdcd99a2da4f9a1127b666c4dc33",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which Puerto Rico radio telescope used a giant dish built into a sinkhole?",
+    "context": "For decades, astronomers in Puerto Rico listened with a dish nestled in a sinkhole.",
+    "question": "Which radio observatory lost its main platform in 2020?",
     "answer": "Arecibo",
     "aliases": [
       "Arecibo Observatory",
       "Arecibo telescope"
     ],
     "fact": "The Arecibo dish was once the world's largest single-dish radio telescope, a title it held for more than fifty years.",
-    "difficulty": 0.7
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "188b48ed376eb4c97c379d52d4ae0a57",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which twin telescopes operate near the summit of Mauna Kea?",
-    "answer": "Keck",
+    "context": "From a backyard, the Moon's craters appear sharper through a magnifying instrument.",
+    "question": "What instrument uses lenses or mirrors to observe distant objects in the sky?",
+    "answer": "Telescope",
     "aliases": [
-      "Keck Observatory",
-      "W. M. Keck Observatory",
-      "Keck telescopes"
+      "Optical telescope"
     ],
-    "fact": "Each Keck mirror is built from 36 hexagonal segments that work together as one giant, precisely shaped mirror.",
-    "difficulty": 0.7
+    "fact": "Larger telescopes gather more light, allowing astronomers to see fainter objects.",
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "d6fecd03bdd79e6a9a5c4bd56a5ac02e",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which retired NASA space telescope observed the universe in infrared light?",
+    "context": "Alongside Hubble and Chandra, NASA operated a pioneering infrared Great Observatory.",
+    "question": "Which telescope ended its mission in 2020?",
     "answer": "Spitzer",
     "aliases": [
       "Spitzer Space Telescope",
       "Spitzer telescope"
     ],
     "fact": "Spitzer was named after astronomer Lyman Spitzer, who proposed putting large telescopes in space back in the 1940s.",
-    "difficulty": 0.65
+    "difficulty": 0.86
   },
   {
+    "sourceKey": "8de8831020048f2f1e206a82fd38c1c9",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which European mission is mapping the positions and motions of more than a billion stars?",
+    "context": "The European Space Agency launched an astrometry satellite in 2013.",
+    "question": "Which mission mapped positions and motions for more than a billion stars?",
     "answer": "Gaia",
     "aliases": [
       "Gaia mission",
       "Gaia space observatory",
       "ESA Gaia"
     ],
-    "fact": "The mission is named after the Greek goddess of the Earth, a fitting name for a telescope that maps our galaxy.",
-    "difficulty": 0.7
+    "fact": "Gaia measured tiny apparent shifts in stars as it followed Earth around the Sun.",
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "a6f67fd766f0c9c7d2ad1cb75659ab6f",
     "topic": "space",
     "subtopic": "telescopes",
-    "question": "Which European observatory mapped the cosmic microwave background from space?",
+    "context": "A European satellite studied the afterglow of the Big Bang.",
+    "question": "Which observatory was named for the physicist who introduced energy quanta?",
     "answer": "Planck",
     "aliases": [
       "Planck Observatory",
@@ -730,12 +854,14 @@
       "Planck Space Observatory"
     ],
     "fact": "Planck's sky map revealed tiny ripples in the early universe that eventually seeded every galaxy we see today.",
-    "difficulty": 0.7
+    "difficulty": 0.87
   },
   {
+    "sourceKey": "15c6bf897d8a68d1518bcb9d960bf4f3",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "Which seven-star northern pattern resembles a giant cooking ladle?",
+    "context": "In the northern sky, part of the Great Bear resembles a ladle.",
+    "question": "What seven-star pattern is it called in North America?",
     "answer": "Big Dipper",
     "aliases": [
       "Dipper",
@@ -743,71 +869,82 @@
       "Plough"
     ],
     "fact": "The two stars at the outer edge of the Big Dipper's bowl point almost directly to Polaris, the North Star.",
-    "difficulty": 0.1
+    "difficulty": 0.31
   },
   {
+    "sourceKey": "b40fc871633d845e48e137bf8ead289e",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "Which winter constellation has three bright stars forming a belt?",
+    "context": "In the Northern Hemisphere's winter sky",
+    "question": "Which hunter constellation has three bright belt stars?",
     "answer": "Orion",
     "aliases": [
       "Orion the Hunter"
     ],
     "fact": "The fuzzy Orion Nebula sits just below the belt and is easy to spot as a smudge with binoculars.",
-    "difficulty": 0.2
+    "difficulty": 0.36
   },
   {
+    "sourceKey": "6155b5226b52bf47e98f6f3492e45518",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "Which northern constellation contains the Big Dipper?",
+    "context": "The Big Dipper forms part of a much larger star picture.",
+    "question": "What is the Latin name of the northern constellation that contains the Big Dipper?",
     "answer": "Ursa Major",
     "aliases": [
       "Great Bear",
       "Big Bear"
     ],
     "fact": "Most stars of the Big Dipper are part of Ursa Major, and several of them drift through space together.",
-    "difficulty": 0.25
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "64dcb052e58ec4459d67c5892d30c1ba",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "Which four-star Southern Hemisphere constellation appears as a cross on several flags?",
+    "context": "On the flags of Australia and New Zealand",
+    "question": "Which four-star constellation forms a small cross in the southern sky?",
     "answer": "Crux",
     "aliases": [
       "Southern Cross",
       "The Southern Cross"
     ],
     "fact": "Crux is the smallest of the 88 modern constellations, yet it is one of the most recognized.",
-    "difficulty": 0.4
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "99368d94f5b26d5b9fb1dfdf174c45f6",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "Which Mortal Kombat character uses a spear?",
+    "context": "Antares marks the heart of a zodiac constellation.",
+    "question": "Which constellation has a long, curving tail ending in a stinger?",
     "answer": "Scorpius",
     "aliases": [
       "Scorpio",
       "Scorpion"
     ],
     "fact": "Antares, the bright red star in this constellation, has a name meaning rival of Mars because of its color.",
-    "difficulty": 0.5
+    "difficulty": 0.62
   },
   {
+    "sourceKey": "c5afc868bc9b9c2710890785f22212ec",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "Which former ship-shaped constellation was divided into several modern constellations?",
-    "answer": "Argo Navis",
+    "context": "On old sky charts, imaginary lines sketch animals and heroes between stars.",
+    "question": "What is the usual name for a named star group like Orion?",
+    "answer": "Constellation",
     "aliases": [
-      "Argo",
-      "Navis"
+      "Constellations"
     ],
-    "fact": "In 1752 a French astronomer split Argo Navis into three smaller constellations, named after the ship's keel, stern, and sails.",
-    "difficulty": 0.55
+    "fact": "Astronomers divide the entire sky into 88 official constellations.",
+    "difficulty": 0.23
   },
   {
+    "sourceKey": "9734096748b5dce9f462be1807810dd0",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "What is the name of the constellation that holds Polaris?",
+    "context": "The North Star marks the tip of the Little Dipper's handle.",
+    "question": "What is the Latin name of its constellation?",
     "answer": "Ursa Minor",
     "aliases": [
       "Little Bear",
@@ -815,60 +952,68 @@
       "Lesser Bear"
     ],
     "fact": "The Little Dipper's handle tip is Polaris, which barely moves through the sky, so it marks true north for stargazers.",
-    "difficulty": 0.6
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "91a3d1eb44c13cb820689eaf02d60727",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "Which serpent was defeated by Heracles as one of his labors?",
+    "context": "A long serpent winds across the sky south of Cancer and Leo.",
+    "question": "Which constellation, named for a creature fought by Heracles, covers the most sky?",
     "answer": "Hydra",
     "aliases": [
       "The Water Snake",
       "Water Snake"
     ],
     "fact": "Hydra, the largest constellation, covers more than 1,300 square degrees, roughly three percent of the whole sky.",
-    "difficulty": 0.65
+    "difficulty": 0.71
   },
   {
+    "sourceKey": "d7fa857fb287fd5ebe95985b279991c0",
     "topic": "space",
     "subtopic": "constellations",
-    "question": "In which southern constellation is Canopus found?",
+    "context": "Imagine the hull of a ship splitting the water beneath Canopus.",
+    "question": "Which southern constellation, once part of Argo Navis, now contains Canopus?",
     "answer": "Carina",
     "aliases": [
-      "Carina constellation",
-      "The Keel",
-      "Keel"
+      "Carina constellation"
     ],
     "fact": "Canopus is about 300 light-years away and shines thousands of times brighter than the Sun.",
-    "difficulty": 0.85
+    "difficulty": 0.89
   },
   {
+    "sourceKey": "87202e243e6fbfe91cc3619b928bd2d2",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "Which object that traps everything range from a few times the Sun's mass up to billions of times that, sitting at the centers of many galaxies?",
+    "context": "At an event horizon, even light loses its route back out.",
+    "question": "What kind of object is surrounded by this boundary?",
     "answer": "Black hole",
     "aliases": [
       "Blackhole",
       "Black holes"
     ],
     "fact": "Black holes range from a few times the Sun's mass up to billions of times that, sitting at the centers of many galaxies.",
-    "difficulty": 0.2
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "9d82762291c9d4db30f4dd4ac21dcfd3",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "What extremely dense stellar remnant can pack more than a Sun's mass into a city-sized sphere?",
+    "context": "After a massive star explodes, its core can collapse into a city-sized sphere.",
+    "question": "What ultra-dense stellar remnant is made mostly of neutral subatomic particles?",
     "answer": "Neutron star",
     "aliases": [
       "Neutron stars"
     ],
     "fact": "A neutron star is only about 20 kilometers across, yet it packs more mass than the Sun into that small ball.",
-    "difficulty": 0.4
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "3f892aaf06be336e67e274e37d5cfba2",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "Which galaxy hosts the first black hole ever directly imaged?",
+    "context": "In 2019, astronomers published an image of a glowing ring in the Virgo cluster.",
+    "question": "Which giant elliptical galaxy hosts the black hole at its center?",
     "answer": "M87",
     "aliases": [
       "Messier 87",
@@ -876,122 +1021,141 @@
       "NGC 4486"
     ],
     "fact": "The Event Horizon Telescope combined radio observatories across the planet into a virtual telescope as wide as Earth.",
-    "difficulty": 0.7
+    "difficulty": 0.85
   },
   {
+    "sourceKey": "01630f4d8f67e54701b777f927179eca",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "Which speed needed to break free of a planet's gravity from Earth is about 11.2 kilometers per second, while the Moon's is only about 2.4?",
+    "context": "A ball tossed upward usually falls back.",
+    "question": "What is the minimum initial speed needed to leave a planet without further thrust?",
     "answer": "Escape velocity",
     "aliases": [
       "Escape speed",
       "Escape velocities"
     ],
     "fact": "Escape velocity from Earth is about 11.2 kilometers per second, while the Moon's is only about 2.4.",
-    "difficulty": 0.45
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "a1a6eb0217dd9005419800e8d65fa93a",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "Pompeii was buried primarily by which volcano?",
+    "context": "In the Tharsis region of Mars",
+    "question": "What enormous shield volcano rises more than twice as high as Mount Everest?",
     "answer": "Olympus Mons",
     "aliases": [
       "Olympus",
       "Mons Olympus"
     ],
     "fact": "Olympus Mons is about 22 kilometers high, more than twice as tall as Mount Everest.",
-    "difficulty": 0.5
+    "difficulty": 0.66
   },
   {
+    "sourceKey": "57cc0b251c4b73042714e931c6291768",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "What are neutron stars with extraordinarily powerful magnetic fields called?",
+    "context": "Some neutron stars power intense bursts of X-rays.",
+    "question": "What do astronomers call a neutron star with an exceptionally strong magnetic field?",
     "answer": "Magnetar",
     "aliases": [
       "Magnetars"
     ],
     "fact": "A magnetar's magnetic field is about a quadrillion times stronger than Earth's, according to astronomers who study them.",
-    "difficulty": 0.75
+    "difficulty": 0.81
   },
   {
+    "sourceKey": "75f5ec15d48c808be4ecb7aa04e2caec",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "What is the stretching effect caused by extreme tidal forces near a black hole called?",
+    "context": "Near a black hole, gravity can pull much harder on your feet than your head.",
+    "question": "What pasta-inspired term describes the resulting tidal stretch?",
     "answer": "Spaghettification",
     "aliases": [
       "Spaghetti effect",
       "Spaghettify"
     ],
     "fact": "The stretching is strongest near small black holes, where gravity changes sharply over very short distances.",
-    "difficulty": 0.75
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "f866a30561b5c94acc9de13ed4054b9e",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "What is the supermassive black hole at the center of the Milky Way called?",
-    "answer": "Sagittarius A",
+    "context": "Stars in the Milky Way's center orbit a compact radio source.",
+    "question": "What is the name of the supermassive black hole there?",
+    "answer": "Sagittarius A*",
     "aliases": [
-      "Sagittarius A*",
+      "Sagittarius A",
       "Sgr A*",
       "Sgr A",
       "Sagittarius A-star"
     ],
     "fact": "This black hole was imaged in 2022, and it lies about 26,000 light-years from Earth.",
-    "difficulty": 0.8
+    "difficulty": 0.83
   },
   {
+    "sourceKey": "a3877a7232365ddd99205188bbac3652",
     "topic": "space",
     "subtopic": "black holes and cosmic oddities",
-    "question": "What infinitely dense point does relativity predict at a black hole's center?",
+    "context": "In classical general relativity, collapsing matter can reach a limit.",
+    "question": "What is the term for the predicted breakdown at a black hole's center?",
     "answer": "Singularity",
     "aliases": [
       "Gravitational singularity",
       "Singularities"
     ],
     "fact": "A black hole's singularity lies inside the event horizon, so no signal from it can ever reach an outside observer.",
-    "difficulty": 0.8
+    "difficulty": 0.73
   },
   {
+    "sourceKey": "acc12aed649a00d18a50ae385cb80b64",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which spacecraft reached interstellar space first?",
-    "answer": "Voyager",
+    "context": "Two sister probes launched in 1977 with golden records aboard.",
+    "question": "Which spacecraft first crossed into interstellar space?",
+    "answer": "Voyager 1",
     "aliases": [
-      "Voyager 1",
-      "Voyager 2",
-      "Voyagers"
+      "Voyager One",
+      "Voyager I"
     ],
     "fact": "Voyager 1 carries a golden record of sounds and images from Earth, including greetings in 55 languages.",
-    "difficulty": 0.2
+    "difficulty": 0.52
   },
   {
+    "sourceKey": "2c3df3bdd24fbd9c166e95154c0e24ad",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which mission orbited Saturn and studied its moons?",
+    "context": "A joint mission delivered the Huygens probe to Titan.",
+    "question": "Which spacecraft spent over a decade orbiting Saturn?",
     "answer": "Cassini",
     "aliases": [
       "Cassini-Huygens",
       "Cassini Huygens"
     ],
     "fact": "The probe dove into Saturn on purpose, to avoid possibly contaminating the planet's icy moons with Earth microbes.",
-    "difficulty": 0.3
+    "difficulty": 0.72
   },
   {
+    "sourceKey": "5e4c7c6f15a77b6685276b95845dde51",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which probe made the first close flyby of Pluto?",
+    "context": "In 2015 a NASA spacecraft sent back pictures of Pluto's heart-shaped plain.",
+    "question": "Which probe made that first close flyby?",
     "answer": "New Horizons",
     "aliases": [
       "New Horizons probe",
       "Horizons"
     ],
     "fact": "New Horizons was launched at the fastest speed of any spacecraft to leave Earth, yet it still took nearly a decade to arrive.",
-    "difficulty": 0.4
+    "difficulty": 0.67
   },
   {
+    "sourceKey": "551b2b01eb936d3374d9dc8dde73c436",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which rover discovered evidence of ancient habitable environments in Gale Crater?",
+    "context": "Before Perseverance, a car-sized rover landed on Mars using a sky crane.",
+    "question": "Which rover reached Gale Crater in 2012?",
     "answer": "Curiosity",
     "aliases": [
       "Curiosity rover",
@@ -999,12 +1163,14 @@
       "MSL"
     ],
     "fact": "Curiosity's descent was nicknamed the seven minutes of terror, with every step of landing happening automatically.",
-    "difficulty": 0.5
+    "difficulty": 0.58
   },
   {
+    "sourceKey": "6ac6b7966c5520a0f28e98ef287d05b5",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which continuously crewed research station orbits about 400 kilometers above Earth?",
+    "context": "Astronauts from many countries have shared a laboratory in low Earth orbit since 2000.",
+    "question": "What is the orbiting laboratory called?",
     "answer": "International Space Station",
     "aliases": [
       "ISS",
@@ -1013,49 +1179,57 @@
       "Intl Space Station"
     ],
     "fact": "The International Space Station circles Earth about every 90 minutes, so its crew sees roughly sixteen sunrises every day.",
-    "difficulty": 0.4
+    "difficulty": 0.28
   },
   {
+    "sourceKey": "cf270dfa944ca626f96d612297a287d1",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which mission orbited Jupiter beginning in 2016?",
+    "context": "A solar-powered NASA probe arrived at Jupiter on July 4, 2016.",
+    "question": "Which mission studied the giant planet from a polar orbit?",
     "answer": "Juno",
     "aliases": [
       "Juno probe",
       "Juno spacecraft"
     ],
     "fact": "Juno is the first spacecraft to orbit Jupiter using solar panels, since sunlight out there is about 25 times weaker than at Earth.",
-    "difficulty": 0.55
+    "difficulty": 0.75
   },
   {
+    "sourceKey": "a363177ed0d7193937db8c96306bad91",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which European spacecraft orbited comet 67P and deployed the Philae lander?",
+    "context": "In 2014, Europe's Philae lander bounced onto comet 67P.",
+    "question": "Which spacecraft carried the lander to the comet?",
     "answer": "Rosetta",
     "aliases": [
       "Rosetta probe",
       "Rosetta spacecraft"
     ],
     "fact": "The lander Philae bounced twice and came to rest in shadow, so it could not recharge its batteries from sunlight.",
-    "difficulty": 0.65
+    "difficulty": 0.79
   },
   {
+    "sourceKey": "a0ef99b325d59fceec71dffb010e75bd",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which Japanese probe became the first to return asteroid samples to Earth?",
-    "answer": "Hayabusa",
+    "context": "After a NASA robot lands on Mars, scientists can send it driving toward interesting rocks.",
+    "question": "What kind of wheeled exploration vehicle are Curiosity and Perseverance?",
+    "answer": "Rover",
     "aliases": [
-      "Hayabusa 1",
-      "Hayabusa1",
-      "Hayabusa probe"
+      "Rovers",
+      "Mars rover",
+      "Planetary rover"
     ],
-    "fact": "Hayabusa's name means falcon in Japanese, and its sample capsule landed in the Australian outback in 2010.",
-    "difficulty": 0.75
+    "fact": "Ground controllers plan routes carefully because radio instructions take several minutes to reach Mars.",
+    "difficulty": 0.2
   },
   {
+    "sourceKey": "4cc7e78dadf484cd7d816ec2fdb0295e",
     "topic": "space",
     "subtopic": "space missions and probes",
-    "question": "Which astronomical object or mission used Venus's gravity to swing toward Mercury, and the technique is now routine for deep-space missions?",
+    "context": "NASA's numbered series of early planetary probes ended with a trip to Mercury.",
+    "question": "Which spacecraft used a Venus flyby to reach Mercury in 1974?",
     "answer": "Mariner 10",
     "aliases": [
       "Mariner",
@@ -1063,24 +1237,28 @@
       "Mariner10"
     ],
     "fact": "Mariner 10 used Venus's gravity to swing toward Mercury, and the technique is now routine for deep-space missions.",
-    "difficulty": 0.85
+    "difficulty": 0.9
   },
   {
+    "sourceKey": "4281e22194b7296bc7085845e084c1d2",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "Katharine Johnson calculated launch trajectories and re-entry paths for which U.S. space program?",
+    "context": "Katherine Johnson helped plot the paths of Mercury and Apollo spacecraft.",
+    "question": "Which US space agency employed her?",
     "answer": "NASA",
     "aliases": [
       "National Aeronautics and Space Administration",
       "Nasa"
     ],
     "fact": "NASA was created in 1958, partly because the Soviet Union had surprised the world by launching the first artificial satellite.",
-    "difficulty": 0.1
+    "difficulty": 0.13
   },
   {
+    "sourceKey": "74e39452d11dfa4b727843bb605a2888",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "Which Soviet satellite became the first artificial object to orbit Earth in 1957?",
+    "context": "In 1957, radio operators heard beeps from a Soviet sphere.",
+    "question": "What was the first artificial Earth satellite called?",
     "answer": "Sputnik",
     "aliases": [
       "Sputnik 1",
@@ -1088,24 +1266,28 @@
       "Sputnik One"
     ],
     "fact": "Sputnik weighed about 83 kilograms and circled Earth roughly every 96 minutes, a shocking feat in 1957.",
-    "difficulty": 0.2
+    "difficulty": 0.49
   },
   {
+    "sourceKey": "2dc860b27509a9d4917c7502e015914f",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "Which rocket lifted nearly 3,000 tonnes at liftoff and remains the most powerful rocket to fly successfully?",
+    "context": "At Cape Kennedy, a three-stage rocket lifted Apollo 11 off the launchpad.",
+    "question": "What rocket carried the first Moon-landing crew toward orbit?",
     "answer": "Saturn V",
     "aliases": [
       "Saturn 5",
       "Saturn Five"
     ],
-    "fact": "The Saturn V lifted nearly 3,000 tonnes at liftoff and remains the most powerful rocket to fly successfully.",
-    "difficulty": 0.32
+    "fact": "The Saturn V stood about 111 meters tall, and only its topmost stage continued toward the Moon.",
+    "difficulty": 0.6
   },
   {
+    "sourceKey": "0768d8fc54ec6aba96d66864f8b4a2ca",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "Which reusable winged spacecraft program flew from 1981 to 2011?",
+    "context": "Columbia and Atlantis both landed on runways.",
+    "question": "What was NASA's reusable winged spacecraft program called?",
     "answer": "Space Shuttle",
     "aliases": [
       "Shuttle",
@@ -1113,48 +1295,59 @@
       "Space shuttle program"
     ],
     "fact": "The shuttle's huge external fuel tank was the only major part not reused, and it was discarded on every flight.",
-    "difficulty": 0.4
+    "difficulty": 0.33
   },
   {
+    "sourceKey": "8fd3afbcbaf8d7e2e15189e02ff6eff4",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "Which Russian spacecraft family first carried a crew in 1967 and still flies?",
+    "context": "A Russian crew capsule shares its name with a rocket family.",
+    "question": "Which spacecraft, whose name means union, first carried a crew in 1967?",
     "answer": "Soyuz",
     "aliases": [
       "Soyuz capsule",
       "Soyuz spacecraft"
     ],
     "fact": "The Soyuz's first crewed flight, in 1967, ended in tragedy when its parachute failed and its pilot died on landing.",
-    "difficulty": 0.45
+    "difficulty": 0.76
   },
   {
+    "sourceKey": "11a6668c3d845955f2d2488c7d3367ac",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "Which intergovernmental space agency operates the Ariane launch program?",
+    "context": "Several European countries collaborate on the Ariane rocket program.",
+    "question": "Which space agency do they operate together?",
     "answer": "ESA",
     "aliases": [
       "European Space Agency"
     ],
     "fact": "Ariane rockets launch from French Guiana because launching near the equator gives them a free boost from Earth's spin.",
-    "difficulty": 0.55
+    "difficulty": 0.65
   },
   {
+    "sourceKey": "9a80a0fba185c95485c75c2c6fe32181",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "What is each self-contained section of a multistage rocket called?",
-    "answer": "Stage",
+    "context": "A rocket rides to space by throwing hot gas out behind it.",
+    "question": "What is the usual name for the countdown's moment when a rocket leaves the launchpad?",
+    "answer": "Liftoff",
     "aliases": [
-      "Stages",
-      "Rocket stage",
-      "Rocket stages"
+      "Lift off",
+      "Launch",
+      "Takeoff",
+      "Take off",
+      "Blastoff",
+      "Blast off"
     ],
-    "fact": "Most orbital rockets use several stages because hauling empty fuel tanks all the way to orbit would waste enormous energy.",
-    "difficulty": 0.5
+    "fact": "A rocket begins climbing when its upward thrust exceeds its weight.",
+    "difficulty": 0.15
   },
   {
+    "sourceKey": "693e60df1a4b09354e2b57205c0ae74f",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "Which secret Soviet chief designer led the program that sent the first human into space?",
+    "context": "In the Soviet press he was known simply as the Chief Designer.",
+    "question": "Which engineer led the program that launched Sputnik and Yuri Gagarin?",
     "answer": "Sergei Korolev",
     "aliases": [
       "Korolev",
@@ -1162,18 +1355,20 @@
       "Sergei Korolyov"
     ],
     "fact": "During the Cold War, Korolev's name was classified, so the public knew him only as 'the chief designer.'",
-    "difficulty": 0.75
+    "difficulty": 0.91
   },
   {
+    "sourceKey": "53f90935f3472471ecc4361fceee9e86",
     "topic": "space",
     "subtopic": "rockets and space agencies",
-    "question": "In 'The Sign of Four,' from which country does the treasure originate?",
+    "context": "The Mars Orbiter Mission was also called Mangalyaan.",
+    "question": "Which country launched it through its space agency ISRO?",
     "answer": "India",
     "aliases": [
       "Republic of India",
       "Bharat"
     ],
     "fact": "India's Mars Orbiter Mission reached Mars in 2014 on its very first attempt, a feat few other missions have matched.",
-    "difficulty": 0.85
+    "difficulty": 0.37
   }
 ]

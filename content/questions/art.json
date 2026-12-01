@@ -1,8 +1,10 @@
 [
   {
+    "sourceKey": "664bb30c4a44daaf9def82f54f943b45",
     "topic": "art",
     "subtopic": "famous paintings",
-    "question": "Which famous portrait is known for its enigmatic smile?",
+    "context": "In Leonardo da Vinci's best-known portrait",
+    "question": "Which portrait in the Louvre shows a seated woman with a famously slight smile?",
     "answer": "Mona Lisa",
     "aliases": [
       "La Gioconda",
@@ -10,23 +12,27 @@
       "Gioconda"
     ],
     "fact": "The painting is protected behind bulletproof glass in a climate-controlled room, and it was stolen from the Louvre in 1911.",
-    "difficulty": 0.08
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "244d8d258e37d992f3367d835a01f6dc",
     "topic": "art",
     "subtopic": "famous paintings",
-    "question": "Which Vincent van Gogh painting shows a village beneath a swirling night sky?",
+    "context": "In Van Gogh's village scene at Saint-Rémy",
+    "question": "Which painting shows a dark cypress beneath a swirling blue sky?",
     "answer": "The Starry Night",
     "aliases": [
       "Starry Night"
     ],
     "fact": "Van Gogh painted this scene mostly from memory during the day, rather than sketching it outdoors at night.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "77d572ae0c6162256b4e83315d0414d5",
     "topic": "art",
     "subtopic": "famous paintings",
-    "question": "Which Norwegian painting shows a figure holding its face beneath a blood-red sky?",
+    "context": "In Edvard Munch's best-known scene, two people walk away along a railing.",
+    "question": "Which painting shows a figure clutching its face under a red sky?",
     "answer": "The Scream",
     "aliases": [
       "Scream",
@@ -34,23 +40,27 @@
       "Skrik"
     ],
     "fact": "One version of this painting was stolen from an Oslo museum in 1994 and recovered a few months later.",
-    "difficulty": 0.18
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "389c9f704cec3d93d29fafe5ee7903e7",
     "topic": "art",
     "subtopic": "famous paintings",
-    "question": "Which Vermeer painting is often called the Mona Lisa of the North?",
-    "answer": "Girl with Pearl Earring",
+    "context": "A young woman in a blue headscarf turns toward the viewer.",
+    "question": "Which Vermeer painting is sometimes called the Mona Lisa of the North?",
+    "answer": "Girl with a Pearl Earring",
     "aliases": [
-      "Girl with a Pearl Earring",
+      "Girl with Pearl Earring",
       "Pearl Earring"
     ],
     "fact": "Scholars often describe this painting as a tronie, a Dutch term for a character study rather than a formal portrait.",
-    "difficulty": 0.3
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "f57a9790061fa3f655a21d60cce5ae1b",
     "topic": "art",
     "subtopic": "famous paintings",
+    "context": "In one of Dalí's dreamscapes, even time seems to go soft.",
     "question": "Which Salvador Dalí painting features melting clocks in a barren landscape?",
     "answer": "The Persistence of Memory",
     "aliases": [
@@ -58,20 +68,24 @@
       "Persistence"
     ],
     "fact": "The painting is only about 24 by 33 centimeters, small enough to hang in a modest hallway.",
-    "difficulty": 0.66
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "d20ac7d1ab0f3ee808647801468f07e5",
     "topic": "art",
     "subtopic": "famous paintings",
-    "question": "What is the title of Pablo Picasso's large anti-war painting?",
+    "context": "Picasso painted the destruction of a Basque town in shades of gray.",
+    "question": "Which anti-war mural takes its title from the town?",
     "answer": "Guernica",
     "aliases": [],
     "fact": "Picasso asked that the painting not go to Spain until democracy was restored there, and it finally arrived in 1981.",
-    "difficulty": 0.4
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "555189433adc53f18cae521651a1726e",
     "topic": "art",
     "subtopic": "famous paintings",
+    "context": "In Botticelli's Renaissance paintings",
     "question": "Which Botticelli painting shows a goddess arriving on a shell?",
     "answer": "The Birth of Venus",
     "aliases": [
@@ -79,12 +93,14 @@
       "Nascita di Venere"
     ],
     "fact": "The goddess's body is stretched longer than life, a deliberate elegance that makes her look slightly impossible.",
-    "difficulty": 0.68
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "a551463628ff3dba8d6ab745c5c1ae7b",
     "topic": "art",
     "subtopic": "famous paintings",
-    "question": "Which Renaissance painter and inventor is famous for his scientific observations and art?",
+    "context": "In Renaissance Italy, art and anatomy often went hand in hand.",
+    "question": "Which artist filled sketchbooks with flying machines and painted the Mona Lisa?",
     "answer": "Leonardo da Vinci",
     "aliases": [
       "Da Vinci",
@@ -92,23 +108,27 @@
       "Vinci"
     ],
     "fact": "This mural used a dry-plaster technique instead of true fresco, so its paint began flaking within decades of completion.",
-    "difficulty": 0.2
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "3a752cbcac534d634bdcfb502c88a936",
     "topic": "art",
     "subtopic": "famous paintings",
-    "question": "What is the name of Monet's series of pond paintings?",
+    "context": "In Claude Monet's garden at Giverny",
+    "question": "What flowering plants gave their name to his series of pond paintings?",
     "answer": "Water Lilies",
     "aliases": [
       "Nymphéas",
       "Nympheas"
     ],
     "fact": "Monet painted some of these huge canvases during the last 30 years of his life, and two oval rooms in Paris display them.",
-    "difficulty": 0.22
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "0ad781c15a7b4a83c0d4a228a5c2ead2",
     "topic": "art",
     "subtopic": "painters",
+    "context": "This Spanish artist also helped invent Cubism.",
     "question": "Which artist painted Guernica?",
     "answer": "Pablo Picasso",
     "aliases": [
@@ -116,12 +136,14 @@
       "Pablo Ruiz Picasso"
     ],
     "fact": "Picasso's full birth name runs to more than twenty words, and he usually signed his paintings with just his surname.",
-    "difficulty": 0.15
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "e18918990944139a31299c37d662130c",
     "topic": "art",
     "subtopic": "painters",
-    "question": "Which Post-Impressionist artist cut off part of his own ear?",
+    "context": "In nineteenth-century Arles, France",
+    "question": "Which painter of The Starry Night cut off part of his own ear?",
     "answer": "Vincent van Gogh",
     "aliases": [
       "Van Gogh",
@@ -129,11 +151,13 @@
       "Vincent"
     ],
     "fact": "This artist cut off part of his own ear in 1888 and later painted a self-portrait showing his bandaged head.",
-    "difficulty": 0.18
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "6a500c4b54d6762b6919ad81f3a262bc",
     "topic": "art",
     "subtopic": "painters",
+    "context": "At the Blue House in Mexico City, one artist often painted her own face.",
     "question": "Which Mexican self-portrait painter was married to muralist Diego Rivera?",
     "answer": "Frida Kahlo",
     "aliases": [
@@ -141,35 +165,41 @@
       "Frida"
     ],
     "fact": "Her 1939 double self-portrait The Two Fridas hangs in Mexico City's Museo de Arte Moderno.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "2b38e32b24618e67794192a262b75c8d",
     "topic": "art",
     "subtopic": "painters",
-    "question": "Who painted The Night Watch?",
+    "context": "The painting shows an Amsterdam militia stepping out of the shadows.",
+    "question": "Which Dutch master painted The Night Watch?",
     "answer": "Rembrandt",
     "aliases": [
       "Rembrandt van Rijn",
       "Van Rijn"
     ],
     "fact": "He signed many works simply Rembrandt, though his full name was Rembrandt Harmenszoon van Rijn.",
-    "difficulty": 0.35
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "5ee7ae7ce120c5a2ed18fcd49b814a7f",
     "topic": "art",
     "subtopic": "painters",
-    "question": "Which artist is known for large flower paintings?",
+    "context": "In American modernism, a flower could fill an entire canvas.",
+    "question": "Which artist painted enlarged blossoms as well as New Mexico landscapes?",
     "answer": "Georgia O'Keeffe",
     "aliases": [
       "O'Keeffe",
       "Keeffe"
     ],
     "fact": "She painted the animal skulls she found in the New Mexico desert, turning them into recurring symbols in her work.",
-    "difficulty": 0.3
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "0ad0507a01c425adc4f782653d43c55b",
     "topic": "art",
     "subtopic": "painters",
+    "context": "In the Vatican, The Creation of Adam stretches across a chapel ceiling.",
     "question": "Who painted the Sistine Chapel ceiling?",
     "answer": "Michelangelo",
     "aliases": [
@@ -177,11 +207,13 @@
       "Buonarroti"
     ],
     "fact": "Contrary to a popular myth, this artist painted the Sistine ceiling standing up on scaffolding, not lying on his back.",
-    "difficulty": 0.2
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "0e7279dfda19e4b963bb67255e3be937",
     "topic": "art",
     "subtopic": "painters",
+    "context": "In the 1960s, American Pop artists borrowed images from supermarkets.",
     "question": "Which Pop artist created the Campbell's Soup Can series?",
     "answer": "Andy Warhol",
     "aliases": [
@@ -189,56 +221,66 @@
       "Andrew Warhola"
     ],
     "fact": "His 1962 series of 32 canvases shows every variety of Campbell's soup the company sold at the time.",
-    "difficulty": 0.12
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "8f4ff56bb851d0e0f84f4a79f6b15261",
     "topic": "art",
     "subtopic": "painters",
-    "question": "Which artist designed the cut-paper work Jazz?",
+    "context": "Late in life, a French painter began making pictures with scissors.",
+    "question": "Which artist used cut paper to create the images in Jazz?",
     "answer": "Henri Matisse",
     "aliases": [
       "Matisse"
     ],
     "fact": "Late in life, when illness made painting difficult, he created huge paper cutouts by cutting shapes straight from colored sheets.",
-    "difficulty": 0.42
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "2fb9cf816c623e340233f89af5069757",
     "topic": "art",
     "subtopic": "painters",
+    "context": "Polka dots and mirrored spaces recur in one Japanese artist's work.",
     "question": "Who created the Infinity Mirror Rooms?",
     "answer": "Yayoi Kusama",
     "aliases": [
       "Kusama"
     ],
     "fact": "Kusama built her first infinity mirror room in 1965, and she has been making art since the 1950s.",
-    "difficulty": 0.75
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "3f7188172a3c63e1c48ce4768cedf508",
     "topic": "art",
     "subtopic": "painters",
-    "question": "Which American artist is known for large color field paintings?",
+    "context": "Imagine soft-edged rectangles of color floating above one another.",
+    "question": "Which painter used that arrangement in works such as Orange and Yellow?",
     "answer": "Mark Rothko",
     "aliases": [
       "Rothko",
       "Marcus Rothkowitz"
     ],
     "fact": "Rothko withdrew from a commission for a New York restaurant, and his Seagram murals now hang at the Tate Modern in London.",
-    "difficulty": 0.7
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "2992d8a54a4ecfd1d4f9e1389facab01",
     "topic": "art",
     "subtopic": "painters",
+    "context": "In Paris, an Impressionist often sketched backstage at the ballet.",
     "question": "Who painted so many ballet dancers and racehorses?",
     "answer": "Edgar Degas",
     "aliases": [
       "Degas"
     ],
     "fact": "His wax Little Dancer, shown in 1881, had real hair and a real cloth tutu.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "3caf5eb4fb1d64fb9a8c180e2025e6cd",
     "topic": "art",
     "subtopic": "painters",
+    "context": "In the Dutch Golden Age",
     "question": "Who painted Girl with a Pearl Earring?",
     "answer": "Johannes Vermeer",
     "aliases": [
@@ -246,11 +288,13 @@
       "Jan Vermeer"
     ],
     "fact": "Vermeer was largely forgotten for about two centuries after his death, and critics revived his reputation in the 1800s.",
-    "difficulty": 0.67
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "5a0f36d72c685318c6ae4b5dfe608422",
     "topic": "art",
     "subtopic": "art movements",
+    "context": "Monet often returned to the same scene at different hours.",
     "question": "What art movement emphasized visible brushstrokes and the play of light?",
     "answer": "Impressionism",
     "aliases": [
@@ -258,33 +302,39 @@
       "Impressionists"
     ],
     "fact": "The critic's sneering nickname stuck so well that the painters themselves adopted it as the name of their group.",
-    "difficulty": 0.2
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "c1fa720afc86ba39cbbee8fa649b4e58",
     "topic": "art",
     "subtopic": "art movements",
-    "question": "Which movement did Picasso help develop?",
+    "context": "In early twentieth-century Paris, artists broke objects into angular planes.",
+    "question": "Which movement did Picasso and Georges Braque develop together?",
     "answer": "Cubism",
     "aliases": [
       "Cubist"
     ],
     "fact": "A critic in 1908 said Braque's paintings were made of little cubes, which gave the movement its name.",
-    "difficulty": 0.4
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "8e49229df64ec199cf000e30aae41c30",
     "topic": "art",
     "subtopic": "art movements",
+    "context": "Breton's manifesto encouraged artists to draw on dreams and the unconscious.",
     "question": "What movement did André Breton found in 1924?",
     "answer": "Surrealism",
     "aliases": [
       "Surrealist"
     ],
     "fact": "Salvador Dalí joined the movement in 1929 and became one of its most famous members, known for melting clocks.",
-    "difficulty": 0.38
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "2d6d5a51ec7b54f707a2de960721b2c3",
     "topic": "art",
     "subtopic": "art movements",
+    "context": "Andy Warhol and Roy Lichtenstein both borrowed imagery from everyday life.",
     "question": "Which movement turned comic panels, advertising, and packaging into fine art?",
     "answer": "Pop Art",
     "aliases": [
@@ -292,33 +342,39 @@
       "Popart"
     ],
     "fact": "Roy Lichtenstein copied comic panels onto huge canvases, painting the tiny printed dots by hand to mimic newspaper printing.",
-    "difficulty": 0.25
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "64ab0341d2df690ad5ae3c00a7b3d994",
     "topic": "art",
     "subtopic": "art movements",
-    "question": "Which movement is linked with Caravaggio?",
+    "context": "Seventeenth-century painters used deep shadows and theatrical gestures.",
+    "question": "Which European art style counts Caravaggio and Bernini among its major figures?",
     "answer": "Baroque",
     "aliases": [
       "Barocco"
     ],
     "fact": "The word may come from a Portuguese term for an irregular pearl, and it began as a sneering insult from critics.",
-    "difficulty": 0.66
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "07e3ef1f30f5e19a64770ea976251809",
     "topic": "art",
     "subtopic": "art movements",
+    "context": "Paris Métro entrances with curling iron stems are a classic example.",
     "question": "What movement's French name means 'new art'?",
     "answer": "Art Nouveau",
     "aliases": [
       "Nouveau"
     ],
     "fact": "Hector Guimard's cast-iron entrances to the Paris metro are among the most famous examples of this style.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "6f5afd8f324b8997749b0e9824e35efa",
     "topic": "art",
     "subtopic": "art movements",
+    "context": "At Zurich's Cabaret Voltaire, artists staged deliberately absurd performances.",
     "question": "Which World War I anti-art movement used nonsense, collage, and found objects?",
     "answer": "Dada",
     "aliases": [
@@ -326,34 +382,40 @@
       "Dadaist"
     ],
     "fact": "Marcel Duchamp submitted a signed urinal, titled Fountain, to a 1917 exhibition under the fake name R. Mutt.",
-    "difficulty": 0.68
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "66a0ccb80b5407c19bc2d7320fc36258",
     "topic": "art",
     "subtopic": "art movements",
-    "question": "Which architectural principle did Mies van der Rohe famously state as 'Less is more'?",
+    "context": "Donald Judd stacked plain metal boxes at even intervals.",
+    "question": "What art movement reduced sculpture to simple geometric forms?",
     "answer": "Minimalism",
     "aliases": [
       "Minimalist"
     ],
     "fact": "Donald Judd's large metal boxes are displayed across desert land at the Chinati Foundation in Marfa, Texas.",
-    "difficulty": 0.5
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "79ed806de6560137de8c46dbf913986a",
     "topic": "art",
     "subtopic": "art movements",
+    "context": "Pollock sometimes laid his canvas on the floor to drip paint onto it.",
     "question": "Jackson Pollock led the movement known as Abstract ___.",
     "answer": "Expressionism",
     "aliases": [
       "Expressionist"
     ],
     "fact": "Pollock laid his canvases on the floor and dripped paint from cans, moving around the work as he painted.",
-    "difficulty": 0.72
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "0c8a0714b4037ca83ac57ecf89cd1943",
     "topic": "art",
     "subtopic": "sculpture",
-    "question": "Frederic Auguste Bartholdi designed which colossal sculpture?",
+    "context": "In New York Harbor",
+    "question": "Which colossal sculpture holds a torch aloft and a tablet against her side?",
     "answer": "Statue of Liberty",
     "aliases": [
       "Liberty",
@@ -363,20 +425,24 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "35e67f1242ff92363bc83f1a42953f8b",
     "topic": "art",
     "subtopic": "sculpture",
-    "question": "Who is the man that Elaine briefly dates who is obsessed with architecture?",
+    "context": "In Florence, Michelangelo carved a young shepherd preparing to fight Goliath.",
+    "question": "Which biblical figure does the marble statue depict?",
     "answer": "David",
     "aliases": [
       "Michelangelo's David",
       "Statue of David"
     ],
     "fact": "The statue stands about 5.17 meters tall and was first intended to be placed high on a Florence cathedral.",
-    "difficulty": 0.3
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "082bb368f68078c39671d8339f33e3c9",
     "topic": "art",
     "subtopic": "sculpture",
+    "context": "Among Auguste Rodin's bronze sculptures",
     "question": "Which Rodin sculpture depicts a seated man resting his chin on his hand?",
     "answer": "The Thinker",
     "aliases": [
@@ -384,57 +450,66 @@
       "Le Penseur"
     ],
     "fact": "Rodin first made the figure for a huge bronze doorway called The Gates of Hell, where it sat high above the entrance.",
-    "difficulty": 0.15
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "059d36093997b78dc0f4aa2eb6b1cf44",
     "topic": "art",
     "subtopic": "sculpture",
-    "question": "Which planet rotates backwards compared to most others?",
+    "context": "On the Greek island of Milos, a marble figure was found missing both arms.",
+    "question": "What is the Louvre's famous statue of the goddess of love called?",
     "answer": "Venus de Milo",
     "aliases": [
       "Venus",
       "Aphrodite of Milos"
     ],
     "fact": "Its arms were lost long before it was found, and experts still debate how they were originally positioned.",
-    "difficulty": 0.35
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "7600cf72344ed672268a11b86fbd8f0f",
     "topic": "art",
     "subtopic": "sculpture",
+    "context": "A sculptor bent wire into suspended forms that moved with the air.",
     "question": "Which American sculptor invented hanging wire-and-metal sculptures called mobiles?",
     "answer": "Alexander Calder",
     "aliases": [
       "Calder"
     ],
     "fact": "Calder's early career included a miniature wire circus of tiny performers that he set up and performed for guests.",
-    "difficulty": 0.35
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "f8dc528b61d157a8d57425f1e7496f80",
     "topic": "art",
     "subtopic": "sculpture",
-    "question": "Who was the sculptor behind Mount Rushmore?",
+    "context": "In South Dakota, four presidential faces were carved into a mountainside.",
+    "question": "Which sculptor directed the carving of Mount Rushmore until his death?",
     "answer": "Gutzon Borglum",
     "aliases": [
       "Borglum"
     ],
     "fact": "Borglum died in 1941 before the carving was finished, and his son Lincoln oversaw the final details.",
-    "difficulty": 0.78
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "5563ced939a38e9cdcbe65bbc0ab8e15",
     "topic": "art",
     "subtopic": "sculpture",
-    "question": "Who carved the marble Apollo and Daphne?",
-    "answer": "Gian Lorenzo Bernini",
+    "context": "In a Renaissance sculptor's workshop",
+    "question": "What white stone did Michelangelo carve to make his statue of David?",
+    "answer": "Marble",
     "aliases": [
-      "Bernini",
-      "Gian Lorenzo"
+      "Carrara marble"
     ],
-    "fact": "In Bernini's marble Apollo and Daphne, her fingers are turning into leaves and her feet are rooting into the ground.",
-    "difficulty": 0.85
+    "fact": "The block Michelangelo used for David had already been worked on and abandoned by another sculptor.",
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "d345209e9a7257c24f589ba323578010",
     "topic": "art",
     "subtopic": "sculpture",
+    "context": "The sculptor named the spider with the French word for mother.",
     "question": "Who made the giant spider sculpture Maman?",
     "answer": "Louise Bourgeois",
     "aliases": [
@@ -444,55 +519,65 @@
     "difficulty": 0.8
   },
   {
+    "sourceKey": "4c684fac1ef23b686ce58b2b6d0dff73",
     "topic": "art",
     "subtopic": "sculpture",
-    "question": "What name is given to the thousands of clay soldiers buried near China's first emperor?",
+    "context": "In the burial complex of China's first emperor",
+    "question": "What name is given to the thousands of life-size clay soldiers near Xi'an?",
     "answer": "Terracotta Army",
     "aliases": [
       "Terracotta Warriors",
       "Terra Cotta Army"
     ],
     "fact": "Archaeologists believe many of the figures were once painted in bright colors that have since faded away.",
-    "difficulty": 0.25
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "2d5ca6f98a8e2fa084830f1693eccca9",
     "topic": "art",
     "subtopic": "architecture",
-    "question": "Which Paris tower was built for the 1889 World's Fair?",
+    "context": "Gustave Eiffel's company built a lattice of iron on the Champ de Mars.",
+    "question": "Which Paris landmark was built for the 1889 World's Fair?",
     "answer": "Eiffel Tower",
     "aliases": [
       "Eiffel",
       "Tour Eiffel"
     ],
     "fact": "The tower was supposed to be dismantled after 20 years, but its value as a radio antenna saved it.",
-    "difficulty": 0.08
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "700aefc3fe1f0dbd52d7753e07291b03",
     "topic": "art",
     "subtopic": "architecture",
-    "question": "Who designed the Sydney Opera House?",
+    "context": "On Sydney Harbour, the roof of a concert venue resembles white sails.",
+    "question": "Which Danish architect designed the Sydney Opera House?",
     "answer": "Jørn Utzon",
     "aliases": [
       "Jorn Utzon",
       "Utzon"
     ],
     "fact": "The architect quit the project in 1966 after disputes with the government, and other architects finished the interiors.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "eaa60df511a8cefce1a8f433049e46ab",
     "topic": "art",
     "subtopic": "architecture",
+    "context": "Think of the soaring medieval cathedrals of Chartres and Paris.",
     "question": "Which architectural style is known for pointed arches, ribbed vaults, and flying buttresses?",
     "answer": "Gothic",
     "aliases": [
       "Gothic architecture"
     ],
     "fact": "The name was first an insult, coined by Renaissance Italians who thought the style looked barbaric, like the Goths.",
-    "difficulty": 0.3
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "1a2acb4416b8da2bf5ec4345f43a65e7",
     "topic": "art",
     "subtopic": "architecture",
+    "context": "The Pennsylvania house projects out over a waterfall.",
     "question": "Who designed the house called Fallingwater?",
     "answer": "Frank Lloyd Wright",
     "aliases": [
@@ -500,11 +585,13 @@
       "Lloyd Wright"
     ],
     "fact": "Wright's Guggenheim Museum in New York curls upward in one continuous ramp instead of separate floors.",
-    "difficulty": 0.35
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "1d51faaa86b247a09161cd1ac5875b6c",
     "topic": "art",
     "subtopic": "architecture",
+    "context": "In Barcelona, one architect also designed the colorful Park Güell.",
     "question": "Who designed the Sagrada Família basilica?",
     "answer": "Antoni Gaudí",
     "aliases": [
@@ -512,22 +599,26 @@
       "Antonio Gaudí"
     ],
     "fact": "Gaudí died in 1926 after being struck by a tram, and he was initially taken for a beggar and neglected.",
-    "difficulty": 0.25
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "35a800ac068772d22e0a9006a0bbde96",
     "topic": "art",
     "subtopic": "architecture",
+    "context": "Walter Gropius founded the school in Weimar to bring art and craft together.",
     "question": "Which influential German design school closed under Nazi pressure in 1933?",
     "answer": "Bauhaus",
     "aliases": [
       "Bauhaus School"
     ],
     "fact": "The school closed in 1933 under Nazi pressure, and many of its teachers emigrated to the United States.",
-    "difficulty": 0.66
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "df13eeb71c008c302289e0beb91b36a6",
     "topic": "art",
     "subtopic": "architecture",
+    "context": "The geometric glass entrance stands in a courtyard of a former French palace.",
     "question": "Which Chinese-American architect designed the Louvre's glass pyramid?",
     "answer": "I M Pei",
     "aliases": [
@@ -537,33 +628,39 @@
       "Pei"
     ],
     "fact": "The pyramid stands above a huge underground entrance hall, and three smaller pyramids surround it in the courtyard.",
-    "difficulty": 0.68
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "1e5188ed4459ed4498fe8aa5e101f696",
     "topic": "art",
     "subtopic": "architecture",
+    "context": "Curved sheets of titanium wrap the museum in northern Spain.",
     "question": "Which architect designed the Bilbao Guggenheim?",
     "answer": "Frank Gehry",
     "aliases": [
       "Gehry"
     ],
     "fact": "Critics coined the phrase 'Bilbao effect' to describe how one striking building can revive an entire city's fortunes.",
-    "difficulty": 0.67
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "3e36536aac810b7f6ed75b1bf95f1f7d",
     "topic": "art",
     "subtopic": "architecture",
+    "context": "The largest pyramid at Giza was built for a Fourth Dynasty ruler.",
     "question": "Which pharaoh commissioned the Great Pyramid of Giza as his tomb?",
     "answer": "Khufu",
     "aliases": [
       "Cheops"
     ],
     "fact": "The Great Pyramid held the title of tallest human-made structure for roughly 3,800 years, an astonishingly long reign.",
-    "difficulty": 0.6
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "fc60e3c4b498e158dcd71af59241d50a",
     "topic": "art",
     "subtopic": "museums",
+    "context": "The Mona Lisa hangs inside a former royal palace beside the Seine.",
     "question": "Which Paris museum began as a medieval fortress built around 1190?",
     "answer": "The Louvre",
     "aliases": [
@@ -572,12 +669,14 @@
       "Louvre Museum"
     ],
     "fact": "This site began as a medieval fortress built around 1190 to defend Paris, long before it became a royal palace.",
-    "difficulty": 0.12
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "2eef0bdf64d380ddf5d16e3efd143e06",
     "topic": "art",
     "subtopic": "museums",
-    "question": "New York's giant art museum is nicknamed 'The ___'.",
+    "context": "The museum's main building faces Fifth Avenue, alongside Central Park.",
+    "question": "Which three-letter nickname belongs to the New York art museum that hosts the Costume Institute Gala?",
     "answer": "Met",
     "aliases": [
       "The Met",
@@ -586,23 +685,27 @@
       "Metropolitan Museum of Art"
     ],
     "fact": "The museum's Temple of Dendur, an ancient Egyptian temple, sits inside a glass-roofed room of its own.",
-    "difficulty": 0.25
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "b3e9bdcc541372ca175309e0ba1e7794",
     "topic": "art",
     "subtopic": "museums",
-    "question": "Which institution is known for the Rosetta Stone?",
+    "context": "The ancient stone is on display in London's Bloomsbury district.",
+    "question": "Which London museum houses the Rosetta Stone?",
     "answer": "British Museum",
     "aliases": [
       "The British Museum",
       "BM"
     ],
     "fact": "The Rosetta Stone shows one decree in three scripts, which allowed scholars to finally read Egyptian hieroglyphs.",
-    "difficulty": 0.2
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "a6d12676b19bcf081afc1657b8f1f0ab",
     "topic": "art",
     "subtopic": "museums",
+    "context": "Botticelli's paintings hang in a gallery whose Italian name means offices.",
     "question": "Which Florence gallery was originally built as government offices?",
     "answer": "Uffizi",
     "aliases": [
@@ -610,11 +713,13 @@
       "Galleria degli Uffizi"
     ],
     "fact": "The name means offices in Italian, which is what the building was designed to house before it became a gallery.",
-    "difficulty": 0.55
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "05963f67a1e30cf01044da74b7740614",
     "topic": "art",
     "subtopic": "museums",
+    "context": "The Amsterdam museum has a bicycle passage through the middle.",
     "question": "Which Dutch national museum houses Rembrandt's The Night Watch?",
     "answer": "Rijksmuseum",
     "aliases": [
@@ -622,11 +727,13 @@
       "Rijks"
     ],
     "fact": "After a renovation of about ten years, its main building reopened in 2013 with much of the art on display again.",
-    "difficulty": 0.62
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "e3e02523c8a735c8d9ff1bc2ba277f5e",
     "topic": "art",
     "subtopic": "museums",
+    "context": "Catherine the Great collected art for the Russian imperial court.",
     "question": "Which St. Petersburg museum occupies the former Winter Palace?",
     "answer": "Hermitage",
     "aliases": [
@@ -634,11 +741,13 @@
       "State Hermitage Museum"
     ],
     "fact": "Catherine the Great began the collection in 1764 by buying more than 200 paintings from a merchant in Berlin.",
-    "difficulty": 0.6
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "9564d370859867dc60d094dce936a43c",
     "topic": "art",
     "subtopic": "museums",
+    "context": "Las Meninas is one of the highlights of Spain's national painting collection.",
     "question": "Which Madrid museum is famous for works by Velázquez and Goya?",
     "answer": "Prado",
     "aliases": [
@@ -646,34 +755,40 @@
       "Prado Museum"
     ],
     "fact": "The museum opened to the public in 1819, and its name means meadow in Spanish.",
-    "difficulty": 0.65
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "723f3781a39d4da477657353bf6ec8b4",
     "topic": "art",
     "subtopic": "museums",
-    "question": "Which New York modern-art museum was founded by three women collectors in 1929?",
+    "context": "Van Gogh's The Starry Night hangs in this Manhattan institution.",
+    "question": "What four-letter acronym names the Manhattan museum that also exhibits Warhol's Campbell's Soup Cans?",
     "answer": "MoMA",
     "aliases": [
       "Museum of Modern Art",
       "The Museum of Modern Art"
     ],
     "fact": "MoMA was founded by three women collectors in 1929, including Abby Aldrich Rockefeller.",
-    "difficulty": 0.66
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "baf59cb8828f54d16e64e2cd0a173f72",
     "topic": "art",
     "subtopic": "museums",
+    "context": "On the south bank of the Thames, art installations fill a former turbine hall.",
     "question": "Which London gallery occupies the former Bankside power station?",
     "answer": "Tate Modern",
     "aliases": [
       "Tate"
     ],
     "fact": "Before it became a gallery, the building was the Bankside power station, which stopped generating electricity in 1981.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "10ef5d9ba473851d0306b08f34f6356d",
     "topic": "art",
     "subtopic": "museums",
+    "context": "Works by the Impressionists hang under a huge station clock beside the Seine.",
     "question": "Which Paris museum occupies a railway station built for the 1900 World's Fair?",
     "answer": "Orsay",
     "aliases": [
@@ -681,11 +796,13 @@
       "Musee Orsay"
     ],
     "fact": "The building was a train station built for the 1900 World's Fair, and it opened as a museum in 1986.",
-    "difficulty": 0.67
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "ce9eed09a32cff15c742b174b23eec42",
     "topic": "art",
     "subtopic": "color theory",
+    "context": "On the traditional painter's color wheel",
     "question": "The three primary colors of paint are red, yellow, and ___.",
     "answer": "Blue",
     "aliases": [],
@@ -693,17 +810,21 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "2dbdf75bb952dd8879dee3c1c9cb6edf",
     "topic": "art",
     "subtopic": "color theory",
-    "question": "What color commonly comes from atomic oxygen near 557.7 nanometers?",
+    "context": "On a painter's palette, two primary colors can make a secondary color.",
+    "question": "Which color do you get by mixing blue and yellow paint?",
     "answer": "Green",
     "aliases": [],
     "fact": "Placing complementary colors side by side makes each one look more intense, a contrast painters have exploited for centuries.",
-    "difficulty": 0.15
+    "difficulty": 0.1
   },
   {
+    "sourceKey": "03884b28d42818a8abb6de400aeb0976",
     "topic": "art",
     "subtopic": "color theory",
+    "context": "On a painter's palette",
     "question": "Mixing red and yellow paint makes which secondary color?",
     "answer": "Orange",
     "aliases": [],
@@ -711,207 +832,250 @@
     "difficulty": 0.1
   },
   {
+    "sourceKey": "1e4bb7b0ac6c1a13eef32ad7287e5647",
     "topic": "art",
     "subtopic": "color theory",
-    "question": "In color theory, how light or dark a color is, is called its ___.",
+    "context": "Imagine converting a painting to grayscale.",
+    "question": "What term describes how light or dark a color is?",
     "answer": "Value",
     "aliases": [],
     "fact": "Painters call a pale color a tint and a dark one a shade, and the difference matters for mixing paints.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "b32689473234cbc4f39196de261475fb",
     "topic": "art",
     "subtopic": "color theory",
-    "question": "What is the name of the first modern synthetic blue pigment, discovered in Berlin around 1704?",
-    "answer": "Prussian Blue",
+    "context": "At a painter's worktable",
+    "question": "What flat board does an artist use to mix different paint colors?",
+    "answer": "Palette",
     "aliases": [
-      "Prussian"
+      "Paint palette",
+      "Artist's palette"
     ],
-    "fact": "Prussian blue is still used in medicine as an antidote for certain radioactive poisoning.",
-    "difficulty": 0.7
+    "fact": "A thumbhole lets a painter hold a traditional wooden palette and several brushes in the same hand.",
+    "difficulty": 0.17
   },
   {
+    "sourceKey": "20f5c7051c5fa811ad5637a4171c1d47",
     "topic": "art",
     "subtopic": "color theory",
+    "context": "In a perspective drawing, railroad tracks seem to converge in the distance.",
     "question": "What is the spot on the horizon where parallel lines appear to meet?",
     "answer": "Vanishing point",
     "aliases": [],
     "fact": "Renaissance architect Filippo Brunelleschi is credited with demonstrating linear perspective in Florence in the early 1400s.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "c02d5c6940170e7b503bc67ed9a29109",
     "topic": "art",
     "subtopic": "color theory",
-    "question": "What synthetic purple dye did William Perkin discover in 1856?",
-    "answer": "Mauveine",
+    "context": "In a sketchbook, thin washes let the white paper show through.",
+    "question": "What kind of paint do artists dilute with water to build transparent layers?",
+    "answer": "Watercolor",
     "aliases": [
-      "Mauve"
+      "Watercolour",
+      "Watercolors",
+      "Watercolours",
+      "Watercolor paint"
     ],
-    "fact": "Perkin's dye was so fashionable that the color was named mauve, after the French word for the mallow flower.",
-    "difficulty": 0.7
+    "fact": "Artists can leave a patch of paper completely bare to create the brightest highlight in a watercolor.",
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "96b35d29b7fef1e40ad77b354ac7fa4b",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
-    "question": "What is the name of the ubiquitous sans-serif typeface?",
+    "context": "The Swiss typeface was originally called Neue Haas Grotesk.",
+    "question": "Which sans-serif typeface shares its name with a 2007 design documentary?",
     "answer": "Helvetica",
     "aliases": [],
     "fact": "A 2007 documentary took its title from this font, which has appeared on countless signs and corporate logos.",
-    "difficulty": 0.3
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "d05aeca3cdded65a8e600562ec0153f9",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
+    "context": "Its rounded letters imitate the lettering inside cartoon speech bubbles.",
     "question": "Which widely mocked casual typeface was designed for Microsoft Bob?",
     "answer": "Comic Sans",
     "aliases": [
       "Comic Sans MS"
     ],
     "fact": "Designer Vincent Connare first made the font for Microsoft Bob, a software project with cartoon guides.",
-    "difficulty": 0.15
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "76b38426bb77741b19f977c8953128a7",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
+    "context": "The shoe company commissioned its famous check-shaped logo from a design student.",
     "question": "Who designed the Nike swoosh?",
     "answer": "Carolyn Davidson",
     "aliases": [
       "Davidson"
     ],
     "fact": "She was reportedly paid a modest fee for the logo, but later received a gift of Nike stock as thanks.",
-    "difficulty": 0.85
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "9e4b2f62c36f1760ae853f23fa478792",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
+    "context": "At a print shop, two people can pick the same ink from matching swatch books.",
     "question": "Which numbered color-matching system helps printers reproduce consistent shades?",
     "answer": "Pantone",
     "aliases": [
       "Pantone Matching System"
     ],
     "fact": "Pantone picks a 'Color of the Year' annually, and each choice becomes big news in fashion and design circles.",
-    "difficulty": 0.35
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "41758e15088c86d43e0a3d9b30a15b10",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
-    "question": "What is the name of the ubiquitous serif typeface?",
+    "context": "A London newspaper commissioned a compact typeface for its narrow columns.",
+    "question": "Which serif typeface later became a familiar default in Microsoft Word?",
     "answer": "Times New Roman",
     "aliases": [
       "Times",
       "TNR"
     ],
     "fact": "The typeface was designed to fit more words on each page, so its narrow letters helped the newspaper save space.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "d97f69077727dfec182697b63461e208",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
+    "context": "In the 1920s, German designers experimented with letterforms built from basic shapes.",
     "question": "Which geometric typeface did Paul Renner design from circles and straight lines?",
     "answer": "Futura",
     "aliases": [],
     "fact": "Designer Paul Renner drew it to echo the simple shapes of the Bauhaus, and it remains a staple of modern design.",
-    "difficulty": 0.67
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "25e023958f9c292ce655a57e1a2bfe88",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
+    "context": "On a white background, a red heart stands in for the word love.",
     "question": "Who designed the 'I love NY' logo?",
     "answer": "Milton Glaser",
     "aliases": [
       "Glaser"
     ],
     "fact": "The logo has been parodied and reimagined so many times that it is one of the most recognized graphic designs ever.",
-    "difficulty": 0.4
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "1dd53a6a41d4214bf1663b68aeaf1ec8",
     "topic": "art",
     "subtopic": "graphic design, fonts and logos",
+    "context": "The same American designer used horizontal stripes to spell a computer company's initials.",
     "question": "Which designer created major corporate logos for IBM, UPS, and ABC?",
     "answer": "Paul Rand",
     "aliases": [
       "Rand"
     ],
     "fact": "Rand's design approach rejected decoration, favoring simple shapes that stay clear at any size, a principle still taught today.",
-    "difficulty": 0.65
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "ad30e2590d4f7ce5f0d2304afb434a63",
     "topic": "art",
     "subtopic": "photography",
+    "context": "Long before film, artists could trace an image projected into a darkened room.",
     "question": "What Latin-named device meaning dark room projects an upside-down image through a small hole?",
     "answer": "Camera obscura",
     "aliases": [],
     "fact": "Leonardo da Vinci described how such a device projects an inverted image, centuries before photography existed.",
-    "difficulty": 0.66
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "54d49830ef679575dbc96b0988f64243",
     "topic": "art",
     "subtopic": "photography",
-    "question": "The first successful photograph was taken by whom in 1826?",
-    "answer": "Nicéphore Niépce",
+    "context": "On a night photo shoot, the camera has to stay still.",
+    "question": "What three-legged stand holds a camera steady during a long exposure?",
+    "answer": "Tripod",
     "aliases": [
-      "Niepce",
-      "Nicephore Niepce"
+      "Camera tripod"
     ],
-    "fact": "Niépce's first photograph needed an exposure of about eight hours, so the sun appears on both sides of the building.",
-    "difficulty": 0.65
+    "fact": "A steady camera can keep buildings sharp while a long exposure turns moving headlights into streaks.",
+    "difficulty": 0.12
   },
   {
+    "sourceKey": "7f3e7bb9bb94fa89526bd9e71ba15f3f",
     "topic": "art",
     "subtopic": "photography",
+    "context": "Yosemite's Half Dome appeared in several of his photographs.",
     "question": "Which American photographer became famous for black-and-white Yosemite landscapes and the zone system?",
     "answer": "Ansel Adams",
     "aliases": [
       "Adams"
     ],
     "fact": "Adams helped found the f/64 group, named after a small camera aperture setting that gives very sharp focus.",
-    "difficulty": 0.4
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "66c0fece7fa565fba6a49588ebb7a2f7",
     "topic": "art",
     "subtopic": "photography",
+    "context": "In street photography, the action can come together for just an instant.",
     "question": "Henri Cartier-Bresson called a perfectly timed photograph the ___ moment.",
     "answer": "Decisive",
     "aliases": [],
     "fact": "Before turning to photography, this photographer studied painting, and he often used a small Leica camera on the street.",
-    "difficulty": 0.7
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "728bada65a75f5b6769f7d5d6e1b9b0f",
     "topic": "art",
     "subtopic": "photography",
-    "question": "What is the name of the influential German camera brand?",
+    "context": "Oskar Barnack adapted 35 mm cinema film for a portable still camera.",
+    "question": "Which German camera brand grew out of Barnack's prototype?",
     "answer": "Leica",
     "aliases": [
       "Leica Camera"
     ],
     "fact": "Oskar Barnack designed the original prototype around 1913 to use cinema film, which set the 35mm standard for decades.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "4c2f12bd6f9cbb461dd7f4be42df7a0c",
     "topic": "art",
     "subtopic": "photography",
+    "context": "Imagine a camera grid with two horizontal and two vertical lines.",
     "question": "A common composition guideline splits the frame into nine equal parts, known as the rule of ___.",
     "answer": "Thirds",
     "aliases": [
       "Third"
     ],
     "fact": "Many smartphone cameras can display a nine-part grid overlay, which is built directly on this compositional rule.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "6ec907f0f779cfcaf5043064bde7987b",
     "topic": "art",
     "subtopic": "photography",
+    "context": "An early French process produced a single, mirrorlike image.",
     "question": "Which early photographic process made a unique image on a silvered copper plate?",
     "answer": "Daguerreotype",
     "aliases": [
       "Daguerrotype"
     ],
     "fact": "Each daguerreotype is one unique image that cannot be copied directly, unlike later negative-based photographs.",
-    "difficulty": 0.55
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "b4c763fcf3a4da5725b8f9a0957f6ff1",
     "topic": "art",
     "subtopic": "photography",
+    "context": "To settle a question about motion, a photographer lined up cameras beside a track.",
     "question": "Which photographer used sequential cameras in 1878 to study a galloping horse?",
     "answer": "Eadweard Muybridge",
     "aliases": [
@@ -919,76 +1083,90 @@
       "Edward Muybridge"
     ],
     "fact": "The cameras were triggered by threads that the galloping horse broke as it ran past, a clever way to freeze motion.",
-    "difficulty": 0.45
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "88dd92b5157015e0b93f22ab9813905d",
     "topic": "art",
     "subtopic": "photography",
-    "question": "Who invented the instant camera?",
+    "context": "Polaroid let people watch a photograph develop shortly after taking it.",
+    "question": "Which Polaroid founder developed its instant photography system?",
     "answer": "Edwin Land",
     "aliases": [
       "Land",
       "Edwin H. Land"
     ],
     "fact": "Land demonstrated instant photography in 1947 after his young daughter asked why she couldn't see a photo right away.",
-    "difficulty": 0.66
+    "difficulty": 0.8
   },
   {
+    "sourceKey": "8651ffc05c6864a872822d60011eda17",
     "topic": "art",
     "subtopic": "street art",
-    "question": "What is the name of the mysterious street artist?",
+    "context": "Girl with Balloon began as a stencil on a London wall.",
+    "question": "Which anonymous British street artist made it?",
     "answer": "Banksy",
     "aliases": [],
     "fact": "One of Banksy's works was secretly built with a shredder and partly destroyed itself moments after being sold.",
-    "difficulty": 0.2
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "0db708de490d4a70d9c2ffc674740ced",
     "topic": "art",
     "subtopic": "street art",
+    "context": "Chalk drawings on New York subway advertising panels helped make this artist famous.",
     "question": "Who created the graffiti figure known as Radiant Baby?",
     "answer": "Keith Haring",
     "aliases": [
       "Haring"
     ],
     "fact": "Haring opened a shop in New York to sell affordable merchandise carrying his designs, so everyday people could own his art.",
-    "difficulty": 0.4
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "beffc6b6d61d395cff416f43f4aa1a54",
     "topic": "art",
     "subtopic": "street art",
+    "context": "The red, cream, and blue portrait appeared during Barack Obama's first presidential campaign.",
     "question": "Who designed the 'Hope' poster?",
     "answer": "Shepard Fairey",
     "aliases": [
       "Fairey"
     ],
     "fact": "His sticker campaign began with a wrestler's face, and the word Obey comes from a 1988 science fiction film.",
-    "difficulty": 0.5
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "ecfce9ec1e2352ebdfa880b55411539e",
     "topic": "art",
     "subtopic": "street art",
-    "question": "Which Paris street artist pioneered rat stencils in the early 1980s?",
-    "answer": "Blek le Rat",
+    "context": "On a city wall",
+    "question": "What term describes spray-painted tags and lettering made in public spaces?",
+    "answer": "Graffiti",
     "aliases": [
-      "Blek"
+      "Graffiti art"
     ],
-    "fact": "Graffiti and street artists across the world have cited this Paris pioneer as a key early influence on stencil work.",
-    "difficulty": 0.85
+    "fact": "Archaeologists have found ancient graffiti at Pompeii, including scrawled greetings and comments about gladiators.",
+    "difficulty": 0.19
   },
   {
+    "sourceKey": "26e7944dc0b035855bcc7774c8891926",
     "topic": "art",
     "subtopic": "street art",
+    "context": "At the Detroit Institute of Arts, painted factory workers surround a courtyard.",
     "question": "Which Mexican muralist created the Detroit Industry Murals?",
     "answer": "Diego Rivera",
     "aliases": [
       "Rivera"
     ],
     "fact": "Rivera's Detroit Industry murals of 1932 to 1933 show factory workers in striking detail on the Institute of Arts walls.",
-    "difficulty": 0.55
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "c5614b19d66a056775a59d8b571acb93",
     "topic": "art",
     "subtopic": "street art",
+    "context": "On a Renaissance church wall",
     "question": "Which Italian-named wall-painting technique applies pigment to wet lime plaster?",
     "answer": "Fresco",
     "aliases": [
@@ -996,44 +1174,53 @@
       "Fresco painting"
     ],
     "fact": "Fresco painters worked in daily sections called giornate, applying only as much plaster as they could paint before it dried.",
-    "difficulty": 0.45
+    "difficulty": 0.48
   },
   {
+    "sourceKey": "64bae199b48ef4f35aed8ae8131b1aed",
     "topic": "art",
     "subtopic": "street art",
-    "question": "Which French street artist is known for enormous black-and-white photographic portraits?",
-    "answer": "JR",
+    "context": "A street artist cuts a shape out of cardboard before picking up a spray can.",
+    "question": "What is the cutout template that lets an artist repeat an image on a wall?",
+    "answer": "Stencil",
     "aliases": [
-      "J.R."
+      "A stencil",
+      "Stencils"
     ],
-    "fact": "The Inside Out project invites people to submit their portraits, which are printed large and pasted up in public places.",
-    "difficulty": 0.6
+    "fact": "Separate stencils can be layered to add a different color to each part of the same image.",
+    "difficulty": 0.21
   },
   {
+    "sourceKey": "9dc1d5676c685b3a51723dff04bb9574",
     "topic": "art",
     "subtopic": "street art",
+    "context": "Pixelated tile aliens have appeared on city walls around the world.",
     "question": "Which anonymous mosaic artist uses a name taken from a 1978 arcade game?",
     "answer": "Invader",
     "aliases": [
       "Space Invader"
     ],
     "fact": "Invader has placed his mosaics in dozens of cities, and fans often hunt them down as a kind of treasure hunt.",
-    "difficulty": 0.75
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "ecddc36e7b8fda5aea644523453ac4dc",
     "topic": "art",
     "subtopic": "street art",
-    "question": "Which ancient Roman city was buried under volcanic ash from Mount Vesuvius?",
+    "context": "Archaeologists found painted Roman villas preserved near present-day Naples.",
+    "question": "Which city, famous for its Villa of the Mysteries, was buried in AD 79?",
     "answer": "Pompeii",
     "aliases": [
       "Pompei"
     ],
     "fact": "Pompeii's walls include ads for gladiator fights and election slogans, showing that Romans loved scrawling public messages.",
-    "difficulty": 0.35
+    "difficulty": 0.26
   },
   {
+    "sourceKey": "550094aac058c3bd129a041728601397",
     "topic": "art",
     "subtopic": "fashion design",
+    "context": "The double-C logo appears on handbags from her Paris fashion house.",
     "question": "Which French designer popularized the little black dress and quilted handbag?",
     "answer": "Coco Chanel",
     "aliases": [
@@ -1041,11 +1228,13 @@
       "Gabrielle Chanel"
     ],
     "fact": "Her quilted bag with a chain strap, designed in 1955, was reportedly made so women could carry it hands-free.",
-    "difficulty": 0.2
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "855fbebed018278ca1aa3b9abac1a9cb",
     "topic": "art",
     "subtopic": "fashion design",
+    "context": "Bold black lines and primary colors turned a painter's canvases into shift dresses.",
     "question": "Which designer created the Mondrian dress?",
     "answer": "Yves Saint Laurent",
     "aliases": [
@@ -1053,33 +1242,39 @@
       "YSL"
     ],
     "fact": "The Mondrian dress was copied widely by manufacturers, turning a single runway look into a 1960s fashion classic.",
-    "difficulty": 0.66
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "8882b86949a0d891900f347bf268db19",
     "topic": "art",
     "subtopic": "fashion design",
-    "question": "Who created the New Look?",
+    "context": "In Paris in 1947, a designer showed cinched waists and full skirts.",
+    "question": "Which designer's collection became known as the New Look?",
     "answer": "Christian Dior",
     "aliases": [
       "Dior"
     ],
     "fact": "The New Look used enormous amounts of fabric, a striking contrast to the cloth rationing still common in Europe after the war.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "e6ace7aa65a25cab3246550693463efd",
     "topic": "art",
     "subtopic": "fashion design",
-    "question": "Which designer's label became a major reference point for celebrity corsetry, romantic prints, and playful British fashion?",
+    "context": "On London's King's Road, a designer helped shape the clothes of British punk.",
+    "question": "Which designer later put corsets and tartan on the runway?",
     "answer": "Vivienne Westwood",
     "aliases": [
       "Westwood"
     ],
     "fact": "Westwood was made a Dame of the British Empire, one of the country's highest honors, for services to fashion.",
-    "difficulty": 0.55
+    "difficulty": 0.69
   },
   {
+    "sourceKey": "8ad7d414046d28a3e2a5dad82ced0d23",
     "topic": "art",
     "subtopic": "fashion design",
+    "context": "Donatella succeeded her brother as creative director of the Italian label.",
     "question": "Which fashion house is known for the Medusa head logo and bold, glamorous prints?",
     "answer": "Versace",
     "aliases": [
@@ -1087,22 +1282,26 @@
       "Gianni"
     ],
     "fact": "In Greek myth Medusa had snakes for hair, and anyone who looked straight at her turned to stone.",
-    "difficulty": 0.35
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "b492114cc08effb9bed12ca7cdb91b75",
     "topic": "art",
     "subtopic": "fashion design",
+    "context": "In Paris ateliers, garments can be sewn and fitted for a single client.",
     "question": "What French term means 'high sewing' for custom-made luxury clothing?",
     "answer": "Haute couture",
     "aliases": [
       "Couture"
     ],
     "fact": "In France only fashion houses that meet strict criteria set by a trade body may officially use the term.",
-    "difficulty": 0.45
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "2997c5ecbb0906a57455c6bf4c8d266a",
     "topic": "art",
     "subtopic": "fashion design",
+    "context": "The San Francisco merchant partnered with tailor Jacob Davis to patent the design.",
     "question": "Which merchant co-patented riveted denim work pants in 1873?",
     "answer": "Levi Strauss",
     "aliases": [
@@ -1111,29 +1310,33 @@
       "Levi"
     ],
     "fact": "Tailor Jacob Davis first added copper rivets at pocket corners to reinforce the pants, a design still used today.",
-    "difficulty": 0.45
+    "difficulty": 0.38
   },
   {
+    "sourceKey": "7d29404d979a6d3c17d4101381c919e9",
     "topic": "art",
     "subtopic": "fashion design",
+    "context": "A tan, black, red, and white check became the house's signature lining.",
     "question": "Which British fashion house developed the gabardine that became the trench coat?",
     "answer": "Burberry",
     "aliases": [
       "Burberrys"
     ],
     "fact": "Trench coats got their name from the trenches of World War I, where soldiers wore them against rain and mud.",
-    "difficulty": 0.5
+    "difficulty": 0.59
   },
   {
+    "sourceKey": "0437a36752bd75cdc0504acbc08ee96e",
     "topic": "art",
     "subtopic": "fashion design",
-    "question": "Which British designer trained on Savile Row and created the Savage Beauty collection?",
+    "context": "At one runway show, robots sprayed paint onto a model's white dress.",
+    "question": "Which British designer was the subject of the exhibition Savage Beauty?",
     "answer": "Alexander McQueen",
     "aliases": [
       "McQueen",
       "Lee McQueen"
     ],
     "fact": "McQueen trained as a tailor on London's Savile Row before becoming one of his generation's most celebrated designers.",
-    "difficulty": 0.6
+    "difficulty": 0.69
   }
 ]
